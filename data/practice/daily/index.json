@@ -167,6 +167,18 @@
             "file": "2026-11-27-n2.json",
             "level": "N2",
             "questions": 20
+        },
+        {
+            "date": "2026-11-28",
+            "file": "2026-11-28-n1.json",
+            "level": "N1",
+            "questions": 20
+        },
+        {
+            "date": "2026-11-29",
+            "file": "2026-11-29-n5.json",
+            "level": "N5",
+            "questions": 20
         }
     ]
 }
