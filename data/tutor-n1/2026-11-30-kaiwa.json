@@ -1,0 +1,367 @@
+{
+  "lesson": 44,
+  "topic": "Lần đầu đi chợ cá sớm ở chợ đầu mối (朝の魚市場デビュー)",
+  "summary": "Bối cảnh: một buổi sáng đầu tuần, 拓海 và 莉子 dậy từ 4 giờ sáng để đi chợ cá ở chợ đầu mối (魚市場) lần đầu (朝の魚市場デビュー) — hai người đi tàu điện chuyến đầu tiên (始発) đến chợ, trong chợ đã đông nghịt người mua buôn (仲買人), tiếng rao hàng và mùi cá tươi tràn ngập khắp nơi. Hai người đi dọc các sạp cá, xem cá ngừ (マグロ) đỏ au, cá thu (サバ) bóng loáng và tôm còn nhảy tanh tách, được người bán (魚屋のおじさん) chỉ cho cách chọn cá tươi (目が澄んでる, エラが赤い, 身が締まってる) rồi mua một miếng cá ngừ và hai con cá thu với giá hời sau một hồi trả giá (値切る). Mua xong về nhà, hai người làm sashimi (刺身) từ miếng cá ngừ, kho cá thu với gừng (サバの味噌煮), nấu thêm canh miso (味噌汁) rồi ngồi ăn sáng cùng nhau lúc mặt trời vừa lên. Cuối buổi, hai người nhắn tin báo người nhà (うちの人に連絡する) là hôm nay đi chợ cá sớm vui lắm, cá tươi mà rẻ, lần sau sẽ dậy sớm đi chợ tiếp. Kỹ năng luyện: văn nói bạn bè khi đi chợ sớm lần đầu — hỏi giá cá và cách chọn cá tươi, trả giá với người bán một cách lịch sự mà suồng sã, nói chuyện về độ tươi của cá (新鮮), cách làm sashimi và cá kho ở nhà; cách nói khi cá còn tươi roi rói (ぴちぴち), khi trả giá thành công (まけてくれた), khi ăn sáng với cá vừa mua (朝ごはん). Thanh điệu suồng sã, câu ngắn, nhiều từ đệm và dạng rút gọn. Điểm khó/điểm mới so với bài trước: từ vựng về chợ cá và cá tươi (魚市場, 仲買人, マグロ, サバ, 刺身, 味噌煮, 新鮮, ぴちぴち, 目利き, 値切る, 始発, 朝獲れ), cách nói khi chọn cá tươi (目が澄んでる, エラが赤い, 身が締まってる) và cách trả giá với người bán (まけてくれない？, もうちょっと安くならない？) và cách nói cảm nhận khi ăn cá vừa mua ở chợ (朝獲れは違うね, 身が締まってる).",
+  "scenes": [
+    {
+      "title": "Hội thoại 1（ở chợ cá đầu mối lúc 5 giờ sáng: xem cá, hỏi cách chọn cá tươi, trả giá với người bán）",
+      "stage": "（Sáng thứ Hai, 5 giờ sáng, trong một chợ cá đầu mối lớn, đèn huỳnh quang sáng choang, sàn chợ ướt nhẹp, tiếng xe đẩy (台車) lạch cạch và tiếng rao hàng vang khắp nơi. Các sạp cá bày ngay ngắn cá ngừ (マグロ) đỏ au, cá thu (サバ) bóng loáng, tôm còn nhảy tanh tách trong thùng nước đá, mùi cá tươi và mùi nước biển thoang thoảng. 拓海 và 莉子 vừa xuống tàu chuyến đầu tiên, tay xách túi vải, đang đứng trước một sạp cá đông khách, vừa nhìn vừa bàn.）",
+      "lines": [
+        {
+          "speaker": "拓海",
+          "ja": "うわ、すごいね。{朝|あさ}の5{時|じ}なのにさ、もうこんなに{人|ひと}がいるんだ。",
+          "vi": "Chà, kinh thật đấy. Mới 5 giờ sáng mà, đã đông người thế này rồi."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "ほんとだね。ほら、{見|み}て{見|み}て。マグロ、めっちゃ{赤|あか}いじゃん。",
+          "vi": "Đúng thật. Này, nhìn này nhìn này. Cá ngừ ấy, đỏ au luôn này."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "へえ、きれいだね。ってさ、{魚|さかな}ってさ、どうやって{選|えら}ぶの？",
+          "vi": "Chà, đẹp thật. Này, cá ấy, chọn kiểu gì?"
+        },
+        {
+          "speaker": "莉子",
+          "ja": "うん、{目|め}がさ、{澄|す}んでるやつがいいんだって。ほら、エラも{赤|あか}いしさ。",
+          "vi": "Ừ, mắt ấy, trong là tốt đấy. Này, mang cũng đỏ này."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "お、そうなんだ。ってさ、このサバ、ぴちぴちしてるね。",
+          "vi": "Ồ, ra thế. Này, con cá thu này, tươi roi rói nhỉ."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "そうだね。ほら、おじさん、{聞|き}いてみようよ。いくらなの？",
+          "vi": "Ừ nhỉ. Này, bác ơi, hỏi thử xem. Bao nhiêu tiền?"
+        },
+        {
+          "speaker": "拓海",
+          "ja": "すいません、これってさ、もうちょっと{安|やす}くならない？",
+          "vi": "Xin lỗi, cái này ấy, rẻ hơn chút nữa không được à?"
+        },
+        {
+          "speaker": "莉子",
+          "ja": "あはは、{値切|ねぎ}るんだ。ほら、おじさん、まけてくれたよ。",
+          "vi": "Haha, trả giá đấy à. Này, bác ơi, bớt cho rồi kìa."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "やった。ってさ、マグロとサバ、{買|か}っちゃおうよ。",
+          "vi": "Được rồi. Này, cá ngừ với cá thu ấy, mua luôn đi."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "いいね。ほら、{朝|あさ}{獲|と}れはさ、やっぱ{違|ちが}うんだって。",
+          "vi": "Hay đấy. Này, cá đánh bắt buổi sáng ấy, đúng là khác hẳn đấy."
+        }
+      ]
+    },
+    {
+      "title": "Hội thoại 2（ở nhà 拓海: làm sashimi, kho cá thu, ăn sáng, nhắn tin báo người nhà）",
+      "stage": "（Sáng cùng ngày, trong bếp nhà 拓海, nắng sớm chiếu qua cửa sổ, thớt gỗ và dao sashimi (刺身包丁) đặt ngay ngắn trên bàn, miếng cá ngừ đỏ au vừa mua ở chợ nằm trên thớt, nồi cá thu kho miso (サバの味噌煮) đang sôi liu riu trên bếp, mùi gừng và mùi miso thơm lừng. Bát cơm nóng và bát canh miso (味噌汁) đã dọn sẵn trên bàn ăn, hai người vừa làm xong món cá, tay còn ướt, đang ngồi xuống ăn sáng.）",
+      "lines": [
+        {
+          "speaker": "拓海",
+          "ja": "ふう、やっとさ、{刺身|さしみ}ができたよ。ってさ、{包丁|ほうちょう}、{研|みが}いどいてよかったよ。",
+          "vi": "Phù, cuối cùng ấy, sashimi xong rồi. Này, dao ấy, mài trước thì tốt thật."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "あはは、{見|み}てたよ。でもさ、{切|き}り{方|かた}、うまかったじゃん。",
+          "vi": "Haha, tớ thấy rồi. Nhưng mà, cách cắt ấy, giỏi lắm nhỉ."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "そうかな。ってさ、サバの{味噌|みそ}{煮|に}ってさ、{味|あじ}、どうかな。",
+          "vi": "Thế à. Này, cá thu kho miso ấy, vị ấy, thế nào nhỉ."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "うん、いい{匂|にお}いがするよ。ほら、{味見|あじみ}してみてよ。",
+          "vi": "Ừ, thơm lắm đấy. Này, nếm thử xem."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "お、うまいね。ってさ、{身|み}がさ、{締|し}まってるんだよね。",
+          "vi": "Ồ, ngon thật. Này, thịt cá ấy, chắc nịch đấy nhỉ."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "そうだね。ほら、{朝|あさ}{獲|と}れはさ、やっぱ{違|ちが}うね。",
+          "vi": "Ừ nhỉ. Này, cá đánh bắt buổi sáng ấy, đúng là khác hẳn nhỉ."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "うん、そうだよ。ってさ、ごはん、{炊|た}きたてだよ。{味噌|みそ}{汁|しる}もさ、{熱|あつ}いよ。",
+          "vi": "Ừ, đúng đấy. Này, cơm ấy, mới nấu xong đấy. Canh miso cũng này, nóng đấy."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "そうだね。ほら、{写真|しゃしん}、{撮|と}ってさ、うちの{人|ひと}に{送|おく}ろうよ。",
+          "vi": "Ừ nhỉ. Này, chụp ảnh này, gửi cho người nhà nhé."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "うん、そうしようよ。ってさ、{今日|きょう}、{朝|あさ}{早|はや}く{市場|しじょう}に{行|い}ったよってさ、{連絡|れんらく}しようよ。",
+          "vi": "Ừ, làm thế nhé. Này, hôm nay, sáng sớm đi chợ rồi ấy, nhắn báo nhé."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "いいね。ほら、またさ、{来週|らいしゅう}も{早起|はやお}きして{行|い}こうよ。{次|つぎ}はさ、エビにしようよ。",
+          "vi": "Hay đấy. Này, lại này, tuần sau cũng dậy sớm đi nhé. Lần sau ấy, mua tôm nhé."
+        }
+      ]
+    }
+  ],
+  "textbook_vs_real": [
+    {
+      "textbook": "朝の5時なのに、もうこんなに人がいます。マグロがとても赤いです。魚はどうやって選びますか。",
+      "real": "朝の5時なのにさ、もうこんなに人がいるんだ。マグロ、めっちゃ赤いじゃん。魚ってさ、どうやって選ぶの？",
+      "why": "Sách giáo khoa dùng もうこんなに人がいます và とても赤いです một cách trang trọng, nghe như đang đọc phần giới thiệu về chợ cá buổi sáng trong một cuốn sách hướng dẫn. Nói thật thì ngạc nhiên bằng うわ、すごいね và めっちゃ赤いじゃん, thêm ってさ để đưa chuyện chọn cá lên trước rồi hỏi, nghe như hai người vừa xuống tàu chuyến đầu tiên, đang đứng trước sạp cá đông khách ở chợ đầu mối, vừa nhìn vừa bàn."
+    },
+    {
+      "textbook": "目が澄んでいるものがいいそうです。エラも赤いです。このサバはぴちぴちしています。いくらですか。",
+      "real": "目がさ、澄んでるやつがいいんだって。エラも赤いしさ。このサバ、ぴちぴちしてるね。いくらなの？",
+      "why": "Văn nói bạn bè dùng いいんだって và 赤いしさ để truyền lại cách chọn cá tươi nghe được từ người bán một cách suồng sã, kèm ぴちぴちしてるね để nói cá còn tươi roi rói một cách thân mật, còn sách giáo khoa dùng いいそうです và しています cứng nhắc, nghe như đang đọc bảng hướng dẫn dán trên sạp cá. Câu nói thật nghe như hai người đang đứng trước sạp cá, tay chỉ vào con cá thu bóng loáng, vừa bàn vừa hỏi giá."
+    },
+    {
+      "textbook": "すいません、もう少し安くなりませんか。値切りました。おじさんはまけてくれました。マグロとサバを買いましょう。",
+      "real": "すいません、これってさ、もうちょっと安くならない？値切るんだ。おじさん、まけてくれたよ。マグロとサバ、買っちゃおうよ。",
+      "why": "Văn nói dùng もうちょっと安くならない？ và まけてくれたよ để trả giá với người bán và khoe với bạn là bác bán cá đã bớt giá một cách suồng sã, kèm 買っちゃおうよ để rủ nhau mua cá luôn một cách thân mật, còn sách giáo khoa dùng 安くなりませんか và 買いましょう trang trọng, nghe như đang tập đối thoại trong lớp học. Câu nói thật nghe như hai người đang đứng trước sạp cá, vừa trả giá xong, tay cầm miếng cá ngừ đỏ au."
+    },
+    {
+      "textbook": "刺身ができました。包丁を研いでおいてよかったです。サバの味噌煮の味はどうですか。いい匂いがします。味見してみてください。",
+      "real": "刺身ができたよ。包丁、研いどいてよかったよ。サバの味噌煮ってさ、味、どうかな。いい匂いがするよ。味見してみてよ。",
+      "why": "Văn nói dùng できたよ và 研いどいてよかったよ để nói sashimi làm xong rồi và dao mài trước thì tốt thật một cách suồng sã, kèm 味、どうかな để hỏi vị cá kho thế nào một cách thân mật, còn sách giáo khoa dùng できました và よかったです cứng nhắc, nghe như đang viết báo cáo nộp cho thầy. Câu nói thật nghe như hai người vừa làm xong món cá trong bếp, nồi cá kho đang sôi liu riu, mùi gừng thơm lừng."
+    },
+    {
+      "textbook": "朝獲れはやっぱり違います。ごはんは炊きたてです。味噌汁も熱いです。写真を撮って、うちの人に送りましょう。",
+      "real": "朝獲れはさ、やっぱ違うね。ごはん、炊きたてだよ。味噌汁もさ、熱いよ。写真、撮ってさ、うちの人に送ろうよ。",
+      "why": "Văn nói dùng やっぱ違うね và 炊きたてだよ để nói cá đánh bắt buổi sáng đúng là khác hẳn và cơm mới nấu xong một cách thân mật, kèm 送ろうよ để rủ nhau chụp ảnh gửi cho người nhà một cách suồng sã, còn sách giáo khoa dùng 違います và 送りましょう trang trọng, nghe như đang viết bài cảm nhận nộp cho thầy. Câu nói thật nghe như hai người đang ngồi ăn sáng với cá vừa mua ở chợ, nắng sớm chiếu qua cửa sổ."
+    }
+  ],
+  "spoken_dict": [
+    {
+      "form": "〜ってさ",
+      "in_lesson": "魚ってさ、どうやって選ぶの？",
+      "original": "〜というのは / 〜については",
+      "vi": "Dạng nói suồng sã để đưa một chủ đề lên trước rồi nói tiếp — ở đây là đưa chuyện chọn cá lên trước rồi hỏi cách chọn; thêm さ để nhấn mạnh và tạo giọng thân mật.",
+      "use": "Dùng với bạn bè, người thân khi muốn nêu một chủ đề rồi hỏi hoặc bàn tiếp, nhất là khi đang ở chợ cá lần đầu và có nhiều thứ chưa biết.",
+      "avoid": "Tránh trong văn bản chính thức và khi nói với nhân viên hay người lạ (khi đó dùng 〜は・〜について)."
+    },
+    {
+      "form": "〜じゃん",
+      "in_lesson": "マグロ、めっちゃ赤いじゃん",
+      "original": "〜じゃないか / 〜ですよね",
+      "vi": "…mà / …cơ mà — cách khẳng định một cảm nhận rồi rủ bạn đồng tình; めっちゃ赤いじゃん là nói cá ngừ đỏ au rồi chờ bạn gật đầu theo, 切り方、うまかったじゃん là nói cách cắt sashimi giỏi rồi rủ bạn nhìn theo, ぴちぴちしてるじゃん là nói cá còn tươi roi rói rồi chỉ cho bạn xem.",
+      "use": "Dùng với bạn bè, người thân khi muốn khẳng định một cảm nhận và rủ người nghe đồng tình — cá ngừ đỏ au, cách cắt sashimi giỏi, cá thu tươi roi rói.",
+      "avoid": "Tránh trong văn bản chính thức và khi nói với cấp trên hay người lạ (khi đó dùng 〜ですよね・〜じゃないですか)."
+    },
+    {
+      "form": "〜んだって",
+      "in_lesson": "目がさ、澄んでるやつがいいんだって",
+      "original": "〜だそうです / 〜だということです",
+      "vi": "Nghe bảo là… — cách nói một thông tin mình nghe được từ người khác, không chắc chắn hoàn toàn; いいんだって là nghe bảo mắt cá trong thì tốt đấy, 根が深いんだって là nghe bảo rễ cà chua sâu đấy, 朝獲れは違うんだって là nghe bảo cá đánh bắt buổi sáng thì khác hẳn đấy.",
+      "use": "Dùng với bạn bè, người thân khi truyền lại một thông tin nghe được từ người bán hay người khác — mắt cá trong thì tươi, mang đỏ thì tươi, cá buổi sáng thì ngon hơn.",
+      "avoid": "Tránh trong văn bản chính thức và khi nói một thông tin mình chắc chắn (khi đó dùng 〜です・〜だよ)."
+    },
+    {
+      "form": "〜ちゃおうよ",
+      "in_lesson": "マグロとサバ、買っちゃおうよ",
+      "original": "〜てしまいましょう",
+      "vi": "…mua luôn đi — dạng rút gọn của 〜てしまう trong cách rủ nhau làm một việc một cách suồng sã, mang sắc thái quyết định nhanh, mua luôn không chần chừ; 買っちゃおうよ là rủ nhau mua cá luôn, 食べちゃおうよ là rủ nhau ăn luôn, 行っちゃおうよ là rủ nhau đi luôn.",
+      "use": "Dùng với bạn bè, người thân khi rủ nhau quyết định nhanh một việc — mua cá ngừ và cá thu luôn, ăn sashimi luôn, tuần sau dậy sớm đi chợ tiếp.",
+      "avoid": "Tránh trong văn bản chính thức và khi nói với cấp trên hay người lạ (khi đó dùng 〜ましょう・〜てしまいましょう)."
+    },
+    {
+      "form": "〜どいて / 〜といて",
+      "in_lesson": "包丁、研いどいてよかったよ",
+      "original": "〜ておいて",
+      "vi": "Dạng rút gọn của 〜ておく trong văn nói — nói một việc mình đã làm trước để chuẩn bị; 研いどいてよかった là mài dao trước thì tốt thật, 買っといてよかった là mua trước thì tốt thật, ごはん、炊いといてよかった là nấu cơm trước thì tốt thật.",
+      "use": "Dùng với bạn bè, người thân khi nói một việc mình đã chuẩn bị trước và thấy làm thế là đúng — mài dao trước khi làm sashimi, mua đá trước khi đi chợ cá, nấu cơm trước khi kho cá.",
+      "avoid": "Tránh trong văn bản chính thức và khi nói với cấp trên hay người lạ (khi đó dùng 〜ておいて・〜ておきました)."
+    },
+    {
+      "form": "もうちょっと〜ない？",
+      "in_lesson": "もうちょっと安くならない？",
+      "original": "もう少し〜なりませんか",
+      "vi": "…hơn chút nữa không được à? — cách trả giá suồng sã với người bán ở chợ; もうちょっと安くならない？ là hỏi rẻ hơn chút nữa không được à, もうちょっとまけてくれない？ là hỏi bớt thêm chút nữa không được à, もうちょっとおまけしてくれない？ là hỏi cho thêm chút nữa không được à.",
+      "use": "Dùng ở chợ, với người bán quen hoặc người bán vui tính, khi muốn trả giá một cách thân mật — hỏi giá cá ngừ, cá thu, tôm, hoặc hỏi thêm đồ kèm.",
+      "avoid": "Tránh ở siêu thị hay cửa hàng có giá niêm yết (giá đã cố định, trả giá sẽ bị coi là bất lịch sự) và khi nói với người hoàn toàn xa lạ một cách trịnh trọng (khi đó dùng 〜はどうですか)."
+    }
+  ],
+  "common_phrases": [
+    {
+      "expr": "{魚|さかな}{市場|しじょう}",
+      "reading": "うおいちば",
+      "vi": "Chợ cá (chợ đầu mối thủy sản) — khu chợ lớn chuyên bán buôn cá và hải sản tươi sống, thường mở từ rất sớm (4–5 giờ sáng) vì cá đánh bắt trong đêm được đưa về chợ ngay trong đêm; 魚市場に行く là đi chợ cá, 魚市場で魚を買う là mua cá ở chợ cá, 魚市場の朝は早い là buổi sáng ở chợ cá bắt đầu rất sớm; chợ cá đầu mối nổi tiếng nhất ở Tokyo là 豊洲市場 (chợ Toyosu), trước đây là 築地市場 (chợ Tsukiji); ở chợ cá thì cá tươi hơn và rẻ hơn siêu thị, nhưng phải dậy rất sớm và phải biết cách chọn cá tươi.",
+      "example_ja": "{朝|あさ}の5{時|じ}なのにさ、もうこんなに{人|ひと}がいるんだ。{魚|さかな}{市場|しじょう}ってさ、{朝|あさ}が{早|はや}いんだね。",
+      "example_vi": "Mới 5 giờ sáng mà, đã đông người thế này rồi. Chợ cá ấy, buổi sáng bắt đầu sớm thật nhỉ."
+    },
+    {
+      "expr": "{朝|あさ}{獲|と}れ",
+      "reading": "あさどれ",
+      "vi": "Cá đánh bắt buổi sáng (cá tươi bắt sáng nay) — cá được đánh bắt vào sáng sớm cùng ngày rồi đưa thẳng ra chợ bán ngay; 朝獲れの魚 là cá đánh bắt buổi sáng, 朝獲れは新鮮 là cá bắt buổi sáng thì tươi, 朝獲れのサバ là cá thu đánh bắt buổi sáng; cá 朝獲れ thì mắt trong (目が澄んでる), mang đỏ (エラが赤い), thịt chắc (身が締まってる), ăn sashimi (刺身) thì ngon hơn hẳn cá để qua đêm; ở chợ cá, người bán thường rao 朝獲れだよ để khoe cá của mình là cá bắt sáng nay.",
+      "example_ja": "{朝|あさ}{獲|と}れはさ、やっぱ{違|ちが}うね。{身|み}がさ、{締|し}まってるんだよね。",
+      "example_vi": "Cá đánh bắt buổi sáng ấy, đúng là khác hẳn nhỉ. Thịt cá ấy, chắc nịch đấy nhỉ."
+    },
+    {
+      "expr": "{目利|め}き",
+      "reading": "めきき",
+      "vi": "Mắt nhìn (khả năng chọn đồ tốt) — khả năng nhìn một món đồ là biết nó tốt hay xấu, nhất là khi chọn cá tươi; 目利きがいい là mắt nhìn tốt, 目利きする là chọn đồ bằng mắt nhìn, 魚の目利き là cách chọn cá tươi; chọn cá tươi thì xem mắt cá có trong không (目が澄んでる), mang có đỏ không (エラが赤い), thân cá có bóng không (体がつやつやしてる), ấn vào thịt cá xem có đàn hồi không (身に弾力がある); người làm ở chợ cá lâu năm thì 目利きがいい, nhìn một cái là biết cá nào tươi, cá nào để lâu.",
+      "example_ja": "{目|め}がさ、{澄|す}んでるやつがいいんだって。{目利|め}きってさ、{難|むずか}しいね。",
+      "example_vi": "Mắt ấy, trong là tốt đấy. Mắt nhìn chọn cá ấy, khó thật nhỉ."
+    },
+    {
+      "expr": "{値切|ねぎ}る",
+      "reading": "ねぎる",
+      "vi": "Trả giá (mặc cả) — nói với người bán để mua rẻ hơn giá đưa ra ban đầu; 値切る là trả giá, 値切って買う là trả giá rồi mua, 値切るのが上手 là trả giá giỏi, 値切るのが苦手 là trả giá kém; ở chợ cá hay chợ truyền thống thì trả giá một chút là chuyện bình thường, người bán cũng hay bớt giá (まける) cho khách quen, nhưng ở siêu thị hay cửa hàng có giá niêm yết thì không trả giá được; trả giá thì nói もうちょっと安くならない？ một cách vui vẻ, đừng trả giá quá thấp vì sẽ bị coi là bất lịch sự.",
+      "example_ja": "すいません、これってさ、もうちょっと{安|やす}くならない？おじさん、まけてくれたよ。",
+      "example_vi": "Xin lỗi, cái này ấy, rẻ hơn chút nữa không được à? Bác ơi, bớt cho rồi kìa."
+    },
+    {
+      "expr": "ぴちぴち",
+      "reading": "ぴちぴち",
+      "vi": "Tươi roi rói (từ tượng thanh chỉ cá còn sống, còn giãy) — nói cá còn rất tươi, vừa bắt lên, còn giãy đành đạch; ぴちぴちしてる là còn tươi roi rói, ぴちぴちの魚 là cá còn tươi roi rói, ぴちぴち跳ねる là giãy đành đạch; từ này vốn là tiếng cá quẫy nước, sau dùng để nói cá tươi, thậm chí còn dùng để nói da dẻ căng mịn của người trẻ (ぴちぴちした肌) — nhưng trong bài này chỉ dùng cho cá tươi ở chợ.",
+      "example_ja": "このサバ、ぴちぴちしてるね。{朝|あさ}{獲|と}れはさ、やっぱ{違|ちが}うね。",
+      "example_vi": "Con cá thu này, tươi roi rói nhỉ. Cá đánh bắt buổi sáng ấy, đúng là khác hẳn nhỉ."
+    },
+    {
+      "expr": "{身|み}が{締|し}まる",
+      "reading": "みがしまる",
+      "vi": "Thịt (cá) chắc nịch — thịt cá săn chắc, đàn hồi, không bở, là dấu hiệu cá rất tươi; 身が締まってる là thịt cá chắc nịch, 身が締まった魚 là cá có thịt chắc, 身が締まるのは新鮮な証拠だ là thịt chắc là bằng chứng cá tươi; cá tươi thì ấn ngón tay vào thịt cá, thịt lõm xuống rồi đàn hồi trở lại ngay (弾力がある), còn cá để lâu thì thịt bở, ấn vào lõm luôn không đàn hồi; ăn sashimi (刺身) thì thịt cá chắc mới ngon, còn thịt bở thì ăn không ngon.",
+      "example_ja": "{身|み}がさ、{締|し}まってるんだよね。{朝|あさ}{獲|と}れのマグロってさ、やっぱ{違|ちが}うね。",
+      "example_vi": "Thịt cá ấy, chắc nịch đấy nhỉ. Cá ngừ đánh bắt buổi sáng ấy, đúng là khác hẳn nhỉ."
+    }
+  ],
+  "mindset": [
+    "Chợ cá đầu mối (魚市場) là một nét văn hóa rất đặc trưng của Nhật: cá đánh bắt trong đêm được đưa về chợ ngay trong đêm, chợ mở từ rất sớm (4–5 giờ sáng), người mua buôn (仲買人) và người bán lẻ đến chợ từ lúc trời còn tối để mua được cá tươi nhất trong ngày, rồi mang về bán ở siêu thị hay nhà hàng. Chợ cá nổi tiếng nhất ở Tokyo là 豊洲市場 (chợ Toyosu), trước đây là 築地市場 (chợ Tsukiji) — đến giờ nhiều người vẫn gọi chợ cá Toyosu là Tsukiji vì quen miệng. Trong bài, hai người dậy từ 4 giờ sáng, đi tàu chuyến đầu tiên (始発) đến chợ lúc 5 giờ, trong chợ đã đông nghịt người — đi chợ cá sớm lần đầu là một trải nghiệm rất Nhật, vừa lạ vừa vui.",
+    "Người Nhật chọn cá tươi (目利き) có một bộ tiêu chí rất cụ thể, ai đi chợ cá cũng biết: mắt cá phải trong (目が澄んでる), mang cá phải đỏ tươi (エラが赤い), thân cá phải bóng loáng (体がつやつやしてる), ấn vào thịt cá thì thịt đàn hồi trở lại ngay (身に弾力がある), còn cá thì phải tươi roi rói (ぴちぴちしてる) chứ không được ươn. Cá đánh bắt buổi sáng (朝獲れ) thì mắt trong, mang đỏ, thịt chắc (身が締まってる), ăn sashimi (刺身) thì ngon hơn hẳn cá để qua đêm. Trong bài, hai người được người bán chỉ cho cách xem mắt cá và mang cá, mua được miếng cá ngừ đỏ au và hai con cá thu tươi roi rói — hỏi người bán cách chọn cá tươi là cách học nhanh nhất khi đi chợ cá lần đầu.",
+    "Người Nhật đi chợ cá buổi sáng thường mua cá về làm sashimi (刺身) và cá kho (煮魚) ăn ngay trong ngày: cá ngừ (マグロ) thì cắt sashimi ăn với cơm nóng (ごはん) và canh miso (味噌汁), cá thu (サバ) thì kho với miso và gừng (サバの味噌煮) — hai món này là bữa sáng kiểu Nhật rất điển hình. Ở chợ truyền thống hay chợ cá thì trả giá (値切る) một chút là chuyện bình thường, người bán cũng hay bớt giá (まける) cho khách vui vẻ, nhưng ở siêu thị thì giá đã niêm yết nên không trả giá được. Trong bài, hai người trả giá được bác bán cá bớt cho, về nhà làm sashimi và cá thu kho miso, ngồi ăn sáng với cơm nóng và canh miso, còn nhắn tin báo người nhà là hôm nay đi chợ cá sớm vui lắm — mua cá tươi về nấu ăn ngay trong ngày là cách kết thúc buổi đi chợ cá sớm rất tự nhiên."
+  ],
+  "mistakes": [
+    "Đừng mua cá mà không xem mắt và mang: chọn cá tươi (目利き) thì phải xem mắt cá có trong không (目が澄んでる) và mang cá có đỏ không (エラが赤い) — mắt cá đục (目が濁ってる) và mang cá thâm (エラが黒っぽい) là cá để lâu, ăn sashimi (刺身) sẽ không ngon và có khi còn đau bụng; đừng chỉ nhìn màu sắc bên ngoài hay nghe người bán nói mà mua, phải tự mình nhìn mắt và mang cá trước khi trả tiền.",
+    "Đừng trả giá quá thấp hay trả giá ở siêu thị: ở chợ cá hay chợ truyền thống thì trả giá (値切る) một chút là bình thường, nói もうちょっと安くならない？ một cách vui vẻ thì người bán cũng hay bớt giá (まける) cho, nhưng đừng trả giá quá thấp vì sẽ bị coi là bất lịch sự; còn ở siêu thị hay cửa hàng có giá niêm yết thì tuyệt đối không trả giá vì giá đã cố định.",
+    "Đừng mua quá nhiều cá một lúc: cá tươi (新鮮な魚) thì phải ăn ngay trong ngày, để qua đêm là mất ngon, nhất là sashimi (刺身) — mua quá nhiều cá về mà ăn không hết thì phải để tủ lạnh, hôm sau ăn lại không còn ngon, có khi còn phải bỏ đi rất phí; lần đầu đi chợ cá thì mua vừa đủ ăn một bữa, ăn hết rồi lần sau đi chợ tiếp.",
+    "Đừng quên mang túi giữ lạnh: cá mua ở chợ cá buổi sáng thì phải mang về nhà ngay và giữ lạnh trên đường về — quên mang túi giữ lạnh (保冷バッグ) hay đá (氷) thì cá bị nóng trên tàu, về đến nhà là cá mất tươi, thịt bở ra, ăn sashimi không còn ngon; đi chợ cá thì nhớ mang túi giữ lạnh và xin người bán cho thêm đá (氷を入れてもらう).",
+    "Đừng làm sashimi bằng dao cùn: cắt sashimi (刺身を切る) thì dao phải thật sắc (包丁が切れる) và phải mài dao trước (包丁を研ぐ) — dao cùn thì cắt cá nát, miếng sashimi xấu và ăn không ngon; cắt sashimi thì cắt một nhát dứt khoát (一気に切る), đừng cứa đi cứa lại nhiều lần vì thịt cá sẽ bị nát và mất ngon."
+  ],
+  "speaking_practice": [
+    "Tình huống 1: Bạn lần đầu đi chợ cá lúc 5 giờ sáng. Hãy hỏi người bán: cá nào là cá đánh bắt buổi sáng (朝獲れ), cá ngừ này bao nhiêu tiền, và làm sao để biết cá nào tươi.",
+    "Tình huống 2: Bạn đang đứng trước một sạp cá với bạn đi cùng. Hãy bàn với bạn: mắt cá nào trong, mang cá nào đỏ, nên mua cá ngừ hay cá thu, và mua bao nhiêu thì vừa ăn một bữa.",
+    "Tình huống 3: Bạn muốn mua một miếng cá ngừ nhưng thấy giá hơi cao. Hãy trả giá với người bán một cách vui vẻ: hỏi rẻ hơn chút nữa được không, và cảm ơn khi bác bán cá bớt giá cho.",
+    "Tình huống 4: Bạn vừa mua cá ở chợ về, đang đứng trong bếp chuẩn bị làm sashimi. Hãy nói với bạn đi cùng: dao đã mài chưa, cắt sashimi thế nào, cá thu kho miso thì nêm nếm ra sao.",
+    "Tình huống 5: Bạn vừa ăn sáng xong với cá mua ở chợ cá buổi sáng và đang ngồi nhắn tin cho người nhà. Hãy nhắn cho người nhà: hôm nay bạn dậy mấy giờ đi chợ, mua được cá gì, cá tươi và rẻ thế nào, và hẹn tuần sau dậy sớm đi chợ tiếp."
+  ],
+  "lines": [
+    {
+      "speaker": "拓海",
+      "ja": "うわ、すごいね。{朝|あさ}の5{時|じ}なのにさ、もうこんなに{人|ひと}がいるんだ。",
+      "vi": "Chà, kinh thật đấy. Mới 5 giờ sáng mà, đã đông người thế này rồi."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "ほんとだね。ほら、{見|み}て{見|み}て。マグロ、めっちゃ{赤|あか}いじゃん。",
+      "vi": "Đúng thật. Này, nhìn này nhìn này. Cá ngừ ấy, đỏ au luôn này."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "へえ、きれいだね。ってさ、{魚|さかな}ってさ、どうやって{選|えら}ぶの？",
+      "vi": "Chà, đẹp thật. Này, cá ấy, chọn kiểu gì?"
+    },
+    {
+      "speaker": "莉子",
+      "ja": "うん、{目|め}がさ、{澄|す}んでるやつがいいんだって。ほら、エラも{赤|あか}いしさ。",
+      "vi": "Ừ, mắt ấy, trong là tốt đấy. Này, mang cũng đỏ này."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "お、そうなんだ。ってさ、このサバ、ぴちぴちしてるね。",
+      "vi": "Ồ, ra thế. Này, con cá thu này, tươi roi rói nhỉ."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "そうだね。ほら、おじさん、{聞|き}いてみようよ。いくらなの？",
+      "vi": "Ừ nhỉ. Này, bác ơi, hỏi thử xem. Bao nhiêu tiền?"
+    },
+    {
+      "speaker": "拓海",
+      "ja": "すいません、これってさ、もうちょっと{安|やす}くならない？",
+      "vi": "Xin lỗi, cái này ấy, rẻ hơn chút nữa không được à?"
+    },
+    {
+      "speaker": "莉子",
+      "ja": "あはは、{値切|ねぎ}るんだ。ほら、おじさん、まけてくれたよ。",
+      "vi": "Haha, trả giá đấy à. Này, bác ơi, bớt cho rồi kìa."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "やった。ってさ、マグロとサバ、{買|か}っちゃおうよ。",
+      "vi": "Được rồi. Này, cá ngừ với cá thu ấy, mua luôn đi."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "いいね。ほら、{朝|あさ}{獲|と}れはさ、やっぱ{違|ちが}うんだって。",
+      "vi": "Hay đấy. Này, cá đánh bắt buổi sáng ấy, đúng là khác hẳn đấy."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "ふう、やっとさ、{刺身|さしみ}ができたよ。ってさ、{包丁|ほうちょう}、{研|みが}いどいてよかったよ。",
+      "vi": "Phù, cuối cùng ấy, sashimi xong rồi. Này, dao ấy, mài trước thì tốt thật."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "あはは、{見|み}てたよ。でもさ、{切|き}り{方|かた}、うまかったじゃん。",
+      "vi": "Haha, tớ thấy rồi. Nhưng mà, cách cắt ấy, giỏi lắm nhỉ."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "そうかな。ってさ、サバの{味噌|みそ}{煮|に}ってさ、{味|あじ}、どうかな。",
+      "vi": "Thế à. Này, cá thu kho miso ấy, vị ấy, thế nào nhỉ."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "うん、いい{匂|にお}いがするよ。ほら、{味見|あじみ}してみてよ。",
+      "vi": "Ừ, thơm lắm đấy. Này, nếm thử xem."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "お、うまいね。ってさ、{身|み}がさ、{締|し}まってるんだよね。",
+      "vi": "Ồ, ngon thật. Này, thịt cá ấy, chắc nịch đấy nhỉ."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "そうだね。ほら、{朝|あさ}{獲|と}れはさ、やっぱ{違|ちが}うね。",
+      "vi": "Ừ nhỉ. Này, cá đánh bắt buổi sáng ấy, đúng là khác hẳn nhỉ."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "うん、そうだよ。ってさ、ごはん、{炊|た}きたてだよ。{味噌|みそ}{汁|しる}もさ、{熱|あつ}いよ。",
+      "vi": "Ừ, đúng đấy. Này, cơm ấy, mới nấu xong đấy. Canh miso cũng này, nóng đấy."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "そうだね。ほら、{写真|しゃしん}、{撮|と}ってさ、うちの{人|ひと}に{送|おく}ろうよ。",
+      "vi": "Ừ nhỉ. Này, chụp ảnh này, gửi cho người nhà nhé."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "うん、そうしようよ。ってさ、{今日|きょう}、{朝|あさ}{早|はや}く{市場|しじょう}に{行|い}ったよってさ、{連絡|れんらく}しようよ。",
+      "vi": "Ừ, làm thế nhé. Này, hôm nay, sáng sớm đi chợ rồi ấy, nhắn báo nhé."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "いいね。ほら、またさ、{来週|らいしゅう}も{早起|はやお}きして{行|い}こうよ。{次|つぎ}はさ、エビにしようよ。",
+      "vi": "Hay đấy. Này, lại này, tuần sau cũng dậy sớm đi nhé. Lần sau ấy, mua tôm nhé."
+    }
+  ],
+  "notes": [
+    "Từ vựng chợ cá buổi sáng cơ bản: 魚市場 (chợ cá), 仲買人 (người mua buôn), 始発 (tàu chuyến đầu tiên), 朝獲れ (cá đánh bắt buổi sáng), マグロ (cá ngừ), サバ (cá thu), エビ (tôm), 刺身 (sashimi), 味噌煮 (kho miso), 味噌汁 (canh miso), 新鮮 (tươi), ぴちぴち (tươi roi rói), 目利き (mắt nhìn chọn cá), 値切る (trả giá), まける (bớt giá), 保冷バッグ (túi giữ lạnh); cách chọn cá tươi: 目が澄んでる (mắt trong), エラが赤い (mang đỏ), 身が締まってる (thịt chắc).",
+    "Quy trình đi chợ cá sớm lần đầu: dậy từ 4 giờ sáng → đi tàu chuyến đầu tiên (始発) đến chợ cá (魚市場) lúc 5 giờ → đi dọc các sạp cá, xem mắt cá (目が澄んでる) và mang cá (エラが赤い) để chọn cá tươi → hỏi giá và trả giá (値切る) với người bán → mua cá ngừ (マグロ) và cá thu (サバ) vừa đủ ăn một bữa → mang cá về nhà trong túi giữ lạnh (保冷バッグ) → làm sashimi (刺身) và cá thu kho miso (サバの味噌煮) → ăn sáng với cơm nóng (ごはん) và canh miso (味噌汁) → nhắn tin báo người nhà.",
+    "Văn hóa chợ cá ở Nhật: chợ cá đầu mối (魚市場) mở từ 4–5 giờ sáng, cá đánh bắt trong đêm được đưa về chợ ngay trong đêm; chợ nổi tiếng nhất ở Tokyo là 豊洲市場 (trước đây là 築地市場); ở chợ truyền thống thì trả giá (値切る) một chút là bình thường, người bán cũng hay bớt giá (まける) cho khách vui vẻ; cá mua ở chợ thì ăn ngay trong ngày, cá ngừ làm sashimi, cá thu kho miso với gừng, ăn cùng cơm nóng và canh miso là bữa sáng kiểu Nhật rất điển hình.",
+    "〜じゃん là cách khẳng định một cảm nhận rồi rủ bạn đồng tình (cá ngừ đỏ au, cách cắt sashimi giỏi); 〜んだって là cách truyền lại một thông tin nghe được từ người khác (mắt cá trong thì tươi, cá buổi sáng thì ngon hơn); 〜ちゃおうよ là cách rủ bạn cùng quyết định nhanh một việc (mua cá luôn, ăn luôn); もうちょっと〜ない？ là cách trả giá suồng sã với người bán ở chợ."
+  ]
+}

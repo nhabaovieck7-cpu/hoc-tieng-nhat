@@ -1,0 +1,481 @@
+{
+  "kind": "reading",
+  "intro": "Đây là dạng 長文 trong phần đọc hiểu của đề N1 thật: một bài văn dài, trừu tượng, kèm 4 câu hỏi — đáp án không nằm lộ liễu trên mặt chữ mà phải suy luận từ chủ trương của tác giả. Thứ tự học: Phần 1 — tự làm bấm giờ, đọc câu hỏi trước rồi mới đọc bài, khoanh những câu mang chủ trương （〜ではない・つまり・だからこそ); Phần 2 — đọc mẹo làm nhanh; Phần 3 — đọc nguyên văn kèm dịch từng câu để kiểm tra chỗ mình suy luận lệch; Phần 4 — đối chiếu đáp án và giảng giải từng lựa chọn. Mục tiêu thời gian cho bài này khoảng 12–15 phút (đọc + 4 câu hỏi). Trong đề thật, 長文 là dạng dễ mất điểm vì các lựa chọn nhiễu thường diễn đạt na ná ý tác giả nhưng đảo ngược chủ trương, tuyệt đối hóa （必ず・完全に・常に), hoặc lấy ví dụ trong bài làm chủ trương — ví dụ lấy chuyện chiếc bát ở đoạn 2 hay bức tranh sao chép ở đoạn 3 để kết luận 'chỉ đồ thủ công mới là đồ thật', trong khi tác giả dùng các ví dụ đó để nói điều ngược lại: giá trị của một vật sinh ra từ mối quan hệ giữa vật đó với đời sống của con người.",
+  "tips": [
+    {
+      "h": "Tìm câu chủ trương trước, đừng đọc dịch từng chữ",
+      "body": "Bài 長文 thường có một câu nêu chủ trương rõ nhất, hay nằm ở giữa bài với つまり hoặc ở đoạn cuối với だからこそ. Bài này: đoạn 3 câu 12 (つまり、物の価値は、その物そのものの中にだけあるのではなく、それを使う人や、それに出会う場との関係の中で生まれるのである) và đoạn 6 câu 21–24 (だからこそ、「本物」か「偽物」かと問う前に、まず「それは誰のために、何のためにあるのか」と問うてみるべきだ／境界線を引くことは、物事を理解するための出発点にはなっても、結論にはならない) chính là các câu chủ trương. Khoanh chúng trước rồi mới làm câu hỏi."
+    },
+    {
+      "h": "つまり／しかし／だからこそ là bản đồ của bài",
+      "body": "しかし ở đầu đoạn 1 câu 4 lật lại cách hiểu thông thường ('ranh giới thật–giả rất rõ ràng') để đặt câu hỏi về sự mơ hồ của ranh giới đó; つまり ở đoạn 3 câu 12 tóm lại ý của hai ví dụ trước đó (chiếc bát ở đoạn 2, bức tranh sao chép ở đoạn 3) thành chủ trương 'giá trị sinh ra từ mối quan hệ'; もちろん ở đoạn 4 câu 13 thừa nhận một giới hạn ('không phải phân biệt thật–giả là vô nghĩa') rồi lại dùng しかし ở câu 15 để quay về chủ trương ('phân biệt khác với bị trói buộc bởi sự phân biệt'); だからこそ ở đoạn 6 câu 21 nối hệ quả ('vì giá trị nằm ở mối quan hệ, nên trước hết hãy hỏi vật đó vì ai, vì điều gì mà tồn tại'). Đọc đúng các từ nối này là nắm được toàn bộ lập luận."
+    },
+    {
+      "h": "Ví dụ trong bài là bằng chứng, không phải chủ trương",
+      "body": "Ví dụ về chiếc bát làm ở xưởng ở đoạn 2 và bức tranh sao chép ở đoạn 3 chỉ để chứng minh cho chủ trương 'giá trị của vật sinh ra từ mối quan hệ với đời sống con người' — chúng không phải là chủ trương. Lựa chọn nào nói 'chỉ đồ thủ công mới là đồ thật' là đã lấy ví dụ làm định nghĩa; lựa chọn nào nói 'phân biệt thật–giả là vô nghĩa' là đã tuyệt đối hóa ý tác giả ở đoạn 4 câu 13."
+    },
+    {
+      "h": "Áp dụng ngay vào bài hôm nay",
+      "body": "Bài này có 6 đoạn, 24 câu, chủ trương nằm ở đoạn 3 (giá trị của vật không chỉ nằm trong chính vật đó mà sinh ra từ mối quan hệ với người dùng và nơi gặp gỡ) và đoạn 6 (trước khi hỏi 'thật hay giả', hãy hỏi 'vật đó vì ai, vì điều gì mà tồn tại'). Khi làm câu hỏi về '〜とはどういうことか', hãy quay lại đúng câu định nghĩa ở đoạn 3 câu 12; khi làm câu hỏi về bức tranh sao chép, hãy phân biệt 'bức tranh sao chép được treo ở viện bảo tàng' với 'bức tranh sao chép dạy trẻ em niềm vui của hội họa' ở đoạn 3 câu 10–11 — bài viết chỉ nói trường hợp thứ hai mới có tác dụng như đồ thật."
+    }
+  ],
+  "questions": [
+    {
+      "level": "N1",
+      "section": "読解（長文）",
+      "question": "私たちは日々、「本物」か「偽物」かという言葉で、物事を分けようとする。ブランド品の真贋を確かめ、ニュースの真偽を疑い、人の言葉の裏に本心があるかどうかを探る。こうした区別は、騙されないための知恵のように思える。しかし、その境界線は、私たちが思うほどはっきりしてはいないのではないだろうか。\nたとえば、職人が長い時間をかけて作った器と、工場で大量に作られた器を比べてみよう。前者は「本物」で、後者は「偽物」だと、多くの人はすぐに判断する。だが、後者の器が、毎日の食卓で長く愛用され、人々の生活に溶け込んでいったとしたらどうだろう。その器に込められた時間や思い出は、作られた場所や方法だけで決まるものではない。\nさらに、芸術の世界では、この境界はもっと曖昧になる。有名な絵画の複製が、美術館の展示室ではなく、小さな町の公民館に飾られ、子どもたちに絵の楽しさを教えたとしよう。その複製は、もはや単なる「偽物」ではなく、人々の心を動かす「本物」の働きをしているのではないか。つまり、物の価値は、その物そのものの中にだけあるのではなく、それを使う人や、それに出会う場との関係の中で生まれるのである。\nもちろん、「本物」と「偽物」の区別が無意味だと言っているわけではない。人を騙すためにつくられた偽物や、他人の努力を盗むような模倣は、明らかに問題である。しかし、区別することと、区別に縛られることは別の話だ。「本物でなければならない」という思い込みが強すぎると、私たちは目の前の物の本当の価値を見失ってしまう。\nたとえば、古い写真のことを考えてみよう。写真に写っている風景が、今はもう存在しなくても、その写真が誰かの記憶を呼び起こすなら、それは確かに「本物」の力を持っている。逆に、どんなに高価な物でも、誰の心にも届かなければ、ただの物にすぎない。大切なのは、物がどこで、誰によって作られたかという来歴だけではなく、今ここで、誰の生活に、どのように関わっているかということである。\nだからこそ、「本物」か「偽物」かと問う前に、まず「それは誰のために、何のためにあるのか」と問うてみるべきだ。境界線を引くことは、物事を理解するための出発点にはなっても、結論にはならない。本物と偽物のあいだには、人の暮らしや思い出が織り込まれた、広い場所がある。その場所に目を向けることこそ、物と正しく付き合うための、第一歩なのではないだろうか。\n筆者が最も言いたいことは何か。",
+      "choices": [
+        "本物と偽物の区別は完全に無意味であり、すべての物は同じ価値を持つ。",
+        "偽物はすべて人を騙すためのものであり、徹底的に排除すべきだ。",
+        "物の価値は来歴だけで決まるのではなく、誰の生活にどう関わるかという関係の中で生まれる。",
+        "本物であるためには、職人の手で長い時間をかけて作られなければならない。"
+      ],
+      "answer": 2,
+      "explain_vi": "Chủ trương của tác giả nằm ở đoạn 3 câu 12: つまり、物の価値は、その物そのものの中にだけあるのではなく、それを使う人や、それに出会う場との関係の中で生まれるのである — và được khẳng định lại ở đoạn 5 câu 20: 大切なのは、物がどこで、誰によって作られたかという来歴だけではなく、今ここで、誰の生活に、どのように関わっているかということである. Giá trị của một vật không chỉ do lai lịch quyết định mà sinh ra từ mối quan hệ với đời sống của con người."
+    },
+    {
+      "level": "N1",
+      "section": "読解（長文）",
+      "question": "私たちは日々、「本物」か「偽物」かという言葉で、物事を分けようとする。ブランド品の真贋を確かめ、ニュースの真偽を疑い、人の言葉の裏に本心があるかどうかを探る。こうした区別は、騙されないための知恵のように思える。しかし、その境界線は、私たちが思うほどはっきりしてはいないのではないだろうか。\nたとえば、職人が長い時間をかけて作った器と、工場で大量に作られた器を比べてみよう。前者は「本物」で、後者は「偽物」だと、多くの人はすぐに判断する。だが、後者の器が、毎日の食卓で長く愛用され、人々の生活に溶け込んでいったとしたらどうだろう。その器に込められた時間や思い出は、作られた場所や方法だけで決まるものではない。\nさらに、芸術の世界では、この境界はもっと曖昧になる。有名な絵画の複製が、美術館の展示室ではなく、小さな町の公民館に飾られ、子どもたちに絵の楽しさを教えたとしよう。その複製は、もはや単なる「偽物」ではなく、人々の心を動かす「本物」の働きをしているのではないか。つまり、物の価値は、その物そのものの中にだけあるのではなく、それを使う人や、それに出会う場との関係の中で生まれるのである。\nもちろん、「本物」と「偽物」の区別が無意味だと言っているわけではない。人を騙すためにつくられた偽物や、他人の努力を盗むような模倣は、明らかに問題である。しかし、区別することと、区別に縛られることは別の話だ。「本物でなければならない」という思い込みが強すぎると、私たちは目の前の物の本当の価値を見失ってしまう。\nたとえば、古い写真のことを考えてみよう。写真に写っている風景が、今はもう存在しなくても、その写真が誰かの記憶を呼び起こすなら、それは確かに「本物」の力を持っている。逆に、どんなに高価な物でも、誰の心にも届かなければ、ただの物にすぎない。大切なのは、物がどこで、誰によって作られたかという来歴だけではなく、今ここで、誰の生活に、どのように関わっているかということである。\nだからこそ、「本物」か「偽物」かと問う前に、まず「それは誰のために、何のためにあるのか」と問うてみるべきだ。境界線を引くことは、物事を理解するための出発点にはなっても、結論にはならない。本物と偽物のあいだには、人の暮らしや思い出が織り込まれた、広い場所がある。その場所に目を向けることこそ、物と正しく付き合うための、第一歩なのではないだろうか。\n「その複製は、もはや単なる『偽物』ではなく、人々の心を動かす『本物』の働きをしているのではないか」とあるが、どういうことか。",
+      "choices": [
+        "複製が子どもたちに絵の楽しさを教え、人々の心を動かしているから、本物としての働きをしているということ。",
+        "複製は本物の絵画と同じ値段で売れるようになるということ。",
+        "複製が美術館に飾られれば、自動的に本物になるということ。",
+        "複製は偽物だが、見た目が本物そっくりだから区別できないということ。"
+      ],
+      "answer": 0,
+      "explain_vi": "Lý do nằm ở đoạn 3 câu 10–11: 有名な絵画の複製が、美術館の展示室ではなく、小さな町の公民館に飾られ、子どもたちに絵の楽しさを教えたとしよう。その複製は、もはや単なる「偽物」ではなく、人々の心を動かす「本物」の働きをしているのではないか — bản sao được treo ở nhà văn hóa thị trấn nhỏ, dạy trẻ em niềm vui của hội họa, lay động lòng người, nên nó đang phát huy tác dụng như một 'đồ thật'. Điều quyết định không phải là nơi trưng bày sang trọng mà là tác dụng đối với lòng người."
+    },
+    {
+      "level": "N1",
+      "section": "読解（長文）",
+      "question": "私たちは日々、「本物」か「偽物」かという言葉で、物事を分けようとする。ブランド品の真贋を確かめ、ニュースの真偽を疑い、人の言葉の裏に本心があるかどうかを探る。こうした区別は、騙されないための知恵のように思える。しかし、その境界線は、私たちが思うほどはっきりしてはいないのではないだろうか。\nたとえば、職人が長い時間をかけて作った器と、工場で大量に作られた器を比べてみよう。前者は「本物」で、後者は「偽物」だと、多くの人はすぐに判断する。だが、後者の器が、毎日の食卓で長く愛用され、人々の生活に溶け込んでいったとしたらどうだろう。その器に込められた時間や思い出は、作られた場所や方法だけで決まるものではない。\nさらに、芸術の世界では、この境界はもっと曖昧になる。有名な絵画の複製が、美術館の展示室ではなく、小さな町の公民館に飾られ、子どもたちに絵の楽しさを教えたとしよう。その複製は、もはや単なる「偽物」ではなく、人々の心を動かす「本物」の働きをしているのではないか。つまり、物の価値は、その物そのものの中にだけあるのではなく、それを使う人や、それに出会う場との関係の中で生まれるのである。\nもちろん、「本物」と「偽物」の区別が無意味だと言っているわけではない。人を騙すためにつくられた偽物や、他人の努力を盗むような模倣は、明らかに問題である。しかし、区別することと、区別に縛られることは別の話だ。「本物でなければならない」という思い込みが強すぎると、私たちは目の前の物の本当の価値を見失ってしまう。\nたとえば、古い写真のことを考えてみよう。写真に写っている風景が、今はもう存在しなくても、その写真が誰かの記憶を呼び起こすなら、それは確かに「本物」の力を持っている。逆に、どんなに高価な物でも、誰の心にも届かなければ、ただの物にすぎない。大切なのは、物がどこで、誰によって作られたかという来歴だけではなく、今ここで、誰の生活に、どのように関わっているかということである。\nだからこそ、「本物」か「偽物」かと問う前に、まず「それは誰のために、何のためにあるのか」と問うてみるべきだ。境界線を引くことは、物事を理解するための出発点にはなっても、結論にはならない。本物と偽物のあいだには、人の暮らしや思い出が織り込まれた、広い場所がある。その場所に目を向けることこそ、物と正しく付き合うための、第一歩なのではないだろうか。\n「『本物でなければならない』という思い込みが強すぎると、私たちは目の前の物の本当の価値を見失ってしまう」とあるが、なぜか。",
+      "choices": [
+        "本物だけを集めようとすると、お金がかかりすぎるから。",
+        "偽物を作る人が増えて、区別が難しくなるから。",
+        "本物と偽物の境界が法律で決まっているから。",
+        "来歴にこだわりすぎると、目の前の物が今誰の生活にどう関わっているかという価値が見えなくなるから。"
+      ],
+      "answer": 3,
+      "explain_vi": "Đáp án nằm ở đoạn 4 câu 15–16 kết hợp với đoạn 5 câu 20: しかし、区別することと、区別に縛られることは別の話だ。「本物でなければならない」という思い込みが強すぎると、私たちは目の前の物の本当の価値を見失ってしまう — việc phân biệt khác với việc bị trói buộc bởi sự phân biệt; và đoạn 5 câu 20 nói điều quan trọng không chỉ là lai lịch mà còn là ngay tại đây, bây giờ, vật đó liên quan như thế nào tới đời sống của ai. Quá bám vào lai lịch 'có phải đồ thật hay không' sẽ khiến ta không nhìn thấy giá trị của vật trong đời sống hiện tại."
+    },
+    {
+      "level": "N1",
+      "section": "読解（長文）",
+      "question": "私たちは日々、「本物」か「偽物」かという言葉で、物事を分けようとする。ブランド品の真贋を確かめ、ニュースの真偽を疑い、人の言葉の裏に本心があるかどうかを探る。こうした区別は、騙されないための知恵のように思える。しかし、その境界線は、私たちが思うほどはっきりしてはいないのではないだろうか。\nたとえば、職人が長い時間をかけて作った器と、工場で大量に作られた器を比べてみよう。前者は「本物」で、後者は「偽物」だと、多くの人はすぐに判断する。だが、後者の器が、毎日の食卓で長く愛用され、人々の生活に溶け込んでいったとしたらどうだろう。その器に込められた時間や思い出は、作られた場所や方法だけで決まるものではない。\nさらに、芸術の世界では、この境界はもっと曖昧になる。有名な絵画の複製が、美術館の展示室ではなく、小さな町の公民館に飾られ、子どもたちに絵の楽しさを教えたとしよう。その複製は、もはや単なる「偽物」ではなく、人々の心を動かす「本物」の働きをしているのではないか。つまり、物の価値は、その物そのものの中にだけあるのではなく、それを使う人や、それに出会う場との関係の中で生まれるのである。\nもちろん、「本物」と「偽物」の区別が無意味だと言っているわけではない。人を騙すためにつくられた偽物や、他人の努力を盗むような模倣は、明らかに問題である。しかし、区別することと、区別に縛られることは別の話だ。「本物でなければならない」という思い込みが強すぎると、私たちは目の前の物の本当の価値を見失ってしまう。\nたとえば、古い写真のことを考えてみよう。写真に写っている風景が、今はもう存在しなくても、その写真が誰かの記憶を呼び起こすなら、それは確かに「本物」の力を持っている。逆に、どんなに高価な物でも、誰の心にも届かなければ、ただの物にすぎない。大切なのは、物がどこで、誰によって作られたかという来歴だけではなく、今ここで、誰の生活に、どのように関わっているかということである。\nだからこそ、「本物」か「偽物」かと問う前に、まず「それは誰のために、何のためにあるのか」と問うてみるべきだ。境界線を引くことは、物事を理解するための出発点にはなっても、結論にはならない。本物と偽物のあいだには、人の暮らしや思い出が織り込まれた、広い場所がある。その場所に目を向けることこそ、物と正しく付き合うための、第一歩なのではないだろうか。\n筆者によれば、物と正しく付き合うためにまずすべきことは何か。",
+      "choices": [
+        "物の来歴を徹底的に調べ、本物かどうかを確かめること。",
+        "「それは誰のために、何のためにあるのか」と問うこと。",
+        "偽物をすべて捨てて、本物だけを手元に置くこと。",
+        "物の値段で価値を判断し、高価な物を大切にすること。"
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án nằm ở đoạn 6 câu 21: だからこそ、「本物」か「偽物」かと問う前に、まず「それは誰のために、何のためにあるのか」と問うてみるべきだ — chính vì vậy, trước khi hỏi 'đồ thật hay đồ giả', trước hết nên thử hỏi 'nó tồn tại vì ai, vì điều gì'. Câu 22 khẳng định thêm: việc vạch ranh giới chỉ là điểm xuất phát để hiểu sự vật, chứ không phải là kết luận."
+    }
+  ],
+  "study": {
+    "passage_title": "「『本物』と『偽物』の境界」— Ranh giới giữa thật và giả, và giá trị của một vật sinh ra từ mối quan hệ với đời sống con người",
+    "structure": "Bài văn dài 6 đoạn, 24 câu, lập luận theo trình tự đặt vấn đề → ví dụ → chủ trương → thừa nhận giới hạn → ví dụ bổ sung → kết luận. Đoạn 1 đặt vấn đề — hằng ngày chúng ta dùng hai chữ 'đồ thật' hay 'đồ giả' để phân chia sự vật: kiểm chứng thật–giả của hàng hiệu, nghi ngờ thật–giả của tin tức, dò xem sau lời nói của người khác có thật lòng hay không; cách phân biệt này có vẻ là trí khôn để không bị lừa; câu 4 dùng しかし để lật lại: ranh giới đó có lẽ không rõ ràng như chúng ta vẫn tưởng; đoạn 2 đưa ví dụ thứ nhất — hãy so sánh chiếc bát do nghệ nhân bỏ nhiều thời gian làm ra với chiếc bát sản xuất hàng loạt trong nhà máy, nhiều người sẽ lập tức phán rằng cái trước là 'đồ thật', cái sau là 'đồ giả'; câu 7 đặt câu hỏi ngược: nhưng nếu chiếc bát sau được yêu thích dùng lâu dài trên bàn ăn hằng ngày và hòa vào đời sống của mọi người thì sao; câu 8 kết luận nhỏ: thời gian và ký ức chứa trong chiếc bát đó không chỉ được quyết định bởi nơi chốn và phương pháp làm ra nó; đoạn 3 đưa ví dụ thứ hai — trong thế giới nghệ thuật, ranh giới này còn mơ hồ hơn: giả sử bản sao của một bức tranh nổi tiếng không được treo ở phòng triển lãm của viện bảo tàng mà được treo ở nhà văn hóa của một thị trấn nhỏ và dạy cho trẻ em niềm vui của hội họa; câu 11 đặt câu hỏi: bản sao đó chẳng phải đã không còn đơn thuần là 'đồ giả' mà đang phát huy tác dụng của 'đồ thật' là lay động lòng người hay sao; câu 12 tóm lại bằng つまり: giá trị của một vật không chỉ nằm trong chính vật đó mà sinh ra từ mối quan hệ với người dùng nó và nơi chốn gặp gỡ nó; đoạn 4 thừa nhận giới hạn — dĩ nhiên tác giả không nói phân biệt 'đồ thật' với 'đồ giả' là vô nghĩa, đồ giả làm ra để lừa người hay sự bắt chước ăn cắp công sức của người khác rõ ràng là có vấn đề; câu 15 dùng しかし để quay về chủ trương: phân biệt là một chuyện, bị trói buộc bởi sự phân biệt lại là chuyện khác; câu 16 cảnh báo: nếu định kiến 'nhất định phải là đồ thật' quá mạnh, chúng ta sẽ đánh mất giá trị thật sự của vật ngay trước mắt; đoạn 5 đưa ví dụ bổ sung — hãy nghĩ về một tấm ảnh cũ: dù phong cảnh trong ảnh giờ đã không còn tồn tại, nhưng nếu tấm ảnh đó khơi dậy ký ức của ai đó thì nó chắc chắn mang sức mạnh của 'đồ thật'; ngược lại, dù vật có đắt đến đâu mà không chạm tới trái tim của ai thì cũng chỉ là một vật bình thường; câu 20 khẳng định: điều quan trọng không chỉ là lai lịch — vật được làm ở đâu, bởi ai — mà còn là ngay tại đây, bây giờ, nó liên quan như thế nào tới đời sống của ai; đoạn 6 kết luận — chính vì vậy, trước khi hỏi 'đồ thật hay đồ giả', trước hết nên thử hỏi 'nó tồn tại vì ai, vì điều gì'; câu 22: việc vạch ra ranh giới có thể là điểm xuất phát để hiểu sự vật, nhưng không phải là kết luận; câu 23: giữa đồ thật và đồ giả có một khoảng rộng lớn được dệt nên bởi đời sống và ký ức của con người; câu 24 kết bằng 〜のではないだろうか: hướng mắt tới khoảng đó mới chính là bước đầu tiên để chung sống đúng đắn với đồ vật. Bẫy chính của bài là các lựa chọn đảo ngược chủ trương (biến 'giá trị sinh ra từ mối quan hệ' thành 'giá trị chỉ do lai lịch quyết định'), tuyệt đối hóa (biến 'phân biệt thật–giả không phải là vô nghĩa' thành 'phân biệt thật–giả hoàn toàn vô nghĩa'), và đánh tráo chi tiết (đổi 'bản sao dạy trẻ em niềm vui hội họa' thành 'bản sao được treo ở viện bảo tàng').",
+    "sentence_pairs": [
+      {
+        "para": 1,
+        "no": 1,
+        "ja": "{私|わたくし}たちは{日々|ひび}、「{本物|ほんもの}」か「{偽物|にせもの}」かという{言葉|ことば}で、{物事|ものごと}を{分|わ}けようとする。",
+        "vi": "Hằng ngày, chúng ta cố gắng phân chia sự vật bằng hai chữ 'đồ thật' hay 'đồ giả'."
+      },
+      {
+        "para": 1,
+        "no": 2,
+        "ja": "ブランド{品|ひん}の{真贋|しんがん}を{確|たし}かめ、ニュースの{真偽|しんぎ}を{疑|うたが}い、{人|ひと}の{言葉|ことば}の{裏|うら}に{本心|ほんしん}があるかどうかを{探|さぐ}る。",
+        "vi": "Chúng ta kiểm chứng thật–giả của hàng hiệu, nghi ngờ thật–giả của tin tức, dò xem sau lời nói của người khác có thật lòng hay không."
+      },
+      {
+        "para": 1,
+        "no": 3,
+        "ja": "こうした{区別|くべつ}は、{騙|だま}されないための{知恵|ちえ}のように{思|おも}える。",
+        "vi": "Cách phân biệt như vậy có vẻ là trí khôn để không bị lừa."
+      },
+      {
+        "para": 1,
+        "no": 4,
+        "ja": "しかし、その{境界|きょうかい}{線|せん}は、{私|わたくし}たちが{思|おも}うほどはっきりしてはいないのではないだろうか。",
+        "vi": "Thế nhưng, ranh giới đó có lẽ không rõ ràng như chúng ta vẫn tưởng, phải không?"
+      },
+      {
+        "para": 2,
+        "no": 5,
+        "ja": "たとえば、{職人|しょくにん}が{長|なが}い{時間|じかん}をかけて{作|つく}った{器|うつわ}と、{工場|こうじょう}で{大量|たいりょう}に{作|つく}られた{器|うつわ}を{比|くら}べてみよう。",
+        "vi": "Ví dụ, hãy thử so sánh chiếc bát do nghệ nhân bỏ nhiều thời gian làm ra với chiếc bát được sản xuất hàng loạt trong nhà máy."
+      },
+      {
+        "para": 2,
+        "no": 6,
+        "ja": "{前者|ぜんしゃ}は「{本物|ほんもの}」で、{後者|こうしゃ}は「{偽物|にせもの}」だと、{多|おお}くの{人|ひと}はすぐに{判断|はんだん}する。",
+        "vi": "Nhiều người sẽ lập tức phán rằng cái trước là 'đồ thật', còn cái sau là 'đồ giả'."
+      },
+      {
+        "para": 2,
+        "no": 7,
+        "ja": "だが、{後者|こうしゃ}の{器|うつわ}が、{毎日|まいにち}の{食卓|しょくたく}で{長|なが}く{愛用|あいよう}され、{人々|ひとびと}の{生活|せいかつ}に{溶|と}け{込|けこ}んでいったとしたらどうだろう。",
+        "vi": "Nhưng nếu chiếc bát sau được yêu thích dùng lâu dài trên bàn ăn hằng ngày và hòa vào đời sống của mọi người thì sao?"
+      },
+      {
+        "para": 2,
+        "no": 8,
+        "ja": "その{器|うつわ}に{込|こ}められた{時間|じかん}や{思|おも}い{出|いで}は、{作|つく}られた{場所|ばしょ}や{方法|ほうほう}だけで{決|き}まるものではない。",
+        "vi": "Thời gian và ký ức chứa trong chiếc bát đó không chỉ được quyết định bởi nơi chốn và phương pháp làm ra nó."
+      },
+      {
+        "para": 3,
+        "no": 9,
+        "ja": "さらに、{芸術|げいじゅつ}の{世界|せかい}では、この{境界|きょうかい}はもっと{曖昧|あいまい}になる。",
+        "vi": "Hơn nữa, trong thế giới nghệ thuật, ranh giới này còn trở nên mơ hồ hơn."
+      },
+      {
+        "para": 3,
+        "no": 10,
+        "ja": "{有名|ゆうめい}な{絵画|かいが}の{複製|ふくせい}が、{美術|びじゅつ}{館|かん}の{展示|てんじ}{室|しつ}ではなく、{小|ちい}さな{町|まち}の{公民|こうみん}{館|かん}に{飾|かざ}られ、{子|こ}どもたちに{絵|え}の{楽|たの}しさを{教|おし}えたとしよう。",
+        "vi": "Giả sử bản sao của một bức tranh nổi tiếng không được treo ở phòng triển lãm của viện bảo tàng mà được treo ở nhà văn hóa của một thị trấn nhỏ và dạy cho trẻ em niềm vui của hội họa."
+      },
+      {
+        "para": 3,
+        "no": 11,
+        "ja": "その{複製|ふくせい}は、もはや{単|たん}なる「{偽物|にせもの}」ではなく、{人々|ひとびと}の{心|こころ}を{動|うご}かす「{本物|ほんもの}」の{働|はたら}きをしているのではないか。",
+        "vi": "Bản sao đó chẳng phải đã không còn đơn thuần là 'đồ giả' mà đang phát huy tác dụng của 'đồ thật' là lay động lòng người hay sao?"
+      },
+      {
+        "para": 3,
+        "no": 12,
+        "ja": "つまり、{物|もの}の{価値|かち}は、その{物|もの}そのものの{中|なか}にだけあるのではなく、それを{使|つか}う{人|ひと}や、それに{出会|であ}う{場|ば}との{関係|かんけい}の{中|なか}で{生|う}まれるのである。",
+        "vi": "Nói cách khác, giá trị của một vật không chỉ nằm trong chính vật đó mà sinh ra từ mối quan hệ với người dùng nó và nơi chốn gặp gỡ nó."
+      },
+      {
+        "para": 4,
+        "no": 13,
+        "ja": "もちろん、「{本物|ほんもの}」と「{偽物|にせもの}」の{区別|くべつ}が{無|む}{意味|いみ}だと{言|い}っているわけではない。",
+        "vi": "Dĩ nhiên, tôi không nói rằng việc phân biệt 'đồ thật' với 'đồ giả' là vô nghĩa."
+      },
+      {
+        "para": 4,
+        "no": 14,
+        "ja": "{人|ひと}を{騙|だま}すためにつくられた{偽物|にせもの}や、{他人|たにん}の{努力|どりょく}を{盗|ぬす}むような{模倣|もほう}は、{明|あき}らかに{問題|もんだい}である。",
+        "vi": "Đồ giả được làm ra để lừa người, hay sự bắt chước ăn cắp công sức của người khác, rõ ràng là có vấn đề."
+      },
+      {
+        "para": 4,
+        "no": 15,
+        "ja": "しかし、{区別|くべつ}することと、{区別|くべつ}に{縛|しば}られることは{別|べつ}の{話|はなし}だ。",
+        "vi": "Thế nhưng, việc phân biệt là một chuyện, còn việc bị trói buộc bởi sự phân biệt lại là chuyện khác."
+      },
+      {
+        "para": 4,
+        "no": 16,
+        "ja": "「{本物|ほんもの}でなければならない」という{思|おも}い{込|いこ}みが{強|つよ}すぎると、{私|わたくし}たちは{目|め}の{前|まえ}の{物|もの}の{本当|ほんと}の{価値|かち}を{見失|みうしな}ってしまう。",
+        "vi": "Nếu định kiến 'nhất định phải là đồ thật' quá mạnh, chúng ta sẽ đánh mất giá trị thật sự của vật ngay trước mắt."
+      },
+      {
+        "para": 5,
+        "no": 17,
+        "ja": "たとえば、{古|ふる}い{写真|しゃしん}のことを{考|かんが}えてみよう。",
+        "vi": "Ví dụ, hãy thử nghĩ về một tấm ảnh cũ."
+      },
+      {
+        "para": 5,
+        "no": 18,
+        "ja": "{写真|しゃしん}に{写|うつ}っている{風景|ふうけい}が、{今|いま}はもう{存在|そんざい}しなくても、その{写真|しゃしん}が{誰|だれ}かの{記憶|きおく}を{呼|よ}び{起|びお}こすなら、それは{確|たし}かに「{本物|ほんもの}」の{力|ちから}を{持|も}っている。",
+        "vi": "Dù phong cảnh trong ảnh giờ đã không còn tồn tại, nhưng nếu tấm ảnh đó khơi dậy ký ức của ai đó thì nó chắc chắn mang sức mạnh của 'đồ thật'."
+      },
+      {
+        "para": 5,
+        "no": 19,
+        "ja": "{逆|ぎゃく}に、どんなに{高価|こうか}な{物|もの}でも、{誰|だれ}の{心|こころ}にも{届|とど}かなければ、ただの{物|もの}にすぎない。",
+        "vi": "Ngược lại, dù vật có đắt đến đâu mà không chạm tới trái tim của ai thì cũng chỉ là một vật bình thường."
+      },
+      {
+        "para": 5,
+        "no": 20,
+        "ja": "{大切|たいせつ}なのは、{物|もの}がどこで、{誰|だれ}によって{作|つく}られたかという{来歴|らいれき}だけではなく、{今|いま}ここで、{誰|だれ}の{生活|せいかつ}に、どのように{関|かか}わっているかということである。",
+        "vi": "Điều quan trọng không chỉ là lai lịch — vật được làm ở đâu, bởi ai — mà còn là ngay tại đây, bây giờ, nó liên quan như thế nào tới đời sống của ai."
+      },
+      {
+        "para": 6,
+        "no": 21,
+        "ja": "だからこそ、「{本物|ほんもの}」か「{偽物|にせもの}」かと{問|と}う{前|まえ}に、まず「それは{誰|だれ}のために、{何|なん}のためにあるのか」と{問|と}うてみるべきだ。",
+        "vi": "Chính vì vậy, trước khi hỏi 'đồ thật hay đồ giả', trước hết nên thử hỏi 'nó tồn tại vì ai, vì điều gì'."
+      },
+      {
+        "para": 6,
+        "no": 22,
+        "ja": "{境界|きょうかい}{線|せん}を{引|ひ}くことは、{物事|ものごと}を{理解|りかい}するための{出発|しゅっぱつ}{点|てん}にはなっても、{結論|けつろん}にはならない。",
+        "vi": "Việc vạch ra ranh giới có thể là điểm xuất phát để hiểu sự vật, nhưng không phải là kết luận."
+      },
+      {
+        "para": 6,
+        "no": 23,
+        "ja": "{本物|ほんもの}と{偽物|にせもの}のあいだには、{人|ひと}の{暮|く}らしや{思|おも}い{出|いで}が{織|お}り{込|りこ}まれた、{広|ひろ}い{場所|ばしょ}がある。",
+        "vi": "Giữa đồ thật và đồ giả có một khoảng rộng lớn được dệt nên bởi đời sống và ký ức của con người."
+      },
+      {
+        "para": 6,
+        "no": 24,
+        "ja": "その{場所|ばしょ}に{目|め}を{向|む}けることこそ、{物|もの}と{正|ただ}しく{付|つ}き{合|きあ}うための、{第|だい}{一|いっ}{歩|ぽ}なのではないだろうか。",
+        "vi": "Hướng mắt tới khoảng đó mới chính là bước đầu tiên để chung sống đúng đắn với đồ vật, phải không?"
+      }
+    ],
+    "answer_key": "Câu 1 – đáp án ③ · Câu 2 – đáp án ① · Câu 3 – đáp án ④ · Câu 4 – đáp án ②",
+    "per_question": [
+      {
+        "q": 1,
+        "answer": 2,
+        "locator": "Đ3⑫・Đ5⑳",
+        "options": [
+          {
+            "text": "本物と偽物の区別は完全に無意味であり、すべての物は同じ価値を持つ。",
+            "verdict": "SAI",
+            "reason": "Tuyệt đối hóa và đảo ngược ý tác giả. Đoạn 4 câu 13 viết rõ: もちろん、「本物」と「偽物」の区別が無意味だと言っているわけではない — tác giả KHÔNG nói việc phân biệt thật–giả là vô nghĩa; và câu 14 khẳng định đồ giả làm ra để lừa người hay sự bắt chước ăn cắp công sức của người khác rõ ràng là có vấn đề. Từ '完全に' (hoàn toàn) và kết luận 'mọi vật đều có giá trị như nhau' đã tuyệt đối hóa sai ý tác giả. Bẫy tuyệt đối hóa."
+          },
+          {
+            "text": "偽物はすべて人を騙すためのものであり、徹底的に排除すべきだ。",
+            "verdict": "SAI",
+            "reason": "Bài viết không hề nói mọi đồ giả đều làm ra để lừa người và phải loại bỏ triệt để. Đoạn 3 câu 10–11 lấy ví dụ bản sao tranh dạy trẻ em niềm vui hội họa và đang phát huy tác dụng như 'đồ thật' — đó là một 'đồ giả' mà tác giả đánh giá tích cực. Đoạn 4 câu 14 chỉ nói đồ giả làm ra ĐỂ LỪA NGƯỜI mới là vấn đề, chứ không phải mọi đồ giả. Lựa chọn này gộp chung hai loại đồ giả khác nhau trong bài. Bẫy tuyệt đối hóa + đánh tráo chi tiết."
+          },
+          {
+            "text": "物の価値は来歴だけで決まるのではなく、誰の生活にどう関わるかという関係の中で生まれる。",
+            "verdict": "ĐÚNG",
+            "reason": "Trùng khớp với hai câu chủ trương: đoạn 3 câu 12 (つまり、物の価値は、その物そのものの中にだけあるのではなく、それを使う人や、それに出会う場との関係の中で生まれるのである) và đoạn 5 câu 20 (大切なのは、物がどこで、誰によって作られたかという来歴だけではなく、今ここで、誰の生活に、どのように関わっているかということである)."
+          },
+          {
+            "text": "本物であるためには、職人の手で長い時間をかけて作られなければならない。",
+            "verdict": "SAI",
+            "reason": "Lấy ví dụ làm chủ trương. Đoạn 2 câu 5–8 chỉ dùng chiếc bát của nghệ nhân và chiếc bát sản xuất hàng loạt làm VÍ DỤ để đặt câu hỏi: nếu chiếc bát làm ở nhà máy được yêu thích dùng lâu dài và hòa vào đời sống thì sao — và câu 8 kết luận thời gian, ký ức trong chiếc bát không chỉ do nơi chốn và phương pháp làm ra quyết định. Bài viết không hề nói 'chỉ đồ thủ công mới là đồ thật'. Bẫy lấy ví dụ làm chủ trương."
+          }
+        ]
+      },
+      {
+        "q": 2,
+        "answer": 0,
+        "locator": "Đ3⑩⑪⑫",
+        "options": [
+          {
+            "text": "複製が子どもたちに絵の楽しさを教え、人々の心を動かしているから、本物としての働きをしているということ。",
+            "verdict": "ĐÚNG",
+            "reason": "Trùng khớp đoạn 3 câu 10–11: 有名な絵画の複製が、美術館の展示室ではなく、小さな町の公民館に飾られ、子どもたちに絵の楽しさを教えたとしよう。その複製は、もはや単なる「偽物」ではなく、人々の心を動かす「本物」の働きをしているのではないか — bản sao được treo ở nhà văn hóa thị trấn nhỏ, dạy trẻ em niềm vui hội họa, lay động lòng người, nên nó phát huy tác dụng như một 'đồ thật'. Câu 12 giải thích nguyên tắc chung: giá trị sinh ra từ mối quan hệ với người dùng và nơi gặp gỡ."
+          },
+          {
+            "text": "複製は本物の絵画と同じ値段で売れるようになるということ。",
+            "verdict": "SAI",
+            "reason": "Bài viết không hề nhắc tới giá bán của bản sao — toàn đoạn 3 chỉ nói về tác dụng của bản sao đối với lòng người (dạy trẻ em niềm vui hội họa, lay động lòng người). Giá trị mà tác giả nói tới là giá trị trong đời sống con người, không phải giá tiền. Lựa chọn này bịa ra một hệ quả không có trong bài. Bẫy thêm thông tin ngoài bài."
+          },
+          {
+            "text": "複製が美術館に飾られれば、自動的に本物になるということ。",
+            "verdict": "SAI",
+            "reason": "Đánh tráo chi tiết. Đoạn 3 câu 10 viết rõ bản sao được treo ở nhà văn hóa của thị trấn nhỏ, KHÔNG PHẢI ở phòng triển lãm của viện bảo tàng: 美術館の展示室ではなく、小さな町の公民館に飾られ. Lựa chọn này đổi địa điểm thành viện bảo tàng, ngược với chi tiết trong bài. Bẫy đánh tráo chi tiết."
+          },
+          {
+            "text": "複製は偽物だが、見た目が本物そっくりだから区別できないということ。",
+            "verdict": "SAI",
+            "reason": "Bài viết không hề nói bản sao giống hệt bản gốc về ngoại hình nên không phân biệt được. Đoạn 3 câu 11 nói bản sao 'không còn đơn thuần là đồ giả' vì nó LAY ĐỘNG LÒNG NGƯỜI (人々の心を動かす), tức là vì tác dụng của nó, chứ không phải vì ngoại hình giống bản gốc. Lựa chọn này đổi lý do từ 'tác dụng với lòng người' thành 'ngoại hình giống nhau'. Bẫy đánh tráo chi tiết."
+          }
+        ]
+      },
+      {
+        "q": 3,
+        "answer": 3,
+        "locator": "Đ4⑮⑯・Đ5⑳",
+        "options": [
+          {
+            "text": "本物だけを集めようとすると、お金がかかりすぎるから。",
+            "verdict": "SAI",
+            "reason": "Bài viết không hề nhắc tới chuyện tiền bạc hay chi phí sưu tầm đồ thật — toàn đoạn 4–5 chỉ nói về cách nhìn nhận giá trị: bị trói buộc bởi sự phân biệt, và điều quan trọng là vật đó liên quan như thế nào tới đời sống hiện tại. Lựa chọn này bịa ra một lý do không có trong bài. Bẫy thêm thông tin ngoài bài."
+          },
+          {
+            "text": "偽物を作る人が増えて、区別が難しくなるから。",
+            "verdict": "SAI",
+            "reason": "Bài viết không hề nói số người làm đồ giả tăng lên khiến việc phân biệt khó khăn. Đoạn 1 câu 4 và đoạn 3 câu 9 nói ranh giới thật–giả vốn đã mơ hồ (はっきりしてはいない／もっと曖昧になる), chứ không phải vì có nhiều người làm đồ giả hơn. Nguyên nhân 'đánh mất giá trị thật' ở đoạn 4 câu 16 là do định kiến 'nhất định phải là đồ thật' quá mạnh, không phải do số lượng đồ giả tăng. Bẫy thêm thông tin ngoài bài."
+          },
+          {
+            "text": "本物と偽物の境界が法律で決まっているから。",
+            "verdict": "SAI",
+            "reason": "Bài viết không hề nhắc tới pháp luật hay quy định pháp lý nào về ranh giới thật–giả — toàn bài chỉ bàn về cách con người nhìn nhận và cảm nhận giá trị của đồ vật. Lựa chọn này bịa ra một yếu tố không có trong bài. Bẫy thêm thông tin ngoài bài."
+          },
+          {
+            "text": "来歴にこだわりすぎると、目の前の物が今誰の生活にどう関わっているかという価値が見えなくなるから。",
+            "verdict": "ĐÚNG",
+            "reason": "Trùng khớp đoạn 4 câu 15–16 kết hợp với đoạn 5 câu 20: しかし、区別することと、区別に縛られることは別の話だ。「本物でなければならない」という思い込みが強すぎると、私たちは目の前の物の本当の価値を見失ってしまう — việc phân biệt khác với việc bị trói buộc bởi sự phân biệt; và đoạn 5 câu 20 nói điều quan trọng không chỉ là lai lịch (物がどこで、誰によって作られたかという来歴) mà còn là ngay tại đây, bây giờ, vật đó liên quan như thế nào tới đời sống của ai. Quá bám vào lai lịch sẽ khiến ta không nhìn thấy giá trị của vật trong đời sống hiện tại."
+          }
+        ]
+      },
+      {
+        "q": 4,
+        "answer": 1,
+        "locator": "Đ6㉑㉒",
+        "options": [
+          {
+            "text": "物の来歴を徹底的に調べ、本物かどうかを確かめること。",
+            "verdict": "SAI",
+            "reason": "Đảo ngược chủ trương của tác giả. Đoạn 6 câu 21 viết: 「本物」か「偽物」かと問う前に、まず「それは誰のために、何のためにあるのか」と問うてみるべきだ — trước khi hỏi 'đồ thật hay đồ giả', trước hết nên hỏi 'nó vì ai, vì điều gì mà tồn tại'. Câu 22 khẳng định việc vạch ranh giới chỉ là điểm xuất phát, không phải kết luận. Lựa chọn này đưa việc 'điều tra lai lịch để xác minh thật–giả' lên làm việc đầu tiên, ngược với thứ tự mà tác giả đề xuất. Bẫy đảo ngược ý tác giả."
+          },
+          {
+            "text": "「それは誰のために、何のためにあるのか」と問うこと。",
+            "verdict": "ĐÚNG",
+            "reason": "Trùng khớp đoạn 6 câu 21: だからこそ、「本物」か「偽物」かと問う前に、まず「それは誰のために、何のためにあるのか」と問うてみるべきだ — chính vì vậy, trước khi hỏi 'đồ thật hay đồ giả', trước hết nên thử hỏi 'nó tồn tại vì ai, vì điều gì'. Câu 22–24 giải thích thêm: ranh giới chỉ là điểm xuất phát, và khoảng rộng giữa đồ thật và đồ giả được dệt nên bởi đời sống và ký ức của con người mới là nơi cần hướng mắt tới."
+          },
+          {
+            "text": "偽物をすべて捨てて、本物だけを手元に置くこと。",
+            "verdict": "SAI",
+            "reason": "Bài viết không hề khuyên vứt bỏ mọi đồ giả để chỉ giữ đồ thật. Đoạn 3 câu 10–11 lấy ví dụ bản sao tranh dạy trẻ em niềm vui hội họa và phát huy tác dụng như 'đồ thật' — đó là một 'đồ giả' mà tác giả đánh giá tích cực. Đoạn 6 câu 23 còn nói giữa đồ thật và đồ giả có một khoảng rộng lớn được dệt nên bởi đời sống và ký ức, cần hướng mắt tới — chứ không phải xóa bỏ một phía. Lựa chọn này đi ngược với chủ trương của bài. Bẫy đảo ngược ý tác giả."
+          },
+          {
+            "text": "物の値段で価値を判断し、高価な物を大切にすること。",
+            "verdict": "SAI",
+            "reason": "Đảo ngược ý tác giả. Đoạn 5 câu 19 viết rõ: 逆に、どんなに高価な物でも、誰の心にも届かなければ、ただの物にすぎない — ngược lại, dù vật có đắt đến đâu mà không chạm tới trái tim của ai thì cũng chỉ là một vật bình thường. Giá tiền không phải là thước đo giá trị trong bài này; thước đo là mối quan hệ của vật với đời sống con người (câu 20). Bẫy đảo ngược ý tác giả."
+          }
+        ]
+      }
+    ],
+    "vocab": [
+      {
+        "word": "{本物|ほんもの}",
+        "reading": "ほんもの",
+        "hanviet": "Bản Vật",
+        "vi": "đồ thật, thứ thật (đồ vật hoặc con người thật sự, không phải giả)"
+      },
+      {
+        "word": "{偽物|にせもの}",
+        "reading": "にせもの",
+        "hanviet": "Ngụy Vật",
+        "vi": "đồ giả, hàng giả (đồ vật được làm giống đồ thật để đánh lừa)"
+      },
+      {
+        "word": "{真贋|しんがん}",
+        "reading": "しんがん",
+        "hanviet": "Chân Ngụy",
+        "vi": "thật–giả (của đồ vật, tác phẩm nghệ thuật); việc phân biệt thật và giả"
+      },
+      {
+        "word": "{真偽|しんぎ}",
+        "reading": "しんぎ",
+        "hanviet": "Chân Ngụy",
+        "vi": "đúng–sai, thật–giả (của thông tin, lời nói); việc phân biệt đúng và sai"
+      },
+      {
+        "word": "{溶|と}け{込|けこ}む",
+        "reading": "とけこむ",
+        "hanviet": "Dung Nhập",
+        "vi": "hòa vào, hòa quyện vào (môi trường, đời sống xung quanh một cách tự nhiên)"
+      },
+      {
+        "word": "{曖昧|あいまい}",
+        "reading": "あいまい",
+        "hanviet": "Ái Muội",
+        "vi": "mơ hồ, không rõ ràng (ranh giới, ý nghĩa, thái độ không xác định được)"
+      },
+      {
+        "word": "{複製|ふくせい}",
+        "reading": "ふくせい",
+        "hanviet": "Phức Chế",
+        "vi": "bản sao, bản sao chép (của tranh, tác phẩm, tài liệu)"
+      },
+      {
+        "word": "{模倣|もほう}",
+        "reading": "もほう",
+        "hanviet": "Mô Phỏng",
+        "vi": "sự bắt chước, mô phỏng (làm theo mẫu của người khác)"
+      },
+      {
+        "word": "{来歴|らいれき}",
+        "reading": "らいれき",
+        "hanviet": "Lai Lịch",
+        "vi": "lai lịch, nguồn gốc (vật được làm ở đâu, bởi ai, đã qua những đâu)"
+      },
+      {
+        "word": "{織|お}り{込|りこ}む",
+        "reading": "おりこむ",
+        "hanviet": "Chức Nhập",
+        "vi": "dệt vào, đan xen vào (ký ức, cảm xúc được đan xen vào trong một thứ gì đó)"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "〜のではないだろうか",
+        "vi": "có lẽ… phải không? / chẳng phải… hay sao? (đặt câu hỏi tu từ để gợi ý người đọc cùng suy nghĩ, sắc thái nhẹ nhàng, không khẳng định dứt khoát)",
+        "in_text": "しかし、その境界線は、私たちが思うほどはっきりしてはいないのではないだろうか。"
+      },
+      {
+        "pattern": "〜てみよう",
+        "vi": "hãy thử… (đề nghị cùng thử làm gì đó để suy nghĩ, thường dùng khi đưa ra ví dụ giả định để dẫn dắt lập luận)",
+        "in_text": "たとえば、職人が長い時間をかけて作った器と、工場で大量に作られた器を比べてみよう。"
+      },
+      {
+        "pattern": "〜わけではない",
+        "vi": "không phải là… (đâu) (phủ định một phần: phủ định cách hiểu sai hoặc kết luận vội vàng, nhưng không phủ định toàn bộ sự việc)",
+        "in_text": "もちろん、「本物」と「偽物」の区別が無意味だと言っているわけではない。"
+      },
+      {
+        "pattern": "〜にすぎない",
+        "vi": "chỉ là… (thôi) (hạ thấp giá trị của sự vật: nó không hơn gì mức đó; ở đây là 'chỉ là một vật bình thường')",
+        "in_text": "逆に、どんなに高価な物でも、誰の心にも届かなければ、ただの物にすぎない。"
+      }
+    ],
+    "compare": [
+      {
+        "pattern": "Nhóm thật–giả: 本物 / 偽物 / 複製",
+        "rows": [
+          {
+            "form": "本物",
+            "join": "N (本物の〜／本物だ)",
+            "vi": "đồ thật, thứ thật",
+            "diff": "Chỉ vật (hoặc người) THẬT SỰ, không phải giả: nhấn mạnh tính xác thực, có nguồn gốc đúng như nó vốn là. Sắc thái trung tính, dùng khi phân biệt thật–giả. Trong bài này: 前者は「本物」で、後者は「偽物」だと、多くの人はすぐに判断する — nhưng tác giả đặt câu hỏi về chính cách phân biệt này.",
+            "example_ja": "{前者|ぜんしゃ}は「{本物|ほんもの}」で、{後者|こうしゃ}は「{偽物|にせもの}」だと、{多|おお}くの{人|ひと}はすぐに{判断|はんだん}する。",
+            "example_vi": "Nhiều người sẽ lập tức phán rằng cái trước là 'đồ thật', còn cái sau là 'đồ giả'."
+          },
+          {
+            "form": "偽物",
+            "join": "N (偽物の〜／偽物だ)",
+            "vi": "đồ giả, hàng giả",
+            "diff": "Chỉ vật ĐƯỢC LÀM GIỐNG đồ thật để đánh lừa: nhấn mạnh ý đồ giả mạo, thường mang sắc thái tiêu cực. Khác với 複製 (bản sao, không nhất thiết có ý lừa người), 偽物 luôn gắn với việc đánh lừa. Trong bài này: 人を騙すためにつくられた偽物は、明らかに問題である — chỉ loại đồ giả làm ra để lừa người mới là vấn đề.",
+            "example_ja": "{人|ひと}を{騙|だま}すためにつくられた{偽物|にせもの}や、{他人|たにん}の{努力|どりょく}を{盗|ぬす}むような{模倣|もほう}は、{明|あき}らかに{問題|もんだい}である。",
+            "example_vi": "Đồ giả được làm ra để lừa người, hay sự bắt chước ăn cắp công sức của người khác, rõ ràng là có vấn đề."
+          },
+          {
+            "form": "複製",
+            "join": "N (複製する／複製の〜)",
+            "vi": "bản sao, bản sao chép",
+            "diff": "Chỉ vật ĐƯỢC SAO CHÉP từ bản gốc: nhấn mạnh hành động sao chép, không nhất thiết có ý lừa người. Khác với 偽物 (giả mạo để đánh lừa), 複製 có thể được làm ra một cách công khai, vì mục đích học tập hay phổ biến. Trong bài này: bản sao tranh dạy trẻ em niềm vui hội họa nên phát huy tác dụng như 'đồ thật'.",
+            "example_ja": "{有名|ゆうめい}な{絵画|かいが}の{複製|ふくせい}が、{美術|びじゅつ}{館|かん}の{展示|てんじ}{室|しつ}ではなく、{小|ちい}さな{町|まち}の{公民|こうみん}{館|かん}に{飾|かざ}られ、{子|こ}どもたちに{絵|え}の{楽|たの}しさを{教|おし}えたとしよう。",
+            "example_vi": "Giả sử bản sao của một bức tranh nổi tiếng không được treo ở phòng triển lãm của viện bảo tàng mà được treo ở nhà văn hóa của một thị trấn nhỏ và dạy cho trẻ em niềm vui của hội họa."
+          }
+        ]
+      },
+      {
+        "pattern": "Nhóm phủ định nhẹ: 〜のではないだろうか / 〜のではないか / 〜わけではない",
+        "rows": [
+          {
+            "form": "〜のではないだろうか",
+            "join": "Vる・Aい・Nだ + のではないだろうか",
+            "vi": "có lẽ… phải không?",
+            "diff": "Đặt câu hỏi tu từ để GỢI Ý người đọc cùng suy nghĩ, sắc thái nhẹ nhàng, không khẳng định dứt khoát, thường dùng ở câu mở đầu hoặc câu kết để dẫn dắt lập luận. Trong bài này: その境界線は、私たちが思うほどはっきりしてはいないのではないだろうか — câu hỏi mở đầu cho toàn bài.",
+            "example_ja": "しかし、その{境界|きょうかい}{線|せん}は、{私|わたくし}たちが{思|おも}うほどはっきりしてはいないのではないだろうか。",
+            "example_vi": "Thế nhưng, ranh giới đó có lẽ không rõ ràng như chúng ta vẫn tưởng, phải không?"
+          },
+          {
+            "form": "〜のではないか",
+            "join": "Vる・Aい・Nだ + のではないか",
+            "vi": "chẳng phải… hay sao?",
+            "diff": "Cũng là câu hỏi tu từ để gợi ý, nhưng sắc thái MẠNH HƠN 〜のではないだろうか một chút: người nói gần như đã có câu trả lời trong đầu và muốn người nghe đồng tình. Trong bài này: その複製は、もはや単なる「偽物」ではなく、人々の心を動かす「本物」の働きをしているのではないか.",
+            "example_ja": "その{複製|ふくせい}は、もはや{単|たん}なる「{偽物|にせもの}」ではなく、{人々|ひとびと}の{心|こころ}を{動|うご}かす「{本物|ほんもの}」の{働|はたら}きをしているのではないか。",
+            "example_vi": "Bản sao đó chẳng phải đã không còn đơn thuần là 'đồ giả' mà đang phát huy tác dụng của 'đồ thật' là lay động lòng người hay sao?"
+          },
+          {
+            "form": "〜わけではない",
+            "join": "Vる・Aい・Nだ + わけではない",
+            "vi": "không phải là… (đâu)",
+            "diff": "PHỦ ĐỊNH một cách hiểu sai hoặc kết luận vội vàng, nhưng không phủ định toàn bộ sự việc — sắc thái 'không phải cứ như vậy đâu'. Khác với hai mẫu trên (đặt câu hỏi tu từ để gợi ý), mẫu này là câu khẳng định phủ định một phần. Trong bài này: 「本物」と「偽物」の区別が無意味だと言っているわけではない — tác giả phủ định cách hiểu 'phân biệt thật–giả là vô nghĩa'.",
+            "example_ja": "もちろん、「{本物|ほんもの}」と「{偽物|にせもの}」の{区別|くべつ}が{無|む}{意味|いみ}だと{言|い}っているわけではない。",
+            "example_vi": "Dĩ nhiên, tôi không nói rằng việc phân biệt 'đồ thật' với 'đồ giả' là vô nghĩa."
+          }
+        ]
+      }
+    ]
+  }
+}
