@@ -1,0 +1,534 @@
+{
+  "kind": "reading",
+  "intro": "Đây là dạng 統合理解 trong phần đọc hiểu của đề N1 thật: hai bài văn cùng một chủ đề nhưng góc nhìn khác nhau, kèm 4 câu hỏi — 2 câu hỏi về từng bài riêng và 2 câu hỏi chung chỉ trả lời được khi đọc CẢ HAI bài. Thứ tự học: Phần 1 — tự làm bấm giờ, đọc lướt nắm chủ trương của từng tác giả rồi mới trả lời; Phần 2 — đọc mẹo làm nhanh; Phần 3 — đọc nguyên văn kèm dịch từng câu để kiểm tra chỗ mình hiểu lệch; Phần 4 — đối chiếu đáp án và giảng giải từng lựa chọn. Mục tiêu thời gian cho bài này khoảng 13–15 phút (đọc 2 bài + 4 câu hỏi). Trong đề thật, 統合理解 là dạng dễ mất điểm nhất trong đọc hiểu, vì các lựa chọn nhiễu thường lấy ý của bài này gán cho bài kia, hoặc gộp hai ý riêng thành một khẳng định chung không có trong bài.",
+  "tips": [
+    {
+      "h": "Đọc câu hỏi chung trước, rồi mới đọc hai bài",
+      "body": "Hai câu hỏi chung (câu 3, câu 4) cho biết bạn cần đối chiếu điểm gì: điểm chung trong suy nghĩ hay lập trường của cả hai tác giả. Biết trước điều cần tìm sẽ giúp bạn đọc có định hướng, thay vì đọc xong mới quay lại tìm."
+    },
+    {
+      "h": "Đọc câu đầu và câu cuối mỗi đoạn của CẢ HAI bài trước",
+      "body": "Mỗi bài đều theo cấu trúc dài — ngắn: đoạn đầu nêu lợi điểm, đoạn giữa chỉ ra điểm yếu, đoạn cuối nêu kết luận. Đọc khung này ở cả hai bài trước sẽ giúp bạn nắm chủ trương của từng tác giả và thấy ngay hai bài bổ sung hay đối chiếu nhau ở đâu."
+    },
+    {
+      "h": "Lập bảng đối chiếu trong đầu: 利点・短所 của計画を立てること và 流れに任せること",
+      "body": "Bài A nói về việc lập kế hoạch: lợi điểm là dùng được thời gian theo ý mình, biết rõ phải làm gì trước khi nào, kiểm tra được tiến độ và sớm nhận ra sự chậm trễ; điểm yếu là bị trói buộc quá mức vào kế hoạch thì khi không đúng tiến độ sẽ sinh ra焦り hay tội lỗi, và chỉ lo giữ kế hoạch sẽ bỏ lỡ cơ hội mới ngay trước mắt. Bài B nói về việc phó mặc cho dòng chảy: lợi điểm là có dư dả để đón nhận những cuộc gặp gỡ hay phát hiện bất ngờ, hành động theo bầu không khí và cảm xúc của đối phương, tận hưởng cả những điều ngoài dự tính; điểm yếu là dễ trì hoãn chuyện quan trọng, thời gian cứ trôi đi, và có thể không giữ được hạn chót hay lời hứa. Câu hỏi chung thường hỏi đúng điểm chung hoặc điểm khác trong bảng đối chiếu này."
+    },
+    {
+      "h": "Câu hỏi về một bài riêng thì CHỈ dùng bài đó",
+      "body": "Câu 1 chỉ hỏi về bài A, câu 2 chỉ hỏi về bài B. Lựa chọn lấy ý của bài kia (ví dụ: lấy 'đón nhận những cuộc gặp gỡ bất ngờ' của bài B gán cho việc lập kế hoạch) là bẫy đánh tráo bài văn — loại ngay dù nghe rất hợp lý."
+    },
+    {
+      "h": "Câu hỏi chung không nằm ở một bài riêng: đáp án phải có căn cứ ở CẢ HAI bài",
+      "body": "Muốn chọn đáp án cho câu hỏi chung, bạn phải tìm được bằng chứng ở cả bài A và bài B. Nếu một lựa chọn chỉ đúng với một bài mà không đúng với bài còn lại, đó không phải đáp án — đó là bẫy gán ý kiến của một bên cho cả hai."
+    },
+    {
+      "h": "Cảnh giác với lựa chọn gộp hai ý riêng thành một khẳng định chung",
+      "body": "Bẫy thường gặp ở dạng tích hợp: lấy một ý đúng ở bài A cộng một ý đúng ở bài B, rồi kết luận thành một điều mà không bài nào nói — ví dụ 'cả hai tác giả đều khuyên nên lập kế hoạch thật chi tiết', trong khi tác giả B không hề khuyên như vậy. Hãy kiểm tra từng nửa của lựa chọn."
+    },
+    {
+      "h": "Áp dụng ngay vào bài hôm nay",
+      "body": "Bài A khen việc lập kế hoạch — dùng thời gian theo ý mình, biết rõ phải làm gì trước khi nào, kiểm tra tiến độ và sớm nhận ra chậm trễ — nhưng thừa nhận bị trói buộc quá mức vào kế hoạch sẽ sinh ra焦り hay tội lỗi, và chỉ lo giữ kế hoạch sẽ bỏ lỡ cơ hội mới; bài B khen việc phó mặc cho dòng chảy — có dư dả để đón nhận những cuộc gặp gỡ hay phát hiện bất ngờ, tận hưởng cả những điều ngoài dự tính — nhưng cảnh báo dễ trì hoãn chuyện quan trọng và có thể không giữ được hạn chót hay lời hứa. Điểm chung quan trọng: cả hai tác giả đều kết luận rằng điều quan trọng không phải là chọn cách nào, mà là giữ được định hướng lớn và linh hoạt điều chỉnh theo tình hình: bài A đoạn 4 câu 3 (計画を手がかりにしながら、その時々の状況に合わせて、柔軟に修正していくこと), bài B đoạn 8 câu 3 (大きな方向だけは見失わず、細かい道筋はその場の流れに任せること). Khi làm câu 3 và câu 4, hãy bám vào điểm chung này và vào lập trường chung của cả hai: khen ưu điểm nhưng đồng thời chỉ ra giới hạn."
+    }
+  ],
+  "questions": [
+    {
+      "level": "N1",
+      "section": "読解（統合理解）",
+      "question": "文章A「計画を立てること」\n計画を立てることの最大の利点は、時間を自分の意思で使えることである。目標を先に決めておけば、何をいつまでにやるべきかがはっきりする。毎日の予定を書き出しておくことで、迷う時間が減り、集中すべきことに力を注ぐことができる。さらに、計画があると、進み具合を確かめながら、遅れに早く気づくことができる。\nしかし、計画に縛られすぎると、予定通りに進まないときに焦りや罪悪感が生まれる。思いがけない出来事が起きるたびに、計画を立て直すこと自体が負担になってしまうこともある。また、計画を守ることだけが目的になると、目の前にある新しい機会を見逃してしまうこともある。\nそれでも計画の価値は、自分の時間を守ることにある。何も決めずに一日を始めると、気がついたときには、どうでもいいことに時間を取られていることがある。計画は、やりたいことを後回しにしないための約束だと言える。忙しい日々の中で、本当に大切なことに時間を残すためには、まず予定を立てることが必要なのである。\nつまり、計画を立てることとは、時間を自分のものにすることで、自分の人生を自分の手で進めていく生き方である。ただし、計画通りに進むこと自体が目的になってはいけない。大切なのは、計画を手がかりにしながら、その時々の状況に合わせて、柔軟に修正していくことではないだろうか。\n文章B「流れに任せること」\n一方、流れに任せることの最大の価値は、思いがけない出会いや発見を受け入れる余裕が生まれることである。予定を細かく決めないことで、その場の雰囲気や相手の気持ちに合わせて動くことができる。予定にない誘いや、ふとしたきっかけから、新しい道が開けることもある。さらに、流れに任せることで、心にゆとりが生まれ、目の前のことに集中できるようになる。\nしかし、流れに任せるだけでは、大切なことを後回しにしてしまう危険がある。いつかやろうと思っているうちに、時間だけが過ぎていくこともある。また、締め切りや約束を守れず、周りの人に迷惑をかけてしまうこともある。\nそれでも流れに任せることの価値は、人生の不確かさを受け入れることにある。どんなに綿密な計画を立てても、世の中は思い通りにはならない。予定が崩れたときに、そこから新しい可能性を見つけられるかどうかが大切だと言える。この「予定外のことを楽しむ」という姿勢こそが、流れに任せることの核心だと言える。\nつまり、流れに任せることとは、変化を受け入れながら、その時々の出会いを大切にしていく生き方である。ただし、何も考えずにただ流されることとは違う。大切なのは、大きな方向だけは見失わず、細かい道筋はその場の流れに任せることではないだろうか。\n筆者Aによれば、計画を立てることの最大の利点は何か。",
+      "choices": [
+        "予定外の出会いや発見を受け入れる余裕が生まれること。",
+        "時間を自分の意思で使い、目標に向けて進み具合を確かめられること。",
+        "計画を守ること自体が、人生の目的になること。",
+        "予定通りに進まないときでも、焦りを感じることがなくなること。"
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án ở bài A đoạn 1 câu 1: 計画を立てることの最大の利点は、時間を自分の意思で使えることである, và câu 4: 計画があると、進み具合を確かめながら、遅れに早く気づくことができる. Lựa chọn 1 là giá trị của việc phó mặc cho dòng chảy (bài B đoạn 5 câu 1), lựa chọn 4 đi ngược bài A đoạn 2 câu 1."
+    },
+    {
+      "level": "N1",
+      "section": "読解（統合理解）",
+      "question": "文章A「計画を立てること」\n計画を立てることの最大の利点は、時間を自分の意思で使えることである。目標を先に決めておけば、何をいつまでにやるべきかがはっきりする。毎日の予定を書き出しておくことで、迷う時間が減り、集中すべきことに力を注ぐことができる。さらに、計画があると、進み具合を確かめながら、遅れに早く気づくことができる。\nしかし、計画に縛られすぎると、予定通りに進まないときに焦りや罪悪感が生まれる。思いがけない出来事が起きるたびに、計画を立て直すこと自体が負担になってしまうこともある。また、計画を守ることだけが目的になると、目の前にある新しい機会を見逃してしまうこともある。\nそれでも計画の価値は、自分の時間を守ることにある。何も決めずに一日を始めると、気がついたときには、どうでもいいことに時間を取られていることがある。計画は、やりたいことを後回しにしないための約束だと言える。忙しい日々の中で、本当に大切なことに時間を残すためには、まず予定を立てることが必要なのである。\nつまり、計画を立てることとは、時間を自分のものにすることで、自分の人生を自分の手で進めていく生き方である。ただし、計画通りに進むこと自体が目的になってはいけない。大切なのは、計画を手がかりにしながら、その時々の状況に合わせて、柔軟に修正していくことではないだろうか。\n文章B「流れに任せること」\n一方、流れに任せることの最大の価値は、思いがけない出会いや発見を受け入れる余裕が生まれることである。予定を細かく決めないことで、その場の雰囲気や相手の気持ちに合わせて動くことができる。予定にない誘いや、ふとしたきっかけから、新しい道が開けることもある。さらに、流れに任せることで、心にゆとりが生まれ、目の前のことに集中できるようになる。\nしかし、流れに任せるだけでは、大切なことを後回しにしてしまう危険がある。いつかやろうと思っているうちに、時間だけが過ぎていくこともある。また、締め切りや約束を守れず、周りの人に迷惑をかけてしまうこともある。\nそれでも流れに任せることの価値は、人生の不確かさを受け入れることにある。どんなに綿密な計画を立てても、世の中は思い通りにはならない。予定が崩れたときに、そこから新しい可能性を見つけられるかどうかが大切だと言える。この「予定外のことを楽しむ」という姿勢こそが、流れに任せることの核心だと言える。\nつまり、流れに任せることとは、変化を受け入れながら、その時々の出会いを大切にしていく生き方である。ただし、何も考えずにただ流されることとは違う。大切なのは、大きな方向だけは見失わず、細かい道筋はその場の流れに任せることではないだろうか。\n筆者Bによれば、流れに任せることで最も大切なのは何か。",
+      "choices": [
+        "締め切りや約束を守らずに、自由に過ごすこと。",
+        "何も考えずに、ただ時の流れに身を任せること。",
+        "綿密な計画を立てることで、人生の不確かさをなくすこと。",
+        "大きな方向だけは見失わず、予定外のことを楽しむ姿勢を持つこと。"
+      ],
+      "answer": 3,
+      "explain_vi": "Đáp án ở bài B đoạn 8 câu 3: 大切なのは、大きな方向だけは見失わず、細かい道筋はその場の流れに任せることではないだろうか, và đoạn 7 câu 4: この「予定外のことを楽しむ」という姿勢こそが、流れに任せることの核心だと言える. Lựa chọn 2 đi ngược bài B đoạn 8 câu 2 (何も考えずにただ流されることとは違う), lựa chọn 3 đi ngược đoạn 7 câu 2."
+    },
+    {
+      "level": "N1",
+      "section": "読解（統合理解）",
+      "question": "文章A「計画を立てること」\n計画を立てることの最大の利点は、時間を自分の意思で使えることである。目標を先に決めておけば、何をいつまでにやるべきかがはっきりする。毎日の予定を書き出しておくことで、迷う時間が減り、集中すべきことに力を注ぐことができる。さらに、計画があると、進み具合を確かめながら、遅れに早く気づくことができる。\nしかし、計画に縛られすぎると、予定通りに進まないときに焦りや罪悪感が生まれる。思いがけない出来事が起きるたびに、計画を立て直すこと自体が負担になってしまうこともある。また、計画を守ることだけが目的になると、目の前にある新しい機会を見逃してしまうこともある。\nそれでも計画の価値は、自分の時間を守ることにある。何も決めずに一日を始めると、気がついたときには、どうでもいいことに時間を取られていることがある。計画は、やりたいことを後回しにしないための約束だと言える。忙しい日々の中で、本当に大切なことに時間を残すためには、まず予定を立てることが必要なのである。\nつまり、計画を立てることとは、時間を自分のものにすることで、自分の人生を自分の手で進めていく生き方である。ただし、計画通りに進むこと自体が目的になってはいけない。大切なのは、計画を手がかりにしながら、その時々の状況に合わせて、柔軟に修正していくことではないだろうか。\n文章B「流れに任せること」\n一方、流れに任せることの最大の価値は、思いがけない出会いや発見を受け入れる余裕が生まれることである。予定を細かく決めないことで、その場の雰囲気や相手の気持ちに合わせて動くことができる。予定にない誘いや、ふとしたきっかけから、新しい道が開けることもある。さらに、流れに任せることで、心にゆとりが生まれ、目の前のことに集中できるようになる。\nしかし、流れに任せるだけでは、大切なことを後回しにしてしまう危険がある。いつかやろうと思っているうちに、時間だけが過ぎていくこともある。また、締め切りや約束を守れず、周りの人に迷惑をかけてしまうこともある。\nそれでも流れに任せることの価値は、人生の不確かさを受け入れることにある。どんなに綿密な計画を立てても、世の中は思い通りにはならない。予定が崩れたときに、そこから新しい可能性を見つけられるかどうかが大切だと言える。この「予定外のことを楽しむ」という姿勢こそが、流れに任せることの核心だと言える。\nつまり、流れに任せることとは、変化を受け入れながら、その時々の出会いを大切にしていく生き方である。ただし、何も考えずにただ流されることとは違う。大切なのは、大きな方向だけは見失わず、細かい道筋はその場の流れに任せることではないだろうか。\n両方の文章に共通する考えとして最も適切なものはどれか。",
+      "choices": [
+        "大切なのは手段そのものではなく、自分の時間や人生とどう向き合うかだということ。",
+        "計画を立てることは、流れに任せることに比べて常に優れているということ。",
+        "流れに任せることは、計画を立てることに比べて常に優れているということ。",
+        "時間を自分の意思で使おうとすると、必ず焦りや罪悪感が生まれるということ。"
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án có căn cứ ở CẢ HAI bài: bài A đoạn 4 câu 3 — 計画を手がかりにしながら、その時々の状況に合わせて、柔軟に修正していくこと; bài B đoạn 8 câu 3 — 大きな方向だけは見失わず、細かい道筋はその場の流れに任せること. Cả hai tác giả đều kết luận bằng cách đối diện với thời gian và đời sống của mình, không phải bằng việc chọn phương pháp nào."
+    },
+    {
+      "level": "N1",
+      "section": "読解（統合理解）",
+      "question": "文章A「計画を立てること」\n計画を立てることの最大の利点は、時間を自分の意思で使えることである。目標を先に決めておけば、何をいつまでにやるべきかがはっきりする。毎日の予定を書き出しておくことで、迷う時間が減り、集中すべきことに力を注ぐことができる。さらに、計画があると、進み具合を確かめながら、遅れに早く気づくことができる。\nしかし、計画に縛られすぎると、予定通りに進まないときに焦りや罪悪感が生まれる。思いがけない出来事が起きるたびに、計画を立て直すこと自体が負担になってしまうこともある。また、計画を守ることだけが目的になると、目の前にある新しい機会を見逃してしまうこともある。\nそれでも計画の価値は、自分の時間を守ることにある。何も決めずに一日を始めると、気がついたときには、どうでもいいことに時間を取られていることがある。計画は、やりたいことを後回しにしないための約束だと言える。忙しい日々の中で、本当に大切なことに時間を残すためには、まず予定を立てることが必要なのである。\nつまり、計画を立てることとは、時間を自分のものにすることで、自分の人生を自分の手で進めていく生き方である。ただし、計画通りに進むこと自体が目的になってはいけない。大切なのは、計画を手がかりにしながら、その時々の状況に合わせて、柔軟に修正していくことではないだろうか。\n文章B「流れに任せること」\n一方、流れに任せることの最大の価値は、思いがけない出会いや発見を受け入れる余裕が生まれることである。予定を細かく決めないことで、その場の雰囲気や相手の気持ちに合わせて動くことができる。予定にない誘いや、ふとしたきっかけから、新しい道が開けることもある。さらに、流れに任せることで、心にゆとりが生まれ、目の前のことに集中できるようになる。\nしかし、流れに任せるだけでは、大切なことを後回しにしてしまう危険がある。いつかやろうと思っているうちに、時間だけが過ぎていくこともある。また、締め切りや約束を守れず、周りの人に迷惑をかけてしまうこともある。\nそれでも流れに任せることの価値は、人生の不確かさを受け入れることにある。どんなに綿密な計画を立てても、世の中は思い通りにはならない。予定が崩れたときに、そこから新しい可能性を見つけられるかどうかが大切だと言える。この「予定外のことを楽しむ」という姿勢こそが、流れに任せることの核心だと言える。\nつまり、流れに任せることとは、変化を受け入れながら、その時々の出会いを大切にしていく生き方である。ただし、何も考えずにただ流されることとは違う。大切なのは、大きな方向だけは見失わず、細かい道筋はその場の流れに任せることではないだろうか。\n両方の筆者について言えることはどれか。",
+      "choices": [
+        "両者とも、自分の取り上げた生き方だけが正しいと主張している。",
+        "両者とも、細かい計画を立てることを勧めている。",
+        "両者とも、長所を認めつつ、短所や限界も指摘している。",
+        "両者とも、予定通りに進むこと自体が目的だと考えている。"
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án đúng cho cả hai tác giả: A khen lợi điểm của việc lập kế hoạch (đoạn 1, 3) nhưng chỉ ra điểm yếu bị trói buộc quá mức và bỏ lỡ cơ hội (đoạn 2); B khen giá trị của việc phó mặc cho dòng chảy (đoạn 5, 7) nhưng chỉ ra điểm yếu trì hoãn và không giữ được hạn chót (đoạn 6). Không tác giả nào khẳng định cách của mình là duy nhất đúng."
+    }
+  ],
+  "study": {
+    "passage_title": "「計画を立てること」と「流れに任せること」— Cách nào cũng chỉ là cách dùng thời gian, quan trọng là giữ được định hướng lớn và linh hoạt điều chỉnh",
+    "structure": "Hai bài luận thuyết cùng chủ đề 'cách con người dùng thời gian và sống với thời gian', mỗi bài 4 đoạn, cùng đi theo mạch 利点 → 短所 → 核心 → 結論, nhưng kết luận khác nhau và bổ sung cho nhau. Bài A (đoạn 1–4): đoạn 1 nêu lợi điểm của việc lập kế hoạch — dùng được thời gian theo ý mình, quyết định trước mục tiêu thì biết rõ phải làm gì trước khi nào, viết ra lịch trình hằng ngày thì thời gian phân vân giảm đi và có thể dồn sức vào việc cần tập trung, và khi có kế hoạch thì vừa kiểm tra tiến độ vừa sớm nhận ra sự chậm trễ; đoạn 2 chỉ ra điểm yếu — bị trói buộc quá mức vào kế hoạch thì khi không đúng tiến độ sẽ sinh ra焦り hay tội lỗi, mỗi lần có chuyện bất ngờ xảy ra thì bản thân việc lập lại kế hoạch trở thành gánh nặng, và nếu chỉ lo giữ kế hoạch sẽ bỏ lỡ cơ hội mới ngay trước mắt; đoạn 3 nêu giá trị cốt lõi — kế hoạch là để bảo vệ thời gian của mình, bắt đầu một ngày mà không quyết định gì thì đến lúc nhận ra đã bị những việc không quan trọng lấy mất thời gian, kế hoạch có thể nói là một lời hứa để không trì hoãn điều mình muốn làm, và giữa những ngày bận rộn, muốn để lại thời gian cho điều thật sự quan trọng thì trước hết cần lập lịch trình; đoạn 4 kết luận — lập kế hoạch là cách sống biến thời gian thành của mình để tự tay tiến bước trong đời mình, nhưng bản thân việc tiến đúng kế hoạch không được trở thành mục đích, điều quan trọng là vừa lấy kế hoạch làm manh mối vừa linh hoạt sửa đổi cho hợp với tình hình từng lúc. Bài B (đoạn 5–8): đoạn 5 nêu giá trị của việc phó mặc cho dòng chảy — sinh ra dư dả để đón nhận những cuộc gặp gỡ hay phát hiện bất ngờ, không quyết định chi tiết lịch trình thì có thể hành động theo bầu không khí tại chỗ và cảm xúc của đối phương, từ lời mời ngoài dự tính hay một cơ duyên thoáng qua mà con đường mới mở ra, và nhờ phó mặc cho dòng chảy mà lòng có dư dả, có thể tập trung vào việc ngay trước mắt; đoạn 6 chỉ ra điểm yếu — chỉ phó mặc cho dòng chảy thì có nguy cơ trì hoãn chuyện quan trọng, trong lúc nghĩ 'để lúc nào đó làm' thì chỉ có thời gian trôi đi, và có thể không giữ được hạn chót hay lời hứa mà gây phiền cho những người xung quanh; đoạn 7 nêu giá trị cốt lõi — phó mặc cho dòng chảy là chấp nhận sự không chắc chắn của đời người, dù lập kế hoạch tỉ mỉ đến đâu thì thế gian cũng không diễn ra như ý muốn, khi kế hoạch đổ vỡ thì điều quan trọng là có tìm ra được khả năng mới từ đó hay không, và thái độ 'tận hưởng những điều ngoài dự tính' này chính là cốt lõi; đoạn 8 kết luận — phó mặc cho dòng chảy là cách sống chấp nhận sự thay đổi mà trân trọng từng cuộc gặp gỡ trong từng thời khắc, nhưng khác với việc không suy nghĩ gì mà chỉ trôi theo dòng nước, điều quan trọng là đừng đánh mất phương hướng lớn, còn lộ trình chi tiết thì phó mặc cho dòng chảy tại chỗ. Chủ trương của tác giả A nằm ở đoạn 4 câu 3 (計画を手がかりにしながら、その時々の状況に合わせて、柔軟に修正していくこと), của tác giả B nằm ở đoạn 8 câu 3 (大きな方向だけは見失わず、細かい道筋はその場の流れに任せること). Điểm chung của cả hai: không cách nào là vạn năng, và điều quyết định không phải là lập kế hoạch hay phó mặc cho dòng chảy, mà là giữ được phương hướng lớn và linh hoạt điều chỉnh theo tình hình.",
+    "sentence_pairs": [
+      {
+        "para": 1,
+        "no": 1,
+        "ja": "{計画|けいかく}を{立|た}てることの{最大|さいだい}の{利点|りてん}は、{時間|じかん}を{自分|じぶん}の{意思|いし}で{使|つか}えることである。",
+        "vi": "Lợi ích lớn nhất của việc lập kế hoạch là có thể sử dụng thời gian theo ý mình."
+      },
+      {
+        "para": 1,
+        "no": 2,
+        "ja": "{目標|もくひょう}を{先|さき}に{決|き}めておけば、{何|なん}をいつまでにやるべきかがはっきりする。",
+        "vi": "Nếu quyết định trước mục tiêu, ta sẽ biết rõ phải làm gì trước khi nào."
+      },
+      {
+        "para": 1,
+        "no": 3,
+        "ja": "{毎日|まいにち}の{予定|よてい}を{書|か}き{出|きだ}しておくことで、{迷|まよ}う{時間|じかん}が{減|へ}り、{集中|しゅうちゅう}すべきことに{力|ちから}を{注|そそ}ぐことができる。",
+        "vi": "Nhờ viết ra lịch trình hằng ngày, thời gian phân vân sẽ giảm đi và ta có thể dồn sức vào việc cần tập trung."
+      },
+      {
+        "para": 1,
+        "no": 4,
+        "ja": "さらに、{計画|けいかく}があると、{進|すす}み{具合|ぐあい}を{確|たし}かめながら、{遅|おく}れに{早|はや}く{気|き}づくことができる。",
+        "vi": "Hơn nữa, khi có kế hoạch, ta vừa có thể kiểm tra tiến độ, vừa sớm nhận ra sự chậm trễ."
+      },
+      {
+        "para": 2,
+        "no": 1,
+        "ja": "しかし、{計画|けいかく}に{縛|しば}られすぎると、{予定|よてい}{通|とお}りに{進|すす}まないときに{焦|あせ}りや{罪悪|ざいあく}{感|かん}が{生|う}まれる。",
+        "vi": "Tuy nhiên, nếu bị trói buộc quá mức vào kế hoạch, khi mọi việc không tiến triển đúng như dự tính thì sự nôn nóng hay cảm giác tội lỗi sẽ nảy sinh."
+      },
+      {
+        "para": 2,
+        "no": 2,
+        "ja": "{思|おも}いがけない{出来事|できごと}が{起|お}きるたびに、{計画|けいかく}を{立|た}て{直|てなお}すこと{自体|じたい}が{負担|ふたん}になってしまうこともある。",
+        "vi": "Mỗi lần có chuyện bất ngờ xảy ra, bản thân việc lập lại kế hoạch cũng có khi trở thành gánh nặng."
+      },
+      {
+        "para": 2,
+        "no": 3,
+        "ja": "また、{計画|けいかく}を{守|まも}ることだけが{目的|もくてき}になると、{目|め}の{前|まえ}にある{新|あたら}しい{機会|きかい}を{見逃|みのが}してしまうこともある。",
+        "vi": "Ngoài ra, nếu chỉ lo giữ kế hoạch trở thành mục đích duy nhất, ta có khi sẽ bỏ lỡ cơ hội mới ngay trước mắt."
+      },
+      {
+        "para": 3,
+        "no": 1,
+        "ja": "それでも{計画|けいかく}の{価値|かち}は、{自分|じぶん}の{時間|じかん}を{守|まも}ることにある。",
+        "vi": "Dù vậy, giá trị của kế hoạch nằm ở việc bảo vệ thời gian của chính mình."
+      },
+      {
+        "para": 3,
+        "no": 2,
+        "ja": "{何|なん}も{決|き}めずに{一|いっ}{日|にち}を{始|はじ}めると、{気|き}がついたときには、どうでもいいことに{時間|じかん}を{取|と}られていることがある。",
+        "vi": "Nếu bắt đầu một ngày mà không quyết định gì, đến lúc nhận ra thì ta đã bị những việc không quan trọng lấy mất thời gian."
+      },
+      {
+        "para": 3,
+        "no": 3,
+        "ja": "{計画|けいかく}は、やりたいことを{後回|あとまわ}しにしないための{約束|やくそく}だと{言|い}える。",
+        "vi": "Có thể nói kế hoạch là một lời hứa để không trì hoãn điều mình muốn làm."
+      },
+      {
+        "para": 3,
+        "no": 4,
+        "ja": "{忙|いそが}しい{日々|ひび}の{中|なか}で、{本当|ほんと}に{大切|たいせつ}なことに{時間|じかん}を{残|のこ}すためには、まず{予定|よてい}を{立|た}てることが{必要|ひつよう}なのである。",
+        "vi": "Giữa những ngày bận rộn, để dành thời gian cho điều thật sự quan trọng thì trước hết cần phải lập lịch trình."
+      },
+      {
+        "para": 4,
+        "no": 1,
+        "ja": "つまり、{計画|けいかく}を{立|た}てることとは、{時間|じかん}を{自分|じぶん}のものにすることで、{自分|じぶん}の{人生|じんせい}を{自分|じぶん}の{手|て}で{進|すす}めていく{生|い}き{方|かた}である。",
+        "vi": "Nói cách khác, lập kế hoạch là cách sống biến thời gian thành của mình để tự tay tiến bước trong đời mình."
+      },
+      {
+        "para": 4,
+        "no": 2,
+        "ja": "ただし、{計画|けいかく}{通|とお}りに{進|すす}むこと{自体|じたい}が{目的|もくてき}になってはいけない。",
+        "vi": "Tuy nhiên, bản thân việc tiến triển đúng kế hoạch không được trở thành mục đích."
+      },
+      {
+        "para": 4,
+        "no": 3,
+        "ja": "{大切|たいせつ}なのは、{計画|けいかく}を{手|て}がかりにしながら、その{時々|ときどき}の{状況|じょうきょう}に{合|あ}わせて、{柔軟|じゅうなん}に{修正|しゅうせい}していくことではないだろうか。",
+        "vi": "Điều quan trọng chẳng phải là vừa lấy kế hoạch làm manh mối, vừa linh hoạt sửa đổi cho hợp với tình hình từng lúc hay sao?"
+      },
+      {
+        "para": 5,
+        "no": 1,
+        "ja": "{一方|いっぽう}、{流|なが}れに{任|まか}せることの{最大|さいだい}の{価値|かち}は、{思|おも}いがけない{出会|であ}いや{発見|はっけん}を{受|う}け{入|けい}れる{余裕|よゆう}が{生|う}まれることである。",
+        "vi": "Mặt khác, giá trị lớn nhất của việc phó mặc cho dòng chảy là sinh ra dư dả để đón nhận những cuộc gặp gỡ hay phát hiện bất ngờ."
+      },
+      {
+        "para": 5,
+        "no": 2,
+        "ja": "{予定|よてい}を{細|こま}かく{決|き}めないことで、その{場|ば}の{雰囲気|ふんいき}や{相手|あいて}の{気持|きも}ちに{合|あ}わせて{動|うご}くことができる。",
+        "vi": "Nhờ không quyết định chi tiết lịch trình, ta có thể hành động theo bầu không khí tại chỗ và cảm xúc của đối phương."
+      },
+      {
+        "para": 5,
+        "no": 3,
+        "ja": "{予定|よてい}にない{誘|さそ}いや、ふとしたきっかけから、{新|あたら}しい{道|みち}が{開|あ}けることもある。",
+        "vi": "Từ một lời mời ngoài dự tính hay một cơ duyên thoáng qua, một con đường mới cũng có khi mở ra."
+      },
+      {
+        "para": 5,
+        "no": 4,
+        "ja": "さらに、{流|なが}れに{任|まか}せることで、{心|こころ}にゆとりが{生|う}まれ、{目|め}の{前|まえ}のことに{集中|しゅうちゅう}できるようになる。",
+        "vi": "Hơn nữa, nhờ phó mặc cho dòng chảy, trong lòng sinh ra sự dư dả và ta có thể tập trung vào việc ngay trước mắt."
+      },
+      {
+        "para": 6,
+        "no": 1,
+        "ja": "しかし、{流|なが}れに{任|まか}せるだけでは、{大切|たいせつ}なことを{後回|あとまわ}しにしてしまう{危険|きけん}がある。",
+        "vi": "Tuy nhiên, nếu chỉ phó mặc cho dòng chảy thì có nguy cơ trì hoãn chuyện quan trọng."
+      },
+      {
+        "para": 6,
+        "no": 2,
+        "ja": "いつかやろうと{思|おも}っているうちに、{時間|じかん}だけが{過|す}ぎていくこともある。",
+        "vi": "Trong lúc cứ nghĩ 'để lúc nào đó làm', chỉ có thời gian trôi đi."
+      },
+      {
+        "para": 6,
+        "no": 3,
+        "ja": "また、{締|し}め{切|めき}りや{約束|やくそく}を{守|まも}れず、{周|まわ}りの{人|ひと}に{迷惑|めいわく}をかけてしまうこともある。",
+        "vi": "Ngoài ra, có khi ta không giữ được hạn chót hay lời hứa và gây phiền cho những người xung quanh."
+      },
+      {
+        "para": 7,
+        "no": 1,
+        "ja": "それでも{流|なが}れに{任|まか}せることの{価値|かち}は、{人生|じんせい}の{不確|ふたし}かさを{受|う}け{入|けい}れることにある。",
+        "vi": "Dù vậy, giá trị của việc phó mặc cho dòng chảy nằm ở việc chấp nhận sự không chắc chắn của đời người."
+      },
+      {
+        "para": 7,
+        "no": 2,
+        "ja": "どんなに{綿密|めんみつ}な{計画|けいかく}を{立|た}てても、{世|よ}の{中|のなか}は{思|おも}い{通|とお}りにはならない。",
+        "vi": "Dù lập kế hoạch tỉ mỉ đến đâu thì thế gian cũng không diễn ra như ý muốn."
+      },
+      {
+        "para": 7,
+        "no": 3,
+        "ja": "{予定|よてい}が{崩|くず}れたときに、そこから{新|あたら}しい{可能|かのう}{性|せい}を{見|み}つけられるかどうかが{大切|たいせつ}だと{言|い}える。",
+        "vi": "Có thể nói điều quan trọng là khi kế hoạch đổ vỡ, ta có tìm ra được khả năng mới từ đó hay không."
+      },
+      {
+        "para": 7,
+        "no": 4,
+        "ja": "この「{予定|よてい}{外|がい}のことを{楽|たの}しむ」という{姿勢|しせい}こそが、{流|なが}れに{任|まか}せることの{核心|かくしん}だと{言|い}える。",
+        "vi": "Chính thái độ 'tận hưởng những điều ngoài dự tính' này là cốt lõi của việc phó mặc cho dòng chảy."
+      },
+      {
+        "para": 8,
+        "no": 1,
+        "ja": "つまり、{流|なが}れに{任|まか}せることとは、{変化|へんか}を{受|う}け{入|けい}れながら、その{時々|ときどき}の{出会|であ}いを{大切|たいせつ}にしていく{生|い}き{方|かた}である。",
+        "vi": "Nói cách khác, phó mặc cho dòng chảy là cách sống chấp nhận sự thay đổi mà trân trọng từng cuộc gặp gỡ trong từng thời khắc."
+      },
+      {
+        "para": 8,
+        "no": 2,
+        "ja": "ただし、{何|なん}も{考|かんが}えずにただ{流|なが}されることとは{違|ちが}う。",
+        "vi": "Tuy nhiên, điều đó khác với việc không suy nghĩ gì mà chỉ trôi theo dòng nước."
+      },
+      {
+        "para": 8,
+        "no": 3,
+        "ja": "{大切|たいせつ}なのは、{大|おお}きな{方向|ほうこう}だけは{見失|みうしな}わず、{細|こま}かい{道筋|みちすじ}はその{場|ば}の{流|なが}れに{任|まか}せることではないだろうか。",
+        "vi": "Điều quan trọng chẳng phải là đừng đánh mất phương hướng lớn, còn lộ trình chi tiết thì phó mặc cho dòng chảy tại chỗ hay sao?"
+      }
+    ],
+    "answer_key": "②④①③",
+    "per_question": [
+      {
+        "q": 1,
+        "answer": 1,
+        "locator": "文章A Đ1①④",
+        "options": [
+          {
+            "text": "予定外の出会いや発見を受け入れる余裕が生まれること。",
+            "verdict": "SAI",
+            "reason": "Đây là giá trị của việc phó mặc cho dòng chảy (bài B đoạn 5 câu 1: 流れに任せることの最大の価値は、思いがけない出会いや発見を受け入れる余裕が生まれることである), không phải lợi điểm của việc lập kế hoạch. Bài A đoạn 1 chỉ nói về việc dùng thời gian theo ý mình và kiểm tra tiến độ. Bẫy đánh tráo bài văn."
+          },
+          {
+            "text": "時間を自分の意思で使い、目標に向けて進み具合を確かめられること。",
+            "verdict": "ĐÚNG",
+            "reason": "Trùng khớp bài A đoạn 1 câu 1: 計画を立てることの最大の利点は、時間を自分の意思で使えることである, và câu 4: 計画があると、進み具合を確かめながら、遅れに早く気づくことができる. Đây chính là lợi điểm lớn nhất mà tác giả A nêu."
+          },
+          {
+            "text": "計画を守ること自体が、人生の目的になること。",
+            "verdict": "SAI",
+            "reason": "Ngược với bài A đoạn 4 câu 2: 計画通りに進むこと自体が目的になってはいけない — tác giả A cảnh báo bản thân việc tiến đúng kế hoạch KHÔNG ĐƯỢC trở thành mục đích; và đoạn 2 câu 3 cũng cảnh báo: 計画を守ることだけが目的になると、目の前にある新しい機会を見逃してしまう. Bẫy đọc vế phủ định thành khẳng định."
+          },
+          {
+            "text": "予定通りに進まないときでも、焦りを感じることがなくなること。",
+            "verdict": "SAI",
+            "reason": "Ngược với bài A đoạn 2 câu 1: 計画に縛られすぎると、予定通りに進まないときに焦りや罪悪感が生まれる — tác giả A nói rõ khi không đúng tiến độ thì sự nôn nóng hay cảm giác tội lỗi SẼ nảy sinh. Lựa chọn này nói ngược lại hoàn toàn. Bẫy đảo ngược ý tác giả."
+          }
+        ]
+      },
+      {
+        "q": 2,
+        "answer": 3,
+        "locator": "文章B Đ7④・Đ8③",
+        "options": [
+          {
+            "text": "締め切りや約束を守らずに、自由に過ごすこと。",
+            "verdict": "SAI",
+            "reason": "Ngược với bài B đoạn 6 câu 3: 締め切りや約束を守れず、周りの人に迷惑をかけてしまうこともある — tác giả B nêu đây là ĐIỂM YẾU, là nguy cơ cần tránh, chứ không phải điều đáng quý của việc phó mặc cho dòng chảy. Lựa chọn này biến điểm yếu thành lợi điểm. Bẫy đảo ngược ý tác giả."
+          },
+          {
+            "text": "何も考えずに、ただ時の流れに身を任せること。",
+            "verdict": "SAI",
+            "reason": "Ngược với bài B đoạn 8 câu 2: 何も考えずにただ流されることとは違う — tác giả B nói rõ việc phó mặc cho dòng chảy KHÁC với việc không suy nghĩ gì mà chỉ trôi theo dòng nước. Lựa chọn này lấy đúng thứ tác giả phủ định làm đáp án. Bẫy lấy một nửa ý bị phủ định làm đáp án."
+          },
+          {
+            "text": "綿密な計画を立てることで、人生の不確かさをなくすこと。",
+            "verdict": "SAI",
+            "reason": "Ngược với bài B đoạn 7 câu 2: どんなに綿密な計画を立てても、世の中は思い通りにはならない — dù lập kế hoạch tỉ mỉ đến đâu thì thế gian cũng không diễn ra như ý muốn. Tác giả B nói sự không chắc chắn là điều phải CHẤP NHẬN (câu 1: 人生の不確かさを受け入れること), chứ không phải thứ có thể xóa bỏ bằng kế hoạch tỉ mỉ. Bẫy đảo ngược ý tác giả."
+          },
+          {
+            "text": "大きな方向だけは見失わず、予定外のことを楽しむ姿勢を持つこと。",
+            "verdict": "ĐÚNG",
+            "reason": "Trùng khớp bài B đoạn 8 câu 3: 大切なのは、大きな方向だけは見失わず、細かい道筋はその場の流れに任せることではないだろうか, và đoạn 7 câu 4: この「予定外のことを楽しむ」という姿勢こそが、流れに任せることの核心だと言える. Đây chính là điều quan trọng nhất mà tác giả B nêu."
+          }
+        ]
+      },
+      {
+        "q": 3,
+        "answer": 0,
+        "locator": "文章A Đ4③・文章B Đ8③",
+        "options": [
+          {
+            "text": "大切なのは手段そのものではなく、自分の時間や人生とどう向き合うかだということ。",
+            "verdict": "ĐÚNG",
+            "reason": "Có căn cứ ở CẢ HAI bài: bài A đoạn 4 câu 3 — 計画を手がかりにしながら、その時々の状況に合わせて、柔軟に修正していくこと; bài B đoạn 8 câu 3 — 大きな方向だけは見失わず、細かい道筋はその場の流れに任せること. Cả hai tác giả đều kết luận bằng cách đối diện với thời gian và đời sống của mình, không phải bằng việc chọn phương pháp nào."
+          },
+          {
+            "text": "計画を立てることは、流れに任せることに比べて常に優れているということ。",
+            "verdict": "SAI",
+            "reason": "Không tác giả nào nói lập kế hoạch 'luôn ưu việt hơn' phó mặc cho dòng chảy: tác giả B khen việc phó mặc cho dòng chảy có giá trị lớn (đoạn 5, 7), tác giả A chỉ bàn về lập kế hoạch mà không xếp hạng hai cách sống. Từ 常に là tuyệt đối hóa, không có trong bài. Bẫy tuyệt đối hóa."
+          },
+          {
+            "text": "流れに任せることは、計画を立てることに比べて常に優れているということ。",
+            "verdict": "SAI",
+            "reason": "Không tác giả nào nói phó mặc cho dòng chảy 'luôn ưu việt hơn' lập kế hoạch: tác giả A khen việc lập kế hoạch có lợi điểm lớn (đoạn 1, 3), tác giả B chỉ bàn về phó mặc cho dòng chảy mà không xếp hạng hai cách sống. Từ 常に là tuyệt đối hóa, không có trong bài. Bẫy tuyệt đối hóa."
+          },
+          {
+            "text": "時間を自分の意思で使おうとすると、必ず焦りや罪悪感が生まれるということ。",
+            "verdict": "SAI",
+            "reason": "Đi ngược bài A đoạn 2 câu 1: 計画に縛られすぎると、予定通りに進まないときに焦りや罪悪感が生まれる —焦り hay tội lỗi chỉ nảy sinh khi BỊ TRÓI BUỘC QUÁ MỨC vào kế hoạch, chứ không phải cứ dùng thời gian theo ý mình là nhất định sinh ra. Từ 必ず là tuyệt đối hóa, và bài B cũng không hề nói điều này. Bẫy tuyệt đối hóa."
+          }
+        ]
+      },
+      {
+        "q": 4,
+        "answer": 2,
+        "locator": "文章A Đ1・Đ2・文章B Đ5・Đ6",
+        "options": [
+          {
+            "text": "両者とも、自分の取り上げた生き方だけが正しいと主張している。",
+            "verdict": "SAI",
+            "reason": "Cả hai tác giả đều chỉ ra giới hạn của cách sống mình bàn: A thừa nhận bị trói buộc quá mức vào kế hoạch sẽ sinh ra焦り hay tội lỗi và bỏ lỡ cơ hội (đoạn 2), B thừa nhận chỉ phó mặc cho dòng chảy thì dễ trì hoãn và không giữ được hạn chót (đoạn 6). Không ai khẳng định cách của mình là duy nhất đúng. Bẫy tuyệt đối hóa / đảo ngược lập trường."
+          },
+          {
+            "text": "両者とも、細かい計画を立てることを勧めている。",
+            "verdict": "SAI",
+            "reason": "'Lập kế hoạch chi tiết' chỉ là chủ đề của bài A; tác giả B không hề khuyên lập kế hoạch chi tiết, mà hướng dẫn cách chấp nhận sự thay đổi và tận hưởng những điều ngoài dự tính (đoạn 7 câu 4, đoạn 8 câu 3). Gán ý kiến của một bên cho cả hai. Bẫy đánh tráo bài văn."
+          },
+          {
+            "text": "両者とも、長所を認めつつ、短所や限界も指摘している。",
+            "verdict": "ĐÚNG",
+            "reason": "Đúng với CẢ HAI tác giả: A nêu lợi điểm của việc lập kế hoạch (đoạn 1, 3) rồi chỉ ra điểm yếu (đoạn 2); B nêu giá trị của việc phó mặc cho dòng chảy (đoạn 5, 7) rồi chỉ ra điểm yếu (đoạn 6). Cả hai bài đều theo cùng cấu trúc khen — chê — kết luận."
+          },
+          {
+            "text": "両者とも、予定通りに進むこと自体が目的だと考えている。",
+            "verdict": "SAI",
+            "reason": "Đi ngược bài A đoạn 4 câu 2: 計画通りに進むこと自体が目的になってはいけない — tác giả A nói rõ bản thân việc tiến đúng kế hoạch KHÔNG ĐƯỢC trở thành mục đích. Bài B cũng không hề nói tiến đúng kế hoạch là mục đích; ngược lại, B nhấn mạnh việc tận hưởng những điều ngoài dự tính (đoạn 7 câu 4). Bẫy đọc vế phủ định thành khẳng định."
+          }
+        ]
+      }
+    ],
+    "vocab": [
+      {
+        "word": "{手|て}がかり",
+        "reading": "てがかり",
+        "hanviet": "Thủ Quải",
+        "vi": "manh mối, điểm tựa, cái để bám vào (kế hoạch làm manh mối để điều chỉnh)"
+      },
+      {
+        "word": "{柔軟|じゅうなん}",
+        "reading": "じゅうなん",
+        "hanviet": "Nhu Nhuyễn",
+        "vi": "linh hoạt, mềm dẻo (điều chỉnh cho hợp tình hình, không cứng nhắc)"
+      },
+      {
+        "word": "{焦|あせ}り",
+        "reading": "あせり",
+        "hanviet": "Tiêu",
+        "vi": "sự nôn nóng, sốt ruột (khi mọi việc không tiến triển như dự tính)"
+      },
+      {
+        "word": "{罪悪|ざいあく}{感|かん}",
+        "reading": "ざいあくかん",
+        "hanviet": "Tội Ác Cảm",
+        "vi": "cảm giác tội lỗi, cảm giác có lỗi (vì không làm đúng kế hoạch)"
+      },
+      {
+        "word": "{後回|あとまわ}し",
+        "reading": "あとまわし",
+        "hanviet": "Hậu Hồi",
+        "vi": "sự trì hoãn, để lại sau (đẩy việc quan trọng ra sau)"
+      },
+      {
+        "word": "{見逃|みのが}す",
+        "reading": "みのがす",
+        "hanviet": "Kiến Đào",
+        "vi": "bỏ lỡ, để tuột mất (cơ hội ngay trước mắt mà không nhận ra)"
+      },
+      {
+        "word": "ゆとり",
+        "reading": "ゆとり",
+        "hanviet": "Dụ",
+        "vi": "sự dư dả, thong thả (trong lòng, trong thời gian); khoảng trống để thở"
+      },
+      {
+        "word": "{綿密|めんみつ}",
+        "reading": "めんみつ",
+        "hanviet": "Miên Mật",
+        "vi": "tỉ mỉ, kỹ lưỡng đến từng chi tiết (kế hoạch được lập rất cẩn thận)"
+      },
+      {
+        "word": "{不確|ふたし}かさ",
+        "reading": "ふたしかさ",
+        "hanviet": "Bất Xác",
+        "vi": "sự không chắc chắn, tính không xác định (của đời người, của tương lai)"
+      },
+      {
+        "word": "きっかけ",
+        "reading": "きっかけ",
+        "hanviet": "Khế Cơ",
+        "vi": "cơ duyên, dịp, cái cớ khơi mào (một sự việc nhỏ mở ra con đường mới)"
+      },
+      {
+        "word": "{道筋|みちすじ}",
+        "reading": "みちすじ",
+        "hanviet": "Đạo Cân",
+        "vi": "lộ trình, đường đi (các bước cụ thể để đi tới mục tiêu)"
+      },
+      {
+        "word": "{見失|み}う",
+        "reading": "みうしなう",
+        "hanviet": "Kiến Thất",
+        "vi": "đánh mất (khỏi tầm mắt), để lạc mất (phương hướng, mục tiêu lớn)"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "〜てはいけない",
+        "vi": "không được… (cấm đoán, khuyên không nên làm: bản thân việc gì đó không được trở thành mục đích)",
+        "in_text": "ただし、計画通りに進むこと自体が目的になってはいけない。"
+      },
+      {
+        "pattern": "〜のではないだろうか",
+        "vi": "chẳng phải là… hay sao? (kêu gọi đồng tình, kết luận mềm ở cuối bài)",
+        "in_text": "大切なのは、計画を手がかりにしながら、その時々の状況に合わせて、柔軟に修正していくことではないだろうか。"
+      },
+      {
+        "pattern": "〜ながら",
+        "vi": "vừa… vừa… (hai hành động diễn ra song song: vừa lấy kế hoạch làm manh mối, vừa sửa đổi)",
+        "in_text": "計画を手がかりにしながら、その時々の状況に合わせて、柔軟に修正していくことではないだろうか。"
+      },
+      {
+        "pattern": "〜てしまう",
+        "vi": "…mất / (đáng tiếc) xảy ra… (diễn tả kết quả không mong muốn, ngoài ý muốn)",
+        "in_text": "また、計画を守ることだけが目的になると、目の前にある新しい機会を見逃してしまうこともある。"
+      },
+      {
+        "pattern": "〜とは",
+        "vi": "là… (định nghĩa: AとはBである — nêu bản chất của một khái niệm)",
+        "in_text": "つまり、計画を立てることとは、時間を自分のものにすることで、自分の人生を自分の手で進めていく生き方である。"
+      }
+    ],
+    "compare": [
+      {
+        "pattern": "Nhóm định nghĩa / kết luận: 〜とは / 〜ことだと言える / 〜と言える",
+        "rows": [
+          {
+            "form": "〜とは",
+            "join": "N・Vること + とは",
+            "vi": "là… (định nghĩa)",
+            "diff": "Nêu ĐỊNH NGHĨA trực tiếp, dứt khoát về bản chất của một khái niệm: 'A chính là B'. Hay dùng ở câu kết luận với つまり để tóm lại chủ trương. Sắc thái khẳng định mạnh nhất trong nhóm.",
+            "example_ja": "つまり、{計画|けいかく}を{立|た}てることとは、{時間|じかん}を{自分|じぶん}のものにすることで、{自分|じぶん}の{人生|じんせい}を{自分|じぶん}の{手|て}で{進|すす}めていく{生|い}き{方|かた}である。",
+            "example_vi": "Nói cách khác, lập kế hoạch là cách sống biến thời gian thành của mình để tự tay tiến bước trong đời mình."
+          },
+          {
+            "form": "〜ことだと言える",
+            "join": "Vること + だと言える",
+            "vi": "có thể nói là…",
+            "diff": "Kết luận MỀM HƠN 〜とは: 'có thể nói là như vậy', người viết đưa ra cách hiểu của mình nhưng giữ khoảng lùi, không khẳng định tuyệt đối. Hay dùng khi nêu giá trị cốt lõi (〜の価値は…ことにある, 〜こそが…だと言える) mà không muốn áp đặt.",
+            "example_ja": "{計画|けいかく}は、やりたいことを{後回|あとまわ}しにしないための{約束|やくそく}だと{言|い}える。",
+            "example_vi": "Có thể nói kế hoạch là một lời hứa để không trì hoãn điều mình muốn làm."
+          },
+          {
+            "form": "〜と言える",
+            "join": "Vる・Aい・Nだ + と言える",
+            "vi": "có thể nói rằng…",
+            "diff": "Kết luận mềm, nêu NHẬN ĐỊNH có thể đưa ra từ các luận cứ trước đó: 'từ những điều trên, có thể nói rằng…'. Khác với 〜とは (định nghĩa trực tiếp) và 〜ことだと言える (nói về bản chất của một việc), 〜と言える dùng cho cả một mệnh đề nhận định chung.",
+            "example_ja": "{予定|よてい}が{崩|くず}れたときに、そこから{新|あたら}しい{可能|かのう}{性|せい}を{見|み}つけられるかどうかが{大切|たいせつ}だと{言|い}える。",
+            "example_vi": "Có thể nói điều quan trọng là khi kế hoạch đổ vỡ, ta có tìm ra được khả năng mới từ đó hay không."
+          }
+        ]
+      },
+      {
+        "pattern": "Nhóm mức độ / giới hạn: 〜すぎる / 〜てしまう / 〜だけ",
+        "rows": [
+          {
+            "form": "〜すぎる",
+            "join": "Vます + すぎる / Aい・N + すぎる",
+            "vi": "quá mức…",
+            "diff": "Chỉ mức độ VƯỢT QUÁ giới hạn hợp lý, mang sắc thái tiêu cực: việc tốt mà làm quá mức cũng thành xấu. Trong bài này: 計画に縛られすぎると — bị trói buộc QUÁ MỨC vào kế hoạch thì sinh ra焦り hay tội lỗi.",
+            "example_ja": "しかし、{計画|けいかく}に{縛|しば}られすぎると、{予定|よてい}{通|とお}りに{進|すす}まないときに{焦|あせ}りや{罪悪|ざいあく}{感|かん}が{生|う}まれる。",
+            "example_vi": "Tuy nhiên, nếu bị trói buộc quá mức vào kế hoạch, khi mọi việc không tiến triển đúng như dự tính thì sự nôn nóng hay cảm giác tội lỗi sẽ nảy sinh."
+          },
+          {
+            "form": "〜てしまう",
+            "join": "Vて + しまう",
+            "vi": "…mất / (đáng tiếc) xảy ra…",
+            "diff": "Diễn tả kết quả KHÔNG MONG MUỐN, ngoài ý muốn, thường mang sắc thái tiếc nuối: việc xảy ra rồi không lấy lại được. Khác với 〜すぎる (chỉ mức độ quá mức), 〜てしまう chỉ HẬU QUẢ đáng tiếc của một hành động.",
+            "example_ja": "また、{計画|けいかく}を{守|まも}ることだけが{目的|もくてき}になると、{目|め}の{前|まえ}にある{新|あたら}しい{機会|きかい}を{見逃|みのが}してしまうこともある。",
+            "example_vi": "Ngoài ra, nếu chỉ lo giữ kế hoạch trở thành mục đích duy nhất, ta có khi sẽ bỏ lỡ cơ hội mới ngay trước mắt."
+          },
+          {
+            "form": "〜だけ",
+            "join": "Vる + だけ / N + だけ",
+            "vi": "chỉ… (mà thôi)",
+            "diff": "Giới hạn PHẠM VI: chỉ chừng đó, không hơn. Trong bài này dùng để chỉ ra GIỚI HẠN của một cách sống: 流れに任せるだけでは — NẾU CHỈ phó mặc cho dòng chảy (mà không có gì khác) thì sẽ có nguy cơ. Khác với 〜すぎる (quá mức) và 〜てしまう (hậu quả đáng tiếc), 〜だけ nhấn mạnh sự THIẾU SÓT khi chỉ có một yếu tố duy nhất.",
+            "example_ja": "しかし、{流|なが}れに{任|まか}せるだけでは、{大切|たいせつ}なことを{後回|あとまわ}しにしてしまう{危険|きけん}がある。",
+            "example_vi": "Tuy nhiên, nếu chỉ phó mặc cho dòng chảy thì có nguy cơ trì hoãn chuyện quan trọng."
+          }
+        ]
+      }
+    ]
+  }
+}
