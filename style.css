@@ -1677,3 +1677,13 @@ html[data-fs="xl"] body:has(.rwbar) :is(.lhead,#m,#nnBody,#ex,#pd,#pf,#wm,#pt){z
 .uf-file .acts{margin-left:auto;display:flex;gap:6px}
 .ds-msg{font-size:14.5px;margin:10px 0;min-height:1.2em}
 .ds-msg.bad{color:var(--shu)}
+
+/* ===== VL: nghe liên tục từ vựng (thanh điều khiển ở đầu phần từ vựng) ===== */
+.vlbar{display:flex;flex-wrap:wrap;align-items:center;gap:6px;background:var(--ai-soft);border-radius:12px;padding:8px 12px;margin:0 0 14px;font-size:.88rem}
+.vlbar button{font:inherit;font-size:.85rem;border:0;border-radius:99px;padding:7px 15px;background:var(--ai);color:#fff;cursor:pointer;min-height:40px}
+.vlbar button.vl-stop{background:var(--card);color:var(--shu)}
+.vlbar .vl-prog{font-weight:700;color:var(--ai)}
+.vlbar small{color:var(--m);flex-basis:100%}
+.sec table.vt tr.vl-on{background:var(--ai-soft);border-color:var(--ai);box-shadow:0 0 0 2px var(--ai)}
+html[data-theme="dark"] .vlbar button{color:#12233f}
+html[data-theme="dark"] .vlbar button.vl-stop{background:var(--card);color:var(--shu)}

@@ -285,9 +285,91 @@ const MK=(()=>{
  return {KEY,logged,load,save,gate,toast,countNo,folderFor,setMark,remove,isFav,toggleFav,unfav,btnsHTML,refreshUI,paintCounts,scanLesson,scanNN,repaintAll,META};
 })();
 
+// ===== 8. Nghe liên tục từ vựng (chỉ bài khoá học có bảng từ vựng table.mc.vt) =====
+// Thanh điều khiển gắn ở đầu phần từ vựng: nghe LẦN LƯỢT MỌI từ trong bài.
+// Mỗi từ: phát clip thu sẵn của từ 2 LẦN (đúng cơ chế nút 🔊 từng từ: tra
+// audio-index bằng aNorm(tts.text(ô "Từ")) rồi _auPlay) -> đọc NGHĨA tiếng Việt
+// thành tiếng bằng speechSynthesis lang 'vi-VN'. Từ nào không có clip thu sẵn
+// thì đọc từ (theo ô "Cách đọc") bằng speechSynthesis 'ja-JP' 2 lần rồi đọc nghĩa.
+// Có Tạm dừng / Nghe tiếp / Dừng, tô sáng hàng đang phát + tự cuộn tới hàng đó,
+// hiện tiến độ "Từ x/N". Khách (chưa đăng nhập) cũng dùng được — đây là nội dung
+// bài học, không phải lưu tiến độ. Bấm Nghe sẽ dừng mọi âm thanh khác đang phát
+// trên trang (tts.stop() dùng chung phần tử audio + huỷ speechSynthesis).
+const VL=(()=>{
+ const GAP1=350,GAP2=450,GAP3=250; // nghỉ giữa 2 lần phát / trước khi đọc nghĩa / giữa hai từ
+ let run=0,playing=false,paused=false,clipActive=false,items=[],bar=null,curRow=null;
+ const synth=()=>{try{return window.speechSynthesis||null}catch(e){return null}};
+ function cellText(c){if(!c)return '';const x=c.cloneNode(true);$$('rt,rp,button,.ix,.spk,.mk',x).forEach(n=>n.remove());return x.textContent.replace(/\s+/g,' ').trim()}
+ function collect(root){
+  const out=[];
+  $$('table.mc.vt',root).forEach(t=>$$('tr',t).forEach(tr=>{
+   if(tr.querySelector('th'))return;
+   const cells={};[...tr.children].forEach(c=>{const k=c.getAttribute('data-l');if(k)cells[k]=c});
+   if(!cells['Từ'])return;
+   const word=tts.text(cells['Từ']);if(!word)return;
+   out.push({tr:tr,word:word,read:cellText(cells['Cách đọc']),mean:cellText(cells['Nghĩa'])})}));
+  return out}
+ function say(text,lang){return new Promise(res=>{
+  const s=synth();if(!s||!text){res();return}
+  let done=false;const fin=()=>{if(!done){done=true;res()}};
+  try{const u=new SpeechSynthesisUtterance(text);u.lang=lang;u.rate=lang==='vi-VN'?0.95:0.9;
+   u.onend=fin;u.onerror=fin;s.speak(u);
+   setTimeout(fin,Math.min(15000,2500+text.length*110)); // watchdog: vài trình duyệt không bắn onend
+  }catch(e){fin()}})}
+ function wait(ms,my){return new Promise(res=>{let left=ms;const iv=setInterval(()=>{if(my!==run){clearInterval(iv);res(false);return}if(!paused){left-=100;if(left<=0){clearInterval(iv);res(true)}}},100)})}
+ async function step(my,fn){while(paused&&my===run)await new Promise(r=>setTimeout(r,120));if(my!==run)return false;await fn();return my===run}
+ async function playClip(id){clipActive=true;try{await _auPlay(id,tts.rate)}catch(e){}clipActive=false}
+ function setCur(tr,i){clearCur();curRow=tr||null;if(tr){tr.classList.add('vl-on');try{tr.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){try{tr.scrollIntoView()}catch(_){}}}
+  if(bar)bar.querySelector('.vl-prog').textContent='Từ '+(i+1)+'/'+items.length}
+ function clearCur(){if(curRow){curRow.classList.remove('vl-on');curRow=null}}
+ function paintBar(done){
+  if(!bar)return;
+  const pb=bar.querySelector('.vl-play'),sb=bar.querySelector('.vl-stop'),pg=bar.querySelector('.vl-prog');
+  pb.textContent=!playing?'▶️ Nghe tất cả từ vựng':(paused?'▶️ Nghe tiếp':'⏸ Tạm dừng');
+  sb.hidden=!playing;
+  if(!playing&&!done)pg.textContent='';
+  if(done)pg.textContent='Đã phát xong '+items.length+' từ ✓'}
+ async function playAll(my){
+  let idx={};try{idx=await loadAudioIndex()}catch(e){}
+  for(let i=0;i<items.length;i++){
+   if(my!==run)return;
+   const it=items[i];setCur(it.tr,i);
+   const id=idx[aNorm(it.word)];
+   if(id){if(!await step(my,()=>playClip(id)))return;if(!await wait(GAP1,my))return;if(!await step(my,()=>playClip(id)))return}
+   else{const w=it.read||it.word;if(!await step(my,()=>say(w,'ja-JP')))return;if(!await wait(GAP1,my))return;if(!await step(my,()=>say(w,'ja-JP')))return}
+   if(!await wait(GAP2,my))return;
+   if(it.mean&&!await step(my,()=>say(it.mean,'vi-VN')))return;
+   if(!await wait(GAP3,my))return}
+  if(my===run){playing=false;paused=false;clearCur();paintBar(true)}}
+ function stopAll(){run++;playing=false;paused=false;clipActive=false;_auStop();const s=synth();if(s)try{s.cancel()}catch(e){}clearCur();paintBar()}
+ function start(){
+  stopAll();tts.stop();const s=synth();if(s)try{s.cancel()}catch(e){}
+  // mồi speechSynthesis ngay trong cử chỉ bấm (iOS Safari chặn speak() gọi muộn lần đầu)
+  if(s)try{const u=new SpeechSynthesisUtterance('');u.volume=0;s.speak(u)}catch(e){}
+  run++;const my=run;playing=true;paused=false;paintBar();playAll(my)}
+ function setPaused(p){paused=p;
+  try{if(clipActive){if(p)_au.pause();else{const pr=_au.play();if(pr&&pr.catch)pr.catch(()=>{})}}
+   const s=synth();if(s){if(p)s.pause();else s.resume()}}catch(e){}
+  paintBar()}
+ function buildBar(){
+  const d=document.createElement('div');d.className='vlbar';
+  d.innerHTML='<button type="button" class="vl-play">▶️ Nghe tất cả từ vựng</button><button type="button" class="vl-stop" hidden>⏹ Dừng</button><span class="vl-prog"></span><small>Mỗi từ phát 2 lần bằng bản thu sẵn, rồi đọc nghĩa tiếng Việt. Bấm Tạm dừng để nghỉ giữa chừng.</small>';
+  d.querySelector('.vl-play').addEventListener('click',()=>{if(!playing)start();else setPaused(!paused)});
+  d.querySelector('.vl-stop').addEventListener('click',()=>stopAll());
+  return d}
+ function init(l){
+  const root=document.getElementById('m');if(!root||root.querySelector('.vlbar'))return;
+  const t=root.querySelector('table.mc.vt');if(!t)return;
+  items=collect(root);if(!items.length)return;
+  bar=buildBar();
+  const wrap=t.closest('.tbl')||t;wrap.before(bar);
+  paintBar()}
+ return {init};
+})();
+
 // thêm mục mới vào thanh menu (mọi trang)
 const NAV=[['tin-tuc.html','Tin tức'],['luyen-nghe.html','Luyện nghe'],['on-tap.html','Ôn thẻ'],['thi-thu.html','Thi thử'],['hoi-ai.html','Hỏi AI'],['ung-dung.html','Ứng dụng']];
 function nav(){const n=$('.topbar .nav');if(!n||n.dataset.f)return;n.dataset.f=1;const here=location.pathname.split('/').pop();
  NAV.forEach(([h,t])=>{if(h=='hoi-ai.html'&&!AI.on())return;const a=document.createElement('a');a.href=h;a.textContent=t;if(here==h)a.className='on';const lk=$('.lockbtn',n);lk?n.insertBefore(a,lk):n.append(a)})}
 addEventListener('unlocked',()=>{nav();offlineBar();precache()});
-return {$,$$,esc,R,ls,today,tts,spkBtn,addSpeakers,dialogs,rateBar,bindRate,P,dashboard,mcqHTML,bindMCQ,AI,comments,offlineStatus,precache,nav,MK}})();
+return {$,$$,esc,R,ls,today,tts,spkBtn,addSpeakers,dialogs,rateBar,bindRate,P,dashboard,mcqHTML,bindMCQ,AI,comments,offlineStatus,precache,nav,MK,vocabListen:VL.init}})();
