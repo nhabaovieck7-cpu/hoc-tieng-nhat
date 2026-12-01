@@ -1,0 +1,497 @@
+{
+  "kind": "reading",
+  "intro": "Đây là dạng 主張理解 trong phần đọc hiểu của đề N1 thật: một bài văn nghị luận khoảng 900–1.000 chữ, trong đó tác giả nêu lên một vấn đề của xã hội hiện đại rồi đưa ra chủ trương của mình. Thứ tự học: Phần 1 — tự làm bấm giờ, đọc lướt nắm chủ trương của tác giả rồi mới trả lời; Phần 2 — đọc mẹo làm nhanh; Phần 3 — đọc nguyên văn kèm dịch từng câu để kiểm tra chỗ mình hiểu lệch; Phần 4 — đối chiếu đáp án và giảng giải từng lựa chọn. Mục tiêu thời gian cho bài này khoảng 12–14 phút. Trong đề thật, 主張理解 là dạng dễ mất điểm vì các lựa chọn nhiễu thường lấy đúng điều tác giả PHỦ ĐỊNH làm đáp án, hoặc nói quá ý tác giả (ví dụ: tác giả chỉ nói 'cần chú ý cả hai mặt' mà lựa chọn viết thành 'nên bỏ hẳn con số').",
+  "tips": [
+    {
+      "h": "Đọc đoạn cuối trước, rồi mới đọc từ đầu",
+      "body": "Chủ trương của tác giả thường nằm ở đoạn kết luận (ở bài này là đoạn 6: 見える成果と見えない価値の両方に目を向けること). Nắm được kết luận trước, bạn sẽ đọc các đoạn giữa với định hướng rõ ràng: đoạn nào là dẫn chứng, đoạn nào là phản biện."
+    },
+    {
+      "h": "Đánh dấu các từ chuyển ý: しかし・もちろん・だからこそ",
+      "body": "しかし (đoạn 2) báo hiệu tác giả chuyển sang mặt bị bỏ quên; もちろん (đoạn 5) báo hiệu tác giả sắp phủ định một cách hiểu sai về mình ('không phải tôi ghét con số'); だからこそ (đoạn 6) báo hiệu kết luận. Các câu hỏi về chủ trương thường bám vào đúng những câu có từ chuyển ý này."
+    },
+    {
+      "h": "Phân biệt 'tác giả phủ định' và 'tác giả khẳng định'",
+      "body": "Tác giả phủ định: '数字そのものが悪い' (đoạn 5 câu 1: もちろん、数字そのものが悪いわけではない), '数字だけを追い求めればいい' (đoạn 3–4). Tác giả khẳng định: 'cần nhìn cả hai mặt' (đoạn 6 câu 1). Lựa chọn nào lấy điều tác giả phủ định làm đáp án thì loại ngay, dù nó trích đúng từ trong bài."
+    },
+    {
+      "h": "Cảnh giác với lựa chọn tuyệt đối hóa và lựa chọn 'nói quá'",
+      "body": "Các từ như まったく, すべて, だけ, 自然に, 必ず là dấu hiệu của bẫy tuyệt đối hóa: bài này tác giả không bao giờ nói 'bỏ hẳn con số' hay 'chỉ cần quý trọng giá trị vô hình thì con số tự khắc tăng lên'. Đáp án đúng của dạng 主張理解 thường là lựa chọn cân bằng, có cả hai mặt — ở đây là 'dùng con số làm phương tiện, đồng thời nhìn cả giá trị không nhìn thấy'."
+    },
+    {
+      "h": "Áp dụng ngay vào bài hôm nay",
+      "body": "Bài này tác giả mở đầu bằng hiện tượng xã hội: chỉ thành quả đo bằng con số mới được đánh giá (đoạn 1), rồi chỉ ra mặt bị bỏ quên — những công việc không hiện lên bảng đánh giá nhưng không thể thiếu để tổ chức vận hành (đoạn 2), rồi phân tích hậu quả khi chỉ chạy theo cái nhìn thấy được: ngắn hạn con số tăng nhưng dài hạn nền tảng tin tưởng và hợp tác sụp đổ (đoạn 3, ví dụ trường học và công ty ở đoạn 4), rồi tự phản biện: con số tự nó không xấu, xấu là khi biến con số thành mục đích (đoạn 5), và kết luận: cần nhìn cả thành quả nhìn thấy được lẫn giá trị không nhìn thấy được (đoạn 6). Khi làm câu 3 và câu 4, hãy bám vào đoạn 5 câu 3 (問題は、数字を手段ではなく目的にしてしまうことである) và đoạn 6 câu 1 (見える成果と見えない価値の両方に目を向けること)."
+    }
+  ],
+  "questions": [
+    {
+      "level": "N1",
+      "section": "読解（主張理解）",
+      "question": "現代社会では、数字で示せる成果ばかりが評価される。売上や点数、フォロワー数など、目に見える数字がなければ、努力したことにならないような空気がある。人々は、他人から認められるために、目に見える結果を出すことに追われている。評価されるのは数字で示せるものだけだという思い込みが、学校や職場のすみずみにまで広がっている。\nしかし、数字に表れない仕事や価値も、世の中にはたくさんある。誰かの話を丁寧に聞くこと、職場の空気を和らげること、失敗を防ぐために裏で準備を進めることなどが、その例である。こうした働きは評価表には現れないが、なければ組織はうまく回らない。それにもかかわらず、こうした働きをした人は、目立たないという理由で、十分に評価されないことが多い。\n問題は、見える成果だけを求める社会では、人々が見えることばかりに力を入れるようになることである。評価される部分だけを磨き、評価されない部分を切り捨てるようになる。すると、短期的には数字が上がっても、長期的には信頼や協力といった土台が崩れていく。数字は上がっているのに、なぜか職場の雰囲気が悪くなり、人が辞めていくという現象が、まさにその表れである。\nたとえば、学校や会社で、テストの点数や売上の数字だけが重視されると、教える側も学ぶ側も、点数を上げるための技術ばかりを追い求めるようになる。本当に大切な問いを考える時間や、他者を助ける余裕は、無駄なものとして削られていく。その結果、数字は立派でも、学ぶ喜びや働く意味を見失う人が増えていく。\nもちろん、数字そのものが悪いわけではない。数字は、努力の結果を確かめるための一つの手がかりになる。問題は、数字を手段ではなく目的にしてしまうことである。数字が目的になれば、数字に表れない価値は、存在しないものとして扱われてしまう。\nだからこそ、私たちに必要なのは、見える成果と見えない価値の両方に目を向けることである。数字で測れるものだけが価値ではない。誰かの心を支えた時間や、失敗を未然に防いだ働きにも、確かな価値がある。目に見える数字だけを追いかけるのではなく、目に見えない価値を認める目を持つことが、これからの社会には求められている。そのことに気づくことが、見える成果だけを求める社会から抜け出す第一歩ではないだろうか。\n筆者によれば、現代社会の問題点は何か。",
+      "choices": [
+        "数字で示せる成果が、まったく評価されなくなっていること。",
+        "人々が、努力の結果を数字で確かめようとしないこと。",
+        "数字で示せる成果ばかりが評価され、数字に表れない価値が軽んじられていること。",
+        "数字に表れない働きが多すぎて、組織がうまく回らなくなっていること。"
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án ở đoạn 1 câu 1: 現代社会では、数字で示せる成果ばかりが評価される, và đoạn 2 câu 4: こうした働きをした人は、目立たないという理由で、十分に評価されないことが多い. Lựa chọn 1 nói ngược (con số vẫn được đánh giá quá mức, không phải không được đánh giá), lựa chọn 4 đi ngược đoạn 2 câu 3 (không có những việc ấy thì tổ chức KHÔNG vận hành được)."
+    },
+    {
+      "level": "N1",
+      "section": "読解（主張理解）",
+      "question": "現代社会では、数字で示せる成果ばかりが評価される。売上や点数、フォロワー数など、目に見える数字がなければ、努力したことにならないような空気がある。人々は、他人から認められるために、目に見える結果を出すことに追われている。評価されるのは数字で示せるものだけだという思い込みが、学校や職場のすみずみにまで広がっている。\nしかし、数字に表れない仕事や価値も、世の中にはたくさんある。誰かの話を丁寧に聞くこと、職場の空気を和らげること、失敗を防ぐために裏で準備を進めることなどが、その例である。こうした働きは評価表には現れないが、なければ組織はうまく回らない。それにもかかわらず、こうした働きをした人は、目立たないという理由で、十分に評価されないことが多い。\n問題は、見える成果だけを求める社会では、人々が見えることばかりに力を入れるようになることである。評価される部分だけを磨き、評価されない部分を切り捨てるようになる。すると、短期的には数字が上がっても、長期的には信頼や協力といった土台が崩れていく。数字は上がっているのに、なぜか職場の雰囲気が悪くなり、人が辞めていくという現象が、まさにその表れである。\nたとえば、学校や会社で、テストの点数や売上の数字だけが重視されると、教える側も学ぶ側も、点数を上げるための技術ばかりを追い求めるようになる。本当に大切な問いを考える時間や、他者を助ける余裕は、無駄なものとして削られていく。その結果、数字は立派でも、学ぶ喜びや働く意味を見失う人が増えていく。\nもちろん、数字そのものが悪いわけではない。数字は、努力の結果を確かめるための一つの手がかりになる。問題は、数字を手段ではなく目的にしてしまうことである。数字が目的になれば、数字に表れない価値は、存在しないものとして扱われてしまう。\nだからこそ、私たちに必要なのは、見える成果と見えない価値の両方に目を向けることである。数字で測れるものだけが価値ではない。誰かの心を支えた時間や、失敗を未然に防いだ働きにも、確かな価値がある。目に見える数字だけを追いかけるのではなく、目に見えない価値を認める目を持つことが、これからの社会には求められている。そのことに気づくことが、見える成果だけを求める社会から抜け出す第一歩ではないだろうか。\n筆者によれば、数字に表れない働きについて、どのように述べているか。",
+      "choices": [
+        "評価表には現れないが、組織がうまく回るためには欠かせないものである。",
+        "目立たないので、組織にとってはなくても困らないものである。",
+        "数字で測ることができないので、価値があるかどうかは分からないものである。",
+        "評価されないからこそ、誰もやりたがらない無駄なものである。"
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án ở đoạn 2 câu 3: こうした働きは評価表には現れないが、なければ組織はうまく回らない — không hiện lên bảng đánh giá nhưng không thể thiếu. Lựa chọn 2 đi ngược câu này, lựa chọn 4 đi ngược đoạn 6 câu 3 (những việc ấy có 確かな価値)."
+    },
+    {
+      "level": "N1",
+      "section": "読解（主張理解）",
+      "question": "現代社会では、数字で示せる成果ばかりが評価される。売上や点数、フォロワー数など、目に見える数字がなければ、努力したことにならないような空気がある。人々は、他人から認められるために、目に見える結果を出すことに追われている。評価されるのは数字で示せるものだけだという思い込みが、学校や職場のすみずみにまで広がっている。\nしかし、数字に表れない仕事や価値も、世の中にはたくさんある。誰かの話を丁寧に聞くこと、職場の空気を和らげること、失敗を防ぐために裏で準備を進めることなどが、その例である。こうした働きは評価表には現れないが、なければ組織はうまく回らない。それにもかかわらず、こうした働きをした人は、目立たないという理由で、十分に評価されないことが多い。\n問題は、見える成果だけを求める社会では、人々が見えることばかりに力を入れるようになることである。評価される部分だけを磨き、評価されない部分を切り捨てるようになる。すると、短期的には数字が上がっても、長期的には信頼や協力といった土台が崩れていく。数字は上がっているのに、なぜか職場の雰囲気が悪くなり、人が辞めていくという現象が、まさにその表れである。\nたとえば、学校や会社で、テストの点数や売上の数字だけが重視されると、教える側も学ぶ側も、点数を上げるための技術ばかりを追い求めるようになる。本当に大切な問いを考える時間や、他者を助ける余裕は、無駄なものとして削られていく。その結果、数字は立派でも、学ぶ喜びや働く意味を見失う人が増えていく。\nもちろん、数字そのものが悪いわけではない。数字は、努力の結果を確かめるための一つの手がかりになる。問題は、数字を手段ではなく目的にしてしまうことである。数字が目的になれば、数字に表れない価値は、存在しないものとして扱われてしまう。\nだからこそ、私たちに必要なのは、見える成果と見えない価値の両方に目を向けることである。数字で測れるものだけが価値ではない。誰かの心を支えた時間や、失敗を未然に防いだ働きにも、確かな価値がある。目に見える数字だけを追いかけるのではなく、目に見えない価値を認める目を持つことが、これからの社会には求められている。そのことに気づくことが、見える成果だけを求める社会から抜け出す第一歩ではないだろうか。\n筆者の主張として最も適切なものはどれか。",
+      "choices": [
+        "数字を捨てて、見えない価値だけを大切にすべきだということ。",
+        "数字を手段として使いながら、見えない価値にも目を向けるべきだということ。",
+        "数字で測れる成果だけを追い求めることが、社会を発展させるということ。",
+        "評価の基準をすべて数字に統一すれば、公平な社会になるということ。"
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án ở đoạn 6 câu 1: 見える成果と見えない価値の両方に目を向けること, và đoạn 5 câu 2–3: 数字は努力の結果を確かめるための一つの手がかりになるが、問題は数字を手段ではなく目的にしてしまうことである. Lựa chọn 1 đi ngược đoạn 5 (tác giả không hề bảo bỏ con số), lựa chọn 3 đi ngược đoạn 3–4."
+    },
+    {
+      "level": "N1",
+      "section": "読解（主張理解）",
+      "question": "現代社会では、数字で示せる成果ばかりが評価される。売上や点数、フォロワー数など、目に見える数字がなければ、努力したことにならないような空気がある。人々は、他人から認められるために、目に見える結果を出すことに追われている。評価されるのは数字で示せるものだけだという思い込みが、学校や職場のすみずみにまで広がっている。\nしかし、数字に表れない仕事や価値も、世の中にはたくさんある。誰かの話を丁寧に聞くこと、職場の空気を和らげること、失敗を防ぐために裏で準備を進めることなどが、その例である。こうした働きは評価表には現れないが、なければ組織はうまく回らない。それにもかかわらず、こうした働きをした人は、目立たないという理由で、十分に評価されないことが多い。\n問題は、見える成果だけを求める社会では、人々が見えることばかりに力を入れるようになることである。評価される部分だけを磨き、評価されない部分を切り捨てるようになる。すると、短期的には数字が上がっても、長期的には信頼や協力といった土台が崩れていく。数字は上がっているのに、なぜか職場の雰囲気が悪くなり、人が辞めていくという現象が、まさにその表れである。\nたとえば、学校や会社で、テストの点数や売上の数字だけが重視されると、教える側も学ぶ側も、点数を上げるための技術ばかりを追い求めるようになる。本当に大切な問いを考える時間や、他者を助ける余裕は、無駄なものとして削られていく。その結果、数字は立派でも、学ぶ喜びや働く意味を見失う人が増えていく。\nもちろん、数字そのものが悪いわけではない。数字は、努力の結果を確かめるための一つの手がかりになる。問題は、数字を手段ではなく目的にしてしまうことである。数字が目的になれば、数字に表れない価値は、存在しないものとして扱われてしまう。\nだからこそ、私たちに必要なのは、見える成果と見えない価値の両方に目を向けることである。数字で測れるものだけが価値ではない。誰かの心を支えた時間や、失敗を未然に防いだ働きにも、確かな価値がある。目に見える数字だけを追いかけるのではなく、目に見えない価値を認める目を持つことが、これからの社会には求められている。そのことに気づくことが、見える成果だけを求める社会から抜け出す第一歩ではないだろうか。\n筆者の考えに合っているものはどれか。",
+      "choices": [
+        "数字に表れない価値を大切にすれば、数字は自然に上がっていく。",
+        "短期的に数字が上がれば、信頼や協力といった土台も自然に強くなる。",
+        "テストの点数や売上の数字を重視することは、学ぶ喜びを高めることにつながる。",
+        "数字が目的になると、数字に表れない価値は存在しないものとして扱われてしまう。"
+      ],
+      "answer": 3,
+      "explain_vi": "Đáp án ở đoạn 5 câu 4: 数字が目的になれば、数字に表れない価値は、存在しないものとして扱われてしまう. Lựa chọn 2 đi ngược đoạn 3 câu 3 (ngắn hạn con số tăng nhưng dài hạn nền tảng sụp đổ), lựa chọn 3 đi ngược đoạn 4 câu 3 (con số hoành tráng nhưng người ta đánh mất niềm vui học tập)."
+    }
+  ],
+  "study": {
+    "passage_title": "「『見える成果』だけを求める社会」— Con số là phương tiện, không phải mục đích; giá trị không nhìn thấy được cũng là giá trị thật",
+    "structure": "Bài văn nghị luận 6 đoạn, theo mạch 現象 → 見落とされた価値 → 問題の分析 → 具体例 → 反論・限定 → 結論・主張. Đoạn 1 nêu hiện tượng: trong xã hội hiện đại, chỉ thành quả thể hiện được bằng con số mới được đánh giá — doanh số, điểm số, số người theo dõi; nếu không có con số nhìn thấy được thì cứ như là chưa từng nỗ lực; con người bị cuốn vào việc phải cho ra kết quả nhìn thấy được để được người khác công nhận. Đoạn 2 chuyển ý bằng しかし, chỉ ra mặt bị bỏ quên: trong đời sống cũng có rất nhiều công việc và giá trị không hiện ra bằng con số — lắng nghe câu chuyện của ai đó một cách cẩn thận, làm dịu bầu không khí nơi làm việc, âm thầm chuẩn bị đằng sau để ngăn thất bại; những việc này không hiện lên bảng đánh giá, nhưng nếu không có chúng thì tổ chức không vận hành trơn tru; thế mà người làm những việc ấy, chỉ vì không nổi bật, thường không được đánh giá đầy đủ. Đoạn 3 phân tích vấn đề: trong một xã hội chỉ đòi hỏi thành quả nhìn thấy được, con người sẽ chỉ dồn sức vào những gì nhìn thấy được — chỉ mài giũa phần được đánh giá và cắt bỏ phần không được đánh giá; kết quả là ngắn hạn con số có tăng, nhưng dài hạn nền tảng như niềm tin và sự hợp tác sẽ sụp đổ; hiện tượng con số vẫn tăng mà bầu không khí nơi làm việc lại xấu đi, người ta bỏ việc, chính là biểu hiện của điều đó. Đoạn 4 đưa ví dụ cụ thể: ở trường học hay công ty, nếu chỉ coi trọng điểm thi hay con số doanh số, thì cả bên dạy lẫn bên học đều chỉ đeo đuổi kỹ thuật để nâng điểm; thời gian suy nghĩ về những câu hỏi thật sự quan trọng hay sự dư dả để giúp người khác bị cắt giảm như thứ vô ích; kết quả là con số thì hoành tráng nhưng ngày càng nhiều người đánh mất niềm vui học tập và ý nghĩa làm việc. Đoạn 5 tự phản biện bằng もちろん: con số tự nó không xấu — con số là một manh mối để xác nhận kết quả nỗ lực; vấn đề là biến con số từ phương tiện thành mục đích; một khi con số thành mục đích, giá trị không hiện ra bằng con số sẽ bị đối xử như thể không tồn tại. Đoạn 6 kết luận bằng だからこそ: điều chúng ta cần là nhìn cả thành quả nhìn thấy được lẫn giá trị không nhìn thấy được; chỉ những gì đo được bằng con số mới là giá trị — điều đó không đúng; thời gian nâng đỡ trái tim ai đó hay công việc ngăn thất bại từ trước khi xảy ra cũng có giá trị chắc chắn; nhận ra điều đó là bước đầu tiên để thoát khỏi xã hội chỉ đòi hỏi thành quả nhìn thấy được. Chủ trương của tác giả nằm ở đoạn 5 câu 3 (問題は、数字を手段ではなく目的にしてしまうことである) và đoạn 6 câu 1 (見える成果と見えない価値の両方に目を向けることである).",
+    "sentence_pairs": [
+      {
+        "para": 1,
+        "no": 1,
+        "ja": "{現代|げんだい}{社会|しゃかい}では、{数字|すうじ}で{示|しめ}せる{成果|せいか}ばかりが{評価|ひょうか}される。",
+        "vi": "Trong xã hội hiện đại, chỉ những thành quả thể hiện được bằng con số mới được đánh giá."
+      },
+      {
+        "para": 1,
+        "no": 2,
+        "ja": "{売上|うりあげ}や{点数|てんすう}、フォロワー{数|すう}など、{目|め}に{見|み}える{数字|すうじ}がなければ、{努力|どりょく}したことにならないような{空気|くうき}がある。",
+        "vi": "Có một bầu không khí như thể nếu không có con số nhìn thấy được như doanh số, điểm số hay số người theo dõi thì coi như chưa từng nỗ lực."
+      },
+      {
+        "para": 1,
+        "no": 3,
+        "ja": "{人々|ひとびと}は、{他人|たにん}から{認|みと}められるために、{目|め}に{見|み}える{結果|けっか}を{出|だ}すことに{追|お}われている。",
+        "vi": "Con người bị cuốn vào việc phải cho ra kết quả nhìn thấy được để được người khác công nhận."
+      },
+      {
+        "para": 1,
+        "no": 4,
+        "ja": "{評価|ひょうか}されるのは{数字|すうじ}で{示|しめ}せるものだけだという{思|おも}い{込|いこ}みが、{学校|がっこう}や{職場|しょくば}のすみずみにまで{広|ひろ}がっている。",
+        "vi": "Quan niệm rằng chỉ những gì thể hiện được bằng con số mới được đánh giá đang lan rộng đến mọi ngóc ngách của trường học và nơi làm việc."
+      },
+      {
+        "para": 2,
+        "no": 1,
+        "ja": "しかし、{数字|すうじ}に{表|あらわ}れない{仕事|しごと}や{価値|かち}も、{世|よ}の{中|のなか}にはたくさんある。",
+        "vi": "Tuy nhiên, trong đời sống cũng có rất nhiều công việc và giá trị không hiện ra bằng con số."
+      },
+      {
+        "para": 2,
+        "no": 2,
+        "ja": "{誰|だれ}かの{話|はなし}を{丁寧|ていねい}に{聞|き}くこと、{職場|しょくば}の{空気|くうき}を{和|やわ}らげること、{失敗|しっぱい}を{防|ふせ}ぐために{裏|うら}で{準備|じゅんび}を{進|すす}めることなどが、その{例|れい}である。",
+        "vi": "Lắng nghe câu chuyện của ai đó một cách cẩn thận, làm dịu bầu không khí nơi làm việc, âm thầm chuẩn bị đằng sau để ngăn thất bại — đó là những ví dụ."
+      },
+      {
+        "para": 2,
+        "no": 3,
+        "ja": "こうした{働|ばたら}きは{評価|ひょうか}{表|ひょう}には{現|あらわ}れないが、なければ{組織|そしき}はうまく{回|まわ}らない。",
+        "vi": "Những việc làm như thế không hiện lên bảng đánh giá, nhưng nếu không có chúng thì tổ chức không vận hành trơn tru."
+      },
+      {
+        "para": 2,
+        "no": 4,
+        "ja": "それにもかかわらず、こうした{働|ばたら}きをした{人|ひと}は、{目立|めだ}たないという{理由|りゆう}で、{十分|じゅうぶん}に{評価|ひょうか}されないことが{多|おお}い。",
+        "vi": "Mặc dù vậy, những người làm những việc ấy thường không được đánh giá đầy đủ, chỉ vì lý do là họ không nổi bật."
+      },
+      {
+        "para": 3,
+        "no": 1,
+        "ja": "{問題|もんだい}は、{見|み}える{成果|せいか}だけを{求|もと}める{社会|しゃかい}では、{人々|ひとびと}が{見|み}えることばかりに{力|ちから}を{入|い}れるようになることである。",
+        "vi": "Vấn đề là, trong một xã hội chỉ đòi hỏi thành quả nhìn thấy được, con người sẽ chỉ dồn sức vào những gì nhìn thấy được."
+      },
+      {
+        "para": 3,
+        "no": 2,
+        "ja": "{評価|ひょうか}される{部分|ぶぶん}だけを{磨|みが}き、{評価|ひょうか}されない{部分|ぶぶん}を{切|き}り{捨|りす}てるようになる。",
+        "vi": "Họ chỉ mài giũa phần được đánh giá và cắt bỏ phần không được đánh giá."
+      },
+      {
+        "para": 3,
+        "no": 3,
+        "ja": "すると、{短期|たんき}{的|てき}には{数字|すうじ}が{上|あ}がっても、{長期|ちょうき}{的|てき}には{信頼|しんらい}や{協力|きょうりょく}といった{土台|どだい}が{崩|くず}れていく。",
+        "vi": "Khi đó, ngắn hạn con số có tăng lên, nhưng dài hạn nền tảng như niềm tin và sự hợp tác sẽ sụp đổ."
+      },
+      {
+        "para": 3,
+        "no": 4,
+        "ja": "{数字|すうじ}は{上|あ}がっているのに、なぜか{職場|しょくば}の{雰囲気|ふんいき}が{悪|わる}くなり、{人|ひと}が{辞|や}めていくという{現象|げんしょう}が、まさにその{表|あらわ}れである。",
+        "vi": "Hiện tượng con số vẫn tăng mà bầu không khí nơi làm việc lại xấu đi, người ta bỏ việc — chính là biểu hiện của điều đó."
+      },
+      {
+        "para": 4,
+        "no": 1,
+        "ja": "たとえば、{学校|がっこう}や{会社|かいしゃ}で、テストの{点数|てんすう}や{売上|うりあげ}の{数字|すうじ}だけが{重視|じゅうし}されると、{教|おし}える{側|がわ}も{学|まな}ぶ{側|がわ}も、{点数|てんすう}を{上|あ}げるための{技術|ぎじゅつ}ばかりを{追|お}い{求|いもと}めるようになる。",
+        "vi": "Ví dụ, ở trường học hay công ty, nếu chỉ coi trọng điểm thi hay con số doanh số, thì cả bên dạy lẫn bên học đều chỉ đeo đuổi kỹ thuật để nâng điểm."
+      },
+      {
+        "para": 4,
+        "no": 2,
+        "ja": "{本当|ほんと}に{大切|たいせつ}な{問|と}いを{考|かんが}える{時間|じかん}や、{他者|たしゃ}を{助|たす}ける{余裕|よゆう}は、{無駄|むだ}なものとして{削|けず}られていく。",
+        "vi": "Thời gian suy nghĩ về những câu hỏi thật sự quan trọng hay sự dư dả để giúp người khác bị cắt giảm như thứ vô ích."
+      },
+      {
+        "para": 4,
+        "no": 3,
+        "ja": "その{結果|けっか}、{数字|すうじ}は{立派|りっぱ}でも、{学|まな}ぶ{喜|よろこ}びや{働|はたら}く{意味|いみ}を{見失|み}う{人|ひと}が{増|ふ}えていく。",
+        "vi": "Kết quả là con số thì hoành tráng nhưng ngày càng nhiều người đánh mất niềm vui học tập và ý nghĩa làm việc."
+      },
+      {
+        "para": 5,
+        "no": 1,
+        "ja": "もちろん、{数字|すうじ}そのものが{悪|わる}いわけではない。",
+        "vi": "Dĩ nhiên, con số tự nó không xấu."
+      },
+      {
+        "para": 5,
+        "no": 2,
+        "ja": "{数字|すうじ}は、{努力|どりょく}の{結果|けっか}を{確|たし}かめるための{一|ひと}つの{手|て}がかりになる。",
+        "vi": "Con số là một manh mối để xác nhận kết quả nỗ lực."
+      },
+      {
+        "para": 5,
+        "no": 3,
+        "ja": "{問題|もんだい}は、{数字|すうじ}を{手段|しゅだん}ではなく{目的|もくてき}にしてしまうことである。",
+        "vi": "Vấn đề là biến con số từ phương tiện thành mục đích."
+      },
+      {
+        "para": 5,
+        "no": 4,
+        "ja": "{数字|すうじ}が{目的|もくてき}になれば、{数字|すうじ}に{表|あらわ}れない{価値|かち}は、{存在|そんざい}しないものとして{扱|あつか}われてしまう。",
+        "vi": "Một khi con số thành mục đích, giá trị không hiện ra bằng con số sẽ bị đối xử như thể không tồn tại."
+      },
+      {
+        "para": 6,
+        "no": 1,
+        "ja": "だからこそ、{私|わたくし}たちに{必要|ひつよう}なのは、{見|み}える{成果|せいか}と{見|み}えない{価値|かち}の{両方|りょうほう}に{目|め}を{向|む}けることである。",
+        "vi": "Chính vì vậy, điều chúng ta cần là nhìn cả thành quả nhìn thấy được lẫn giá trị không nhìn thấy được."
+      },
+      {
+        "para": 6,
+        "no": 2,
+        "ja": "{数字|すうじ}で{測|はか}れるものだけが{価値|かち}ではない。",
+        "vi": "Chỉ những gì đo được bằng con số mới là giá trị — điều đó không đúng."
+      },
+      {
+        "para": 6,
+        "no": 3,
+        "ja": "{誰|だれ}かの{心|こころ}を{支|ささ}えた{時間|じかん}や、{失敗|しっぱい}を{未然|みぜん}に{防|ふせ}いだ{働|はたら}きにも、{確|たし}かな{価値|かち}がある。",
+        "vi": "Thời gian nâng đỡ trái tim ai đó hay công việc ngăn thất bại từ trước khi xảy ra cũng có giá trị chắc chắn."
+      },
+      {
+        "para": 6,
+        "no": 4,
+        "ja": "{目|め}に{見|み}える{数字|すうじ}だけを{追|お}いかけるのではなく、{目|め}に{見|み}えない{価値|かち}を{認|みと}める{目|め}を{持|も}つことが、これからの{社会|しゃかい}には{求|もと}められている。",
+        "vi": "Điều xã hội từ nay cần đến không phải là chỉ chạy theo con số nhìn thấy được, mà là có con mắt công nhận giá trị không nhìn thấy được."
+      },
+      {
+        "para": 6,
+        "no": 5,
+        "ja": "そのことに{気|き}づくことが、{見|み}える{成果|せいか}だけを{求|もと}める{社会|しゃかい}から{抜|ぬ}け{出|けだ}す{第|だい}{一|いっ}{歩|ぽ}ではないだろうか。",
+        "vi": "Nhận ra điều đó chẳng phải là bước đầu tiên để thoát khỏi xã hội chỉ đòi hỏi thành quả nhìn thấy được hay sao?"
+      }
+    ],
+    "answer_key": "③①②④",
+    "per_question": [
+      {
+        "q": 1,
+        "answer": 2,
+        "locator": "Đ1①・Đ2④",
+        "options": [
+          {
+            "text": "数字で示せる成果が、まったく評価されなくなっていること。",
+            "verdict": "SAI",
+            "reason": "Ngược với đoạn 1 câu 1: 現代社会では、数字で示せる成果ばかりが評価される — con số không những vẫn được đánh giá mà còn được đánh giá QUÁ MỨC (ばかり). Lựa chọn này nói ngược lại hoàn toàn. Bẫy đảo ngược ý tác giả."
+          },
+          {
+            "text": "人々が、努力の結果を数字で確かめようとしないこと。",
+            "verdict": "SAI",
+            "reason": "Không có trong bài: tác giả không hề nói con người không muốn xác nhận nỗ lực bằng con số; ngược lại, đoạn 1 câu 3 nói con người bị cuốn vào việc cho ra kết quả nhìn thấy được (目に見える結果を出すことに追われている), và đoạn 5 câu 2 thừa nhận con số là một manh mối để xác nhận kết quả nỗ lực (努力の結果を確かめるための一つの手がかり). Bẫy bịa thêm ý không có trong bài."
+          },
+          {
+            "text": "数字で示せる成果ばかりが評価され、数字に表れない価値が軽んじられていること。",
+            "verdict": "ĐÚNG",
+            "reason": "Trùng khớp đoạn 1 câu 1: 現代社会では、数字で示せる成果ばかりが評価される, và đoạn 2 câu 4: こうした働きをした人は、目立たないという理由で、十分に評価されないことが多い. Đây chính là vấn đề mà tác giả nêu lên ngay từ đầu bài."
+          },
+          {
+            "text": "数字に表れない働きが多すぎて、組織がうまく回らなくなっていること。",
+            "verdict": "SAI",
+            "reason": "Ngược với đoạn 2 câu 3: こうした働きは評価表には現れないが、なければ組織はうまく回らない — chính vì KHÔNG CÓ những việc ấy thì tổ chức mới không vận hành được; những việc không hiện ra bằng con số là thứ giúp tổ chức vận hành, không phải thứ làm tổ chức đình trệ. Bẫy đảo ngược quan hệ nhân quả."
+          }
+        ]
+      },
+      {
+        "q": 2,
+        "answer": 0,
+        "locator": "Đ2③",
+        "options": [
+          {
+            "text": "評価表には現れないが、組織がうまく回るためには欠かせないものである。",
+            "verdict": "ĐÚNG",
+            "reason": "Trùng khớp đoạn 2 câu 3: こうした働きは評価表には現れないが、なければ組織はうまく回らない — không hiện lên bảng đánh giá nhưng nếu thiếu thì tổ chức không vận hành trơn tru. Đây là nhận định trực tiếp của tác giả về những công việc không hiện ra bằng con số."
+          },
+          {
+            "text": "目立たないので、組織にとってはなくても困らないものである。",
+            "verdict": "SAI",
+            "reason": "Ngược với đoạn 2 câu 3: なければ組織はうまく回らない — nếu không có thì tổ chức KHÔNG vận hành được. Lựa chọn này lấy đúng lý do 'không nổi bật' (目立たない, đoạn 2 câu 4) rồi kết luận ngược: tác giả nói 'không nổi bật nên không được đánh giá', chứ không nói 'không nổi bật nên không cần thiết'. Bẫy đảo ngược ý tác giả."
+          },
+          {
+            "text": "数字で測ることができないので、価値があるかどうかは分からないものである。",
+            "verdict": "SAI",
+            "reason": "Ngược với đoạn 6 câu 3: 誰かの心を支えた時間や、失敗を未然に防いだ働きにも、確かな価値がある — tác giả khẳng định chắc chắn những việc ấy CÓ giá trị, chứ không nói 'không biết có giá trị hay không'. Lựa chọn này biến một khẳng định chắc chắn thành hoài nghi. Bẫy hạ thấp mức độ khẳng định."
+          },
+          {
+            "text": "評価されないからこそ、誰もやりたがらない無駄なものである。",
+            "verdict": "SAI",
+            "reason": "Không có trong bài: tác giả không hề nói 'không ai muốn làm' hay 'vô ích' — ngược lại, đoạn 2 câu 2 liệt kê những việc này như ví dụ về giá trị (仕事や価値), và đoạn 6 câu 3 khẳng định chúng có 確かな価値. 'Vô ích' là từ mà tác giả dùng cho cách nhìn SAI của xã hội ở đoạn 4 câu 2 (無駄なものとして削られていく), không phải quan điểm của tác giả. Bẫy gán quan điểm của xã hội cho tác giả."
+          }
+        ]
+      },
+      {
+        "q": 3,
+        "answer": 1,
+        "locator": "Đ5②③・Đ6①",
+        "options": [
+          {
+            "text": "数字を捨てて、見えない価値だけを大切にすべきだということ。",
+            "verdict": "SAI",
+            "reason": "Ngược với đoạn 5 câu 1–2: もちろん、数字そのものが悪いわけではない。数字は、努力の結果を確かめるための一つの手がかりになる — tác giả nói rõ con số tự nó không xấu và vẫn là một manh mối hữu ích, nên không hề chủ trương 'bỏ con số'. Đây là bẫy lấy điều tác giả phủ định làm đáp án."
+          },
+          {
+            "text": "数字を手段として使いながら、見えない価値にも目を向けるべきだということ。",
+            "verdict": "ĐÚNG",
+            "reason": "Trùng khớp đoạn 6 câu 1: 見える成果と見えない価値の両方に目を向けること, và đoạn 5 câu 3: 問題は、数字を手段ではなく目的にしてしまうことである — con số phải ở vị trí PHƯƠNG TIỆN, đồng thời phải nhìn cả giá trị không nhìn thấy được. Đây chính là chủ trương cân bằng của tác giả."
+          },
+          {
+            "text": "数字で測れる成果だけを追い求めることが、社会を発展させるということ。",
+            "verdict": "SAI",
+            "reason": "Ngược với đoạn 3 câu 3: 短期的には数字が上がっても、長期的には信頼や協力といった土台が崩れていく, và đoạn 4 câu 3: 数字は立派でも、学ぶ喜びや働く意味を見失う人が増えていく — tác giả cho rằng chỉ đeo đuổi con số sẽ làm sụp đổ nền tảng dài hạn, chứ không làm xã hội phát triển. Bẫy đảo ngược ý tác giả."
+          },
+          {
+            "text": "評価の基準をすべて数字に統一すれば、公平な社会になるということ。",
+            "verdict": "SAI",
+            "reason": "Không có trong bài: tác giả không hề đề xuất thống nhất tiêu chí đánh giá bằng con số; ngược lại, toàn bài phê phán việc chỉ dùng con số làm thước đo (đoạn 1, đoạn 5 câu 4). 'Công bằng' cũng là khái niệm không xuất hiện trong bài. Bẫy bịa thêm ý không có trong bài."
+          }
+        ]
+      },
+      {
+        "q": 4,
+        "answer": 3,
+        "locator": "Đ5④",
+        "options": [
+          {
+            "text": "数字に表れない価値を大切にすれば、数字は自然に上がっていく。",
+            "verdict": "SAI",
+            "reason": "Không có trong bài: tác giả không hề hứa hẹn rằng quý trọng giá trị vô hình thì con số 'tự nhiên tăng lên'. Từ 自然に là nói quá — bài chỉ nói cần nhìn cả hai mặt (đoạn 6 câu 1), không đưa ra quan hệ nhân quả nào giữa hai điều đó. Bẫy nói quá ý tác giả."
+          },
+          {
+            "text": "短期的に数字が上がれば、信頼や協力といった土台も自然に強くなる。",
+            "verdict": "SAI",
+            "reason": "Ngược với đoạn 3 câu 3: 短期的には数字が上がっても、長期的には信頼や協力といった土台が崩れていく — ngắn hạn con số tăng nhưng dài hạn nền tảng SỤP ĐỔ, chứ không mạnh lên. Lựa chọn này đảo ngược quan hệ mà tác giả nêu. Bẫy đảo ngược ý tác giả."
+          },
+          {
+            "text": "テストの点数や売上の数字を重視することは、学ぶ喜びを高めることにつながる。",
+            "verdict": "SAI",
+            "reason": "Ngược với đoạn 4 câu 3: 数字は立派でも、学ぶ喜びや働く意味を見失う人が増えていく — coi trọng điểm số và doanh số khiến ngày càng nhiều người ĐÁNH MẤT niềm vui học tập, chứ không làm tăng nó. Lựa chọn này lấy ví dụ của tác giả rồi kết luận ngược. Bẫy đảo ngược ý tác giả."
+          },
+          {
+            "text": "数字が目的になると、数字に表れない価値は存在しないものとして扱われてしまう。",
+            "verdict": "ĐÚNG",
+            "reason": "Trùng khớp đoạn 5 câu 4: 数字が目的になれば、数字に表れない価値は、存在しないものとして扱われてしまう — một khi con số thành mục đích, giá trị không hiện ra bằng con số sẽ bị đối xử như thể không tồn tại. Đây là câu then chốt của đoạn 5, nêu đúng lập trường của tác giả."
+          }
+        ]
+      }
+    ],
+    "vocab": [
+      {
+        "word": "{成果|せいか}",
+        "reading": "せいか",
+        "hanviet": "Thành Quả",
+        "vi": "thành quả, kết quả đạt được (thể hiện được bằng con số)"
+      },
+      {
+        "word": "{評価|ひょうか}{表|ひょう}",
+        "reading": "ひょうかひょう",
+        "hanviet": "Bình Giá Biểu",
+        "vi": "bảng đánh giá (những việc không hiện lên bảng đánh giá thì bị coi nhẹ)"
+      },
+      {
+        "word": "{和|やわ}らげる",
+        "reading": "やわらげる",
+        "hanviet": "Hòa",
+        "vi": "làm dịu đi, xoa dịu (bầu không khí căng thẳng nơi làm việc)"
+      },
+      {
+        "word": "{裏|うら}で",
+        "reading": "うらで",
+        "hanviet": "Lý",
+        "vi": "đằng sau, âm thầm (chuẩn bị ở hậu trường, không ai nhìn thấy)"
+      },
+      {
+        "word": "{切|き}り{捨|りす}てる",
+        "reading": "きりすてる",
+        "hanviet": "Thiết Xả",
+        "vi": "cắt bỏ, loại bỏ (phần không được đánh giá thì bị cắt bỏ)"
+      },
+      {
+        "word": "{土台|どだい}",
+        "reading": "どだい",
+        "hanviet": "Thổ Đài",
+        "vi": "nền tảng, nền móng (niềm tin và sự hợp tác là nền tảng dài hạn)"
+      },
+      {
+        "word": "{崩|くず}れる",
+        "reading": "くずれる",
+        "hanviet": "Băng",
+        "vi": "sụp đổ, đổ vỡ (nền tảng tin tưởng sụp đổ dù con số vẫn tăng)"
+      },
+      {
+        "word": "{削|けず}る",
+        "reading": "けずる",
+        "hanviet": "Tước",
+        "vi": "cắt giảm, gọt bớt (thời gian suy nghĩ bị cắt giảm như thứ vô ích)"
+      },
+      {
+        "word": "{目安|めやす}",
+        "reading": "めやす",
+        "hanviet": "Mục An",
+        "vi": "thước đo, tiêu chuẩn để đánh giá (con số là một manh mối, một thước đo)"
+      },
+      {
+        "word": "{未然|みぜん}に",
+        "reading": "みぜんに",
+        "hanviet": "Vị Nhiên",
+        "vi": "trước khi xảy ra (ngăn thất bại từ trước khi nó xảy ra)"
+      },
+      {
+        "word": "{抜|ぬ}け{出|けだ}す",
+        "reading": "ぬけだす",
+        "hanviet": "Bạt Xuất",
+        "vi": "thoát ra khỏi (thoát khỏi xã hội chỉ đòi hỏi thành quả nhìn thấy được)"
+      },
+      {
+        "word": "{追|お}い{求|いもと}める",
+        "reading": "おいもとめる",
+        "hanviet": "Truy Cầu",
+        "vi": "theo đuổi, đeo đuổi (chỉ đeo đuổi kỹ thuật để nâng điểm)"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "〜ばかり",
+        "vi": "chỉ toàn là… (nhấn mạnh chỉ có thứ đó, mang sắc thái phê phán: chỉ thành quả đo được mới được đánh giá)",
+        "in_text": "現代社会では、数字で示せる成果ばかりが評価される。"
+      },
+      {
+        "pattern": "〜にもかかわらず",
+        "vi": "mặc dù… (sự thật trái ngược mạnh, văn viết trang trọng: dù làm việc quan trọng nhưng vẫn không được đánh giá)",
+        "in_text": "それにもかかわらず、こうした働きをした人は、目立たないという理由で、十分に評価されないことが多い。"
+      },
+      {
+        "pattern": "〜わけではない",
+        "vi": "không phải là… (đâu) (phủ định một cách hiểu sai: con số tự nó không xấu)",
+        "in_text": "もちろん、数字そのものが悪いわけではない。"
+      },
+      {
+        "pattern": "〜ことである",
+        "vi": "…là… (kết luận, nêu bản chất của vấn đề một cách trang trọng, hay dùng ở câu chủ trương)",
+        "in_text": "問題は、見える成果だけを求める社会では、人々が見えることばかりに力を入れるようになることである。"
+      }
+    ],
+    "compare": [
+      {
+        "pattern": "Nhóm nguyên nhân: 〜せいで / 〜おかげで / 〜からこそ",
+        "rows": [
+          {
+            "form": "〜せいで",
+            "join": "Vた・Nの + せいで",
+            "vi": "vì… (nên mới ra nông nỗi này)",
+            "diff": "Chỉ NGUYÊN NHÂN TIÊU CỰC, mang ý trách móc hay tiếc nuối: vì cái đó mà kết quả xấu xảy ra. Khác với 〜おかげで (nguyên nhân tích cực) và 〜からこそ (nhấn mạnh lý do quyết định), 〜せいで luôn đi với kết quả không mong muốn.",
+            "example_ja": "{雨|あめ}のせいで、{運動|うんどう}{会|かい}が{中止|ちゅうし}になった。",
+            "example_vi": "Vì mưa mà hội thao bị hủy."
+          },
+          {
+            "form": "〜おかげで",
+            "join": "Vた・Nの + おかげで",
+            "vi": "nhờ… (mà được như vậy)",
+            "diff": "Chỉ NGUYÊN NHÂN TÍCH CỰC, mang ý biết ơn: nhờ có cái đó mà kết quả tốt xảy ra. Đối lập hoàn toàn với 〜せいで (kết quả xấu, trách móc); khác với 〜からこそ (nhấn mạnh lý do), 〜おかげで nhấn mạnh SỰ GIÚP ĐỠ hay điều kiện thuận lợi đã mang lại kết quả tốt.",
+            "example_ja": "{先生|せんせい}のおかげで、{難|むずか}しい{問題|もんだい}が{解|と}けるようになった。",
+            "example_vi": "Nhờ thầy mà tôi đã giải được bài toán khó."
+          },
+          {
+            "form": "〜からこそ",
+            "join": "Vる・Vた・Aい・Nだ + からこそ",
+            "vi": "chính vì… nên…",
+            "diff": "NHẤN MẠNH lý do là điều QUYẾT ĐỊNH, không thể thay thế: chính vì lý do đó nên mới có kết quả này. Khác với 〜せいで/〜おかげで (chỉ nêu nguyên nhân tốt hay xấu), 〜からこそ khẳng định 'chỉ có lý do này mới giải thích được kết quả'. Hay dùng ở câu kết luận trang trọng (だからこそ、私たちに必要なのは…ことである).",
+            "example_ja": "{苦|くる}しい{経験|けいけん}があったからこそ、{今|いま}の{私|わたくし}がある。",
+            "example_vi": "Chính vì đã có trải nghiệm gian khổ nên mới có tôi của ngày hôm nay."
+          }
+        ]
+      },
+      {
+        "pattern": "Nhóm nhượng bộ: 〜にもかかわらず / 〜とはいえ / 〜ながらも",
+        "rows": [
+          {
+            "form": "〜にもかかわらず",
+            "join": "Vる・Aい・Nである + にもかかわらず",
+            "vi": "mặc dù… (nhưng vẫn…)",
+            "diff": "Nhượng bộ MẠNH NHẤT trong nhóm, văn viết trang trọng: hai sự thật trái ngược hẳn nhau, kết quả đi ngược kỳ vọng. Khác với 〜とはいえ (chỉ hạn chế một phần) và 〜ながらも (hai mặt cùng tồn tại), 〜にもかかわらず nhấn mạnh sự ĐỐI LẬP GAY GẮT giữa điều kiện và kết quả.",
+            "example_ja": "{努力|どりょく}したにもかかわらず、{試験|しけん}に{合格|ごうかく}できなかった。",
+            "example_vi": "Mặc dù đã nỗ lực nhưng vẫn không đỗ kỳ thi."
+          },
+          {
+            "form": "〜とはいえ",
+            "join": "Vる・Aい・Nだ + とはいえ",
+            "vi": "tuy nói là… nhưng…",
+            "diff": "Nhượng bộ MỘT PHẦN: thừa nhận vế trước là đúng, nhưng đưa ra GIỚI HẠN hay ngoại lệ ở vế sau ('tuy là vậy, nhưng không phải hoàn toàn như thế'). Nhẹ hơn 〜にもかかわらず (không có sự đối lập gay gắt), và khác với 〜ながらも (hai mặt cùng tồn tại song song), 〜とはいえ dùng để HẠN CHẾ phạm vi của điều vừa nói.",
+            "example_ja": "{安|やす}いとはいえ、{品質|ひんしつ}が{悪|わる}いのは{困|こま}る。",
+            "example_vi": "Tuy nói là rẻ nhưng chất lượng kém thì cũng khó chịu."
+          },
+          {
+            "form": "〜ながらも",
+            "join": "Vます・Aい・Nであり + ながらも",
+            "vi": "tuy… nhưng vẫn…",
+            "diff": "Hai mặt ĐỐI LẬP CÙNG TỒN TẠI song song: vế trước là điều kiện bất lợi, vế sau là hành động hay trạng thái vẫn tiếp diễn. Khác với 〜にもかかわらず (kết quả đi ngược kỳ vọng, mang tính sự kiện đã xong) và 〜とはいえ (hạn chế phạm vi), 〜ながらも nhấn mạnh SỰ KIÊN TRÌ hay trạng thái kéo dài trong hoàn cảnh khó khăn.",
+            "example_ja": "{忙|いそが}しいながらも、{家族|かぞく}との{時間|じかん}を{大切|たいせつ}にしている。",
+            "example_vi": "Tuy bận rộn nhưng vẫn trân trọng thời gian với gia đình."
+          }
+        ]
+      }
+    ]
+  }
+}
