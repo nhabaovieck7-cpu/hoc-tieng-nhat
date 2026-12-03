@@ -1,0 +1,413 @@
+{
+  "kind": "reading",
+  "intro": "Đây là dạng 短文 trong phần đọc hiểu của đề N1 thật: một bài tiểu luận ngắn khoảng 450–550 chữ, gồm 4 đoạn và 4 câu hỏi trắc nghiệm. Thứ tự học: Phần 1 — tự làm bấm giờ, ĐỌC CÂU HỎI TRƯỚC rồi mới đọc bài, gạch chân từ khóa (từ nối chuyển ý, từ phủ định một phần, câu kết luận); Phần 2 — đọc mẹo làm nhanh; Phần 3 — đọc nguyên văn kèm dịch từng câu để kiểm tra chỗ mình hiểu lệch; Phần 4 — đối chiếu đáp án và giảng giải từng lựa chọn. Mục tiêu thời gian cho bài này khoảng 5–7 phút — ngắn hơn dạng 中文・長文 vì bài chỉ có một luận điểm duy nhất, nhưng lại dễ mất điểm vì các lựa chọn nhiễu thường lấy VÍ DỤ làm KẾT LUẬN, hoặc biến cách nói 'không hẳn là…' (必ずしも〜とは限らない) thành 'hoàn toàn không…', hoặc lấy một ý đúng ở đoạn giữa gán thành 'điều tác giả muốn nói nhất' trong khi kết luận thật nằm ở đoạn cuối.",
+  "tips": [
+    {
+      "h": "Đi theo các từ nối chuyển ý: しかし・反対に・だからこそ",
+      "body": "Mạch của bài này được dẫn bằng các từ nối: đoạn 1 nêu hiện tượng (ấn tượng đầu tiên tạo thành khuôn khổ đánh giá), đoạn 2 dùng しかし và 反対に để đưa ra hai ví dụ đối lập (người ít nói chưa chắc lạnh lùng; người hay cười chưa chắc thành thật), đoạn 3 giải thích vì sao việc đánh giá qua vẻ bề ngoài lại nguy hiểm, đoạn 4 dùng だからこそ để chốt kết luận. Chỉ cần bám theo các từ nối này là nắm được xương sống của bài mà không cần dịch từng chữ."
+    },
+    {
+      "h": "Phân biệt VÍ DỤ với KẾT LUẬN — ví dụ chỉ minh họa, không phải ý chính",
+      "body": "Đoạn 2 toàn là ví dụ: người ít nói, người hay cười. Các lựa chọn nhiễu rất hay lấy một ví dụ rồi phóng đại thành kết luận chung, ví dụ 'người ít nói thường là người biết quan tâm' (bài chỉ nói 'cũng có khi ẩn chứa sự quan tâm', không nói 'thường là vậy'), hoặc 'người nói chuyện khéo léo là người không thành thật' (bài chỉ nói 'chưa chắc đã thành thật'). Hễ thấy lựa chọn nào biến ví dụ thành quy luật chung thì nghi ngờ ngay."
+    },
+    {
+      "h": "Chú ý các biểu hiện phủ định MỘT PHẦN: 必ずしも〜とは限らない・決して〜ではない・〜というのではない",
+      "body": "Bài này dùng rất nhiều cách nói phủ định một phần: 必ずしもその人の本質を映しているわけではない (chưa chắc đã phản ánh bản chất — đoạn 1), 必ずしも誠実であるとは限らない (chưa chắc đã thành thật — đoạn 2), 決して全体ではない (không bao giờ là toàn bộ — đoạn 4), 第一印象をすべて疑えというのではない (không phải là hãy nghi ngờ tất cả — đoạn 4). Bẫy kinh điển là biến 'không hẳn' thành 'hoàn toàn không': ví dụ lựa chọn 'ấn tượng đầu tiên hoàn toàn không đáng tin' là SAI, vì tác giả chỉ nói nó 'chưa chắc đúng', chứ không phủ nhận hoàn toàn."
+    },
+    {
+      "h": "Câu hỏi 'tác giả muốn nói nhất' — đáp án nằm ở đoạn cuối, không phải đoạn giữa",
+      "body": "Với câu hỏi dạng 筆者が最も言いたいことは何か, đáp án gần như luôn nằm ở đoạn kết (ở đây là đoạn 4: coi ấn tượng như một giả thuyết và điều chỉnh dần). Các lựa chọn lấy ý ở đoạn 1–3 (ví dụ 'ấn tượng đầu tiên tạo thành khuôn khổ đánh giá' hay 'ấn tượng sai lầm rất khó thay đổi') tuy ĐÚNG với nội dung bài, nhưng chỉ là luận cứ dẫn đường, không phải kết luận. Muốn chọn đúng, hãy hỏi: câu nào là LỜI KHUYÊN hay KẾT LUẬN của tác giả, chứ không chỉ là một nhận định đúng."
+    },
+    {
+      "h": "Áp dụng ngay vào bài hôm nay",
+      "body": "Bài này có 4 đoạn: đoạn 1 nêu hiện tượng — con người đánh giá nhau qua vẻ bề ngoài chỉ trong vài giây, ấn tượng đó thành khuôn khổ diễn giải mọi thông tin về sau, nhưng chưa chắc phản ánh bản chất (hiệu ứng 初頭効果); đoạn 2 hai ví dụ đối lập — người ít nói, không nhìn vào mắt người khác chưa chắc đã lạnh lùng (đằng sau sự im lặng có thể là căng thẳng, thận trọng, quan tâm), người lúc nào cũng cười và nói khéo chưa chắc đã thành thật; đoạn 3 giải thích sự nguy hiểm — ấn tượng một khi đã định hình thì khó thay đổi, vì ta chỉ chú ý thông tin phù hợp và bỏ qua thông tin trái ngược, nên ấn tượng sai bị cố định thành niềm tin chắc chắn; đoạn 4 kết luận — không phải nghi ngờ mọi ấn tượng đầu tiên, mà hãy coi ấn tượng như một giả thuyết và điều chỉnh dần trong quá trình tiếp xúc, không vội phán xét mà dành thời gian quan sát lời nói và hành động. Câu 1 hỏi về ấn tượng đầu tiên, câu 2 hỏi về người ít nói, câu 3 hỏi vì sao ấn tượng sai bị cố định, câu 4 hỏi điều tác giả muốn nói nhất."
+    }
+  ],
+  "questions": [
+    {
+      "level": "N1",
+      "section": "読解（短文）",
+      "question": "人は、初めて会った相手を、その服装や話し方、表情といった外見から、瞬時に判断してしまうものだ。わずか数秒の印象が、その人への評価の枠組みを作り、後の情報までもその枠組みに合わせて解釈されてしまう。心理学ではこれを「初頭効果」と呼ぶが、その最初の印象が、必ずしもその人の本質を映しているわけではない。\nたとえば、無口で目を合わせようとしない人を、冷たい人間だと決めつけることがある。しかし、その沈黙の裏には、緊張や言葉を選ぶ慎重さ、聞き手への配慮が隠れていることも少なくない。反対に、笑顔が絶えず話し上手な人も、必ずしも誠実であるとは限らない。\n見た目による判断が危ういのは、それが一度定まると、なかなか覆らないからだ。人は、最初の印象に合う情報ばかりに目を向け、合わない情報は見過ごしたり、例外として片づけたりする傾向がある。こうして、誤った印象は確かめられることなく固定化され、やがて「あの人はそういう人だ」という確信に変わっていく。\nだからこそ、第一印象をすべて疑えというのではない。大切なのは、印象を一つの仮説として扱い、相手と向き合う中で、少しずつ修正していく姿勢である。判断を急がず、相手の言葉や行動を時間をかけて見ていくこと——それが、人を理解するための最も確かな方法なのではないだろうか。\n第一印象について、筆者の考えに合うものはどれか。",
+      "choices": [
+        "第一印象は、相手の本質を正しく映していることが多い。",
+        "第一印象は、後の情報によってすぐに修正される。",
+        "第一印象は、その後の情報の解釈に影響を与える枠組みを作る。",
+        "第一印象は、数秒で決まるため、信頼できないと筆者は断言している。"
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án ở đoạn 1 câu 2: わずか数秒の印象が、その人への評価の枠組みを作り、後の情報までもその枠組みに合わせて解釈されてしまう — ấn tượng vài giây tạo thành khuôn khổ đánh giá và chi phối cả cách diễn giải thông tin về sau. Lựa chọn 1 sai vì đoạn 1 câu 3 nói rõ ấn tượng đầu tiên 必ずしもその人の本質を映しているわけではない (chưa chắc phản ánh bản chất). Lựa chọn 2 sai vì đoạn 3 câu 1 nói ấn tượng một khi đã định hình thì なかなか覆らない (rất khó thay đổi), chứ không 'được sửa ngay'. Lựa chọn 4 sai vì đoạn 4 câu 1 nói 第一印象をすべて疑えというのではない — tác giả không hề 'khẳng định dứt khoát' rằng ấn tượng đầu tiên không đáng tin; ông chỉ nói nó chưa chắc đúng."
+    },
+    {
+      "level": "N1",
+      "section": "読解（短文）",
+      "question": "人は、初めて会った相手を、その服装や話し方、表情といった外見から、瞬時に判断してしまうものだ。わずか数秒の印象が、その人への評価の枠組みを作り、後の情報までもその枠組みに合わせて解釈されてしまう。心理学ではこれを「初頭効果」と呼ぶが、その最初の印象が、必ずしもその人の本質を映しているわけではない。\nたとえば、無口で目を合わせようとしない人を、冷たい人間だと決めつけることがある。しかし、その沈黙の裏には、緊張や言葉を選ぶ慎重さ、聞き手への配慮が隠れていることも少なくない。反対に、笑顔が絶えず話し上手な人も、必ずしも誠実であるとは限らない。\n見た目による判断が危ういのは、それが一度定まると、なかなか覆らないからだ。人は、最初の印象に合う情報ばかりに目を向け、合わない情報は見過ごしたり、例外として片づけたりする傾向がある。こうして、誤った印象は確かめられることなく固定化され、やがて「あの人はそういう人だ」という確信に変わっていく。\nだからこそ、第一印象をすべて疑えというのではない。大切なのは、印象を一つの仮説として扱い、相手と向き合う中で、少しずつ修正していく姿勢である。判断を急がず、相手の言葉や行動を時間をかけて見ていくこと——それが、人を理解するための最も確かな方法なのではないだろうか。\n無口な人について、筆者の考えに合うものはどれか。",
+      "choices": [
+        "無口な人は、冷たい人間だと決めつけるべきではない。",
+        "無口な人は、相手への配慮が足りないことが多い。",
+        "無口な人は、自分の気持ちを言葉にできないため、理解が難しい。",
+        "無口な人は、緊張している場合に限られる。"
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án ở đoạn 2 câu 1–2: たとえば、無口で目を合わせようとしない人を、冷たい人間だと決めつけることがある。しかし、その沈黙の裏には、緊張や、言葉を選ぶ慎重さ、聞き手への配慮が隠れていることも少なくない — việc vội kết luận người ít nói là lạnh lùng là một ví dụ cho cái sai của việc đánh giá qua vẻ bề ngoài, vì đằng sau sự im lặng có thể là căng thẳng, thận trọng hay quan tâm. Lựa chọn 2 ngược với bài: 配慮 (sự quan tâm) là một trong những thứ CÓ THỂ ẩn sau sự im lặng, chứ không phải thứ người ít nói 'thiếu'. Lựa chọn 3 không có trong bài: bài không hề nói người ít nói 'không diễn đạt được cảm xúc nên khó hiểu'. Lựa chọn 4 sai vì 緊張 chỉ là MỘT trong các khả năng (緊張や、慎重さ、配慮), bài không nói 'chỉ giới hạn ở trường hợp căng thẳng' — bẫy tuyệt đối hóa một ví dụ."
+    },
+    {
+      "level": "N1",
+      "section": "読解（短文）",
+      "question": "人は、初めて会った相手を、その服装や話し方、表情といった外見から、瞬時に判断してしまうものだ。わずか数秒の印象が、その人への評価の枠組みを作り、後の情報までもその枠組みに合わせて解釈されてしまう。心理学ではこれを「初頭効果」と呼ぶが、その最初の印象が、必ずしもその人の本質を映しているわけではない。\nたとえば、無口で目を合わせようとしない人を、冷たい人間だと決めつけることがある。しかし、その沈黙の裏には、緊張や言葉を選ぶ慎重さ、聞き手への配慮が隠れていることも少なくない。反対に、笑顔が絶えず話し上手な人も、必ずしも誠実であるとは限らない。\n見た目による判断が危ういのは、それが一度定まると、なかなか覆らないからだ。人は、最初の印象に合う情報ばかりに目を向け、合わない情報は見過ごしたり、例外として片づけたりする傾向がある。こうして、誤った印象は確かめられることなく固定化され、やがて「あの人はそういう人だ」という確信に変わっていく。\nだからこそ、第一印象をすべて疑えというのではない。大切なのは、印象を一つの仮説として扱い、相手と向き合う中で、少しずつ修正していく姿勢である。判断を急がず、相手の言葉や行動を時間をかけて見ていくこと——それが、人を理解するための最も確かな方法なのではないだろうか。\n「誤った印象」が固定化される理由として、筆者が述べているものはどれか。",
+      "choices": [
+        "人は、自分の印象に合わない情報を、すぐに訂正するからだ。",
+        "誤った印象は、相手の行動によってすぐに覆されるからだ。",
+        "第一印象は、時間をかけて確かめられることが多いからだ。",
+        "人は、自分の印象に合う情報ばかりに注目し、合わない情報を見過ごすからだ。"
+      ],
+      "answer": 3,
+      "explain_vi": "Đáp án ở đoạn 3 câu 2–3: 人は、最初の印象に合う情報ばかりに目を向け、合わない情報は見過ごしたり、例外として片づけたりする傾向がある。こうして、誤った印象は確かめられることなく固定化され、やがて「あの人はそういう人だ」という確信に変わっていく — ta chỉ chú ý thông tin phù hợp, bỏ qua thông tin trái ngược, nên ấn tượng sai không được kiểm chứng mà cố định thành niềm tin. Lựa chọn 1 ngược với bài: thông tin không phù hợp bị 見過ごす (bỏ qua), chứ không được 'sửa ngay'. Lựa chọn 2 ngược với đoạn 3 câu 1: 印象は一度定まると、なかなか覆らない (rất khó thay đổi). Lựa chọn 3 ngược với đoạn 3 câu 3: 誤った印象は確かめられることなく固定化される — ấn tượng sai KHÔNG được kiểm chứng, chứ không phải 'thường được kiểm chứng cẩn thận'."
+    },
+    {
+      "level": "N1",
+      "section": "読解（短文）",
+      "question": "人は、初めて会った相手を、その服装や話し方、表情といった外見から、瞬時に判断してしまうものだ。わずか数秒の印象が、その人への評価の枠組みを作り、後の情報までもその枠組みに合わせて解釈されてしまう。心理学ではこれを「初頭効果」と呼ぶが、その最初の印象が、必ずしもその人の本質を映しているわけではない。\nたとえば、無口で目を合わせようとしない人を、冷たい人間だと決めつけることがある。しかし、その沈黙の裏には、緊張や言葉を選ぶ慎重さ、聞き手への配慮が隠れていることも少なくない。反対に、笑顔が絶えず話し上手な人も、必ずしも誠実であるとは限らない。\n見た目による判断が危ういのは、それが一度定まると、なかなか覆らないからだ。人は、最初の印象に合う情報ばかりに目を向け、合わない情報は見過ごしたり、例外として片づけたりする傾向がある。こうして、誤った印象は確かめられることなく固定化され、やがて「あの人はそういう人だ」という確信に変わっていく。\nだからこそ、第一印象をすべて疑えというのではない。大切なのは、印象を一つの仮説として扱い、相手と向き合う中で、少しずつ修正していく姿勢である。判断を急がず、相手の言葉や行動を時間をかけて見ていくこと——それが、人を理解するための最も確かな方法なのではないだろうか。\n筆者が最も言いたいことは何か。",
+      "choices": [
+        "第一印象はすべて疑うべきであり、相手を信じてはいけない。",
+        "第一印象を一つの仮説として扱い、相手と向き合う中で少しずつ修正していくべきだ。",
+        "外見は人の全体を映す鏡であり、第一印象だけで十分に理解できる。",
+        "人を理解するには、相手の外見を細かく観察することが最も大切だ。"
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án ở đoạn 4 câu 2: 大切なのは、印象を一つの仮説として扱い、相手と向き合う中で、少しずつ修正していく姿勢である — đây là kết luận và lời khuyên của tác giả, nằm ở đoạn cuối. Lựa chọn 1 sai vì đoạn 4 câu 1 nói 第一印象をすべて疑えというのではない — tác giả KHÔNG bảo nghi ngờ mọi ấn tượng đầu tiên. Lựa chọn 3 sai vì đoạn 4 ngụ ý ngoại hình chỉ là MỘT MẶT (一面を映す鏡ではあるが、決して全体ではない — theo mạch đoạn 4; xem thêm đoạn 1 câu 3: ấn tượng chưa chắc phản ánh bản chất), nên 'chỉ cần ấn tượng đầu tiên là đủ hiểu' là ngược với toàn bài. Lựa chọn 4 sai vì đoạn 4 câu 3 khuyên 判断を急がず、相手の言葉や行動を時間をかけて見ていく — quan sát LỜI NÓI và HÀNH ĐỘNG theo thời gian, chứ không phải 'quan sát kỹ vẻ bề ngoài'."
+    }
+  ],
+  "study": {
+    "passage_title": "「『見た目』で人を判断することの危うさ」— Ấn tượng đầu tiên và cái bẫy của việc đánh giá con người qua vẻ bề ngoài",
+    "structure": "Tiểu luận ngắn 4 đoạn về cái bẫy của ấn tượng đầu tiên, theo mạch nêu hiện tượng → hai ví dụ đối lập → giải thích vì sao nguy hiểm → kết luận và lời khuyên. Đoạn 1 nêu hiện tượng: con người đánh giá người mới gặp ngay trong chớp mắt dựa vào vẻ bề ngoài như trang phục, cách nói chuyện, biểu cảm; ấn tượng chỉ trong vài giây đã tạo thành khuôn khổ đánh giá, khiến mọi thông tin về sau cũng bị diễn giải theo khuôn khổ đó; trong tâm lý học hiện tượng này gọi là hiệu ứng 初頭効果, nhưng ấn tượng đầu tiên chưa chắc đã phản ánh bản chất của người đó. Đoạn 2 đưa hai ví dụ đối lập: có khi ta vội kết luận người ít nói, không chịu nhìn vào mắt mình là người lạnh lùng, nhưng đằng sau sự im lặng đó không ít khi ẩn chứa căng thẳng, sự thận trọng khi chọn lời, hay sự quan tâm đến người nghe; ngược lại, người lúc nào cũng tươi cười và nói chuyện khéo léo cũng chưa chắc đã thành thật. Đoạn 3 giải thích vì sao việc đánh giá qua vẻ bề ngoài lại nguy hiểm: một khi ấn tượng đã định hình thì rất khó thay đổi, vì con người chỉ chú ý đến thông tin phù hợp với ấn tượng ban đầu và bỏ qua hoặc gạt sang một bên như ngoại lệ những thông tin không phù hợp; cứ thế ấn tượng sai lầm bị cố định lại mà không được kiểm chứng, rồi dần biến thành niềm tin chắc chắn rằng 'người đó là kiểu người như thế'. Đoạn 4 kết luận: điều tác giả muốn nói không phải là hãy nghi ngờ mọi ấn tượng đầu tiên; điều quan trọng là coi ấn tượng như một giả thuyết và điều chỉnh dần trong quá trình đối diện với đối phương; không vội phán xét mà dành thời gian quan sát lời nói và hành động — đó chẳng phải là cách chắc chắn nhất để thực sự hiểu một con người hay sao.",
+    "sentence_pairs": [
+      {
+        "para": 1,
+        "no": 1,
+        "ja": "{人|ひと}は、{初|はじ}めて{会|あ}った{相手|あいて}を、その{服装|ふくそう}や{話|はな}し{方|かた}、{表情|ひょうじょう}といった{外見|がいけん}から、{瞬時|しゅんじ}に{判断|はんだん}してしまうものだ。",
+        "vi": "Con người thường đánh giá người mới gặp lần đầu ngay trong chớp mắt, dựa vào vẻ bề ngoài như trang phục, cách nói chuyện hay biểu cảm của họ."
+      },
+      {
+        "para": 1,
+        "no": 2,
+        "ja": "わずか{数|すう}{秒|びょう}の{印象|いんしょう}が、その{人|ひと}への{評価|ひょうか}の{枠組|わくぐ}みを{作|つく}り、{後|あと}の{情報|じょうほう}までもその{枠組|わくぐ}みに{合|あ}わせて{解釈|かいしゃく}されてしまう。",
+        "vi": "Ấn tượng chỉ trong vài giây đã tạo nên một khuôn khổ đánh giá về người đó, và ngay cả những thông tin về sau cũng bị diễn giải theo khuôn khổ ấy."
+      },
+      {
+        "para": 1,
+        "no": 3,
+        "ja": "{心理|しんり}{学|がく}ではこれを「{初頭|しょとう}{効果|こうか}」と{呼|よ}ぶが、その{最初|さいしょ}の{印象|いんしょう}が、{必|かなら}ずしもその{人|ひと}の{本質|ほんしつ}を{映|うつ}しているわけではない。",
+        "vi": "Trong tâm lý học, hiện tượng này được gọi là 'hiệu ứng ấn tượng đầu tiên', nhưng ấn tượng đầu tiên đó chưa chắc đã phản ánh đúng bản chất của người đó."
+      },
+      {
+        "para": 2,
+        "no": 1,
+        "ja": "たとえば、{無口|むくち}で{目|め}を{合|あ}わせようとしない{人|ひと}を、{冷|つめ}たい{人間|にんげん}だと{決|き}めつけることがある。",
+        "vi": "Chẳng hạn, có khi ta vội kết luận rằng một người ít nói, không chịu nhìn thẳng vào mắt mình là một con người lạnh lùng."
+      },
+      {
+        "para": 2,
+        "no": 2,
+        "ja": "しかし、その{沈黙|ちんもく}の{裏|うら}には、{緊張|きんちょう}や{言葉|ことば}を{選|えら}ぶ{慎重|しんちょう}さ、{聞|き}き{手|きて}への{配慮|はいりょ}が{隠|かく}れていることも{少|すく}なくない。",
+        "vi": "Thế nhưng, đằng sau sự im lặng đó, không ít khi ẩn chứa sự căng thẳng, sự thận trọng trong việc lựa chọn lời nói, hay sự quan tâm đến người nghe."
+      },
+      {
+        "para": 2,
+        "no": 3,
+        "ja": "{反対|はんたい}に、{笑顔|えがお}が{絶|た}えず{話|はな}し{上手|じょうず}な{人|ひと}も、{必|かなら}ずしも{誠実|せいじつ}であるとは{限|かぎ}らない。",
+        "vi": "Ngược lại, một người lúc nào cũng tươi cười và nói chuyện khéo léo cũng chưa chắc đã là người thành thật."
+      },
+      {
+        "para": 3,
+        "no": 1,
+        "ja": "{見|み}た{目|め}による{判断|はんだん}が{危|あや}ういのは、それが{一|いち}{度|ど}{定|さだ}まると、なかなか{覆|くつがえ}らないからだ。",
+        "vi": "Việc đánh giá dựa trên vẻ bề ngoài rất nguy hiểm, bởi một khi nó đã hình thành thì rất khó thay đổi."
+      },
+      {
+        "para": 3,
+        "no": 2,
+        "ja": "{人|ひと}は、{最初|さいしょ}の{印象|いんしょう}に{合|あ}う{情報|じょうほう}ばかりに{目|め}を{向|む}け、{合|あ}わない{情報|じょうほう}は{見過|みす}ごしたり、{例外|れいがい}として{片|かた}づけたりする{傾向|けいこう}がある。",
+        "vi": "Con người có xu hướng chỉ chú ý đến những thông tin phù hợp với ấn tượng ban đầu của mình, còn những thông tin không phù hợp thì bỏ qua hoặc gạt sang một bên như một ngoại lệ."
+      },
+      {
+        "para": 3,
+        "no": 3,
+        "ja": "こうして、{誤|あやま}った{印象|いんしょう}は{確|たし}かめられることなく{固定|こてい}{化|か}され、やがて「あの{人|ひと}はそういう{人|ひと}だ」という{確信|かくしん}に{変|か}わっていく。",
+        "vi": "Cứ như vậy, ấn tượng sai lầm sẽ bị cố định lại mà không hề được kiểm chứng, rồi dần dần biến thành một niềm tin chắc chắn rằng 'người đó là kiểu người như thế'."
+      },
+      {
+        "para": 4,
+        "no": 1,
+        "ja": "だからこそ、{第|だい}{一|いち}{印象|いんしょう}をすべて{疑|うたが}えというのではない。",
+        "vi": "Chính vì vậy, điều tác giả muốn nói không phải là hãy nghi ngờ mọi ấn tượng đầu tiên."
+      },
+      {
+        "para": 4,
+        "no": 2,
+        "ja": "{大切|たいせつ}なのは、{印象|いんしょう}を{一|ひと}つの{仮説|かせつ}として{扱|あつか}い、{相手|あいて}と{向|む}き{合|きあ}う{中|なか}で、{少|すこ}しずつ{修正|しゅうせい}していく{姿勢|しせい}である。",
+        "vi": "Điều quan trọng là hãy coi ấn tượng như một giả thuyết, và trong quá trình đối diện với đối phương, dần dần điều chỉnh nó."
+      },
+      {
+        "para": 4,
+        "no": 3,
+        "ja": "{判断|はんだん}を{急|いそ}がず、{相手|あいて}の{言葉|ことば}や{行動|こうどう}を{時間|じかん}をかけて{見|み}ていくこと——それが、{人|ひと}を{理解|りかい}するための{最|もっと}も{確|たし}かな{方法|ほうほう}なのではないだろうか。",
+        "vi": "Không vội vàng phán xét, mà dành thời gian để quan sát lời nói và hành động của đối phương — đó chẳng phải là cách chắc chắn nhất để thực sự hiểu một con người hay sao."
+      }
+    ],
+    "answer_key": "③①④②",
+    "per_question": [
+      {
+        "q": 1,
+        "answer": 2,
+        "locator": "Đ1②③",
+        "options": [
+          {
+            "text": "第一印象は、相手の本質を正しく映していることが多い。",
+            "verdict": "SAI",
+            "reason": "Ngược với đoạn 1 câu 3: その最初の印象が、必ずしもその人の本質を映しているわけではない — ấn tượng đầu tiên CHƯA CHẮC đã phản ánh bản chất của người đó. Lựa chọn này biến 'chưa chắc đúng' thành 'thường là đúng'. Bẫy đảo ngược mức độ chắc chắn."
+          },
+          {
+            "text": "第一印象は、後の情報によってすぐに修正される。",
+            "verdict": "SAI",
+            "reason": "Ngược với đoạn 3 câu 1: 印象は一度定まると、なかなか覆らない — một khi ấn tượng đã định hình thì RẤT KHÓ thay đổi, chứ không 'được sửa ngay nhờ thông tin về sau'. Thông tin về sau thậm chí còn bị diễn giải theo khuôn khổ của ấn tượng đầu tiên (đoạn 1 câu 2). Bẫy đảo ngược hướng tác động."
+          },
+          {
+            "text": "第一印象は、その後の情報の解釈に影響を与える枠組みを作る。",
+            "verdict": "ĐÚNG",
+            "reason": "Trùng khớp đoạn 1 câu 2: わずか数秒の印象が、その人への評価の枠組みを作り、後の情報までもその枠組みに合わせて解釈されてしまう — ấn tượng vài giây tạo thành khuôn khổ đánh giá và chi phối cả cách diễn giải thông tin về sau. Đây là nhận định trực tiếp của tác giả về ấn tượng đầu tiên."
+          },
+          {
+            "text": "第一印象は、数秒で決まるため、信頼できないと筆者は断言している。",
+            "verdict": "SAI",
+            "reason": "Phóng đại quá mức: tác giả chỉ nói ấn tượng đầu tiên 'chưa chắc' phản ánh bản chất (必ずしも〜わけではない, đoạn 1 câu 3) và ở đoạn 4 câu 1 còn nói 第一印象をすべて疑えというのではない — KHÔNG phải hãy nghi ngờ mọi ấn tượng đầu tiên. Tác giả không hề 'khẳng định dứt khoát' (断言) rằng nó không đáng tin. Bẫy biến phủ định một phần thành phủ định hoàn toàn."
+          }
+        ]
+      },
+      {
+        "q": 2,
+        "answer": 0,
+        "locator": "Đ2①②",
+        "options": [
+          {
+            "text": "無口な人は、冷たい人間だと決めつけるべきではない。",
+            "verdict": "ĐÚNG",
+            "reason": "Trùng với ý đoạn 2 câu 1–2: たとえば、無口で目を合わせようとしない人を、冷たい人間だと決めつけることがある。しかし、その沈黙の裏には、緊張や、言葉を選ぶ慎重さ、聞き手への配慮が隠れていることも少なくない — việc kết luận người ít nói là lạnh lùng được đưa ra như một VÍ DỤ cho cái sai của việc đánh giá qua vẻ bề ngoài, vì đằng sau sự im lặng có thể là căng thẳng, thận trọng hay quan tâm."
+          },
+          {
+            "text": "無口な人は、相手への配慮が足りないことが多い。",
+            "verdict": "SAI",
+            "reason": "Ngược với đoạn 2 câu 2: 聞き手への配慮 (sự quan tâm đến người nghe) là một trong những thứ CÓ THỂ ẩn sau sự im lặng của người ít nói. Lựa chọn này gán cho người ít nói đúng cái mà bài nói họ CÓ THỂ có. Bẫy đảo ngược nội dung ví dụ."
+          },
+          {
+            "text": "無口な人は、自分の気持ちを言葉にできないため、理解が難しい。",
+            "verdict": "SAI",
+            "reason": "Không có trong bài: bài không hề nói người ít nói 'không diễn đạt được cảm xúc' hay 'khó hiểu vì không nói được'. Bài chỉ nói đằng sau sự im lặng có thể là căng thẳng, thận trọng khi chọn lời, hay quan tâm đến người nghe. Bẫy bịa thêm lý do không có trong bài."
+          },
+          {
+            "text": "無口な人は、緊張している場合に限られる。",
+            "verdict": "SAI",
+            "reason": "Tuyệt đối hóa một ví dụ: đoạn 2 câu 2 liệt kê BA khả năng đằng sau sự im lặng — 緊張や、言葉を選ぶ慎重さ、聞き手への配慮. 緊張 chỉ là một trong số đó, bài không nói 'chỉ giới hạn ở trường hợp căng thẳng'. Bẫy biến một ví dụ thành điều kiện duy nhất."
+          }
+        ]
+      },
+      {
+        "q": 3,
+        "answer": 3,
+        "locator": "Đ3②③",
+        "options": [
+          {
+            "text": "人は、自分の印象に合わない情報を、すぐに訂正するからだ。",
+            "verdict": "SAI",
+            "reason": "Ngược với đoạn 3 câu 2: 合わない情報は見過ごしたり、例外として片づけたりする — thông tin không phù hợp bị BỎ QUA hoặc gạt sang một bên như ngoại lệ, chứ không được 'sửa ngay'. Bẫy đảo ngược hành vi của con người trước thông tin trái ngược."
+          },
+          {
+            "text": "誤った印象は、相手の行動によってすぐに覆されるからだ。",
+            "verdict": "SAI",
+            "reason": "Ngược với đoạn 3 câu 1: 印象は一度定まると、なかなか覆らない — ấn tượng một khi đã định hình thì RẤT KHÓ thay đổi. Lựa chọn này nói ngược lại hoàn toàn với lý do tác giả đưa ra. Bẫy đảo ngược."
+          },
+          {
+            "text": "第一印象は、時間をかけて確かめられることが多いからだ。",
+            "verdict": "SAI",
+            "reason": "Ngược với đoạn 3 câu 3: 誤った印象は確かめられることなく固定化され — ấn tượng sai bị cố định lại MÀ KHÔNG HỀ ĐƯỢC KIỂM CHỨNG. Lựa chọn này biến 'không được kiểm chứng' thành 'thường được kiểm chứng cẩn thận'. Bẫy đảo ngược."
+          },
+          {
+            "text": "人は、自分の印象に合う情報ばかりに注目し、合わない情報を見過ごすからだ。",
+            "verdict": "ĐÚNG",
+            "reason": "Trùng khớp đoạn 3 câu 2–3: 人は、最初の印象に合う情報ばかりに目を向け、合わない情報は見過ごしたり、例外として片づけたりする傾向がある。こうして、誤った印象は確かめられることなく固定化される — chính vì ta chỉ chú ý thông tin phù hợp và bỏ qua thông tin trái ngược nên ấn tượng sai không được kiểm chứng mà cố định lại."
+          }
+        ]
+      },
+      {
+        "q": 4,
+        "answer": 1,
+        "locator": "Đ4①②③",
+        "options": [
+          {
+            "text": "第一印象はすべて疑うべきであり、相手を信じてはいけない。",
+            "verdict": "SAI",
+            "reason": "Ngược với đoạn 4 câu 1: 第一印象をすべて疑えというのではない — điều tác giả muốn nói KHÔNG phải là hãy nghi ngờ mọi ấn tượng đầu tiên. Lựa chọn này biến lời khuyên 'coi ấn tượng như giả thuyết' thành mệnh lệnh 'nghi ngờ tất cả, đừng tin ai'. Bẫy phóng đại kết luận."
+          },
+          {
+            "text": "第一印象を一つの仮説として扱い、相手と向き合う中で少しずつ修正していくべきだ。",
+            "verdict": "ĐÚNG",
+            "reason": "Trùng khớp đoạn 4 câu 2: 大切なのは、印象を一つの仮説として扱い、相手と向き合う中で、少しずつ修正していく姿勢である — đây chính là kết luận và lời khuyên của tác giả, nằm ở đoạn cuối, và là đáp án cho câu hỏi 'tác giả muốn nói nhất'."
+          },
+          {
+            "text": "外見は人の全体を映す鏡であり、第一印象だけで十分に理解できる。",
+            "verdict": "SAI",
+            "reason": "Ngược với toàn bài: đoạn 1 câu 3 nói ấn tượng đầu tiên chưa chắc phản ánh bản chất (本質を映しているわけではない), và đoạn 4 câu 3 khuyên không vội phán xét mà dành thời gian quan sát lời nói và hành động — nghĩa là ngoại hình chỉ là MỘT MẶT, không bao giờ là toàn bộ. 'Chỉ cần ấn tượng đầu tiên là đủ hiểu' đi ngược lại luận điểm chính của bài. Bẫy lấy ý đúng một nửa (ngoại hình có phản ánh một phần) rồi kết luận ngược."
+          },
+          {
+            "text": "人を理解するには、相手の外見を細かく観察することが最も大切だ。",
+            "verdict": "SAI",
+            "reason": "Ngược với đoạn 4 câu 3: 判断を急がず、相手の言葉や行動を時間をかけて見ていくこと — tác giả khuyên quan sát LỜI NÓI và HÀNH ĐỘNG theo thời gian, chứ không phải 'quan sát kỹ vẻ bề ngoài'. Cả bài phê phán việc đánh giá qua ngoại hình, nên một lựa chọn đề cao quan sát ngoại hình không thể là ý chính. Bẫy đổi đối tượng quan sát."
+          }
+        ]
+      }
+    ],
+    "vocab": [
+      {
+        "word": "{初頭|しょとう}{効果|こうか}",
+        "reading": "しょとうこうか",
+        "hanviet": "Sơ Đầu Hiệu Quả",
+        "vi": "hiệu ứng ấn tượng đầu tiên (ấn tượng ban đầu chi phối cách đánh giá về sau)"
+      },
+      {
+        "word": "{枠組|わくぐ}み",
+        "reading": "わくぐみ",
+        "hanviet": "Khuông Tổ",
+        "vi": "khuôn khổ, khung (ở đây: khuôn khổ đánh giá mà ấn tượng đầu tiên tạo ra)"
+      },
+      {
+        "word": "{本質|ほんしつ}",
+        "reading": "ほんしつ",
+        "hanviet": "Bản Chất",
+        "vi": "bản chất, thực chất của con người hay sự vật"
+      },
+      {
+        "word": "{決|き}めつける",
+        "reading": "きめつける",
+        "hanviet": "Quyết",
+        "vi": "vội kết luận, áp đặt một cách võ đoán (người ít nói = người lạnh lùng)"
+      },
+      {
+        "word": "{沈黙|ちんもく}",
+        "reading": "ちんもく",
+        "hanviet": "Trầm Mặc",
+        "vi": "sự im lặng (đằng sau sự im lặng có thể là căng thẳng hay quan tâm)"
+      },
+      {
+        "word": "{配慮|はいりょ}",
+        "reading": "はいりょ",
+        "hanviet": "Phối Lự",
+        "vi": "sự quan tâm, chu đáo đến người khác (聞き手への配慮: quan tâm đến người nghe)"
+      },
+      {
+        "word": "{誠実|せいじつ}",
+        "reading": "せいじつ",
+        "hanviet": "Thành Thực",
+        "vi": "sự thành thật, chân thành (người hay cười chưa chắc đã誠実)"
+      },
+      {
+        "word": "{固定|こてい}{化|か}",
+        "reading": "こていか",
+        "hanviet": "Cố Định Hóa",
+        "vi": "sự cố định hóa, đóng cứng lại (ấn tượng sai bị固定化 mà không được kiểm chứng)"
+      },
+      {
+        "word": "{確信|かくしん}",
+        "reading": "かくしん",
+        "hanviet": "Xác Tín",
+        "vi": "niềm tin chắc chắn ('người đó là kiểu người như thế' thành確信)"
+      },
+      {
+        "word": "{仮説|かせつ}",
+        "reading": "かせつ",
+        "hanviet": "Giả Thuyết",
+        "vi": "giả thuyết (hãy coi ấn tượng như một仮説 rồi điều chỉnh dần)"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "〜てしまう",
+        "vi": "…mất / …luôn (diễn tả việc xảy ra ngoài ý muốn, hoặc hoàn tất một cách dứt khoát: đánh giá ngay trong chớp mắt, không kịp suy nghĩ)",
+        "in_text": "人は、初めて会った相手を、その服装や話し方、表情といった外見から、瞬時に判断してしまうものだ。"
+      },
+      {
+        "pattern": "必ずしも〜とは限らない / 〜わけではない",
+        "vi": "chưa chắc đã… / không hẳn là… (phủ định MỘT PHẦN, không phủ định hoàn toàn: ấn tượng đầu tiên chưa chắc phản ánh bản chất)",
+        "in_text": "その最初の印象が、必ずしもその人の本質を映しているわけではない。"
+      },
+      {
+        "pattern": "〜というのではない",
+        "vi": "không phải là… (phủ định cách hiểu sai về ý mình: điều muốn nói KHÔNG phải là hãy nghi ngờ mọi ấn tượng đầu tiên)",
+        "in_text": "だからこそ、第一印象をすべて疑えというのではない。"
+      },
+      {
+        "pattern": "〜ばかりに",
+        "vi": "chỉ… (nhấn mạnh sự thiên lệch: chỉ chú ý đến thông tin phù hợp với ấn tượng ban đầu)",
+        "in_text": "人は、最初の印象に合う情報ばかりに目を向け、合わない情報は見過ごしたり、例外として片づけたりする傾向がある。"
+      }
+    ],
+    "compare": [
+      {
+        "pattern": "Nhóm phủ định một phần: 〜とは限らない / 〜わけではない / 〜というわけではない",
+        "rows": [
+          {
+            "form": "〜とは限らない",
+            "join": "Vる・Aい・Naだ・Nだ + とは限らない",
+            "vi": "chưa chắc đã…",
+            "diff": "Phủ định MỘT PHẦN, mang nghĩa 'không phải lúc nào cũng vậy': người hay cười CHƯA CHẮC đã thành thật — vẫn có thể thành thật, chỉ là không đảm bảo. Khác với 〜わけではない (phủ định một SUY LUẬN cụ thể: 'không phải là…') và 〜というわけではない (phủ định một CÁCH HIỂU hay lời đồn: 'không phải là người ta vẫn nói…'), 〜とは限らない phủ định TÍNH TẤT YẾU của một quy luật chung.",
+            "example_ja": "{笑顔|えがお}が{絶|た}えず{話|はな}し{上手|じょうず}な{人|ひと}も、{必|かなら}ずしも{誠実|せいじつ}であるとは{限|かぎ}らない。",
+            "example_vi": "Một người lúc nào cũng tươi cười và nói chuyện khéo léo cũng chưa chắc đã là người thành thật."
+          },
+          {
+            "form": "〜わけではない",
+            "join": "Vる・Aい・Naな・Nの + わけではない",
+            "vi": "không phải là… (như đã suy luận)",
+            "diff": "Phủ định một SUY LUẬN hay kết luận mà người nghe có thể rút ra: 'không phải là như anh nghĩ đâu'. Khác với 〜とは限らない (phủ định tính tất yếu của quy luật chung) và 〜というわけではない (phủ định một cách hiểu lan truyền), 〜わけではない nhắm vào MỘT SUY LUẬN CỤ THỂ trong ngữ cảnh: ấn tượng đầu tiên 'không phải là' phản ánh bản chất.",
+            "example_ja": "その{最初|さいしょ}の{印象|いんしょう}が、{必|かなら}ずしもその{人|ひと}の{本質|ほんしつ}を{映|うつ}しているわけではない。",
+            "example_vi": "Ấn tượng đầu tiên đó chưa chắc đã phản ánh đúng bản chất của người đó."
+          },
+          {
+            "form": "〜というわけではない",
+            "join": "Vる・Aい・Naだ・Nだ + というわけではない",
+            "vi": "không phải là… (như người ta vẫn hiểu)",
+            "diff": "Phủ định một CÁCH HIỂU hay một lời đồn đang lan truyền, rồi thường đi kèm với lời đính chính ở vế sau ('…mà là…'): 'không phải là hãy nghi ngờ tất cả, mà là hãy coi nó như giả thuyết'. Khác với 〜とは限らない (phủ định quy luật chung) và 〜わけではない (phủ định một suy luận cụ thể), 〜というわけではない mang sắc thái ĐÍNH CHÍNH một hiểu lầm phổ biến, và gần như luôn có vế sau giải thích ý đúng.",
+            "example_ja": "{第|だい}{一|いち}{印象|いんしょう}をすべて{疑|うたが}えというのではない。",
+            "example_vi": "Điều muốn nói không phải là hãy nghi ngờ mọi ấn tượng đầu tiên."
+          }
+        ]
+      },
+      {
+        "pattern": "Nhóm nhấn mạnh nguyên nhân: 〜からこそ / 〜ゆえに / 〜ばかりに",
+        "rows": [
+          {
+            "form": "〜からこそ",
+            "join": "Vる・Aい・Naだ・Nだ + からこそ",
+            "vi": "chính vì… nên…",
+            "diff": "NHẤN MẠNH lý do: 'CHÍNH VÌ lý do đó nên mới có kết luận này'. だからこそ trong bài nối đoạn 3 (ấn tượng sai rất nguy hiểm) với đoạn 4 (kết luận: hãy coi ấn tượng như giả thuyết). Khác với 〜ゆえに (trang trọng, chỉ nguyên nhân khách quan) và 〜ばかりに (nhấn mạnh nguyên nhân TIÊU CỰC, dẫn đến kết quả xấu), 〜からこそ nhấn mạnh TÍNH THUYẾT PHỤC của lý do — lý do này đủ mạnh để dẫn đến kết luận.",
+            "example_ja": "{見|み}た{目|め}による{判断|はんだん}は{危|あや}うい。だからこそ、{印象|いんしょう}を{一|ひと}つの{仮説|かせつ}として{扱|あつか}うべきだ。",
+            "example_vi": "Việc đánh giá qua vẻ bề ngoài rất nguy hiểm. Chính vì vậy, nên coi ấn tượng như một giả thuyết."
+          },
+          {
+            "form": "〜ゆえに",
+            "join": "Vる・Aい・Naである・Nである + ゆえに",
+            "vi": "vì… nên… / do đó",
+            "diff": "Chỉ nguyên nhân một cách TRANG TRỌNG, văn viết, thường dùng trong luận văn hay văn bản chính thức: 'do đó, vì lý do đó'. Khác với 〜からこそ (nhấn mạnh cảm xúc, mang sắc thái thuyết phục, dùng được cả trong văn nói) và 〜ばかりに (chỉ nguyên nhân tiêu cực), 〜ゆえに trung tính và trang trọng, chỉ đơn thuần nêu quan hệ nhân-quả khách quan, không nhấn mạnh cũng không mang nghĩa xấu.",
+            "example_ja": "{第|だい}{一|いち}{印象|いんしょう}は{一|いち}{度|ど}{定|さだ}まると{覆|くつがえ}りにくいゆえに、{判断|はんだん}を{急|いそ}ぐべきではない。",
+            "example_vi": "Vì ấn tượng đầu tiên một khi đã định hình thì khó thay đổi, nên không nên vội vàng phán xét."
+          },
+          {
+            "form": "〜ばかりに",
+            "join": "Vた・N + ばかりに",
+            "vi": "chỉ vì… (mà dẫn đến kết quả xấu)",
+            "diff": "Nhấn mạnh nguyên nhân TIÊU CỰC, dẫn đến kết quả xấu, mang sắc thái hối tiếc: 'chỉ vì… mà…'. Khác với 〜からこそ (nhấn mạnh lý do để thuyết phục, kết quả có thể tốt) và 〜ゆえに (trung tính, trang trọng), 〜ばかりに luôn gắn với một KẾT QUẢ ĐÁNG TIẾC: chỉ vì tin vào ấn tượng đầu tiên mà đánh mất cơ hội hiểu một con người. Hay gặp ở dạng: 〜たばかりに (chỉ vì đã…).",
+            "example_ja": "{第|だい}{一|いち}{印象|いんしょう}を{信|しん}じたばかりに、{相手|あいて}の{本当|ほんと}の{姿|すがた}を{見逃|みのが}してしまった。",
+            "example_vi": "Chỉ vì tin vào ấn tượng đầu tiên mà tôi đã bỏ lỡ con người thật của đối phương."
+          }
+        ]
+      }
+    ]
+  }
+}
