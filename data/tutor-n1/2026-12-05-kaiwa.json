@@ -1,0 +1,534 @@
+{
+  "lesson": 49,
+  "topic": "Buổi tập phục hồi chức năng ở day service — đo huyết áp và kiểm tra sức khỏe trước khi tập, hướng dẫn cụ tập với máy tập, ghi chép tiến độ và trao đổi với người nhà về bài tập ở nhà",
+  "summary": "Bối cảnh: một buổi sáng ở day service, 鈴木さん có lịch tập phục hồi chức năng (機能訓練・リハビリ). Bài luyện kỹ năng mà năm bài kaigo trước chưa đụng tới: kiểm tra sức khỏe trước khi tập (đo huyết áp, hỏi giấc ngủ đêm qua) rồi mới quyết định có tập hay không và tập nặng đến đâu; hướng dẫn cụ tập với máy tập (ペダル, 平行棒) bằng lời nói chậm rãi, từng bước một; động viên cụ khi cụ mệt và muốn bỏ giữa chừng — giảm mục tiêu xuống con số cụ thể thay vì hô khẩu hiệu; ghi chép tiến độ bằng con số để so sánh với tuần trước; và trao đổi với người nhà lúc đưa cụ về — hướng dẫn một bài tập nhẹ có thể làm ở nhà kèm lời dặn an toàn. Thanh điệu chuyển rõ theo đối tượng: kính ngữ ấm áp, chậm rãi với 鈴木さん; suồng sã, rút gọn với đồng nghiệp 莉子; lịch sự ngắn gọn với 山田主任 khi báo cáo huyết áp và nghe dặn dò; khiêm nhường, cẩn trọng với ご家族 vì mình đang giao lại một phần việc chăm sóc cho họ. Điểm khó/điểm mới so với các bài kaigo trước: cách từ chối khéo một buổi tập nếu huyết áp bất thường (chưa xảy ra trong bài nhưng là nguyên tắc nền), cách khen cụ bằng bằng chứng cụ thể (so với hôm qua, so với tuần trước) thay vì khen chung chung, cách rút lui đúng lúc khi cụ mệt mà vẫn giữ được tiến độ, và cách hướng dẫn bài tập ở nhà sao cho người nhà làm được ngay mà không cần dụng cụ chuyên môn.",
+  "scenes": [
+    {
+      "title": "Hội thoại 1（buổi sáng kiểm tra sức khỏe trước khi tập）",
+      "stage": "（Buổi sáng ở day service, trước giờ tập phục hồi chức năng. 拓海 và 莉子 chuẩn bị máy tập và dụng cụ, đo huyết áp cho 鈴木さん, hỏi thăm sức khỏe đêm qua, rồi báo cáo với 山田主任 để quyết định cường độ tập hôm nay.）",
+      "lines": [
+        {
+          "speaker": "莉子",
+          "ja": "{拓海|たくみ}くん、{今日|きょう}のリハビリ、{鈴木|すずき}さんからだよね。{血圧|けつあつ}、{測|はか}った？",
+          "vi": "Takumi này, buổi tập phục hồi hôm nay bắt đầu với bác Suzuki đúng không. Đo huyết áp chưa?"
+        },
+        {
+          "speaker": "拓海",
+          "ja": "うん、{今|いま}から{測|はか}るよ。{鈴木|すずき}さん、{今日|きょう}の{調子|ちょうし}はどうですか。よく{眠|ねむ}れましたか。",
+          "vi": "Ừ, tớ đo ngay đây. Bác Suzuki, hôm nay sức khỏe bác thế nào ạ. Đêm qua bác ngủ ngon không ạ?"
+        },
+        {
+          "speaker": "鈴木さん",
+          "ja": "おはよう。まあまあだよ。{昨日|きのう}の{夜|よる}は、ちょっと{足|あし}がだるくてね。",
+          "vi": "Chào buổi sáng. Cũng tạm tạm thôi. Đêm qua chân hơi mỏi."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "そうですか。じゃあ、まず{血圧|けつあつ}を{測|はか}らせてくださいね。{腕|うで}を、こっちに{出|だ}してもらえますか。",
+          "vi": "Vậy ạ. Thế thì trước hết cho cháu đo huyết áp cho bác nhé. Bác đưa tay ra bên này giúp cháu được không ạ?"
+        },
+        {
+          "speaker": "鈴木さん",
+          "ja": "はいはい。いつも{通|とお}りだよ。{上|うえ}が{百|ひゃく}{三十|さんじゅう}くらいかな。",
+          "vi": "Ừ ừ. Như mọi khi thôi mà. Huyết áp trên chắc khoảng 130 nhỉ."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "{拓海|たくみ}くん、{血圧|けつあつ}{計|けい}、こっちにあるよ。あ、{鈴木|すずき}さん、{腕|うで}まくり、{手伝|てつだ}いましょうか。",
+          "vi": "Takumi này, máy đo huyết áp ở đây này. À, bác Suzuki, để cháu giúp bác xắn tay áo lên nhé."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "{鈴木|すずき}さん、{百|ひゃく}{二十|にじゅう}{八|はち}の{七十|ななじゅう}{八|はち}です。いつもと{同|おな}じくらいですね。{今日|きょう}も、リハビリできますよ。",
+          "vi": "Bác Suzuki, 128 trên 78 ạ. Cũng tầm như mọi khi ạ. Hôm nay bác vẫn tập được ạ."
+        },
+        {
+          "speaker": "鈴木さん",
+          "ja": "ほんとかい。よかった。{今日|きょう}は、{歩|ある}く{練習|れんしゅう}、がんばるよ。",
+          "vi": "Thật không đấy. May quá. Hôm nay bác sẽ cố tập đi bộ."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "{主任|しゅにん}、{鈴木|すずき}さんの{血圧|けつあつ}、{百|ひゃく}{二十|にじゅう}{八|はち}の{七十|ななじゅう}{八|はち}です。{体調|たいちょう}も、いつも{通|とお}りです。",
+          "vi": "Sếp ơi, huyết áp bác Suzuki là 128 trên 78 ạ. Sức khỏe bác cũng như mọi khi ạ."
+        },
+        {
+          "speaker": "山田主任",
+          "ja": "そうか。じゃあ、{今日|きょう}のリハビリ、{予定|よてい}{通|とお}りでいこう。ただ、{足|あし}がだるいって{言|い}ってたから、{無理|むり}しないようにね。",
+          "vi": "Vậy à. Thế thì buổi tập hôm nay cứ theo kế hoạch nhé. Nhưng mà bác có nói là chân mỏi, nên đừng để bác cố quá sức nhé."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "{分|わ}かりました。ペダルは、{軽|かる}めから{始|はじ}めます。{平行|へいこう}{棒|ぼう}のほうも、{準備|じゅんび}しておきますね。",
+          "vi": "Cháu hiểu rồi ạ. Máy đạp chân thì cháu sẽ bắt đầu từ mức nhẹ ạ. Bên thanh song song cháu cũng chuẩn bị sẵn ạ."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "うん、わたし、ペダルのほう、セットしとくね。タオルとお{水|みず}も、{用意|ようい}しといたよ。",
+          "vi": "Ừ, tớ chuẩn bị máy đạp chân trước nhé. Khăn với nước tớ cũng chuẩn bị sẵn rồi."
+        }
+      ]
+    },
+    {
+      "title": "Hội thoại 2（hướng dẫn cụ tập với máy tập）",
+      "stage": "（Phòng tập phục hồi chức năng, buổi sáng. 拓海 hướng dẫn 鈴木さん đạp ペダル rồi tập đi với 平行棒. Giữa buổi cụ mệt và muốn bỏ, 拓海 động viên cụ làm thêm vài lần rồi khen cụ thể khi cụ làm xong.）",
+      "lines": [
+        {
+          "speaker": "拓海",
+          "ja": "{鈴木|すずき}さん、まずペダルからいきましょうか。ゆっくりでいいですよ。{十|じゅう}{回|かい}、{数|かぞ}えながらね。",
+          "vi": "Bác Suzuki, mình bắt đầu với máy đạp chân trước nhé. Cứ từ từ là được ạ. Bác vừa đạp vừa đếm mười lần nhé."
+        },
+        {
+          "speaker": "鈴木さん",
+          "ja": "うん、わかったよ。……ふう、もう{五|ご}{回|かい}で、{足|あし}が{重|おも}いよ。",
+          "vi": "Ừ, bác biết rồi. ……Phù, mới năm lần mà chân đã nặng rồi."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "{大丈夫|だいじょうぶ}ですよ、{鈴木|すずき}さん。ゆっくりでいいんです。{息|いき}を{止|と}めないで、ふうって{吐|は}きながらね。",
+          "vi": "Không sao đâu ạ, bác Suzuki. Cứ từ từ là được ạ. Bác đừng nín thở, vừa thở ra phù một cái vừa đạp nhé."
+        },
+        {
+          "speaker": "鈴木さん",
+          "ja": "{拓海|たくみ}くん、{今日|きょう}はここまでにしないかい。ちょっと{疲|つか}れちゃったよ。",
+          "vi": "Takumi này, hôm nay mình dừng ở đây được không. Bác hơi mệt mất rồi."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "あと{三|さん}{回|かい}だけ、がんばりませんか。ゆっくりでいいですから。ほら、もう{少|すこ}しですよ。",
+          "vi": "Bác cố thêm ba lần nữa thôi nhé. Cứ từ từ là được ạ. Này, còn một chút nữa thôi ạ."
+        },
+        {
+          "speaker": "鈴木さん",
+          "ja": "……うん、わかった。あと{三|さん}{回|かい}だけだよ。……よし、できたよ。",
+          "vi": "……Ừ, bác biết rồi. Chỉ ba lần nữa thôi đấy nhé. ……Được rồi, xong rồi này."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "{鈴木|すずき}さん、すごいじゃないですか。{昨日|きのう}より、{足|あし}の{動|うご}き、スムーズですよ。",
+          "vi": "Bác Suzuki, bác giỏi quá đấy ạ. So với hôm qua, chân bác cử động trơn tru hơn hẳn ạ."
+        },
+        {
+          "speaker": "鈴木さん",
+          "ja": "ほんとかい。そう{言|い}ってもらえると、うれしいよ。もう{少|すこ}し、がんばってみるよ。",
+          "vi": "Thật không đấy. Nghe cháu nói thế bác vui lắm. Bác cố thêm một chút nữa xem sao."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "じゃあ、{次|つぎ}は{平行|へいこう}{棒|ぼう}で、{歩|ある}く{練習|れんしゅう}をしましょう。わたしの{肩|かた}に、{手|て}を{置|お}いてくださいね。ゆっくり、{一|いち}{歩|ぽ}ずつ。",
+          "vi": "Vậy thì tiếp theo mình tập đi với thanh song song nhé. Bác đặt tay lên vai cháu nhé. Từ từ thôi, từng bước một ạ."
+        },
+        {
+          "speaker": "鈴木さん",
+          "ja": "うん、こうかい。……{一歩|いっぽ}、また{一|いち}{歩|ぽ}。ああ、{今日|きょう}は、{足|あし}がよく{動|うご}く{気|き}がするよ。",
+          "vi": "Ừ, thế này phải không. ……Một bước, lại một bước. Chà, hôm nay bác thấy chân cử động tốt hơn hẳn."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "そうです、そうです。その{調子|ちょうし}です。{疲|つか}れたら、すぐ{言|い}ってくださいね。{無理|むり}はしないでください。",
+          "vi": "Đúng rồi ạ, đúng rồi ạ. Cứ giữ nhịp này ạ. Mệt thì bác nói ngay với cháu nhé. Đừng cố quá sức ạ."
+        },
+        {
+          "speaker": "鈴木さん",
+          "ja": "ありがとう。{拓海|たくみ}くんがいると、{安心|あんしん}して{歩|ある}けるよ。",
+          "vi": "Cảm ơn cháu. Có Takumi ở đây bác mới yên tâm mà đi được."
+        }
+      ]
+    },
+    {
+      "title": "Hội thoại 3（ghi chép tiến độ và trao đổi với người nhà）",
+      "stage": "（Buổi chiều muộn, sau giờ tập, trước giờ xe đưa về. 拓海 và 莉子 ghi chép tiến độ tập của 鈴木さん vào hồ sơ, rồi gặp người nhà của bác ở sảnh để báo tiến độ và hướng dẫn bài tập nhẹ ở nhà.）",
+      "lines": [
+        {
+          "speaker": "莉子",
+          "ja": "{拓海|たくみ}くん、{鈴木|すずき}さんの{記録|きろく}、どう{書|か}く？ペダル{十|じゅう}{回|かい}、{平行|へいこう}{棒|ぼう}は{五|ご}メートルだっけ。",
+          "vi": "Takumi này, hồ sơ của bác Suzuki viết thế nào nhỉ? Đạp chân mười lần, thanh song song là năm mét đúng không?"
+        },
+        {
+          "speaker": "拓海",
+          "ja": "うん、ペダルは{十|じゅう}{回|かい}、{平行|へいこう}{棒|ぼう}は{五|ご}メートル、{休憩|きゅうけい}を{二|に}{回|かい}はさんだよ。{昨日|きのう}より、{歩|ある}く{距離|きょり}、{伸|の}びたね。",
+          "vi": "Ừ, đạp chân mười lần, thanh song song năm mét, nghỉ giữa chừng hai lần. So với hôm qua thì quãng đường đi bộ dài hơn rồi nhỉ."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "ほんとだ。{先週|せんしゅう}は{三|さん}メートルだったもんね。よかった、{順調|じゅんちょう}だよ。",
+          "vi": "Đúng thật. Tuần trước mới có ba mét thôi mà. Tốt quá, tiến triển thuận lợi đấy."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "うん、{血圧|けつあつ}も{安定|あんてい}してたし、{今日|きょう}はいい{調子|ちょうし}だった。{主任|しゅにん}への{報告|ほうこく}も、あとで{書|か}いとくね。",
+          "vi": "Ừ, huyết áp cũng ổn định, hôm nay bác tập với phong độ tốt. Báo cáo cho sếp thì lát nữa tớ viết sau nhé."
+        },
+        {
+          "speaker": "ご家族",
+          "ja": "あの、すみません。{鈴木|すずき}のお{迎|むか}えに{来|き}ました。{今日|きょう}も、ありがとうございました。",
+          "vi": "À, xin lỗi ạ. Tôi đến đón bác Suzuki ạ. Hôm nay cũng cảm ơn các anh chị nhiều ạ."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "あ、ご{家族|かぞく}の{方|ほう}ですね。{今日|きょう}は、{鈴木|すずき}さん、リハビリ、がんばりましたよ。ペダル{十|じゅう}{回|かい}と、{歩|ある}く{練習|れんしゅう}{五|ご}メートルです。",
+          "vi": "À, anh/chị là người nhà của bác phải không ạ. Hôm nay bác Suzuki tập phục hồi rất cố gắng ạ. Đạp chân mười lần và tập đi năm mét ạ."
+        },
+        {
+          "speaker": "ご家族",
+          "ja": "そうですか。{家|いえ}でも、{何|なん}か、{練習|れんしゅう}させたほうがいいですか。",
+          "vi": "Vậy ạ. Ở nhà có nên cho bác tập thêm gì không ạ?"
+        },
+        {
+          "speaker": "拓海",
+          "ja": "はい。お{家|いえ}では、{椅子|いす}につかまって、ゆっくり{足踏|あしぶ}みする{練習|れんしゅう}がおすすめです。{無理|むり}のない{範囲|はんい}で、{五|ご}{回|かい}くらいから{始|はじ}めてみてください。",
+          "vi": "Vâng ạ. Ở nhà thì cháu khuyên bác tập giậm chân tại chỗ một cách chậm rãi, tay vịn vào ghế ạ. Trong mức không quá sức, anh/chị cho bác bắt đầu từ khoảng năm lần thôi ạ."
+        },
+        {
+          "speaker": "ご家族",
+          "ja": "{分|わ}かりました。{足踏|あしぶ}みですね。あの、{気|き}をつけることは、ありますか。",
+          "vi": "Tôi hiểu rồi ạ. Giậm chân tại chỗ ạ. À, có điều gì cần chú ý không ạ?"
+        },
+        {
+          "speaker": "拓海",
+          "ja": "はい。お{家|いえ}での{練習|れんしゅう}は、{必|かなら}ず、{誰|だれ}かが{見|み}ているときにしてください。あと、{疲|つか}れたら、すぐ{休|やす}んでくださいね。{転|ころ}ぶのが、いちばん{危|あぶ}ないので。",
+          "vi": "Vâng ạ. Tập ở nhà thì nhất định phải tập khi có người ở bên cạnh theo dõi ạ. Với cả mệt thì nghỉ ngay nhé. Vì bị ngã là nguy hiểm nhất ạ."
+        },
+        {
+          "speaker": "ご家族",
+          "ja": "そうですね。ありがとうございます。{父|ちち}も、がんばっているので、{家|いえ}でも、{見守|みまも}ります。",
+          "vi": "Đúng vậy ạ. Cảm ơn anh nhiều ạ. Bố tôi cũng đang cố gắng, nên ở nhà tôi cũng sẽ để mắt tới bố."
+        },
+        {
+          "speaker": "鈴木さん",
+          "ja": "{拓海|たくみ}くん、{莉子|りこ}さん、{今日|きょう}もありがとう。また、{来週|らいしゅう}も、がんばるからね。",
+          "vi": "Takumi, Riko, hôm nay cũng cảm ơn các cháu nhé. Tuần sau bác lại đến cố gắng tiếp đây."
+        }
+      ]
+    }
+  ],
+  "textbook_vs_real": [
+    {
+      "textbook": "血圧を測ります。",
+      "real": "まず血圧を測らせてくださいね。腕を、こっちに出してもらえますか。",
+      "why": "Sách giáo khoa nói việc đo huyết áp như một thủ tục, không xin phép, không hướng dẫn. Nói thật trong kaigo thì mở bằng まず (trước hết), xin phép bằng 〜させてください (cho cháu đo nhé), rồi hướng dẫn từng bước bằng 〜てもらえますか (bác đưa tay ra giúp cháu được không ạ) — cụ không bị bất ngờ, và cụ hiểu mình đang được chăm sóc chứ không phải bị kiểm tra."
+    },
+    {
+      "textbook": "もっと頑張ってください。",
+      "real": "あと三回だけ、がんばりませんか。ゆっくりでいいですから。",
+      "why": "Sách giáo khoa bảo “cố lên” như một khẩu hiệu, không nói cố đến bao giờ. Nói thật thì giảm mục tiêu xuống một con số cụ thể (あと三回だけ — chỉ ba lần nữa thôi), mời bằng 〜ませんか (bác cố nhé) thay vì ra lệnh, và trấn an ngay (ゆっくりでいいですから) — cụ cần biết đích đến ở gần, không cần nghe một lời động viên trống rỗng."
+    },
+    {
+      "textbook": "疲れたら休んでください。",
+      "real": "疲れたら、すぐ言ってくださいね。無理はしないでください。",
+      "why": "Sách giáo khoa chỉ bảo cụ tự nghỉ khi mệt. Nói thật thì dặn cụ báo ngay cho nhân viên (すぐ言ってくださいね) — vì nhân viên phải biết trước khi cụ quá mệt, chứ không phải đợi cụ tự ngã xuống ghế rồi mới hay. Kèm theo 無理はしないでください (đừng cố quá sức) là câu dặn an toàn, không phải câu an ủi."
+    },
+    {
+      "textbook": "家でも運動してください。",
+      "real": "お家では、椅子につかまって、ゆっくり足踏みする練習がおすすめです。無理のない範囲で、五回くらいから始めてみてください。",
+      "why": "Sách giáo khoa ra lệnh chung chung “ở nhà cũng tập đi”, người nhà nghe xong không biết tập cái gì, tập thế nào. Nói thật thì nói cụ thể bài tập nào (足踏み — giậm chân tại chỗ), tư thế an toàn ra sao (椅子につかまって — tay vịn vào ghế), bắt đầu từ mức nào (五回くらいから — từ khoảng năm lần) — người nhà làm được ngay, không cần hỏi lại."
+    },
+    {
+      "textbook": "リハビリの記録を書きます。",
+      "real": "ペダルは十回、平行棒は五メートル、休憩を二回はさんだよ。先週は三メートルだったもんね。",
+      "why": "Sách giáo khoa ghi chép chung chung “hôm nay đã tập phục hồi”. Ghi chép thật trong kaigo cần con số cụ thể — bài tập nào, bao nhiêu lần, bao nhiêu mét, nghỉ mấy lần — để so sánh được với tuần trước (先週は三メートルだった). Không có số thì không thấy được cụ tiến bộ hay thụt lùi, và 主任 cũng không đánh giá được kế hoạch tập có hiệu quả không."
+    }
+  ],
+  "spoken_dict": [
+    {
+      "form": "〜ちゃった / 〜ちゃって",
+      "in_lesson": "ちょっと疲れちゃったよ",
+      "original": "〜てしまった / 〜てしまう",
+      "vi": "Rút gọn của てしまう: lỡ… mất rồi — kể chuyện ngoài ý muốn, giọng than thở nhẹ.",
+      "use": "Dùng khi cụ nói với nhân viên là mình đã mệt (疲れちゃったよ), hoặc đồng nghiệp nói với nhau; giọng mềm, không đổ lỗi.",
+      "avoid": "Tránh trong báo cáo chính thức với 主任 — khi đó dùng てしまいます, hoặc ghi số liệu khách quan thay vì cảm thán."
+    },
+    {
+      "form": "〜じゃないですか",
+      "in_lesson": "鈴木さん、すごいじゃないですか",
+      "original": "〜ではないですか (dạng khẳng định thân mật)",
+      "vi": "…đấy chứ / …cơ mà — khẳng định điều tốt hiển nhiên trước mắt, giọng xuýt xoa, khen ngợi.",
+      "use": "Dùng khi động viên cụ ngay sau khi cụ làm tốt (すごいじゃないですか) — khen kèm bằng chứng cụ thể (昨日より、足の動き、スムーズですよ) thì cụ mới tin.",
+      "avoid": "Tránh dùng giọng điệu này khi báo cáo điều xấu (huyết áp cao, cụ mệt) — nghe như trách móc, không phải khen."
+    },
+    {
+      "form": "〜ておく / 〜とく",
+      "in_lesson": "セットしとくね / 書いとくね",
+      "original": "〜ておく",
+      "vi": "Làm trước, chuẩn bị sẵn — rút gọn của ておく thành とく trong văn nói.",
+      "use": "Dùng giữa đồng nghiệp thân thiết khi chia việc chuẩn bị (ペダルのほう、セットしとくね) hoặc ghi chép (報告も、書いとくね) — nhanh, gọn, thân mật.",
+      "avoid": "Tránh dùng với 鈴木さん và người nhà — với họ phải dùng dạng đầy đủ 〜ておきます."
+    },
+    {
+      "form": "〜てみる",
+      "in_lesson": "もう少し、がんばってみるよ",
+      "original": "〜てみる",
+      "vi": "Thử… xem sao — làm thử một việc chưa chắc thành công, giọng khiêm tốn.",
+      "use": "Dùng khi cụ tự nói mình muốn thử lại (がんばってみるよ) — đây là dấu hiệu cụ đã lấy lại động lực sau khi được động viên. Nhân viên cũng dùng khi đề nghị cụ thử bài tập mới.",
+      "avoid": "Tránh dùng 〜てみてください khi cụ đã mệt — nghe như ép cụ thử thêm, trong khi cụ cần được nghỉ."
+    },
+    {
+      "form": "〜ませんか",
+      "in_lesson": "あと三回だけ、がんばりませんか",
+      "original": "〜ましょう (thể mời)",
+      "vi": "…nhé / cùng… nhé — lời mời nhẹ, để đối phương tự chọn, không ép buộc.",
+      "use": "Dùng khi mời cụ làm thêm một chút (あと三回だけ、がんばりませんか) hoặc thử một bài tập mới — đặc biệt quan trọng với người lớn tuổi, vì họ cần được chọn chứ không bị đẩy.",
+      "avoid": "Tránh dùng 〜てください khi mời cụ tập thêm — nghe như ra lệnh, làm cụ sợ tập."
+    },
+    {
+      "form": "〜んです / 〜んですか",
+      "in_lesson": "ゆっくりでいいんです",
+      "original": "〜のです / 〜のですか",
+      "vi": "Giải thích, trấn an — nói rõ lý do hoặc làm nhẹ một yêu cầu.",
+      "use": "Dùng khi trấn an cụ (ゆっくりでいいんです — cứ từ từ là được ạ) hoặc khi hỏi lại người nhà một cách mềm mại (気をつけることは、ありますか thì không dùng んですか, nhưng hỏi “何か、練習させたほうがいいですか” đã đủ mềm).",
+      "avoid": "Tránh lạm dụng 〜んです với 主任 trong báo cáo — nghe như đang biện minh cho một việc chưa làm xong."
+    }
+  ],
+  "common_phrases": [
+    {
+      "expr": "{血圧|けつあつ}を{測|はか}る",
+      "reading": "けつあつをはかる",
+      "vi": "Đo huyết áp — bước kiểm tra sức khỏe bắt buộc trước khi tập phục hồi chức năng.",
+      "example_ja": "{鈴木|すずき}さん、まず{血圧|けつあつ}を{測|はか}らせてくださいね。{腕|うで}を、こっちに{出|だ}してもらえますか。",
+      "example_vi": "Bác Suzuki, trước hết cho cháu đo huyết áp cho bác nhé. Bác đưa tay ra bên này giúp cháu được không ạ?"
+    },
+    {
+      "expr": "{体調|たいちょう}はいかがですか",
+      "reading": "たいちょうはいかがですか",
+      "vi": "Hôm nay sức khỏe bác thế nào ạ — câu hỏi thăm sức khỏe trang trọng, bắt buộc trước khi tập.",
+      "example_ja": "{鈴木|すずき}さん、{今日|きょう}は{体調|たいちょう}はいかがですか。よく{眠|ねむ}れましたか。",
+      "example_vi": "Bác Suzuki, hôm nay sức khỏe bác thế nào ạ. Đêm qua bác ngủ ngon không ạ?"
+    },
+    {
+      "expr": "{無理|むり}しないでください",
+      "reading": "むりしないでください",
+      "vi": "Đừng cố quá sức nhé — câu dặn an toàn quan trọng nhất trong tập phục hồi chức năng.",
+      "example_ja": "{疲|つか}れたら、すぐ{言|い}ってくださいね。{無理|むり}はしないでください。",
+      "example_vi": "Mệt thì bác nói ngay với cháu nhé. Đừng cố quá sức ạ."
+    },
+    {
+      "expr": "ゆっくりでいいですよ",
+      "reading": "ゆっくりでいいですよ",
+      "vi": "Cứ từ từ là được ạ — câu trấn an cụ khi cụ lo mình tập chậm hoặc tập kém.",
+      "example_ja": "{鈴木|すずき}さん、まずペダルからいきましょうか。ゆっくりでいいですよ。",
+      "example_vi": "Bác Suzuki, mình bắt đầu với máy đạp chân trước nhé. Cứ từ từ là được ạ."
+    },
+    {
+      "expr": "あと{少|すこ}しです",
+      "reading": "あとすこしです",
+      "vi": "Còn một chút nữa thôi ạ — nói cho cụ biết đích đến ở gần để cụ cố thêm được.",
+      "example_ja": "あと{少|すこ}しですよ。ゆっくりでいいですから、がんばりましょう。",
+      "example_vi": "Còn một chút nữa thôi ạ. Cứ từ từ là được ạ, mình cùng cố nhé."
+    },
+    {
+      "expr": "{様子|ようす}を{見|み}る",
+      "reading": "ようすをみる",
+      "vi": "Theo dõi tình hình — vừa làm vừa quan sát xem cụ có mệt hay khó chịu không.",
+      "example_ja": "お{家|いえ}でも、{様子|ようす}を{見|み}ながら、{無理|むり}のない{範囲|はんい}で{練習|れんしゅう}してください。",
+      "example_vi": "Ở nhà cũng vậy, anh/chị vừa theo dõi tình hình vừa cho bác tập trong mức không quá sức nhé."
+    }
+  ],
+  "mindset": [
+    "Người Nhật coi tập phục hồi chức năng (機能訓練・リハビリ) không phải là “tập cho khỏe” mà là duy trì khả năng sống độc lập (自立支援): mục tiêu không phải là tập nhiều, mà là cụ tự đi được, tự đứng lên được. Vì vậy 拓海 không đếm số lần tập để khoe, mà so sánh với tuần trước (先週は三メートルだった) — tiến bộ nhỏ nhưng cụ tự thấy được, và chính cụ nói “今日は、足がよく動く気がするよ”. Với người lớn tuổi, cảm giác “chân mình cử động tốt hơn” quý hơn mọi con số trong hồ sơ.",
+    "Văn hóa Nhật đặt an toàn lên trên hết trước khi tập: đo huyết áp và hỏi giấc ngủ đêm qua (よく眠れましたか) không phải là thủ tục cho có, mà là cách phát hiện cụ không đủ sức tập hôm nay. Nếu huyết áp cao bất thường hoặc cụ nói đêm qua mất ngủ, buổi tập phải hoãn hoặc giảm cường độ — lời dặn của 山田主任 “無理しないようにね” chính là nguyên tắc này. Trong kaigo, một buổi tập bị hủy vì lý do sức khỏe không phải là thất bại, mà là một quyết định đúng.",
+    "Động viên người lớn tuổi bằng lời khen cụ thể, không khen chung chung: “すごいですね” nói một mình nghe sáo rỗng; “昨日より、足の動き、スムーズですよ” mới khiến cụ tin, vì có bằng chứng so sánh ngay trước mắt. Cụ đáp lại “そう言ってもらえると、うれしいよ” — lời khen cụ thể là nhiên liệu để cụ muốn tập tiếp, còn lời khen chung chung chỉ làm cụ nghi ngờ “nó khen cho có lệ”. Đây là điểm khác lớn nhất giữa động viên thật và động viên xã giao trong kaigo.",
+    "Trao đổi với người nhà là chuyển giao một phần trách nhiệm chăm sóc: nhân viên không chỉ báo “hôm nay cụ tập tốt” mà còn hướng dẫn một bài tập ở nhà (椅子につかまって足踏み) và dặn an toàn (必ず、誰かが見ているときに). Người Nhật coi lời dặn “đừng để cụ tập một mình” quan trọng ngang với bài tập, vì tai nạn ngã ở nhà là rủi ro lớn nhất với người cao tuổi — và người nhà nghe xong phải làm được ngay, không cần dụng cụ chuyên môn hay hỏi lại."
+  ],
+  "mistakes": [
+    "Đừng ép cụ tập tiếp khi cụ nói mệt: cụ nói “疲れちゃったよ” là tín hiệu dừng, không phải lời than thở cho vui. 拓海 chỉ mời thêm あと三回だけ rồi dừng — nếu ép cụ tập hết bài, cụ có thể ngã hoặc sợ tập, lần sau không muốn đến day service nữa. Trong リハビリ, dừng đúng lúc quan trọng ngang với tập đủ bài.",
+    "Đừng quên đo huyết áp trước khi tập: tập mà không kiểm tra huyết áp là vi phạm quy trình an toàn ở day service. Trong bài, 拓海 đo trước (百二十八の七十八) rồi mới bắt đầu, và báo lại cho 主任 — con số này cũng là căn cứ để so sánh nếu cụ mệt giữa buổi. Ghi huyết áp vào hồ sơ không phải để đối phó kiểm tra, mà để lần sau biết mức bình thường của cụ là bao nhiêu.",
+    "Đừng nói “がんばってください” một cách trống rỗng khi cụ đã mệt: câu này nghe như ra lệnh từ xa, không giúp cụ tập thêm được lần nào. Hãy giảm mục tiêu xuống con số cụ thể (あと三回だけ) và trấn an (ゆっくりでいいですから) — cụ cần biết đích đến ở gần, không cần nghe khẩu hiệu.",
+    "Đừng hướng dẫn bài tập ở nhà mà không dặn an toàn: nói “家でも練習してください” rồi thôi là thiếu trách nhiệm. Phải nói rõ: tập khi có người bên cạnh (必ず、誰かが見ているときに), bắt đầu từ ít (五回くらいから), mệt thì nghỉ ngay — vì ngã ở nhà khi tập một mình là tai nạn hay gặp nhất với người cao tuổi.",
+    "Đừng ghi chép chung chung “今日はリハビリをしました”: hồ sơ cần con số — ペダル十回、平行棒五メートル、休憩二回. Không có số thì tuần sau không biết cụ tiến bộ hay thụt lùi, và 主任 cũng không đánh giá được kế hoạch tập có hiệu quả không. Ghi chép trong kaigo là bằng chứng, không phải nhật ký cảm xúc."
+  ],
+  "speaking_practice": [
+    "Tình huống 1: Buổi sáng, trước giờ tập. Hãy đo huyết áp cho cụ (xin phép bằng 〜させてください, hướng dẫn cụ đưa tay ra), đọc kết quả, rồi báo cáo ngắn gọn với 主任 và nghe dặn dò về cường độ tập hôm nay (nhẹ hay theo kế hoạch).",
+    "Tình huống 2: Cụ đang đạp ペダル thì nói mệt và muốn dừng. Hãy trấn an (ゆっくりでいいんです), mời cụ làm thêm một số lần cụ thể (あと三回だけ、がんばりませんか), rồi khen cụ thể khi cụ làm xong (so sánh với hôm qua, không khen chung chung).",
+    "Tình huống 3: Hướng dẫn cụ tập đi với 平行棒: nói cụ đặt tay lên vai mình, đi từng bước chậm (一歩ずつ), dặn cụ báo ngay khi mệt, và dừng lại đúng lúc — không để cụ cố quá sức.",
+    "Tình huống 4: Lúc đưa cụ về, gặp người nhà. Hãy báo tiến độ hôm nay bằng con số (ペダル十回、歩く練習五メートル), hướng dẫn một bài tập nhẹ ở nhà (椅子につかまって足踏み, bắt đầu từ năm lần), và dặn an toàn (tập khi có người bên cạnh, mệt thì nghỉ ngay).",
+    "Tình huống 5: Luyện nói một mình: hãy ghi chép tiến độ tập của một cụ trong 30 giây — nói rõ bài tập, số lần, quãng đường, số lần nghỉ, và so sánh với tuần trước. Ghi âm lại và kiểm tra xem mình có nói đủ con số không."
+  ],
+  "lines": [
+    {
+      "speaker": "莉子",
+      "ja": "{拓海|たくみ}くん、{今日|きょう}のリハビリ、{鈴木|すずき}さんからだよね。{血圧|けつあつ}、{測|はか}った？",
+      "vi": "Takumi này, buổi tập phục hồi hôm nay bắt đầu với bác Suzuki đúng không. Đo huyết áp chưa?"
+    },
+    {
+      "speaker": "拓海",
+      "ja": "うん、{今|いま}から{測|はか}るよ。{鈴木|すずき}さん、{今日|きょう}の{調子|ちょうし}はどうですか。よく{眠|ねむ}れましたか。",
+      "vi": "Ừ, tớ đo ngay đây. Bác Suzuki, hôm nay sức khỏe bác thế nào ạ. Đêm qua bác ngủ ngon không ạ?"
+    },
+    {
+      "speaker": "鈴木さん",
+      "ja": "おはよう。まあまあだよ。{昨日|きのう}の{夜|よる}は、ちょっと{足|あし}がだるくてね。",
+      "vi": "Chào buổi sáng. Cũng tạm tạm thôi. Đêm qua chân hơi mỏi."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "そうですか。じゃあ、まず{血圧|けつあつ}を{測|はか}らせてくださいね。{腕|うで}を、こっちに{出|だ}してもらえますか。",
+      "vi": "Vậy ạ. Thế thì trước hết cho cháu đo huyết áp cho bác nhé. Bác đưa tay ra bên này giúp cháu được không ạ?"
+    },
+    {
+      "speaker": "鈴木さん",
+      "ja": "はいはい。いつも{通|とお}りだよ。{上|うえ}が{百|ひゃく}{三十|さんじゅう}くらいかな。",
+      "vi": "Ừ ừ. Như mọi khi thôi mà. Huyết áp trên chắc khoảng 130 nhỉ."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "{拓海|たくみ}くん、{血圧|けつあつ}{計|けい}、こっちにあるよ。あ、{鈴木|すずき}さん、{腕|うで}まくり、{手伝|てつだ}いましょうか。",
+      "vi": "Takumi này, máy đo huyết áp ở đây này. À, bác Suzuki, để cháu giúp bác xắn tay áo lên nhé."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "{鈴木|すずき}さん、{百|ひゃく}{二十|にじゅう}{八|はち}の{七十|ななじゅう}{八|はち}です。いつもと{同|おな}じくらいですね。{今日|きょう}も、リハビリできますよ。",
+      "vi": "Bác Suzuki, 128 trên 78 ạ. Cũng tầm như mọi khi ạ. Hôm nay bác vẫn tập được ạ."
+    },
+    {
+      "speaker": "鈴木さん",
+      "ja": "ほんとかい。よかった。{今日|きょう}は、{歩|ある}く{練習|れんしゅう}、がんばるよ。",
+      "vi": "Thật không đấy. May quá. Hôm nay bác sẽ cố tập đi bộ."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "{主任|しゅにん}、{鈴木|すずき}さんの{血圧|けつあつ}、{百|ひゃく}{二十|にじゅう}{八|はち}の{七十|ななじゅう}{八|はち}です。{体調|たいちょう}も、いつも{通|とお}りです。",
+      "vi": "Sếp ơi, huyết áp bác Suzuki là 128 trên 78 ạ. Sức khỏe bác cũng như mọi khi ạ."
+    },
+    {
+      "speaker": "山田主任",
+      "ja": "そうか。じゃあ、{今日|きょう}のリハビリ、{予定|よてい}{通|とお}りでいこう。ただ、{足|あし}がだるいって{言|い}ってたから、{無理|むり}しないようにね。",
+      "vi": "Vậy à. Thế thì buổi tập hôm nay cứ theo kế hoạch nhé. Nhưng mà bác có nói là chân mỏi, nên đừng để bác cố quá sức nhé."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "{分|わ}かりました。ペダルは、{軽|かる}めから{始|はじ}めます。{平行|へいこう}{棒|ぼう}のほうも、{準備|じゅんび}しておきますね。",
+      "vi": "Cháu hiểu rồi ạ. Máy đạp chân thì cháu sẽ bắt đầu từ mức nhẹ ạ. Bên thanh song song cháu cũng chuẩn bị sẵn ạ."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "うん、わたし、ペダルのほう、セットしとくね。タオルとお{水|みず}も、{用意|ようい}しといたよ。",
+      "vi": "Ừ, tớ chuẩn bị máy đạp chân trước nhé. Khăn với nước tớ cũng chuẩn bị sẵn rồi."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "{鈴木|すずき}さん、まずペダルからいきましょうか。ゆっくりでいいですよ。{十|じゅう}{回|かい}、{数|かぞ}えながらね。",
+      "vi": "Bác Suzuki, mình bắt đầu với máy đạp chân trước nhé. Cứ từ từ là được ạ. Bác vừa đạp vừa đếm mười lần nhé."
+    },
+    {
+      "speaker": "鈴木さん",
+      "ja": "うん、わかったよ。……ふう、もう{五|ご}{回|かい}で、{足|あし}が{重|おも}いよ。",
+      "vi": "Ừ, bác biết rồi. ……Phù, mới năm lần mà chân đã nặng rồi."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "{大丈夫|だいじょうぶ}ですよ、{鈴木|すずき}さん。ゆっくりでいいんです。{息|いき}を{止|と}めないで、ふうって{吐|は}きながらね。",
+      "vi": "Không sao đâu ạ, bác Suzuki. Cứ từ từ là được ạ. Bác đừng nín thở, vừa thở ra phù một cái vừa đạp nhé."
+    },
+    {
+      "speaker": "鈴木さん",
+      "ja": "{拓海|たくみ}くん、{今日|きょう}はここまでにしないかい。ちょっと{疲|つか}れちゃったよ。",
+      "vi": "Takumi này, hôm nay mình dừng ở đây được không. Bác hơi mệt mất rồi."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "あと{三|さん}{回|かい}だけ、がんばりませんか。ゆっくりでいいですから。ほら、もう{少|すこ}しですよ。",
+      "vi": "Bác cố thêm ba lần nữa thôi nhé. Cứ từ từ là được ạ. Này, còn một chút nữa thôi ạ."
+    },
+    {
+      "speaker": "鈴木さん",
+      "ja": "……うん、わかった。あと{三|さん}{回|かい}だけだよ。……よし、できたよ。",
+      "vi": "……Ừ, bác biết rồi. Chỉ ba lần nữa thôi đấy nhé. ……Được rồi, xong rồi này."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "{鈴木|すずき}さん、すごいじゃないですか。{昨日|きのう}より、{足|あし}の{動|うご}き、スムーズですよ。",
+      "vi": "Bác Suzuki, bác giỏi quá đấy ạ. So với hôm qua, chân bác cử động trơn tru hơn hẳn ạ."
+    },
+    {
+      "speaker": "鈴木さん",
+      "ja": "ほんとかい。そう{言|い}ってもらえると、うれしいよ。もう{少|すこ}し、がんばってみるよ。",
+      "vi": "Thật không đấy. Nghe cháu nói thế bác vui lắm. Bác cố thêm một chút nữa xem sao."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "じゃあ、{次|つぎ}は{平行|へいこう}{棒|ぼう}で、{歩|ある}く{練習|れんしゅう}をしましょう。わたしの{肩|かた}に、{手|て}を{置|お}いてくださいね。ゆっくり、{一|いち}{歩|ぽ}ずつ。",
+      "vi": "Vậy thì tiếp theo mình tập đi với thanh song song nhé. Bác đặt tay lên vai cháu nhé. Từ từ thôi, từng bước một ạ."
+    },
+    {
+      "speaker": "鈴木さん",
+      "ja": "うん、こうかい。……{一歩|いっぽ}、また{一|いち}{歩|ぽ}。ああ、{今日|きょう}は、{足|あし}がよく{動|うご}く{気|き}がするよ。",
+      "vi": "Ừ, thế này phải không. ……Một bước, lại một bước. Chà, hôm nay bác thấy chân cử động tốt hơn hẳn."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "そうです、そうです。その{調子|ちょうし}です。{疲|つか}れたら、すぐ{言|い}ってくださいね。{無理|むり}はしないでください。",
+      "vi": "Đúng rồi ạ, đúng rồi ạ. Cứ giữ nhịp này ạ. Mệt thì bác nói ngay với cháu nhé. Đừng cố quá sức ạ."
+    },
+    {
+      "speaker": "鈴木さん",
+      "ja": "ありがとう。{拓海|たくみ}くんがいると、{安心|あんしん}して{歩|ある}けるよ。",
+      "vi": "Cảm ơn cháu. Có Takumi ở đây bác mới yên tâm mà đi được."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "{拓海|たくみ}くん、{鈴木|すずき}さんの{記録|きろく}、どう{書|か}く？ペダル{十|じゅう}{回|かい}、{平行|へいこう}{棒|ぼう}は{五|ご}メートルだっけ。",
+      "vi": "Takumi này, hồ sơ của bác Suzuki viết thế nào nhỉ? Đạp chân mười lần, thanh song song là năm mét đúng không?"
+    },
+    {
+      "speaker": "拓海",
+      "ja": "うん、ペダルは{十|じゅう}{回|かい}、{平行|へいこう}{棒|ぼう}は{五|ご}メートル、{休憩|きゅうけい}を{二|に}{回|かい}はさんだよ。{昨日|きのう}より、{歩|ある}く{距離|きょり}、{伸|の}びたね。",
+      "vi": "Ừ, đạp chân mười lần, thanh song song năm mét, nghỉ giữa chừng hai lần. So với hôm qua thì quãng đường đi bộ dài hơn rồi nhỉ."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "ほんとだ。{先週|せんしゅう}は{三|さん}メートルだったもんね。よかった、{順調|じゅんちょう}だよ。",
+      "vi": "Đúng thật. Tuần trước mới có ba mét thôi mà. Tốt quá, tiến triển thuận lợi đấy."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "うん、{血圧|けつあつ}も{安定|あんてい}してたし、{今日|きょう}はいい{調子|ちょうし}だった。{主任|しゅにん}への{報告|ほうこく}も、あとで{書|か}いとくね。",
+      "vi": "Ừ, huyết áp cũng ổn định, hôm nay bác tập với phong độ tốt. Báo cáo cho sếp thì lát nữa tớ viết sau nhé."
+    },
+    {
+      "speaker": "ご家族",
+      "ja": "あの、すみません。{鈴木|すずき}のお{迎|むか}えに{来|き}ました。{今日|きょう}も、ありがとうございました。",
+      "vi": "À, xin lỗi ạ. Tôi đến đón bác Suzuki ạ. Hôm nay cũng cảm ơn các anh chị nhiều ạ."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "あ、ご{家族|かぞく}の{方|ほう}ですね。{今日|きょう}は、{鈴木|すずき}さん、リハビリ、がんばりましたよ。ペダル{十|じゅう}{回|かい}と、{歩|ある}く{練習|れんしゅう}{五|ご}メートルです。",
+      "vi": "À, anh/chị là người nhà của bác phải không ạ. Hôm nay bác Suzuki tập phục hồi rất cố gắng ạ. Đạp chân mười lần và tập đi năm mét ạ."
+    },
+    {
+      "speaker": "ご家族",
+      "ja": "そうですか。{家|いえ}でも、{何|なん}か、{練習|れんしゅう}させたほうがいいですか。",
+      "vi": "Vậy ạ. Ở nhà có nên cho bác tập thêm gì không ạ?"
+    },
+    {
+      "speaker": "拓海",
+      "ja": "はい。お{家|いえ}では、{椅子|いす}につかまって、ゆっくり{足踏|あしぶ}みする{練習|れんしゅう}がおすすめです。{無理|むり}のない{範囲|はんい}で、{五|ご}{回|かい}くらいから{始|はじ}めてみてください。",
+      "vi": "Vâng ạ. Ở nhà thì cháu khuyên bác tập giậm chân tại chỗ một cách chậm rãi, tay vịn vào ghế ạ. Trong mức không quá sức, anh/chị cho bác bắt đầu từ khoảng năm lần thôi ạ."
+    },
+    {
+      "speaker": "ご家族",
+      "ja": "{分|わ}かりました。{足踏|あしぶ}みですね。あの、{気|き}をつけることは、ありますか。",
+      "vi": "Tôi hiểu rồi ạ. Giậm chân tại chỗ ạ. À, có điều gì cần chú ý không ạ?"
+    },
+    {
+      "speaker": "拓海",
+      "ja": "はい。お{家|いえ}での{練習|れんしゅう}は、{必|かなら}ず、{誰|だれ}かが{見|み}ているときにしてください。あと、{疲|つか}れたら、すぐ{休|やす}んでくださいね。{転|ころ}ぶのが、いちばん{危|あぶ}ないので。",
+      "vi": "Vâng ạ. Tập ở nhà thì nhất định phải tập khi có người ở bên cạnh theo dõi ạ. Với cả mệt thì nghỉ ngay nhé. Vì bị ngã là nguy hiểm nhất ạ."
+    },
+    {
+      "speaker": "ご家族",
+      "ja": "そうですね。ありがとうございます。{父|ちち}も、がんばっているので、{家|いえ}でも、{見守|みまも}ります。",
+      "vi": "Đúng vậy ạ. Cảm ơn anh nhiều ạ. Bố tôi cũng đang cố gắng, nên ở nhà tôi cũng sẽ để mắt tới bố."
+    },
+    {
+      "speaker": "鈴木さん",
+      "ja": "{拓海|たくみ}くん、{莉子|りこ}さん、{今日|きょう}もありがとう。また、{来週|らいしゅう}も、がんばるからね。",
+      "vi": "Takumi, Riko, hôm nay cũng cảm ơn các cháu nhé. Tuần sau bác lại đến cố gắng tiếp đây."
+    }
+  ],
+  "notes": [
+    "機能訓練 (きのうくんれん): tập phục hồi chức năng — các bài tập duy trì và cải thiện khả năng vận động của người cao tuổi ở day service; người hướng dẫn là 機能訓練指導員.",
+    "血圧を測る (けつあつをはかる): đo huyết áp — bước kiểm tra sức khỏe bắt buộc trước khi tập; kết quả ghi theo dạng “上が〜、下が〜” (huyết áp tâm thu / tâm trương).",
+    "平行棒 (へいこうぼう): thanh song song — dụng cụ tập đi cho người cao tuổi, cụ vịn hai tay vào hai thanh và tập bước từng bước; ペダル là máy đạp chân tập sức bền chân.",
+    "無理はしないでください: đừng cố quá sức — câu dặn an toàn quan trọng nhất trong リハビリ; kèm theo 疲れたら、すぐ言ってくださいね để cụ báo ngay khi mệt."
+  ]
+}
