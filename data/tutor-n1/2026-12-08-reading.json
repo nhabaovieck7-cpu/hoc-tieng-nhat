@@ -1,0 +1,497 @@
+{
+  "kind": "reading",
+  "intro": "Đây là dạng 長文 trong phần đọc hiểu của đề N1 thật: một bài tiểu luận dài khoảng 950–1.000 chữ, gồm 6 đoạn và 4 câu hỏi trắc nghiệm. Thứ tự học: Phần 1 — tự làm bấm giờ, ĐỌC CÂU HỎI TRƯỚC rồi mới đọc bài, gạch chân từ khóa (từ nối chuyển ý, ví dụ minh họa, câu kết luận ở đoạn cuối); Phần 2 — đọc mẹo làm nhanh; Phần 3 — đọc nguyên văn kèm dịch từng câu để kiểm tra chỗ mình hiểu lệch; Phần 4 — đối chiếu đáp án và giảng giải từng lựa chọn. Mục tiêu thời gian cho bài này khoảng 10–12 phút — dài hơn dạng 中文 vì bài có ba tầng lập luận (hiện tượng 'hiểu rồi' → cái giá của sự dễ hiểu → mặt tích cực và cách đối phó → kết luận), nhưng lại dễ mất điểm vì các lựa chọn nhiễu thường lấy VÍ DỤ làm KẾT LUẬN (ví dụ tóm tắt thành ba điểm chỉ là minh họa cho cái bẫy của việc tóm tắt, không phải ý chính), hoặc biến cách nói 'cảm giác như đã hiểu' thành 'đã hiểu thật', hoặc lấy một ý ĐÚNG ở đoạn giữa gán thành 'điều tác giả muốn nói nhất' trong khi kết luận thật nằm ở câu cuối đoạn 6.",
+  "tips": [
+    {
+      "h": "Đi theo các từ nối chuyển ý: しかし・ところが・さらに・もちろん・では",
+      "body": "Mạch của bài này được dẫn bằng các từ nối: đoạn 1 dùng しかし để chuyển từ lời khen 'dễ hiểu' sang nghi vấn về cái bẫy, đoạn 2 dùng ところが để lật ngược — ba điểm tóm tắt chỉ là một phần rất nhỏ của vấn đề gốc, đoạn 3 dùng さらに để mở rộng sang cái giá thứ hai của sự dễ hiểu (làm khả năng phán đoán trở nên trì trệ), đoạn 4 dùng もちろん để thừa nhận mặt tích cực trước khi chỉ ra vấn đề thật, đoạn 5 dùng では để chuyển sang cách đối phó, đoạn 6 chốt lại bằng kết luận. Chỉ cần bám theo các từ nối này là nắm được xương sống của bài mà không cần dịch từng chữ."
+    },
+    {
+      "h": "Phân biệt '分かった' với '分かった気分' — từ khóa lặp lại suốt bài",
+      "body": "Cụm '分かった気分' (cảm giác như đã hiểu) xuất hiện ở đoạn 1 câu 2–3 và quay lại ở đoạn 5 câu 2 ('本当に分かったのか、それとも分かった気になっているだけなのか'), còn '分かった' thật sự chỉ xuất hiện ở câu kết luận dưới dạng một câu hỏi về lối vào của suy nghĩ. Các lựa chọn nhiễu rất hay đồng nhất hai thứ này: ví dụ 'người đọc đã nắm được toàn cảnh vấn đề' (bài nói rõ họ chỉ '思い込む' — ngỡ rằng mình đã nắm được), hoặc 'tóm tắt giúp hiểu đúng vấn đề' (bài nói tóm tắt chỉ giữ lại một phần rất nhỏ, phần bị cắt bỏ có khi lại quyết định kết luận). Hễ thấy lựa chọn nào biến 'cảm giác như đã hiểu' thành 'đã hiểu thật' thì nghi ngờ ngay."
+    },
+    {
+      "h": "Ví dụ 'ba điểm tóm tắt' chỉ minh họa cái bẫy của việc tóm tắt, không phải ý chính",
+      "body": "Đoạn 2 toàn là ví dụ: một tài liệu tóm tắt vấn đề khó thành ba điểm chính, người đọc nhớ ba điểm đó rồi ngỡ rằng mình đã nắm toàn cảnh, trong khi phần bị cắt bỏ (bối cảnh, ngoại lệ) có khi lại quyết định kết luận. Các lựa chọn nhiễu rất hay lấy ví dụ này rồi phóng đại thành kết luận chung, ví dụ 'tóm tắt là cách truyền đạt chính xác nhất' (ngược hẳn với ý tác giả: tóm tắt chỉ giữ lại một phần rất nhỏ) hoặc 'ba là con số dễ nhớ nhất' (bài không hề bàn chuyện con số nào dễ nhớ). Hễ thấy lựa chọn nào biến ví dụ thành quy luật chung thì nghi ngờ ngay."
+    },
+    {
+      "h": "Chú ý câu hỏi tu từ 〜のではないだろうか ở câu 3 đoạn 1 và câu cuối đoạn 6",
+      "body": "Bài này dùng hai lần mẫu 〜のではないだろうか với hai vai trò khác nhau: đoạn 1 câu 3 dùng nó để đặt NGHI VẤN mở bài ('cái cảm giác đã hiểu đó chẳng phải là một cái bẫy hay sao'), còn đoạn 6 câu 4 dùng nó để đưa ra KẾT LUẬN một cách mềm mỏng ('sự dễ hiểu chẳng phải là việc mở ra lối vào để suy nghĩ hay sao'). Câu hỏi tu từ ở cuối bài chính là điều tác giả muốn nói nhất — đừng nhầm câu hỏi mở bài với kết luận, và đừng đọc 〜のではないだろうか như một lời phủ định."
+    },
+    {
+      "h": "Áp dụng ngay vào bài hôm nay",
+      "body": "Bài này có 6 đoạn: đoạn 1 nêu hiện tượng — lời giải thích 'dễ hiểu' thường được đón nhận như lời khen, ai cũng có cảm giác như đã hiểu trong thời gian ngắn, nhưng chính cảm giác đó có thể là cái bẫy, vì sự dễ hiểu giúp đỡ tốn công suy nghĩ nhưng đôi khi lại tước đi chính cơ hội suy nghĩ; đoạn 2 lấy ví dụ tài liệu tóm tắt thành ba điểm — người đọc nhớ ba điểm rồi ngỡ đã nắm toàn cảnh, trong khi ba điểm ấy chỉ là một phần rất nhỏ, phần bị cắt bỏ (bối cảnh, ngoại lệ) có khi lại quyết định kết luận, vậy mà người đọc vẫn chìm trong cảm giác yên tâm 'mình đã hiểu rồi' và không quay lại tài liệu gốc; đoạn 3 mở rộng — sự dễ hiểu còn làm khả năng phán đoán trở nên trì trệ, hình minh họa đẹp gây ảo giác rằng nội dung cũng đúng, lời giải thích trôi chảy khiến tiền đề trong đó không còn bị nghi ngờ, nói cách khác lời giải thích dễ hiểu khiến khả năng nghi ngờ chìm vào giấc ngủ; đoạn 4 thừa nhận mặt tích cực — bản thân việc truyền đạt dễ hiểu không xấu, nỗ lực diễn đạt nội dung chuyên môn bằng ngôn từ dễ dàng ai cũng tiếp nhận được là quan trọng, vấn đề là khi sự dễ hiểu trở thành mục đích và phía giải thích chỉ lo 'liệu người ta có hiểu không' mà gọt bỏ chiều sâu, thì thứ truyền đi chỉ còn là sự hiểu biết hình thức, và chạy theo sự dễ hiểu quá mức thì chính những câu hỏi quan trọng cũng biến mất; đoạn 5 chuyển sang cách đối phó — người tiếp nhận cần dừng lại một chút và tự hỏi 'mình thực sự đã hiểu, hay chỉ đang có cảm giác như đã hiểu', thừa nhận vẫn còn phần chưa hiểu không phải điều đáng xấu hổ, mà chính cảm giác vướng víu nhỏ bé đó mới là điểm xuất phát để hiểu sâu hơn; đoạn 6 kết luận — phía giải thích cũng cần dũng khí cố tình chừa lại khoảng trống 'chỗ này mình vẫn chưa giải thích hết', vì san phẳng tất cả để làm cho dễ hiểu thì chẳng còn chỗ để suy nghĩ, nên sự dễ hiểu không phải là loại bỏ công sức suy nghĩ mà là mở ra lối vào để suy nghĩ. Câu 1 hỏi vấn đề của lời giải thích dễ hiểu, câu 2 hỏi vì sao tác giả lấy ví dụ ba điểm tóm tắt, câu 3 hỏi nghĩa của cụm '疑う力を眠らせてしまう', câu 4 hỏi điều tác giả muốn nói nhất."
+    }
+  ],
+  "questions": [
+    {
+      "level": "N1",
+      "section": "読解（長文）",
+      "question": "説明が「分かりやすい」ことは、一般にほめ言葉として受け取られる。図や表を使って要点だけをすっきりまとめれば、誰もが短い時間で内容を理解した気になる。しかし、その「理解した気分」こそが、実は落とし穴なのではないだろうか。分かりやすさは、考える手間を省いてくれる代わりに、自分の頭で考える機会そのものを奪ってしまうことがある。\nたとえば、複雑で難しい問題を三つのポイントに要約した資料があるとする。読む人は、その三つを覚えるだけで、問題の全体像をつかんだと思い込む。ところが、要約された三つのポイントは、元の問題のごく一部でしかない。切り捨てられた背景や例外こそが、実は結論を左右する重要な要素だったかもしれない。それにもかかわらず、読む人は「もう分かった」という安心感に包まれ、元の資料に立ち返ることがなくなる。\nさらに、分かりやすさは、受け手の判断力そのものをも鈍らせる。図解がきれいだと、内容まで正しいような錯覚が生まれる。説明が流ちょうだと、そこに含まれる前提が疑われなくなる。つまり、分かりやすい説明は、疑う力を眠らせてしまうのである。\nもちろん、分かりやすく伝えること自体は悪いことではない。専門的な内容を、初めての人にも届くやさしい言葉に置き換える努力は、むしろ大切だ。問題なのは、分かりやすさが目的になってしまうことである。説明する側が「分かってもらえたかどうか」ばかりを気にして、内容の深さを削ってしまえば、伝わるのは形だけの理解になる。分かりやすさを追い求めるあまり、大切な問いそのものが消えてしまうこともある。\nでは、どうすればよいのか。まず、受け手が立ち止まって、「本当に分かったのか、それとも分かった気になっているだけなのか」を自分に問いかけることが必要だ。分からない部分が残っていると認めることは、決して恥ずかしいことではない。むしろ、その小さな違和感こそが、理解を深める出発点になる。\n説明する側にも、同じことが言える。分かりやすく伝えたあとに、あえて「ここはまだ説明しきれていない」という余白を残す勇気が求められる。すべてを平らにならして分かりやすくしてしまえば、考える余地は消えてしまう。分かりやすさとは、考える手間をなくすことではなく、考えるための入口を開くことなのではないだろうか。\n「分かりやすい」説明の問題点として、筆者が述べているものはどれか。",
+      "choices": [
+        "「分かりやすい」説明は、内容が正確でないことが多いということだ。",
+        "「分かりやすい」説明は、受け手の考える機会を奪い、「分かった気分」だけを与えてしまうことだ。",
+        "「分かりやすい」説明は、受け手の記憶力を低下させるということだ。",
+        "「分かりやすい」説明は、説明する側の時間を無駄にするということだ。"
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án ở đoạn 1 câu 4: 分かりやすさは、考える手間を省いてくれる代わりに、考える機会そのものを奪ってしまうことがある — sự dễ hiểu giúp đỡ tốn công suy nghĩ nhưng đôi khi lại tước đi chính cơ hội suy nghĩ; và đoạn 1 câu 2–3: ai cũng có cảm giác như đã hiểu trong thời gian ngắn, nhưng chính 'cảm giác đã hiểu' đó có thể là cái bẫy. Lựa chọn 1 sai vì bài không hề nói lời giải thích dễ hiểu 'thường có nội dung không chính xác' — bài nói vấn đề là người đọc ngừng suy nghĩ, không phải nội dung sai. Lựa chọn 3 sai vì bài không nói gì về trí nhớ bị suy giảm — bịa thêm. Lựa chọn 4 sai vì bài không nói gì về thời gian của phía giải thích bị lãng phí — bịa thêm."
+    },
+    {
+      "level": "N1",
+      "section": "読解（長文）",
+      "question": "説明が「分かりやすい」ことは、一般にほめ言葉として受け取られる。図や表を使って要点だけをすっきりまとめれば、誰もが短い時間で内容を理解した気になる。しかし、その「理解した気分」こそが、実は落とし穴なのではないだろうか。分かりやすさは、考える手間を省いてくれる代わりに、自分の頭で考える機会そのものを奪ってしまうことがある。\nたとえば、複雑で難しい問題を三つのポイントに要約した資料があるとする。読む人は、その三つを覚えるだけで、問題の全体像をつかんだと思い込む。ところが、要約された三つのポイントは、元の問題のごく一部でしかない。切り捨てられた背景や例外こそが、実は結論を左右する重要な要素だったかもしれない。それにもかかわらず、読む人は「もう分かった」という安心感に包まれ、元の資料に立ち返ることがなくなる。\nさらに、分かりやすさは、受け手の判断力そのものをも鈍らせる。図解がきれいだと、内容まで正しいような錯覚が生まれる。説明が流ちょうだと、そこに含まれる前提が疑われなくなる。つまり、分かりやすい説明は、疑う力を眠らせてしまうのである。\nもちろん、分かりやすく伝えること自体は悪いことではない。専門的な内容を、初めての人にも届くやさしい言葉に置き換える努力は、むしろ大切だ。問題なのは、分かりやすさが目的になってしまうことである。説明する側が「分かってもらえたかどうか」ばかりを気にして、内容の深さを削ってしまえば、伝わるのは形だけの理解になる。分かりやすさを追い求めるあまり、大切な問いそのものが消えてしまうこともある。\nでは、どうすればよいのか。まず、受け手が立ち止まって、「本当に分かったのか、それとも分かった気になっているだけなのか」を自分に問いかけることが必要だ。分からない部分が残っていると認めることは、決して恥ずかしいことではない。むしろ、その小さな違和感こそが、理解を深める出発点になる。\n説明する側にも、同じことが言える。分かりやすく伝えたあとに、あえて「ここはまだ説明しきれていない」という余白を残す勇気が求められる。すべてを平らにならして分かりやすくしてしまえば、考える余地は消えてしまう。分かりやすさとは、考える手間をなくすことではなく、考えるための入口を開くことなのではないだろうか。\n筆者が「三つのポイントに要約した資料」の例を挙げた理由として、最も適当なものはどれか。",
+      "choices": [
+        "要約は、元の問題を正確に伝える最良の方法であることを示すため。",
+        "三つにまとめることが、最も覚えやすい数であることを示すため。",
+        "資料を作る際には、図や表を使うべきだということを示すため。",
+        "要約によって読む人が全体像をつかんだと思い込み、切り捨てられた部分を見落とす危険があることを示すため。"
+      ],
+      "answer": 3,
+      "explain_vi": "Đáp án ở đoạn 2 câu 2–4: 読む人は、その三つを覚えるだけで、問題の全体像をつかんだと思い込む。ところが、要約された三つのポイントは、元の問題のごく一部でしかない。切り捨てられた背景や例外が、実は結論を左右する重要な要素だったかもしれない — người đọc nhớ ba điểm rồi ngỡ đã nắm toàn cảnh, trong khi ba điểm ấy chỉ là một phần rất nhỏ, và phần bị cắt bỏ có khi lại quyết định kết luận. Lựa chọn 1 sai vì ngược với ý tác giả: tóm tắt chỉ giữ lại một phần rất nhỏ, không phải 'cách truyền đạt chính xác nhất' — bẫy đảo ngược. Lựa chọn 2 sai vì bài không hề bàn chuyện con số nào dễ nhớ nhất — bịa thêm. Lựa chọn 3 sai vì 図や表 chỉ xuất hiện ở đoạn 1 câu 2 như một cách làm cho dễ hiểu, không phải là lời khuyên trong ví dụ này — bẫy lấy chi tiết ở đoạn khác gán vào ví dụ."
+    },
+    {
+      "level": "N1",
+      "section": "読解（長文）",
+      "question": "説明が「分かりやすい」ことは、一般にほめ言葉として受け取られる。図や表を使って要点だけをすっきりまとめれば、誰もが短い時間で内容を理解した気になる。しかし、その「理解した気分」こそが、実は落とし穴なのではないだろうか。分かりやすさは、考える手間を省いてくれる代わりに、自分の頭で考える機会そのものを奪ってしまうことがある。\nたとえば、複雑で難しい問題を三つのポイントに要約した資料があるとする。読む人は、その三つを覚えるだけで、問題の全体像をつかんだと思い込む。ところが、要約された三つのポイントは、元の問題のごく一部でしかない。切り捨てられた背景や例外こそが、実は結論を左右する重要な要素だったかもしれない。それにもかかわらず、読む人は「もう分かった」という安心感に包まれ、元の資料に立ち返ることがなくなる。\nさらに、分かりやすさは、受け手の判断力そのものをも鈍らせる。図解がきれいだと、内容まで正しいような錯覚が生まれる。説明が流ちょうだと、そこに含まれる前提が疑われなくなる。つまり、分かりやすい説明は、疑う力を眠らせてしまうのである。\nもちろん、分かりやすく伝えること自体は悪いことではない。専門的な内容を、初めての人にも届くやさしい言葉に置き換える努力は、むしろ大切だ。問題なのは、分かりやすさが目的になってしまうことである。説明する側が「分かってもらえたかどうか」ばかりを気にして、内容の深さを削ってしまえば、伝わるのは形だけの理解になる。分かりやすさを追い求めるあまり、大切な問いそのものが消えてしまうこともある。\nでは、どうすればよいのか。まず、受け手が立ち止まって、「本当に分かったのか、それとも分かった気になっているだけなのか」を自分に問いかけることが必要だ。分からない部分が残っていると認めることは、決して恥ずかしいことではない。むしろ、その小さな違和感こそが、理解を深める出発点になる。\n説明する側にも、同じことが言える。分かりやすく伝えたあとに、あえて「ここはまだ説明しきれていない」という余白を残す勇気が求められる。すべてを平らにならして分かりやすくしてしまえば、考える余地は消えてしまう。分かりやすさとは、考える手間をなくすことではなく、考えるための入口を開くことなのではないだろうか。\n文中の「疑う力を眠らせてしまう」の意味として、最も適当なものはどれか。",
+      "choices": [
+        "疑うべきところを疑わなくなること。",
+        "疑うことが完全に不可能になること。",
+        "疑いを口に出すことをためらうこと。",
+        "疑うことを相手に悟られないようにすること。"
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án ở đoạn 3 câu 2–4: 図解がきれいだと、内容まで正しいような錯覚が生まれる。説明が流ちょうだと、そこに含まれる前提が疑われなくなる。つまり、分かりやすい説明は、疑う力を眠らせてしまうのである — hình đẹp gây ảo giác nội dung cũng đúng, lời giải thích trôi chảy khiến tiền đề không còn bị nghi ngờ, nói cách khác lời giải thích dễ hiểu khiến khả năng nghi ngờ 'ngủ đi'. '眠らせる' ở đây là làm cho khả năng nghi ngờ tạm thời không hoạt động, tức là người ta không còn nghi ngờ những chỗ đáng nghi ngờ nữa. Lựa chọn 2 sai vì '眠らせる' chỉ là làm cho ngủ đi (tạm thời, có thể đánh thức lại), không phải 'hoàn toàn không thể' — bẫy tuyệt đối hóa. Lựa chọn 3 sai vì bài nói về việc không nghi ngờ trong đầu, không phải việc ngại nói ra sự nghi ngờ — bẫy đổi 'không nghi ngờ' thành 'ngại nói ra'. Lựa chọn 4 sai vì bài không hề nói gì về việc giấu sự nghi ngờ với đối phương — bịa thêm."
+    },
+    {
+      "level": "N1",
+      "section": "読解（長文）",
+      "question": "説明が「分かりやすい」ことは、一般にほめ言葉として受け取られる。図や表を使って要点だけをすっきりまとめれば、誰もが短い時間で内容を理解した気になる。しかし、その「理解した気分」こそが、実は落とし穴なのではないだろうか。分かりやすさは、考える手間を省いてくれる代わりに、自分の頭で考える機会そのものを奪ってしまうことがある。\nたとえば、複雑で難しい問題を三つのポイントに要約した資料があるとする。読む人は、その三つを覚えるだけで、問題の全体像をつかんだと思い込む。ところが、要約された三つのポイントは、元の問題のごく一部でしかない。切り捨てられた背景や例外こそが、実は結論を左右する重要な要素だったかもしれない。それにもかかわらず、読む人は「もう分かった」という安心感に包まれ、元の資料に立ち返ることがなくなる。\nさらに、分かりやすさは、受け手の判断力そのものをも鈍らせる。図解がきれいだと、内容まで正しいような錯覚が生まれる。説明が流ちょうだと、そこに含まれる前提が疑われなくなる。つまり、分かりやすい説明は、疑う力を眠らせてしまうのである。\nもちろん、分かりやすく伝えること自体は悪いことではない。専門的な内容を、初めての人にも届くやさしい言葉に置き換える努力は、むしろ大切だ。問題なのは、分かりやすさが目的になってしまうことである。説明する側が「分かってもらえたかどうか」ばかりを気にして、内容の深さを削ってしまえば、伝わるのは形だけの理解になる。分かりやすさを追い求めるあまり、大切な問いそのものが消えてしまうこともある。\nでは、どうすればよいのか。まず、受け手が立ち止まって、「本当に分かったのか、それとも分かった気になっているだけなのか」を自分に問いかけることが必要だ。分からない部分が残っていると認めることは、決して恥ずかしいことではない。むしろ、その小さな違和感こそが、理解を深める出発点になる。\n説明する側にも、同じことが言える。分かりやすく伝えたあとに、あえて「ここはまだ説明しきれていない」という余白を残す勇気が求められる。すべてを平らにならして分かりやすくしてしまえば、考える余地は消えてしまう。分かりやすさとは、考える手間をなくすことではなく、考えるための入口を開くことなのではないだろうか。\n筆者が最も言いたいことは何か。",
+      "choices": [
+        "「分かりやすい」説明は、内容の深さを削るので、やめるべきだ。",
+        "受け手は、説明を聞いたらすぐに自分の意見を述べるべきだ。",
+        "分かりやすさは、考える手間をなくすためではなく、考えるための入口を開くものだ。",
+        "説明する側は、すべての内容を余すところなく伝えなければならない。"
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án ở đoạn 6 câu 4, câu cuối của bài: 分かりやすさとは、考える手間をなくすことではなく、考えるための入口を開くことなのではないだろうか — sự dễ hiểu không phải là loại bỏ công sức suy nghĩ mà là mở ra lối vào để suy nghĩ. Đây là kết luận cuối cùng của tác giả, và là đáp án cho câu hỏi 'tác giả muốn nói nhất'. Lựa chọn 1 sai vì ngược với đoạn 4 câu 1: もちろん、分かりやすく伝えること自体は悪いことではない — bản thân việc truyền đạt dễ hiểu không phải điều xấu, tác giả chỉ phản đối khi sự dễ hiểu trở thành mục đích và làm mất chiều sâu — bẫy tuyệt đối hóa. Lựa chọn 2 sai vì bài không hề nói người tiếp nhận phải 'nêu ý kiến ngay sau khi nghe giải thích' — bịa thêm. Lựa chọn 4 sai vì ngược với đoạn 6 câu 2–3: tác giả nói phía giải thích cần dũng khí chừa lại khoảng trống 'chỗ này mình vẫn chưa giải thích hết', và san phẳng tất cả thì chẳng còn chỗ để suy nghĩ — 'truyền đạt không sót thứ gì' chính là điều tác giả phản đối — bẫy đảo ngược."
+    }
+  ],
+  "study": {
+    "passage_title": "「『分かりやすい』ことの落とし穴」— Cái bẫy của sự 'dễ hiểu'",
+    "structure": "Tiểu luận dài 6 đoạn về cái bẫy của sự 'dễ hiểu', theo mạch nêu hiện tượng → ví dụ về cái bẫy của việc tóm tắt → mở rộng: sự dễ hiểu làm khả năng phán đoán trì trệ → thừa nhận mặt tích cực và chỉ ra vấn đề thật → cách đối phó → kết luận. Đoạn 1 nêu hiện tượng: lời giải thích 'dễ hiểu' thường được đón nhận như một lời khen; chỉ cần dùng hình vẽ hay bảng biểu để tóm gọn những điểm chính, ai cũng có cảm giác như đã hiểu nội dung trong thời gian ngắn; thế nhưng chính cái 'cảm giác đã hiểu' đó chẳng phải là một cái bẫy hay sao; sự dễ hiểu, đổi lại việc giúp ta đỡ tốn công suy nghĩ, đôi khi lại tước đi chính cơ hội để suy nghĩ. Đoạn 2 lấy ví dụ: giả sử có một tài liệu tóm tắt một vấn đề khó thành ba điểm chính; người đọc chỉ cần nhớ ba điểm đó là đã ngỡ rằng mình đã nắm được toàn cảnh của vấn đề; thế nhưng ba điểm được tóm tắt ấy chỉ là một phần rất nhỏ của vấn đề gốc; bối cảnh và những trường hợp ngoại lệ đã bị cắt bỏ, rất có thể lại là những yếu tố quan trọng quyết định kết luận; dù vậy, người đọc vẫn chìm trong cảm giác yên tâm rằng 'mình đã hiểu rồi', và không còn quay lại với tài liệu gốc nữa. Đoạn 3 mở rộng vấn đề: hơn nữa, sự dễ hiểu còn làm cho khả năng phán đoán của người tiếp nhận trở nên trì trệ; khi hình minh họa đẹp, người ta sinh ra ảo giác rằng ngay cả nội dung cũng đúng; khi lời giải thích trôi chảy, những tiền đề chứa trong đó sẽ không còn bị nghi ngờ nữa; nói cách khác, lời giải thích dễ hiểu sẽ khiến cho khả năng nghi ngờ chìm vào giấc ngủ. Đoạn 4 thừa nhận mặt tích cực trước khi chỉ ra vấn đề thật: dĩ nhiên, bản thân việc truyền đạt một cách dễ hiểu không phải là điều xấu; nỗ lực diễn đạt nội dung chuyên môn bằng những ngôn từ dễ dàng mà ngay cả người mới tiếp xúc cũng có thể tiếp nhận được, ngược lại, là điều quan trọng; vấn đề là ở chỗ sự dễ hiểu lại trở thành mục đích; nếu phía giải thích chỉ mải lo 'liệu người ta có hiểu không' mà gọt bỏ chiều sâu của nội dung, thì thứ được truyền đi chỉ còn là sự hiểu biết mang tính hình thức; chạy theo sự dễ hiểu quá mức, chính những câu hỏi quan trọng cũng có thể biến mất. Đoạn 5 chuyển sang cách đối phó: vậy thì, nên làm thế nào? Trước hết, người tiếp nhận cần dừng lại một chút và tự hỏi mình: 'Mình thực sự đã hiểu, hay chỉ đang có cảm giác như đã hiểu?'; thừa nhận rằng vẫn còn phần mình chưa hiểu tuyệt đối không phải là điều đáng xấu hổ; ngược lại, chính cảm giác vướng víu nhỏ bé đó mới là điểm xuất phát để hiểu sâu hơn. Đoạn 6 kết luận: điều tương tự cũng đúng với phía giải thích; sau khi đã truyền đạt một cách dễ hiểu, cần có dũng khí để cố tình chừa lại một khoảng trống rằng 'chỗ này mình vẫn chưa giải thích hết'; nếu san phẳng tất cả để làm cho dễ hiểu, thì sẽ chẳng còn chỗ để suy nghĩ nữa; sự dễ hiểu, chẳng phải không phải là việc loại bỏ công sức suy nghĩ, mà là việc mở ra lối vào để suy nghĩ hay sao.",
+    "sentence_pairs": [
+      {
+        "para": 1,
+        "no": 1,
+        "ja": "{説明|せつめい}が「{分|わ}かりやすい」ことは、{一般|いっぱん}にほめ{言葉|ことば}として{受|う}け{取|けと}られる。",
+        "vi": "Việc một lời giải thích 'dễ hiểu' thường được đón nhận như một lời khen."
+      },
+      {
+        "para": 1,
+        "no": 2,
+        "ja": "{図|ず}や{表|ひょう}を{使|つか}って{要点|ようてん}だけをすっきりまとめれば、{誰|だれ}もが{短|みじか}い{時間|じかん}で{内容|ないよう}を{理解|りかい}した{気|き}になる。",
+        "vi": "Chỉ cần dùng hình vẽ hay bảng biểu để tóm gọn những điểm chính một cách gọn gàng, ai cũng có cảm giác như đã hiểu nội dung trong thời gian ngắn."
+      },
+      {
+        "para": 1,
+        "no": 3,
+        "ja": "しかし、その「{理解|りかい}した{気分|きぶん}」こそが、{実|じつ}は{落|お}とし{穴|としあな}なのではないだろうか。",
+        "vi": "Thế nhưng, chính cái 'cảm giác đã hiểu' đó chẳng phải là một cái bẫy hay sao."
+      },
+      {
+        "para": 1,
+        "no": 4,
+        "ja": "{分|わ}かりやすさは、{考|かんが}える{手間|てま}を{省|はぶ}いてくれる{代|か}わりに、{自分|じぶん}の{頭|あたま}で{考|かんが}える{機会|きかい}そのものを{奪|うば}ってしまうことがある。",
+        "vi": "Sự dễ hiểu, đổi lại việc giúp ta đỡ tốn công suy nghĩ, đôi khi lại tước đi chính cơ hội để tự mình suy nghĩ bằng cái đầu của mình."
+      },
+      {
+        "para": 2,
+        "no": 1,
+        "ja": "たとえば、{複雑|ふくざつ}で{難|むずか}しい{問題|もんだい}を{三|みっ}つのポイントに{要約|ようやく}した{資料|しりょう}があるとする。",
+        "vi": "Ví dụ, giả sử có một tài liệu tóm tắt một vấn đề phức tạp và khó thành ba điểm chính."
+      },
+      {
+        "para": 2,
+        "no": 2,
+        "ja": "{読|よ}む{人|ひと}は、その{三|みっ}つを{覚|おぼ}えるだけで、{問題|もんだい}の{全体|ぜんたい}{像|ぞう}をつかんだと{思|おも}い{込|いこ}む。",
+        "vi": "Người đọc chỉ cần nhớ ba điểm đó là đã ngỡ rằng mình đã nắm được toàn cảnh của vấn đề."
+      },
+      {
+        "para": 2,
+        "no": 3,
+        "ja": "ところが、{要約|ようやく}された{三|みっ}つのポイントは、{元|もと}の{問題|もんだい}のごく{一部|いちぶ}でしかない。",
+        "vi": "Thế nhưng, ba điểm được tóm tắt ấy chỉ là một phần rất nhỏ của vấn đề gốc."
+      },
+      {
+        "para": 2,
+        "no": 4,
+        "ja": "{切|き}り{捨|りす}てられた{背景|はいけい}や{例外|れいがい}こそが、{実|じつ}は{結論|けつろん}を{左右|さゆう}する{重要|じゅうよう}な{要素|ようそ}だったかもしれない。",
+        "vi": "Bối cảnh và những trường hợp ngoại lệ đã bị cắt bỏ, rất có thể chính lại là những yếu tố quan trọng quyết định kết luận."
+      },
+      {
+        "para": 2,
+        "no": 5,
+        "ja": "それにもかかわらず、{読|よ}む{人|ひと}は「もう{分|わ}かった」という{安心|あんしん}{感|かん}に{包|つつ}まれ、{元|もと}の{資料|しりょう}に{立|た}ち{返|ちかえ}ることがなくなる。",
+        "vi": "Dù vậy, người đọc vẫn chìm trong cảm giác yên tâm rằng 'mình đã hiểu rồi', và không còn quay lại với tài liệu gốc nữa."
+      },
+      {
+        "para": 3,
+        "no": 1,
+        "ja": "さらに、{分|わ}かりやすさは、{受|う}け{手|けて}の{判断|はんだん}{力|りょく}そのものをも{鈍|にぶ}らせる。",
+        "vi": "Hơn nữa, sự dễ hiểu còn làm cho chính khả năng phán đoán của người tiếp nhận trở nên trì trệ."
+      },
+      {
+        "para": 3,
+        "no": 2,
+        "ja": "{図解|ずかい}がきれいだと、{内容|ないよう}まで{正|ただ}しいような{錯覚|さっかく}が{生|う}まれる。",
+        "vi": "Khi hình minh họa đẹp, người ta sinh ra ảo giác rằng ngay cả nội dung cũng đúng."
+      },
+      {
+        "para": 3,
+        "no": 3,
+        "ja": "{説明|せつめい}が{流|りゅう}ちょうだと、そこに{含|ふく}まれる{前提|ぜんてい}が{疑|うたが}われなくなる。",
+        "vi": "Khi lời giải thích trôi chảy, những tiền đề chứa trong đó sẽ không còn bị nghi ngờ nữa."
+      },
+      {
+        "para": 3,
+        "no": 4,
+        "ja": "つまり、{分|わ}かりやすい{説明|せつめい}は、{疑|うたが}う{力|ちから}を{眠|ねむ}らせてしまうのである。",
+        "vi": "Nói cách khác, lời giải thích dễ hiểu sẽ khiến cho khả năng nghi ngờ chìm vào giấc ngủ."
+      },
+      {
+        "para": 4,
+        "no": 1,
+        "ja": "もちろん、{分|わ}かりやすく{伝|つた}えること{自体|じたい}は{悪|わる}いことではない。",
+        "vi": "Dĩ nhiên, bản thân việc truyền đạt một cách dễ hiểu không phải là điều xấu."
+      },
+      {
+        "para": 4,
+        "no": 2,
+        "ja": "{専門|せんもん}{的|てき}な{内容|ないよう}を、{初|はじ}めての{人|ひと}にも{届|とど}くやさしい{言葉|ことば}に{置|お}き{換|きか}える{努力|どりょく}は、むしろ{大切|たいせつ}だ。",
+        "vi": "Nỗ lực diễn đạt nội dung chuyên môn bằng những ngôn từ dễ dàng mà ngay cả người mới tiếp xúc cũng có thể tiếp nhận được, ngược lại, là điều quan trọng."
+      },
+      {
+        "para": 4,
+        "no": 3,
+        "ja": "{問題|もんだい}なのは、{分|わ}かりやすさが{目的|もくてき}になってしまうことである。",
+        "vi": "Vấn đề là ở chỗ sự dễ hiểu lại trở thành mục đích."
+      },
+      {
+        "para": 4,
+        "no": 4,
+        "ja": "{説明|せつめい}する{側|がわ}が「{分|わ}かってもらえたかどうか」ばかりを{気|き}にして、{内容|ないよう}の{深|ふか}さを{削|けず}ってしまえば、{伝|つた}わるのは{形|かたち}だけの{理解|りかい}になる。",
+        "vi": "Nếu phía giải thích chỉ mải lo 'liệu người ta có hiểu không' mà gọt bỏ chiều sâu của nội dung, thì thứ được truyền đi chỉ còn là sự hiểu biết mang tính hình thức."
+      },
+      {
+        "para": 4,
+        "no": 5,
+        "ja": "{分|わ}かりやすさを{追|お}い{求|いもと}めるあまり、{大切|たいせつ}な{問|と}いそのものが{消|き}えてしまうこともある。",
+        "vi": "Chạy theo sự dễ hiểu quá mức, chính những câu hỏi quan trọng cũng có thể biến mất."
+      },
+      {
+        "para": 5,
+        "no": 1,
+        "ja": "では、どうすればよいのか。",
+        "vi": "Vậy thì, nên làm thế nào?"
+      },
+      {
+        "para": 5,
+        "no": 2,
+        "ja": "まず、{受|う}け{手|けて}が{立|た}ち{止|ちど}まって、「{本当|ほんと}に{分|わ}かったのか、それとも{分|わ}かった{気|き}になっているだけなのか」を{自分|じぶん}に{問|と}いかけることが{必要|ひつよう}だ。",
+        "vi": "Trước hết, người tiếp nhận cần dừng lại một chút và tự hỏi mình: 'Mình thực sự đã hiểu, hay chỉ đang có cảm giác như đã hiểu?'."
+      },
+      {
+        "para": 5,
+        "no": 3,
+        "ja": "{分|わ}からない{部分|ぶぶん}が{残|のこ}っていると{認|みと}めることは、{決|けっ}して{恥|は}ずかしいことではない。",
+        "vi": "Thừa nhận rằng vẫn còn phần mình chưa hiểu tuyệt đối không phải là điều đáng xấu hổ."
+      },
+      {
+        "para": 5,
+        "no": 4,
+        "ja": "むしろ、その{小|ちい}さな{違和|いわ}{感|かん}こそが、{理解|りかい}を{深|ふか}める{出発|しゅっぱつ}{点|てん}になる。",
+        "vi": "Ngược lại, chính cảm giác vướng víu nhỏ bé đó mới là điểm xuất phát để hiểu sâu hơn."
+      },
+      {
+        "para": 6,
+        "no": 1,
+        "ja": "{説明|せつめい}する{側|がわ}にも、{同|おな}じことが{言|い}える。",
+        "vi": "Điều tương tự cũng đúng với phía giải thích."
+      },
+      {
+        "para": 6,
+        "no": 2,
+        "ja": "{分|わ}かりやすく{伝|つた}えたあとに、あえて「ここはまだ{説明|せつめい}しきれていない」という{余白|よはく}を{残|のこ}す{勇気|ゆうき}が{求|もと}められる。",
+        "vi": "Sau khi đã truyền đạt một cách dễ hiểu, cần có dũng khí để cố tình chừa lại một khoảng trống rằng 'chỗ này mình vẫn chưa giải thích hết'."
+      },
+      {
+        "para": 6,
+        "no": 3,
+        "ja": "すべてを{平|たい}らにならして{分|わ}かりやすくしてしまえば、{考|かんが}える{余地|よち}は{消|き}えてしまう。",
+        "vi": "Nếu san phẳng tất cả để làm cho dễ hiểu, thì sẽ chẳng còn chỗ để suy nghĩ nữa."
+      },
+      {
+        "para": 6,
+        "no": 4,
+        "ja": "{分|わ}かりやすさとは、{考|かんが}える{手間|てま}をなくすことではなく、{考|かんが}えるための{入口|いりぐち}を{開|ひら}くことなのではないだろうか。",
+        "vi": "Sự dễ hiểu, chẳng phải không phải là việc loại bỏ công sức suy nghĩ, mà là việc mở ra lối vào để suy nghĩ hay sao."
+      }
+    ],
+    "answer_key": "②④①③",
+    "per_question": [
+      {
+        "q": 1,
+        "answer": 1,
+        "locator": "Đ1②③④",
+        "options": [
+          {
+            "text": "「分かりやすい」説明は、内容が正確でないことが多いということだ。",
+            "verdict": "SAI",
+            "reason": "Không có trong bài: bài không hề nói lời giải thích dễ hiểu 'thường có nội dung không chính xác'. Vấn đề tác giả nêu là người đọc ngừng suy nghĩ và chỉ có 'cảm giác như đã hiểu', không phải nội dung sai. Bẫy gán cho bài một luận điểm không có."
+          },
+          {
+            "text": "「分かりやすい」説明は、受け手の考える機会を奪い、「分かった気分」だけを与えてしまうことだ。",
+            "verdict": "ĐÚNG",
+            "reason": "Trùng khớp đoạn 1 câu 4 và câu 2–3: 分かりやすさは、考える手間を省いてくれる代わりに、考える機会そのものを奪ってしまうことがある — sự dễ hiểu giúp đỡ tốn công suy nghĩ nhưng đôi khi lại tước đi chính cơ hội suy nghĩ; và ai cũng có cảm giác như đã hiểu trong thời gian ngắn, nhưng chính 'cảm giác đã hiểu' đó có thể là cái bẫy."
+          },
+          {
+            "text": "「分かりやすい」説明は、受け手の記憶力を低下させるということだ。",
+            "verdict": "SAI",
+            "reason": "Không có trong bài: bài không nói gì về trí nhớ bị suy giảm. Bài nói về việc mất cơ hội suy nghĩ và khả năng phán đoán trở nên trì trệ (đoạn 3 câu 1: 判断をも鈍らせる), không phải trí nhớ. Bẫy bịa thêm hệ quả không có trong bài."
+          },
+          {
+            "text": "「分かりやすい」説明は、説明する側の時間を無駄にするということだ。",
+            "verdict": "SAI",
+            "reason": "Không có trong bài: bài không nói gì về thời gian của phía giải thích bị lãng phí. Bài chỉ bàn chuyện phía giải thích gọt bỏ chiều sâu khi chỉ lo 'liệu người ta có hiểu không' (đoạn 4 câu 4). Bẫy bịa thêm hệ quả không có trong bài."
+          }
+        ]
+      },
+      {
+        "q": 2,
+        "answer": 3,
+        "locator": "Đ2②③④",
+        "options": [
+          {
+            "text": "要約は、元の問題を正確に伝える最良の方法であることを示すため。",
+            "verdict": "SAI",
+            "reason": "Ngược với đoạn 2 câu 3: 要約された三つのポイントは、元の問題のごく一部でしかない — ba điểm tóm tắt chỉ là một phần rất nhỏ của vấn đề gốc. Tác giả lấy ví dụ này để chỉ ra NGUY HIỂM của việc tóm tắt, không phải để ca ngợi nó. Bẫy đảo ngược ý tác giả."
+          },
+          {
+            "text": "三つにまとめることが、最も覚えやすい数であることを示すため。",
+            "verdict": "SAI",
+            "reason": "Không có trong bài: bài không hề bàn chuyện con số nào dễ nhớ nhất. 'Ba điểm' chỉ là một con số ví dụ cụ thể, không phải là một quy luật về trí nhớ. Bẫy lấy chi tiết ví dụ làm quy luật chung."
+          },
+          {
+            "text": "資料を作る際には、図や表を使うべきだということを示すため。",
+            "verdict": "SAI",
+            "reason": "Lấy chi tiết ở đoạn khác gán vào ví dụ: 図や表 chỉ xuất hiện ở đoạn 1 câu 2 như một cách làm cho dễ hiểu, không phải là nội dung của ví dụ tóm tắt thành ba điểm ở đoạn 2. Bẫy trộn chi tiết giữa các đoạn."
+          },
+          {
+            "text": "要約によって読む人が全体像をつかんだと思い込み、切り捨てられた部分を見落とす危険があることを示すため。",
+            "verdict": "ĐÚNG",
+            "reason": "Trùng khớp đoạn 2 câu 2–4: 読む人は、その三つを覚えるだけで、問題の全体像をつかんだと思い込む。ところが、要約された三つのポイントは、元の問題のごく一部でしかない。切り捨てられた背景や例外が、実は結論を左右する重要な要素だったかもしれない — người đọc ngỡ đã nắm toàn cảnh trong khi ba điểm ấy chỉ là một phần rất nhỏ, và phần bị cắt bỏ có khi lại quyết định kết luận."
+          }
+        ]
+      },
+      {
+        "q": 3,
+        "answer": 0,
+        "locator": "Đ3②③④",
+        "options": [
+          {
+            "text": "疑うべきところを疑わなくなること。",
+            "verdict": "ĐÚNG",
+            "reason": "Trùng khớp đoạn 3 câu 2–4: 図解がきれいだと、内容まで正しいような錯覚が生まれる。説明が流ちょうだと、そこに含まれる前提が疑われなくなる。つまり、分かりやすい説明は、疑う力を眠らせてしまうのである — hình đẹp gây ảo giác nội dung cũng đúng, lời giải thích trôi chảy khiến tiền đề không còn bị nghi ngờ, nói cách khác lời giải thích dễ hiểu khiến khả năng nghi ngờ 'ngủ đi', tức là người ta không còn nghi ngờ những chỗ đáng nghi ngờ nữa."
+          },
+          {
+            "text": "疑うことが完全に不可能になること。",
+            "verdict": "SAI",
+            "reason": "Tuyệt đối hóa: '眠らせる' chỉ là làm cho ngủ đi — tạm thời, có thể đánh thức lại — không phải 'hoàn toàn không thể'. Bài nói khả năng nghi ngờ bị ru ngủ bởi sự dễ hiểu, chứ không nói nó biến mất vĩnh viễn. Bẫy biến cách nói hình ảnh thành tuyệt đối."
+          },
+          {
+            "text": "疑いを口に出すことをためらうこと。",
+            "verdict": "SAI",
+            "reason": "Đổi 'không nghi ngờ' thành 'ngại nói ra': bài nói về việc người ta không còn nghi ngờ trong đầu (前提が疑われなくなる), không phải việc họ có nghi ngờ nhưng ngại nói ra. Bẫy thay đổi bản chất của vấn đề."
+          },
+          {
+            "text": "疑うことを相手に悟られないようにすること。",
+            "verdict": "SAI",
+            "reason": "Không có trong bài: bài không hề nói gì về việc giấu sự nghi ngờ với đối phương. '眠らせる' nói về khả năng nghi ngờ của chính người tiếp nhận bị ru ngủ, không liên quan đến việc che giấu với người khác. Bẫy bịa thêm."
+          }
+        ]
+      },
+      {
+        "q": 4,
+        "answer": 2,
+        "locator": "Đ6④",
+        "options": [
+          {
+            "text": "「分かりやすい」説明は、内容の深さを削るので、やめるべきだ。",
+            "verdict": "SAI",
+            "reason": "Ngược với đoạn 4 câu 1: もちろん、分かりやすく伝えること自体は悪いことではない — bản thân việc truyền đạt dễ hiểu không phải điều xấu; tác giả chỉ phản đối khi sự dễ hiểu trở thành mục đích và làm mất chiều sâu (đoạn 4 câu 3–4). Lựa chọn này tuyệt đối hóa một ý có điều kiện thành lệnh cấm. Bẫy tuyệt đối hóa."
+          },
+          {
+            "text": "受け手は、説明を聞いたらすぐに自分の意見を述べるべきだ。",
+            "verdict": "SAI",
+            "reason": "Không có trong bài: bài nói người tiếp nhận cần TỰ HỎI mình 'thực sự đã hiểu hay chỉ đang có cảm giác như đã hiểu' (đoạn 5 câu 2), chứ không nói họ phải 'nêu ý kiến ngay sau khi nghe giải thích'. Bẫy bịa thêm hành động không có trong bài."
+          },
+          {
+            "text": "分かりやすさは、考える手間をなくすためではなく、考えるための入口を開くものだ。",
+            "verdict": "ĐÚNG",
+            "reason": "Trùng khớp đoạn 6 câu 4, câu cuối của bài: 分かりやすさとは、考える手間をなくすことではなく、考えるための入口を開くことなのではないだろうか — sự dễ hiểu không phải là loại bỏ công sức suy nghĩ mà là mở ra lối vào để suy nghĩ. Đây là kết luận cuối cùng của tác giả, và là đáp án cho câu hỏi 'tác giả muốn nói nhất'."
+          },
+          {
+            "text": "説明する側は、すべての内容を余すところなく伝えなければならない。",
+            "verdict": "SAI",
+            "reason": "Ngược với đoạn 6 câu 2–3: tác giả nói phía giải thích cần dũng khí chừa lại khoảng trống 'chỗ này mình vẫn chưa giải thích hết' (余白を残す勇気), và san phẳng tất cả thì chẳng còn chỗ để suy nghĩ (考える余地は消えてしまう). 'Truyền đạt không sót thứ gì' chính là điều tác giả phản đối. Bẫy đảo ngược hoàn toàn."
+          }
+        ]
+      }
+    ],
+    "vocab": [
+      {
+        "word": "{落|お}とし{穴|としあな}",
+        "reading": "おとしあな",
+        "hanviet": "Lạc Huyệt",
+        "vi": "cái bẫy, hố sập (cảm giác 'đã hiểu' chính là 落とし穴)"
+      },
+      {
+        "word": "{要約|ようやく}",
+        "reading": "ようやく",
+        "hanviet": "Yếu Ước",
+        "vi": "sự tóm tắt, tóm lược (tóm tắt vấn đề khó thành ba điểm chính)"
+      },
+      {
+        "word": "{切|き}り{捨|りす}てる",
+        "reading": "きりすてる",
+        "hanviet": "Thiết Xả",
+        "vi": "cắt bỏ, gạt bỏ (bối cảnh và ngoại lệ bị 切り捨てられた có khi lại quyết định kết luận)"
+      },
+      {
+        "word": "{左右|さゆう}する",
+        "reading": "さゆうする",
+        "hanviet": "Tả Hữu",
+        "vi": "chi phối, quyết định (phần bị cắt bỏ có khi lại 結論を左右する)"
+      },
+      {
+        "word": "{鈍|にぶ}らせる",
+        "reading": "にぶらせる",
+        "hanviet": "Độn",
+        "vi": "làm cho trì trệ, làm cùn đi (sự dễ hiểu làm khả năng phán đoán 鈍らせる)"
+      },
+      {
+        "word": "{錯覚|さっかく}",
+        "reading": "さっきょう",
+        "hanviet": "Thác Giác",
+        "vi": "ảo giác, sự ngộ nhận (hình đẹp gây 錯覚 rằng nội dung cũng đúng)"
+      },
+      {
+        "word": "{流|りゅう}ちょう",
+        "reading": "りゅうちょう",
+        "hanviet": "Lưu Sướng",
+        "vi": "sự trôi chảy (lời giải thích 流ちょう khiến tiền đề không còn bị nghi ngờ)"
+      },
+      {
+        "word": "{前提|ぜんてい}",
+        "reading": "ぜんてい",
+        "hanviet": "Tiền Đề",
+        "vi": "tiền đề, giả định có trước (tiền đề chứa trong lời giải thích trôi chảy không còn bị nghi ngờ)"
+      },
+      {
+        "word": "{違和|いわ}{感|かん}",
+        "reading": "いわかん",
+        "hanviet": "Vi Hòa Cảm",
+        "vi": "cảm giác vướng víu, không ổn (chính 違和感 đó mới là điểm xuất phát để hiểu sâu hơn)"
+      },
+      {
+        "word": "{余白|よはく}",
+        "reading": "よはく",
+        "hanviet": "Dư Bạch",
+        "vi": "khoảng trống, phần để trống (cần dũng khí chừa lại 余白 'chỗ này mình vẫn chưa giải thích hết')"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "〜てしまう",
+        "vi": "…mất / …luôn (việc xảy ra ngoài ý muốn hoặc không kịp suy nghĩ kỹ: sự dễ hiểu tước đi chính cơ hội suy nghĩ; lời giải thích dễ hiểu khiến khả năng nghi ngờ chìm vào giấc ngủ)",
+        "in_text": "分かりやすさは、考える手間を省いてくれる代わりに、自分の頭で考える機会そのものを奪ってしまうことがある。"
+      },
+      {
+        "pattern": "〜にもかかわらず",
+        "vi": "dù… / mặc dù… (diễn tả sự trái ngược với điều vừa nói: dù phần bị cắt bỏ có khi lại quyết định kết luận, người đọc vẫn chìm trong cảm giác yên tâm 'mình đã hiểu rồi')",
+        "in_text": "それにもかかわらず、読む人は「もう分かった」という安心感に包まれ、元の資料に立ち返ることがなくなる。"
+      },
+      {
+        "pattern": "〜のではないだろうか",
+        "vi": "chẳng phải là… hay sao / phải chăng… (câu hỏi tu từ đưa ra nghi vấn hoặc kết luận một cách mềm mỏng: cái bẫy của sự dễ hiểu; sự dễ hiểu là lối vào để suy nghĩ)",
+        "in_text": "しかし、その「理解した気分」こそが、実は落とし穴なのではないだろうか。"
+      },
+      {
+        "pattern": "〜ばかり",
+        "vi": "chỉ toàn… / chỉ mải… (nhấn mạnh sự thiên lệch: phía giải thích chỉ mải lo 'liệu người ta có hiểu không' mà gọt bỏ chiều sâu)",
+        "in_text": "説明する側が「分かってもらえたかどうか」ばかりを気にして、内容の深さを削ってしまえば、伝わるのは形だけの理解になる。"
+      }
+    ],
+    "compare": [
+      {
+        "pattern": "Nhóm 'có vẻ / dường như': 〜ようだ / 〜みたいだ / 〜らしい",
+        "rows": [
+          {
+            "form": "〜ようだ",
+            "join": "V普通形 / Nの + ようだ",
+            "vi": "có vẻ như… / dường như…",
+            "diff": "Diễn tả SUY ĐOÁN dựa trên CĂN CỨ KHÁCH QUAN mà người nói quan sát được, mang sắc thái TRUNG TÍNH và hơi trang trọng: nhìn vào cách người đọc chỉ nhớ ba điểm mà ngỡ đã nắm toàn cảnh, có vẻ như họ đã hiểu rồi. Khác với 〜みたいだ (khẩu ngữ, cảm giác chủ quan, thân mật) và 〜らしい (dựa vào thông tin NGHE ĐƯỢC từ người khác hoặc dấu hiệu gián tiếp), 〜ようだ nhấn mạnh PHÁN ĐOÁN CÓ CĂN CỨ từ những gì mình trực tiếp quan sát, hay dùng trong văn viết và văn nói lịch sự.",
+            "example_ja": "{三|みっ}つのポイントだけを{覚|おぼ}えて、{問題|もんだい}の{全体|ぜんたい}{像|ぞう}をつかんだようだ。",
+            "example_vi": "Chỉ nhớ ba điểm chính mà có vẻ như đã nắm được toàn cảnh của vấn đề rồi."
+          },
+          {
+            "form": "〜みたいだ",
+            "join": "V普通形 / N + みたいだ",
+            "vi": "có vẻ như… / trông như…",
+            "diff": "Diễn tả SUY ĐOÁN dựa trên CẢM GIÁC CHỦ QUAN của người nói, mang sắc thái KHẨU NGỮ và thân mật: nghe lời giải thích trôi chảy, trông như nội dung cũng đúng vậy. Khác với 〜ようだ (phán đoán có căn cứ khách quan, trang trọng hơn) và 〜らしい (dựa vào thông tin nghe được), 〜みたいだ nhấn mạnh ẤN TƯỢNG TRỰC TIẾP và cảm nhận cá nhân, hay dùng trong văn nói thường ngày, không dùng trong văn viết trang trọng.",
+            "example_ja": "{図解|ずかい}がきれいだと、{内容|ないよう}まで{正|ただ}しいみたいだ。",
+            "example_vi": "Hình minh họa mà đẹp thì trông như ngay cả nội dung cũng đúng vậy."
+          },
+          {
+            "form": "〜らしい",
+            "join": "V普通形 / N + らしい",
+            "vi": "nghe nói là… / có vẻ là… (theo thông tin nghe được)",
+            "diff": "Diễn tả SUY ĐOÁN dựa vào THÔNG TIN NGHE ĐƯỢC từ người khác hoặc dấu hiệu GIÁN TIẾP, không phải quan sát trực tiếp: nghe nói tài liệu tóm tắt đó rất dễ hiểu. Khác với 〜ようだ (phán đoán từ quan sát trực tiếp của bản thân) và 〜みたいだ (ấn tượng chủ quan, khẩu ngữ), 〜らしい nhấn mạnh NGUỒN THÔNG TIN LÀ NGƯỜI KHÁC hoặc dấu hiệu bên ngoài, và còn có cách dùng khác là 'đúng chất…' (〜らしい trong nghĩa 'ra dáng').",
+            "example_ja": "あの{資料|しりょう}は{分|わ}かりやすいらしいが、{本当|ほんと}に{理解|りかい}できたのかは{分|わ}からない。",
+            "example_vi": "Nghe nói tài liệu đó rất dễ hiểu, nhưng liệu có thực sự hiểu được hay không thì không rõ."
+          }
+        ]
+      },
+      {
+        "pattern": "Nhóm 'đang diễn ra / sắp…': 〜つつある / 〜ているところだ / 〜かけだ",
+        "rows": [
+          {
+            "form": "〜つつある",
+            "join": "Vます (bỏ ます) + つつある",
+            "vi": "đang dần… / đang… (quá trình thay đổi đang diễn ra)",
+            "diff": "Diễn tả một QUÁ TRÌNH THAY ĐỔI đang diễn ra DẦN DẦN, thường là thay đổi lớn, kéo dài theo thời gian: khả năng suy nghĩ của người đọc đang dần bị tước đi bởi những lời giải thích quá dễ hiểu. Khác với 〜ているところだ (nhấn mạnh ĐÚNG LÚC NÀY, một hành động cụ thể đang diễn ra tại thời điểm nói) và 〜かけだ (nhấn mạnh ĐANG DỞ DANG, mới bắt đầu được một phần), 〜つつある nhấn mạnh TÍNH CHẤT DẦN DẦN của sự thay đổi, hay dùng trong văn viết trang trọng, không dùng cho hành động ngắn hạn cụ thể.",
+            "example_ja": "{分|わ}かりやすい{説明|せつめい}ばかりに{頼|たよ}ると、{考|かんが}える{力|ちから}は{少|すこ}しずつ{失|うしな}われつつある。",
+            "example_vi": "Nếu chỉ dựa vào những lời giải thích dễ hiểu, khả năng suy nghĩ đang dần bị mất đi từng chút một."
+          },
+          {
+            "form": "〜ているところだ",
+            "join": "Vて + いるところだ",
+            "vi": "đang… (ngay lúc này)",
+            "diff": "Diễn tả một hành động CỤ THỂ đang diễn ra ĐÚNG TẠI THỜI ĐIỂM NÓI, nhấn mạnh 'ngay bây giờ': tôi đang đọc tài liệu tóm tắt đây. Khác với 〜つつある (quá trình thay đổi dần dần, kéo dài, mang tính trừu tượng) và 〜かけだ (đang dở dang, mới bắt đầu), 〜ているところだ nhấn mạnh TÍNH THỜI ĐIỂM — hành động đang xảy ra ngay lúc này, thường dùng để trả lời câu hỏi 'đang làm gì?', hay dùng trong văn nói thường ngày.",
+            "example_ja": "{今|いま}、{難|むずか}しい{問題|もんだい}を{三|みっ}つのポイントに{要約|ようやく}した{資料|しりょう}を{読|よ}んでいるところだ。",
+            "example_vi": "Bây giờ tôi đang đọc tài liệu tóm tắt vấn đề khó thành ba điểm chính đây."
+          },
+          {
+            "form": "〜かけだ",
+            "join": "Vます (bỏ ます) + かけだ",
+            "vi": "đang dở dang… / mới… được một nửa",
+            "diff": "Diễn tả một hành động MỚI BẮT ĐẦU được một phần rồi DỞ DANG, chưa hoàn thành: việc hiểu vấn đề mới được một nửa thì đã dừng lại vì cứ ngỡ mình đã hiểu rồi. Khác với 〜つつある (quá trình thay đổi dần dần, kéo dài) và 〜ているところだ (đang diễn ra đúng lúc này, không nhấn mạnh dở dang), 〜かけだ nhấn mạnh TÍNH CHƯA HOÀN THÀNH — việc mới làm được một phần, thường đi kèm với hàm ý 'rồi bị bỏ dở' hoặc 'rồi dừng lại giữa chừng'.",
+            "example_ja": "{彼|かれ}は、{問題|もんだい}を{理解|りかい}しかけたところで、もう{分|わ}かったと{思|おも}い{込|いこ}んでしまった。",
+            "example_vi": "Anh ấy mới hiểu được một nửa vấn đề thì đã ngỡ rằng mình hiểu rồi."
+          }
+        ]
+      }
+    ]
+  }
+}
