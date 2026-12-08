@@ -1,0 +1,534 @@
+{
+  "kind": "reading",
+  "intro": "Đây là dạng 統合理解 trong phần đọc hiểu của đề N1 thật: hai bài văn cùng một chủ đề nhưng góc nhìn khác nhau, kèm 4 câu hỏi — 2 câu hỏi về từng bài riêng và 2 câu hỏi chung chỉ trả lời được khi đọc CẢ HAI bài. Thứ tự học: Phần 1 — tự làm bấm giờ, đọc lướt nắm chủ trương của từng tác giả rồi mới trả lời; Phần 2 — đọc mẹo làm nhanh; Phần 3 — đọc nguyên văn kèm dịch từng câu để kiểm tra chỗ mình hiểu lệch; Phần 4 — đối chiếu đáp án và giảng giải từng lựa chọn. Mục tiêu thời gian cho bài này khoảng 13–15 phút (đọc 2 bài + 4 câu hỏi). Trong đề thật, 統合理解 là dạng dễ mất điểm nhất trong đọc hiểu, vì các lựa chọn nhiễu thường lấy ý của bài này gán cho bài kia, hoặc lấy một ví dụ trong bài làm thành kết luận của tác giả.",
+  "tips": [
+    {
+      "h": "Đọc câu hỏi chung trước, rồi mới đọc hai bài",
+      "body": "Hai câu hỏi chung (câu 3, câu 4) cho biết bạn cần đối chiếu điểm gì: điểm chung trong suy nghĩ hay lập trường của cả hai tác giả. Biết trước điều cần tìm sẽ giúp bạn đọc có định hướng, thay vì đọc xong mới quay lại tìm."
+    },
+    {
+      "h": "Đọc câu đầu và câu cuối mỗi đoạn của CẢ HAI bài trước",
+      "body": "Mỗi bài đều theo cấu trúc dài — ngắn: đoạn đầu nêu lợi điểm, đoạn giữa chỉ ra điểm yếu, đoạn cuối nêu kết luận. Đọc khung này ở cả hai bài trước sẽ giúp bạn nắm chủ trương của từng tác giả và thấy ngay hai bài bổ sung hay đối chiếu nhau ở đâu."
+    },
+    {
+      "h": "Lập bảng đối chiếu trong đầu: 利点・短所 của失敗を隠すこと và 失敗を話すこと",
+      "body": "Bài A nói về việc che giấu thất bại: lợi điểm là giữ được đánh giá của bản thân và lòng tin của những người xung quanh, có thời gian tự mình suy nghĩ cách giải quyết mà không gây phiền cho ai, và có thể vực dậy theo nhịp độ của chính mình; điểm yếu là dễ lặp lại cùng một thất bại vì không nhìn lại nguyên nhân một cách khách quan, quá căng thẳng vì chuyện che giấu thì không tập trung được vào công việc, và nếu thất bại bị lộ ra sau này thì chính sự thật là đã che giấu mới bị chất vấn. Bài B nói về việc kể ra thất bại: lợi điểm là biến thất bại thành bài học, nhờ góc nhìn của người khác mà thấy được nguyên nhân mình không nhận ra, và cùng nhau tạo ra cơ chế để không lặp lại thất bại; điểm yếu là có thể trở thành lời bào chữa để trốn tránh trách nhiệm, thành cách giả vờ như đã suy ngẫm, hoặc nếu không chọn người nghe và hoàn cảnh thì lại hạ thấp đánh giá về bản thân, và nếu tô vẽ quá mức thì sinh ra xu hướng xem nhẹ thất bại. Câu hỏi chung thường hỏi đúng điểm chung hoặc điểm khác trong bảng đối chiếu này."
+    },
+    {
+      "h": "Câu hỏi về một bài riêng thì CHỈ dùng bài đó",
+      "body": "Câu 1 chỉ hỏi về bài A, câu 2 chỉ hỏi về bài B. Lựa chọn lấy ý của bài kia (ví dụ: lấy 'biến thất bại thành bài học' của bài B gán cho việc che giấu thất bại) là bẫy đánh tráo bài văn — loại ngay dù nghe rất hợp lý."
+    },
+    {
+      "h": "Câu hỏi chung không nằm ở một bài riêng: đáp án phải có căn cứ ở CẢ HAI bài",
+      "body": "Muốn chọn đáp án cho câu hỏi chung, bạn phải tìm được bằng chứng ở cả bài A và bài B. Nếu một lựa chọn chỉ đúng với một bài mà không đúng với bài còn lại, đó không phải đáp án — đó là bẫy gán ý kiến của một bên cho cả hai."
+    },
+    {
+      "h": "Cảnh giác với lựa chọn lấy ví dụ làm kết luận",
+      "body": "Bẫy thường gặp ở dạng tích hợp: lấy một ví dụ hay một ý đúng ở đoạn giữa bài (ví dụ: bài A đoạn 3 nói 'chỉ nói với người cần thiết, vào lúc cần thiết') rồi nâng nó thành kết luận của tác giả, trong khi kết luận thật nằm ở đoạn cuối (bài A đoạn 4 câu 3, bài B đoạn 8 câu 3). Hãy kiểm tra xem lựa chọn có khớp với câu kết luận ở đoạn cuối hay không."
+    },
+    {
+      "h": "Áp dụng ngay vào bài hôm nay",
+      "body": "Bài A khen việc che giấu thất bại — giữ được đánh giá của bản thân và lòng tin của những người xung quanh, có thời gian tự mình suy nghĩ cách giải quyết, vực dậy theo nhịp độ của chính mình — nhưng cảnh báo dễ lặp lại cùng một thất bại vì không nhìn lại nguyên nhân một cách khách quan, và nếu thất bại bị lộ ra sau này thì chính sự thật là đã che giấu mới bị chất vấn; bài B khen việc kể ra thất bại — biến thất bại thành bài học, nhờ góc nhìn của người khác mà thấy được nguyên nhân mình không nhận ra, cùng nhau tạo ra cơ chế để không lặp lại thất bại — nhưng cảnh báo có thể trở thành lời bào chữa để trốn tránh trách nhiệm, hoặc thành cách giả vờ như đã suy ngẫm. Điểm chung quan trọng: cả hai tác giả đều kết luận rằng điều quan trọng không phải là giấu hay kể, mà là từ thất bại học được gì và đem điều đó áp dụng vào bước tiếp theo: bài A đoạn 4 câu 3 (失敗から学んだことを、次の一歩に生かしていくこと), bài B đoạn 8 câu 3 (失敗の事実と、そこから何を学んだのかを、相手に伝わる形で話すこと). Khi làm câu 3 và câu 4, hãy bám vào điểm chung này và vào lập trường chung của cả hai: khen ưu điểm nhưng đồng thời chỉ ra giới hạn."
+    }
+  ],
+  "questions": [
+    {
+      "level": "N1",
+      "section": "読解（統合理解）",
+      "question": "文章A「失敗を隠すこと」\n失敗を隠すことの最大の利点は、自分の評価を守ることができることである。人前で失敗を認めれば、能力を疑われるのではないかと不安になる。失敗を表に出さなければ、周りの信頼も期待も保つことができる。さらに、失敗を一人で抱え込むことで、誰にも迷惑をかけずに解決策を考える時間が生まれる。\nしかし、失敗を隠し続けると、同じ失敗を繰り返してしまう危険がある。原因を誰にも話さないままでは、どこが悪かったのかを客観的に見直す機会が失われる。また、失敗を隠すことに神経を使いすぎると、仕事に集中できなくなることもある。さらに、隠していた失敗が後で明らかになると、失敗そのものよりも、隠していた事実のほうが問われることになる。\nそれでも失敗を隠すことの価値は、自分のペースで立て直すことができる点にある。失敗をすぐに公にすれば、周りの目や意見に振り回され、冷静に考える余裕がなくなることもある。失敗を一人で整理してから、必要な相手にだけ、必要なときに伝えるという選択も、決して逃げではないと言える。\nつまり、失敗を隠すこととは、失敗をなかったことにするのではなく、自分の心と評価を守りながら、立ち直る時間をつくる生き方である。ただし、隠すことが目的になってはいけない。大切なのは、隠す期間を区切りとし、失敗から学んだことを、次の一歩に生かしていくことではないだろうか。\n文章B「失敗を話すこと」\n一方、失敗を話すことの最大の価値は、失敗を学びに変えることができる点にある。失敗を言葉にすれば、どこで間違えたのかがはっきりする。他人の視点が加わることで、自分では気づかなかった原因が見えてくることもある。さらに、失敗を共有することで、同じ失敗を繰り返さない仕組みを組織全体でつくることができる。\nしかし、失敗を話すだけでは、責任を逃れる言い訳になってしまう危険がある。失敗を話すことが、反省したふりの手段になると、学びは生まれない。また、話す相手や場を選ばなければ、自分の評価を下げてしまうこともある。さらに、失敗を話すことを美化しすぎると、失敗を恐れないどころか、失敗を軽く見る風潮が生まれてしまう。\nそれでも失敗を話すことの価値は、失敗を個人の問題から、みんなの課題へと変えることにある。一人で抱え込んだ失敗は、見えないところで大きくなることがある。失敗を話すことは、弱さを見せることではなく、信頼を築くための一歩だと言える。\nつまり、失敗を話すこととは、自分の失敗をさらけ出すことではなく、失敗の経験を共有の財産に変える生き方である。ただし、何でもかんでも話せばいいというわけではない。大切なのは、失敗の事実と、そこから何を学んだのかを、相手に伝わる形で話すことではないだろうか。\n筆者Aによれば、失敗を隠すことの最大の利点は何か。",
+      "choices": [
+        "失敗をなかったことにして、二度と同じ失敗を繰り返さないこと。",
+        "失敗を隠すことで、失敗の原因を客観的に見直すことができること。",
+        "周りの信頼や期待を保ちながら、自分のペースで立て直す時間をつくること。",
+        "失敗を隠し続けることで、失敗そのものが問題にならなくなること。"
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án ở bài A đoạn 1 câu 1: 失敗を隠すことの最大の利点は、自分の評価を守ることができることである, và đoạn 3 câu 1: 自分のペースで立て直すことができる点にある. Lựa chọn 2 đi ngược đoạn 2 câu 2 (原因を誰にも話さないままでは、どこが悪かったのかを客観的に見直す機会が失われる), lựa chọn 4 đi ngược đoạn 2 câu 4 (隠していた事実のほうが問われることになる)."
+    },
+    {
+      "level": "N1",
+      "section": "読解（統合理解）",
+      "question": "文章A「失敗を隠すこと」\n失敗を隠すことの最大の利点は、自分の評価を守ることができることである。人前で失敗を認めれば、能力を疑われるのではないかと不安になる。失敗を表に出さなければ、周りの信頼も期待も保つことができる。さらに、失敗を一人で抱え込むことで、誰にも迷惑をかけずに解決策を考える時間が生まれる。\nしかし、失敗を隠し続けると、同じ失敗を繰り返してしまう危険がある。原因を誰にも話さないままでは、どこが悪かったのかを客観的に見直す機会が失われる。また、失敗を隠すことに神経を使いすぎると、仕事に集中できなくなることもある。さらに、隠していた失敗が後で明らかになると、失敗そのものよりも、隠していた事実のほうが問われることになる。\nそれでも失敗を隠すことの価値は、自分のペースで立て直すことができる点にある。失敗をすぐに公にすれば、周りの目や意見に振り回され、冷静に考える余裕がなくなることもある。失敗を一人で整理してから、必要な相手にだけ、必要なときに伝えるという選択も、決して逃げではないと言える。\nつまり、失敗を隠すこととは、失敗をなかったことにするのではなく、自分の心と評価を守りながら、立ち直る時間をつくる生き方である。ただし、隠すことが目的になってはいけない。大切なのは、隠す期間を区切りとし、失敗から学んだことを、次の一歩に生かしていくことではないだろうか。\n文章B「失敗を話すこと」\n一方、失敗を話すことの最大の価値は、失敗を学びに変えることができる点にある。失敗を言葉にすれば、どこで間違えたのかがはっきりする。他人の視点が加わることで、自分では気づかなかった原因が見えてくることもある。さらに、失敗を共有することで、同じ失敗を繰り返さない仕組みを組織全体でつくることができる。\nしかし、失敗を話すだけでは、責任を逃れる言い訳になってしまう危険がある。失敗を話すことが、反省したふりの手段になると、学びは生まれない。また、話す相手や場を選ばなければ、自分の評価を下げてしまうこともある。さらに、失敗を話すことを美化しすぎると、失敗を恐れないどころか、失敗を軽く見る風潮が生まれてしまう。\nそれでも失敗を話すことの価値は、失敗を個人の問題から、みんなの課題へと変えることにある。一人で抱え込んだ失敗は、見えないところで大きくなることがある。失敗を話すことは、弱さを見せることではなく、信頼を築くための一歩だと言える。\nつまり、失敗を話すこととは、自分の失敗をさらけ出すことではなく、失敗の経験を共有の財産に変える生き方である。ただし、何でもかんでも話せばいいというわけではない。大切なのは、失敗の事実と、そこから何を学んだのかを、相手に伝わる形で話すことではないだろうか。\n筆者Bによれば、失敗を話すことで最も大切なのは何か。",
+      "choices": [
+        "失敗の事実と、そこから何を学んだのかを、相手に伝わる形で話すこと。",
+        "失敗を話すことで、責任から逃れることができること。",
+        "失敗を話すことで、失敗を恐れない風潮をつくること。",
+        "何でもかんでも話すことで、自分の弱さを見せること。"
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án ở bài B đoạn 8 câu 3: 大切なのは、失敗の事実と、そこから何を学んだのかを、相手に伝わる形で話すことではないだろうか. Lựa chọn 2 đi ngược đoạn 6 câu 1 (責任を逃れる言い訳になってしまう危険がある), lựa chọn 4 đi ngược đoạn 8 câu 2 (何でもかんでも話せばいいというわけではない) và đoạn 7 câu 3 (弱さを見せることではなく)."
+    },
+    {
+      "level": "N1",
+      "section": "読解（統合理解）",
+      "question": "文章A「失敗を隠すこと」\n失敗を隠すことの最大の利点は、自分の評価を守ることができることである。人前で失敗を認めれば、能力を疑われるのではないかと不安になる。失敗を表に出さなければ、周りの信頼も期待も保つことができる。さらに、失敗を一人で抱え込むことで、誰にも迷惑をかけずに解決策を考える時間が生まれる。\nしかし、失敗を隠し続けると、同じ失敗を繰り返してしまう危険がある。原因を誰にも話さないままでは、どこが悪かったのかを客観的に見直す機会が失われる。また、失敗を隠すことに神経を使いすぎると、仕事に集中できなくなることもある。さらに、隠していた失敗が後で明らかになると、失敗そのものよりも、隠していた事実のほうが問われることになる。\nそれでも失敗を隠すことの価値は、自分のペースで立て直すことができる点にある。失敗をすぐに公にすれば、周りの目や意見に振り回され、冷静に考える余裕がなくなることもある。失敗を一人で整理してから、必要な相手にだけ、必要なときに伝えるという選択も、決して逃げではないと言える。\nつまり、失敗を隠すこととは、失敗をなかったことにするのではなく、自分の心と評価を守りながら、立ち直る時間をつくる生き方である。ただし、隠すことが目的になってはいけない。大切なのは、隠す期間を区切りとし、失敗から学んだことを、次の一歩に生かしていくことではないだろうか。\n文章B「失敗を話すこと」\n一方、失敗を話すことの最大の価値は、失敗を学びに変えることができる点にある。失敗を言葉にすれば、どこで間違えたのかがはっきりする。他人の視点が加わることで、自分では気づかなかった原因が見えてくることもある。さらに、失敗を共有することで、同じ失敗を繰り返さない仕組みを組織全体でつくることができる。\nしかし、失敗を話すだけでは、責任を逃れる言い訳になってしまう危険がある。失敗を話すことが、反省したふりの手段になると、学びは生まれない。また、話す相手や場を選ばなければ、自分の評価を下げてしまうこともある。さらに、失敗を話すことを美化しすぎると、失敗を恐れないどころか、失敗を軽く見る風潮が生まれてしまう。\nそれでも失敗を話すことの価値は、失敗を個人の問題から、みんなの課題へと変えることにある。一人で抱え込んだ失敗は、見えないところで大きくなることがある。失敗を話すことは、弱さを見せることではなく、信頼を築くための一歩だと言える。\nつまり、失敗を話すこととは、自分の失敗をさらけ出すことではなく、失敗の経験を共有の財産に変える生き方である。ただし、何でもかんでも話せばいいというわけではない。大切なのは、失敗の事実と、そこから何を学んだのかを、相手に伝わる形で話すことではないだろうか。\n両方の文章に共通する考えとして最も適切なものはどれか。",
+      "choices": [
+        "失敗を隠すことは、失敗を話すことに比べて常に優れているということ。",
+        "失敗を話すことは、失敗を隠すことに比べて常に優れているということ。",
+        "大切なのは失敗をどう扱うかではなく、失敗をなかったことにすることだということ。",
+        "失敗そのものよりも、失敗から何を学び、次にどう生かすかが大切だということ。"
+      ],
+      "answer": 3,
+      "explain_vi": "Đáp án có căn cứ ở CẢ HAI bài: bài A đoạn 4 câu 3 — 失敗から学んだことを、次の一歩に生かしていくこと; bài B đoạn 8 câu 3 — 失敗の事実と、そこから何を学んだのかを、相手に伝わる形で話すこと. Cả hai tác giả đều kết luận bằng việc học từ thất bại và áp dụng vào bước tiếp theo, không phải bằng việc chọn giấu hay kể."
+    },
+    {
+      "level": "N1",
+      "section": "読解（統合理解）",
+      "question": "文章A「失敗を隠すこと」\n失敗を隠すことの最大の利点は、自分の評価を守ることができることである。人前で失敗を認めれば、能力を疑われるのではないかと不安になる。失敗を表に出さなければ、周りの信頼も期待も保つことができる。さらに、失敗を一人で抱え込むことで、誰にも迷惑をかけずに解決策を考える時間が生まれる。\nしかし、失敗を隠し続けると、同じ失敗を繰り返してしまう危険がある。原因を誰にも話さないままでは、どこが悪かったのかを客観的に見直す機会が失われる。また、失敗を隠すことに神経を使いすぎると、仕事に集中できなくなることもある。さらに、隠していた失敗が後で明らかになると、失敗そのものよりも、隠していた事実のほうが問われることになる。\nそれでも失敗を隠すことの価値は、自分のペースで立て直すことができる点にある。失敗をすぐに公にすれば、周りの目や意見に振り回され、冷静に考える余裕がなくなることもある。失敗を一人で整理してから、必要な相手にだけ、必要なときに伝えるという選択も、決して逃げではないと言える。\nつまり、失敗を隠すこととは、失敗をなかったことにするのではなく、自分の心と評価を守りながら、立ち直る時間をつくる生き方である。ただし、隠すことが目的になってはいけない。大切なのは、隠す期間を区切りとし、失敗から学んだことを、次の一歩に生かしていくことではないだろうか。\n文章B「失敗を話すこと」\n一方、失敗を話すことの最大の価値は、失敗を学びに変えることができる点にある。失敗を言葉にすれば、どこで間違えたのかがはっきりする。他人の視点が加わることで、自分では気づかなかった原因が見えてくることもある。さらに、失敗を共有することで、同じ失敗を繰り返さない仕組みを組織全体でつくることができる。\nしかし、失敗を話すだけでは、責任を逃れる言い訳になってしまう危険がある。失敗を話すことが、反省したふりの手段になると、学びは生まれない。また、話す相手や場を選ばなければ、自分の評価を下げてしまうこともある。さらに、失敗を話すことを美化しすぎると、失敗を恐れないどころか、失敗を軽く見る風潮が生まれてしまう。\nそれでも失敗を話すことの価値は、失敗を個人の問題から、みんなの課題へと変えることにある。一人で抱え込んだ失敗は、見えないところで大きくなることがある。失敗を話すことは、弱さを見せることではなく、信頼を築くための一歩だと言える。\nつまり、失敗を話すこととは、自分の失敗をさらけ出すことではなく、失敗の経験を共有の財産に変える生き方である。ただし、何でもかんでも話せばいいというわけではない。大切なのは、失敗の事実と、そこから何を学んだのかを、相手に伝わる形で話すことではないだろうか。\n両方の筆者について言えることはどれか。",
+      "choices": [
+        "両者とも、自分の取り上げた生き方だけが正しいと主張している。",
+        "両者とも、長所を認めつつ、短所や限界も指摘している。",
+        "両者とも、失敗を隠すことを勧めている。",
+        "両者とも、失敗を話すことを勧めている。"
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án đúng cho cả hai tác giả: A khen lợi điểm của việc che giấu thất bại (đoạn 1, 3) nhưng chỉ ra điểm yếu lặp lại thất bại và bị chất vấn khi bị lộ (đoạn 2); B khen giá trị của việc kể ra thất bại (đoạn 5, 7) nhưng chỉ ra điểm yếu thành lời bào chữa hay giả vờ suy ngẫm (đoạn 6). Không tác giả nào khẳng định cách của mình là duy nhất đúng."
+    }
+  ],
+  "study": {
+    "passage_title": "「失敗を隠すこと」と「失敗を話すこと」— Giấu hay kể cũng chỉ là cách xử lý thất bại, quan trọng là từ thất bại học được gì và đem điều đó áp dụng vào bước tiếp theo",
+    "structure": "Hai bài luận thuyết cùng chủ đề 'cách con người xử lý thất bại', mỗi bài 4 đoạn, cùng đi theo mạch 利点 → 短所 → 核心 → 結論, nhưng kết luận khác nhau và bổ sung cho nhau. Bài A (đoạn 1–4): đoạn 1 nêu lợi điểm của việc che giấu thất bại — giữ được đánh giá của bản thân, thừa nhận thất bại trước mặt mọi người thì lo lắng năng lực bị nghi ngờ, không để lộ thất bại ra ngoài thì giữ được cả lòng tin lẫn kỳ vọng của những người xung quanh, và nhờ ôm thất bại một mình mà có thời gian suy nghĩ cách giải quyết mà không gây phiền cho ai; đoạn 2 chỉ ra điểm yếu — cứ tiếp tục che giấu thì có nguy cơ lặp lại cùng một thất bại, không nói với ai về nguyên nhân thì mất cơ hội nhìn lại một cách khách quan xem chỗ nào đã sai, quá căng thẳng vì chuyện che giấu thì không tập trung được vào công việc, và nếu thất bại đã giấu kín sau đó mới bị lộ ra thì thay vì bản thân thất bại, chính sự thật là đã che giấu mới bị chất vấn; đoạn 3 nêu giá trị cốt lõi — che giấu thất bại là để vực dậy theo nhịp độ của chính mình, công khai thất bại ngay lập tức thì có khi bị cuốn theo ánh mắt và ý kiến của những người xung quanh mà không còn dư dả để suy nghĩ bình tĩnh, và lựa chọn tự mình sắp xếp lại thất bại rồi chỉ nói với người cần thiết, vào lúc cần thiết, cũng quyết không phải là trốn tránh; đoạn 4 kết luận — che giấu thất bại không phải là coi như thất bại chưa từng xảy ra, mà là cách sống tạo ra thời gian để đứng dậy trong khi vẫn bảo vệ tâm trạng và đánh giá về bản thân, nhưng việc che giấu không được trở thành mục đích, điều quan trọng là lấy khoảng thời gian che giấu làm một đoạn kết, rồi đem những điều đã học được từ thất bại áp dụng vào bước tiếp theo. Bài B (đoạn 5–8): đoạn 5 nêu giá trị của việc kể ra thất bại — biến thất bại thành bài học, diễn đạt thất bại bằng lời thì biết rõ mình đã sai ở đâu, nhờ có thêm góc nhìn của người khác mà thấy được nguyên nhân bản thân không nhận ra, và nhờ chia sẻ thất bại mà toàn thể tổ chức có thể cùng nhau tạo ra cơ chế để không lặp lại cùng một thất bại; đoạn 6 chỉ ra điểm yếu — nếu chỉ kể ra thất bại thôi thì có nguy cơ nó trở thành lời bào chữa để trốn tránh trách nhiệm, nếu việc kể ra thất bại trở thành phương tiện để giả vờ như đã suy ngẫm thì bài học sẽ không nảy sinh, nếu không chọn người nghe và hoàn cảnh để nói thì có khi lại hạ thấp đánh giá về bản thân, và nếu tô vẽ việc kể ra thất bại quá mức thì chẳng những không tạo ra bầu không khí không sợ thất bại mà còn sinh ra xu hướng xem nhẹ thất bại; đoạn 7 nêu giá trị cốt lõi — kể ra thất bại là biến thất bại từ vấn đề của cá nhân thành vấn đề chung của mọi người, thất bại ôm một mình có khi lại lớn dần lên ở chỗ không ai nhìn thấy, và kể ra thất bại không phải là phô bày sự yếu đuối, mà là một bước để xây dựng lòng tin; đoạn 8 kết luận — kể ra thất bại không phải là phơi bày thất bại của mình, mà là cách sống biến kinh nghiệm thất bại thành tài sản chung, nhưng không phải cứ nói ra hết mọi thứ là tốt, điều quan trọng là nói ra sự thật của thất bại và những điều đã học được từ đó theo cách mà đối phương có thể hiểu. Chủ trương của tác giả A nằm ở đoạn 4 câu 3 (失敗から学んだことを、次の一歩に生かしていくこと), của tác giả B nằm ở đoạn 8 câu 3 (失敗の事実と、そこから何を学んだのかを、相手に伝わる形で話すこと). Điểm chung của cả hai: không cách nào là vạn năng, và điều quyết định không phải là giấu hay kể, mà là từ thất bại học được gì và đem điều đó áp dụng vào bước tiếp theo.",
+    "sentence_pairs": [
+      {
+        "para": 1,
+        "no": 1,
+        "ja": "{失敗|しっぱい}を{隠|かく}すことの{最大|さいだい}の{利点|りてん}は、{自分|じぶん}の{評価|ひょうか}を{守|まも}ることができることである。",
+        "vi": "Lợi ích lớn nhất của việc che giấu thất bại là có thể bảo vệ đánh giá về bản thân mình."
+      },
+      {
+        "para": 1,
+        "no": 2,
+        "ja": "{人前|ひとまえ}で{失敗|しっぱい}を{認|みと}めれば、{能力|のうりょく}を{疑|うたが}われるのではないかと{不安|ふあん}になる。",
+        "vi": "Nếu thừa nhận thất bại trước mặt mọi người, ta sẽ lo lắng không biết liệu năng lực của mình có bị nghi ngờ hay không."
+      },
+      {
+        "para": 1,
+        "no": 3,
+        "ja": "{失敗|しっぱい}を{表|ひょう}に{出|だ}さなければ、{周|まわ}りの{信頼|しんらい}も{期待|きたい}も{保|たも}つことができる。",
+        "vi": "Nếu không để lộ thất bại ra ngoài, ta có thể giữ được cả lòng tin lẫn kỳ vọng của những người xung quanh."
+      },
+      {
+        "para": 1,
+        "no": 4,
+        "ja": "さらに、{失敗|しっぱい}を{一人|ひとり}で{抱|かか}え{込|えこ}むことで、{誰|だれ}にも{迷惑|めいわく}をかけずに{解決|かいけつ}{策|さく}を{考|かんが}える{時間|じかん}が{生|う}まれる。",
+        "vi": "Hơn nữa, nhờ ôm thất bại một mình, ta có thời gian suy nghĩ cách giải quyết mà không gây phiền cho ai."
+      },
+      {
+        "para": 2,
+        "no": 1,
+        "ja": "しかし、{失敗|しっぱい}を{隠|かく}し{続|つづ}けると、{同|おな}じ{失敗|しっぱい}を{繰|く}り{返|りかえ}してしまう{危険|きけん}がある。",
+        "vi": "Tuy nhiên, nếu cứ tiếp tục che giấu thất bại, sẽ có nguy cơ lặp lại chính thất bại đó."
+      },
+      {
+        "para": 2,
+        "no": 2,
+        "ja": "{原因|げんいん}を{誰|だれ}にも{話|はな}さないままでは、どこが{悪|わる}かったのかを{客観|きゃっかん}{的|てき}に{見直|みなお}す{機会|きかい}が{失|うしな}われる。",
+        "vi": "Nếu cứ không nói với ai về nguyên nhân, cơ hội để nhìn lại một cách khách quan xem chỗ nào đã sai sẽ mất đi."
+      },
+      {
+        "para": 2,
+        "no": 3,
+        "ja": "また、{失敗|しっぱい}を{隠|かく}すことに{神経|しんけい}を{使|つか}いすぎると、{仕事|しごと}に{集中|しゅうちゅう}できなくなることもある。",
+        "vi": "Ngoài ra, nếu quá căng thẳng vì chuyện che giấu thất bại, có khi ta không thể tập trung vào công việc."
+      },
+      {
+        "para": 2,
+        "no": 4,
+        "ja": "さらに、{隠|かく}していた{失敗|しっぱい}が{後|あと}で{明|あき}らかになると、{失敗|しっぱい}そのものよりも、{隠|かく}していた{事実|じじつ}のほうが{問|と}われることになる。",
+        "vi": "Hơn nữa, nếu thất bại đã giấu kín sau đó mới bị lộ ra, thì thay vì bản thân thất bại, chính sự thật là ta đã che giấu nó mới bị chất vấn."
+      },
+      {
+        "para": 3,
+        "no": 1,
+        "ja": "それでも{失敗|しっぱい}を{隠|かく}すことの{価値|かち}は、{自分|じぶん}のペースで{立|た}て{直|てなお}すことができる{点|てん}にある。",
+        "vi": "Dù vậy, giá trị của việc che giấu thất bại nằm ở chỗ ta có thể vực dậy theo nhịp độ của chính mình."
+      },
+      {
+        "para": 3,
+        "no": 2,
+        "ja": "{失敗|しっぱい}をすぐに{公|おおやけ}にすれば、{周|まわ}りの{目|め}や{意見|いけん}に{振|ふ}り{回|りまわ}され、{冷静|れいせい}に{考|かんが}える{余裕|よゆう}がなくなることもある。",
+        "vi": "Nếu công khai thất bại ngay lập tức, có khi ta bị cuốn theo ánh mắt và ý kiến của những người xung quanh và không còn dư dả để suy nghĩ một cách bình tĩnh."
+      },
+      {
+        "para": 3,
+        "no": 3,
+        "ja": "{失敗|しっぱい}を{一人|ひとり}で{整理|せいり}してから、{必要|ひつよう}な{相手|あいて}にだけ、{必要|ひつよう}なときに{伝|つた}えるという{選択|せんたく}も、{決|けっ}して{逃|に}げではないと{言|い}える。",
+        "vi": "Có thể nói lựa chọn tự mình sắp xếp lại thất bại rồi chỉ nói với người cần thiết, vào lúc cần thiết, cũng quyết không phải là trốn tránh."
+      },
+      {
+        "para": 4,
+        "no": 1,
+        "ja": "つまり、{失敗|しっぱい}を{隠|かく}すこととは、{失敗|しっぱい}をなかったことにするのではなく、{自分|じぶん}の{心|こころ}と{評価|ひょうか}を{守|まも}りながら、{立|た}ち{直|ちなお}る{時間|じかん}をつくる{生|い}き{方|かた}である。",
+        "vi": "Nói cách khác, che giấu thất bại không phải là coi như thất bại chưa từng xảy ra, mà là cách sống tạo ra thời gian để đứng dậy trong khi vẫn bảo vệ tâm trạng và đánh giá về bản thân."
+      },
+      {
+        "para": 4,
+        "no": 2,
+        "ja": "ただし、{隠|かく}すことが{目的|もくてき}になってはいけない。",
+        "vi": "Tuy nhiên, việc che giấu không được trở thành mục đích."
+      },
+      {
+        "para": 4,
+        "no": 3,
+        "ja": "{大切|たいせつ}なのは、{隠|かく}す{期間|きかん}を{区切|くぎ}りとし、{失敗|しっぱい}から{学|まな}んだことを、{次|つぎ}の{一|いち}{歩|ぽ}に{生|い}かしていくことではないだろうか。",
+        "vi": "Điều quan trọng chẳng phải là lấy khoảng thời gian che giấu làm một đoạn kết, rồi đem những điều đã học được từ thất bại áp dụng vào bước tiếp theo hay sao?"
+      },
+      {
+        "para": 5,
+        "no": 1,
+        "ja": "{一方|いっぽう}、{失敗|しっぱい}を{話|はな}すことの{最大|さいだい}の{価値|かち}は、{失敗|しっぱい}を{学|まな}びに{変|か}えることができる{点|てん}にある。",
+        "vi": "Mặt khác, giá trị lớn nhất của việc kể ra thất bại nằm ở chỗ có thể biến thất bại thành bài học."
+      },
+      {
+        "para": 5,
+        "no": 2,
+        "ja": "{失敗|しっぱい}を{言葉|ことば}にすれば、どこで{間違|まちが}えたのかがはっきりする。",
+        "vi": "Nhờ diễn đạt thất bại bằng lời, ta sẽ biết rõ mình đã sai ở đâu."
+      },
+      {
+        "para": 5,
+        "no": 3,
+        "ja": "{他人|たにん}の{視点|してん}が{加|くわ}わることで、{自分|じぶん}では{気|き}づかなかった{原因|げんいん}が{見|み}えてくることもある。",
+        "vi": "Nhờ có thêm góc nhìn của người khác, có khi ta thấy được nguyên nhân mà bản thân mình không nhận ra."
+      },
+      {
+        "para": 5,
+        "no": 4,
+        "ja": "さらに、{失敗|しっぱい}を{共有|きょうゆう}することで、{同|おな}じ{失敗|しっぱい}を{繰|く}り{返|りかえ}さない{仕組|しく}みを{組織|そしき}{全体|ぜんたい}でつくることができる。",
+        "vi": "Hơn nữa, nhờ chia sẻ thất bại, toàn thể tổ chức có thể cùng nhau tạo ra cơ chế để không lặp lại cùng một thất bại."
+      },
+      {
+        "para": 6,
+        "no": 1,
+        "ja": "しかし、{失敗|しっぱい}を{話|はな}すだけでは、{責任|せきにん}を{逃|のが}れる{言|い}い{訳|いわけ}になってしまう{危険|きけん}がある。",
+        "vi": "Tuy nhiên, nếu chỉ kể ra thất bại thôi thì có nguy cơ nó trở thành lời bào chữa để trốn tránh trách nhiệm."
+      },
+      {
+        "para": 6,
+        "no": 2,
+        "ja": "{失敗|しっぱい}を{話|はな}すことが、{反省|はんせい}したふりの{手段|しゅだん}になると、{学|まな}びは{生|う}まれない。",
+        "vi": "Nếu việc kể ra thất bại trở thành phương tiện để giả vờ như đã suy ngẫm, thì bài học sẽ không nảy sinh."
+      },
+      {
+        "para": 6,
+        "no": 3,
+        "ja": "また、{話|はな}す{相手|あいて}や{場|ば}を{選|えら}ばなければ、{自分|じぶん}の{評価|ひょうか}を{下|さ}げてしまうこともある。",
+        "vi": "Ngoài ra, nếu không chọn người nghe và hoàn cảnh để nói, có khi ta lại hạ thấp đánh giá về bản thân."
+      },
+      {
+        "para": 6,
+        "no": 4,
+        "ja": "さらに、{失敗|しっぱい}を{話|はな}すことを{美化|びか}しすぎると、{失敗|しっぱい}を{恐|おそ}れないどころか、{失敗|しっぱい}を{軽|かる}く{見|み}る{風潮|ふうちょう}が{生|う}まれてしまう。",
+        "vi": "Hơn nữa, nếu tô vẽ việc kể ra thất bại quá mức, chẳng những không tạo ra bầu không khí không sợ thất bại mà còn sinh ra xu hướng xem nhẹ thất bại."
+      },
+      {
+        "para": 7,
+        "no": 1,
+        "ja": "それでも{失敗|しっぱい}を{話|はな}すことの{価値|かち}は、{失敗|しっぱい}を{個人|こじん}の{問題|もんだい}から、みんなの{課題|かだい}へと{変|か}えることにある。",
+        "vi": "Dù vậy, giá trị của việc kể ra thất bại nằm ở việc biến thất bại từ vấn đề của cá nhân thành vấn đề chung của mọi người."
+      },
+      {
+        "para": 7,
+        "no": 2,
+        "ja": "{一人|ひとり}で{抱|かか}え{込|えこ}んだ{失敗|しっぱい}は、{見|み}えないところで{大|おお}きくなることがある。",
+        "vi": "Thất bại ôm một mình có khi lại lớn dần lên ở chỗ không ai nhìn thấy."
+      },
+      {
+        "para": 7,
+        "no": 3,
+        "ja": "{失敗|しっぱい}を{話|はな}すことは、{弱|よわ}さを{見|み}せることではなく、{信頼|しんらい}を{築|きず}くための{一|いち}{歩|ぽ}だと{言|い}える。",
+        "vi": "Có thể nói kể ra thất bại không phải là phô bày sự yếu đuối, mà là một bước để xây dựng lòng tin."
+      },
+      {
+        "para": 8,
+        "no": 1,
+        "ja": "つまり、{失敗|しっぱい}を{話|はな}すこととは、{自分|じぶん}の{失敗|しっぱい}をさらけ{出|だ}すことではなく、{失敗|しっぱい}の{経験|けいけん}を{共有|きょうゆう}の{財産|ざいさん}に{変|か}える{生|い}き{方|かた}である。",
+        "vi": "Nói cách khác, kể ra thất bại không phải là phơi bày thất bại của mình, mà là cách sống biến kinh nghiệm thất bại thành tài sản chung."
+      },
+      {
+        "para": 8,
+        "no": 2,
+        "ja": "ただし、{何|なん}でもかんでも{話|はな}せばいいというわけではない。",
+        "vi": "Tuy nhiên, không phải cứ nói ra hết mọi thứ là tốt."
+      },
+      {
+        "para": 8,
+        "no": 3,
+        "ja": "{大切|たいせつ}なのは、{失敗|しっぱい}の{事実|じじつ}と、そこから{何|なん}を{学|まな}んだのかを、{相手|あいて}に{伝|つた}わる{形|かたち}で{話|はな}すことではないだろうか。",
+        "vi": "Điều quan trọng chẳng phải là nói ra sự thật của thất bại và những điều đã học được từ đó theo cách mà đối phương có thể hiểu hay sao?"
+      }
+    ],
+    "answer_key": "③①④②",
+    "per_question": [
+      {
+        "q": 1,
+        "answer": 2,
+        "locator": "文章A Đ1①・Đ3①",
+        "options": [
+          {
+            "text": "失敗をなかったことにして、二度と同じ失敗を繰り返さないこと。",
+            "verdict": "SAI",
+            "reason": "Đi ngược bài A đoạn 2 câu 1: 失敗を隠し続けると、同じ失敗を繰り返してしまう危険がある — che giấu thất bại có NGUY CƠ lặp lại cùng một thất bại, chứ không phải là cách để không lặp lại. Và đoạn 4 câu 1 cũng nói rõ che giấu KHÔNG PHẢI là coi như thất bại chưa từng xảy ra (失敗をなかったことにするのではなく). Bẫy đảo ngược ý tác giả."
+          },
+          {
+            "text": "失敗を隠すことで、失敗の原因を客観的に見直すことができること。",
+            "verdict": "SAI",
+            "reason": "Đi ngược bài A đoạn 2 câu 2: 原因を誰にも話さないままでは、どこが悪かったのかを客観的に見直す機会が失われる — không nói với ai về nguyên nhân thì CƠ HỘI nhìn lại một cách khách quan sẽ MẤT ĐI. Lựa chọn này lấy đúng thứ tác giả nói là bị mất đi làm đáp án. Bẫy đảo ngược ý tác giả."
+          },
+          {
+            "text": "周りの信頼や期待を保ちながら、自分のペースで立て直す時間をつくること。",
+            "verdict": "ĐÚNG",
+            "reason": "Trùng khớp bài A đoạn 1 câu 1: 失敗を隠すことの最大の利点は、自分の評価を守ることができることである, câu 3: 周りの信頼も期待も保つことができる, và đoạn 3 câu 1: 自分のペースで立て直すことができる点にある. Đây chính là lợi điểm lớn nhất mà tác giả A nêu."
+          },
+          {
+            "text": "失敗を隠し続けることで、失敗そのものが問題にならなくなること。",
+            "verdict": "SAI",
+            "reason": "Đi ngược bài A đoạn 2 câu 4: 隠していた失敗が後で明らかになると、失敗そのものよりも、隠していた事実のほうが問われることになる — thất bại bị lộ ra sau này thì chính sự thật là đã che giấu mới bị CHẤT VẤN, chứ không phải là không còn là vấn đề. Bẫy đảo ngược ý tác giả."
+          }
+        ]
+      },
+      {
+        "q": 2,
+        "answer": 0,
+        "locator": "文章B Đ8③",
+        "options": [
+          {
+            "text": "失敗の事実と、そこから何を学んだのかを、相手に伝わる形で話すこと。",
+            "verdict": "ĐÚNG",
+            "reason": "Trùng khớp bài B đoạn 8 câu 3: 大切なのは、失敗の事実と、そこから何を学んだのかを、相手に伝わる形で話すことではないだろうか. Đây chính là điều quan trọng nhất mà tác giả B nêu ở câu kết luận."
+          },
+          {
+            "text": "失敗を話すことで、責任から逃れることができること。",
+            "verdict": "SAI",
+            "reason": "Ngược với bài B đoạn 6 câu 1: 失敗を話すだけでは、責任を逃れる言い訳になってしまう危険がある — tác giả B nêu đây là ĐIỂM YẾU, là nguy cơ cần tránh, chứ không phải điều đáng quý của việc kể ra thất bại. Lựa chọn này biến điểm yếu thành lợi điểm. Bẫy đảo ngược ý tác giả."
+          },
+          {
+            "text": "失敗を話すことで、失敗を恐れない風潮をつくること。",
+            "verdict": "SAI",
+            "reason": "Đi ngược bài B đoạn 6 câu 4: 失敗を話すことを美化しすぎると、失敗を恐れないどころか、失敗を軽く見る風潮が生まれてしまう — tác giả B cảnh báo việc tô vẽ quá mức sẽ sinh ra xu hướng XEM NHẸ thất bại, chứ không hề nói việc kể ra thất bại sẽ tạo ra bầu không khí không sợ thất bại. Bẫy lấy một nửa ý bị phủ định làm đáp án."
+          },
+          {
+            "text": "何でもかんでも話すことで、自分の弱さを見せること。",
+            "verdict": "SAI",
+            "reason": "Ngược với bài B đoạn 8 câu 2: 何でもかんでも話せばいいというわけではない, và đoạn 7 câu 3: 失敗を話すことは、弱さを見せることではなく、信頼を築くための一歩だと言える — tác giả B nói rõ KHÔNG PHẢI cứ nói ra hết mọi thứ là tốt, và kể ra thất bại KHÔNG PHẢI là phô bày sự yếu đuối. Lựa chọn này lấy đúng hai điều tác giả phủ định gộp lại làm đáp án. Bẫy lấy ý bị phủ định làm đáp án."
+          }
+        ]
+      },
+      {
+        "q": 3,
+        "answer": 3,
+        "locator": "文章A Đ4③・文章B Đ8③",
+        "options": [
+          {
+            "text": "失敗を隠すことは、失敗を話すことに比べて常に優れているということ。",
+            "verdict": "SAI",
+            "reason": "Không tác giả nào nói che giấu thất bại 'luôn ưu việt hơn' kể ra thất bại: tác giả B khen việc kể ra thất bại có giá trị lớn (đoạn 5, 7), tác giả A chỉ bàn về che giấu thất bại mà không xếp hạng hai cách xử lý. Từ 常に là tuyệt đối hóa, không có trong bài. Bẫy tuyệt đối hóa."
+          },
+          {
+            "text": "失敗を話すことは、失敗を隠すことに比べて常に優れているということ。",
+            "verdict": "SAI",
+            "reason": "Không tác giả nào nói kể ra thất bại 'luôn ưu việt hơn' che giấu thất bại: tác giả A khen việc che giấu thất bại có lợi điểm lớn (đoạn 1, 3), tác giả B chỉ bàn về kể ra thất bại mà không xếp hạng hai cách xử lý. Từ 常に là tuyệt đối hóa, không có trong bài. Bẫy tuyệt đối hóa."
+          },
+          {
+            "text": "大切なのは失敗をどう扱うかではなく、失敗をなかったことにすることだということ。",
+            "verdict": "SAI",
+            "reason": "Đi ngược bài A đoạn 4 câu 1: 失敗を隠すこととは、失敗をなかったことにするのではなく — tác giả A nói rõ che giấu thất bại KHÔNG PHẢI là coi như thất bại chưa từng xảy ra; và bài B cũng không hề nói điều này, mà ngược lại nhấn mạnh việc nói ra sự thật của thất bại (đoạn 8 câu 3). Bẫy đọc vế phủ định thành khẳng định."
+          },
+          {
+            "text": "失敗そのものよりも、失敗から何を学び、次にどう生かすかが大切だということ。",
+            "verdict": "ĐÚNG",
+            "reason": "Có căn cứ ở CẢ HAI bài: bài A đoạn 4 câu 3 — 失敗から学んだことを、次の一歩に生かしていくこと; bài B đoạn 8 câu 3 — 失敗の事実と、そこから何を学んだのかを、相手に伝わる形で話すこと. Cả hai tác giả đều kết luận bằng việc học từ thất bại và áp dụng vào bước tiếp theo, không phải bằng việc chọn giấu hay kể."
+          }
+        ]
+      },
+      {
+        "q": 4,
+        "answer": 1,
+        "locator": "文章A Đ1・Đ2・文章B Đ5・Đ6",
+        "options": [
+          {
+            "text": "両者とも、自分の取り上げた生き方だけが正しいと主張している。",
+            "verdict": "SAI",
+            "reason": "Cả hai tác giả đều chỉ ra giới hạn của cách xử lý mình bàn: A thừa nhận cứ che giấu thì dễ lặp lại thất bại và khi bị lộ thì chính sự thật là đã che giấu mới bị chất vấn (đoạn 2), B thừa nhận chỉ kể ra thôi thì có thể thành lời bào chữa hay giả vờ suy ngẫm (đoạn 6). Không ai khẳng định cách của mình là duy nhất đúng. Bẫy tuyệt đối hóa / đảo ngược lập trường."
+          },
+          {
+            "text": "両者とも、長所を認めつつ、短所や限界も指摘している。",
+            "verdict": "ĐÚNG",
+            "reason": "Đúng với CẢ HAI tác giả: A nêu lợi điểm của việc che giấu thất bại (đoạn 1, 3) rồi chỉ ra điểm yếu (đoạn 2); B nêu giá trị của việc kể ra thất bại (đoạn 5, 7) rồi chỉ ra điểm yếu (đoạn 6). Cả hai bài đều theo cùng cấu trúc khen — chê — kết luận."
+          },
+          {
+            "text": "両者とも、失敗を隠すことを勧めている。",
+            "verdict": "SAI",
+            "reason": "'Che giấu thất bại' chỉ là chủ đề của bài A; tác giả B không hề khuyên che giấu thất bại, mà hướng dẫn cách kể ra thất bại sao cho đối phương hiểu được (đoạn 8 câu 3). Gán ý kiến của một bên cho cả hai. Bẫy đánh tráo bài văn."
+          },
+          {
+            "text": "両者とも、失敗を話すことを勧めている。",
+            "verdict": "SAI",
+            "reason": "'Kể ra thất bại' chỉ là chủ đề của bài B; tác giả A không hề khuyên kể ra thất bại, mà hướng dẫn cách vực dậy theo nhịp độ của chính mình rồi chỉ nói với người cần thiết, vào lúc cần thiết (đoạn 3 câu 3). Gán ý kiến của một bên cho cả hai. Bẫy đánh tráo bài văn."
+          }
+        ]
+      }
+    ],
+    "vocab": [
+      {
+        "word": "{評価|ひょうか}",
+        "reading": "ひょうか",
+        "hanviet": "Bình Giá",
+        "vi": "sự đánh giá (của người khác về mình); đánh giá về bản thân (自分の評価)"
+      },
+      {
+        "word": "{疑|うたが}う",
+        "reading": "うたがう",
+        "hanviet": "Nghi",
+        "vi": "nghi ngờ (năng lực của mình có bị nghi ngờ hay không: 能力を疑われる)"
+      },
+      {
+        "word": "{抱|かか}え{込|えこ}む",
+        "reading": "かかえこむ",
+        "hanviet": "Bão",
+        "vi": "ôm lấy, giữ trong lòng một mình (thất bại ôm một mình: 失敗を抱え込む)"
+      },
+      {
+        "word": "{解決|かいけつ}{策|さく}",
+        "reading": "かいけつさく",
+        "hanviet": "Giải Quyết Sách",
+        "vi": "cách giải quyết, phương án giải quyết (tự mình suy nghĩ cách giải quyết)"
+      },
+      {
+        "word": "{客観|きゃっかん}{的|てき}",
+        "reading": "きゃっかんてき",
+        "hanviet": "Khách Quan Đích",
+        "vi": "khách quan (nhìn lại một cách khách quan xem chỗ nào đã sai: 客観的に見直す)"
+      },
+      {
+        "word": "{見直|みなお}す",
+        "reading": "みなおす",
+        "hanviet": "Kiến Trực",
+        "vi": "nhìn lại, xem xét lại (nhìn lại nguyên nhân, nhìn lại cách làm)"
+      },
+      {
+        "word": "{問|と}われる",
+        "reading": "とわれる",
+        "hanviet": "Vấn",
+        "vi": "bị chất vấn, bị đặt câu hỏi về trách nhiệm (chính sự thật là đã che giấu mới bị chất vấn: 隠していた事実のほうが問われる)"
+      },
+      {
+        "word": "{立|た}て{直|てなお}す",
+        "reading": "たてなおす",
+        "hanviet": "Lập Trực",
+        "vi": "vực dậy, khôi phục lại (vực dậy theo nhịp độ của chính mình: 自分のペースで立て直す)"
+      },
+      {
+        "word": "{振|ふ}り{回|りまわ}される",
+        "reading": "ふりまわされる",
+        "hanviet": "Chấn Hồi",
+        "vi": "bị cuốn theo, bị chi phối (bị cuốn theo ánh mắt và ý kiến của những người xung quanh)"
+      },
+      {
+        "word": "さらけ{出|だ}す",
+        "reading": "さらけだす",
+        "hanviet": "Sái",
+        "vi": "phơi bày, bộc lộ hết (phơi bày thất bại của mình ra ngoài)"
+      },
+      {
+        "word": "{美化|びか}する",
+        "reading": "びかする",
+        "hanviet": "Mỹ Hóa",
+        "vi": "tô vẽ cho đẹp lên (tô vẽ việc kể ra thất bại quá mức: 美化しすぎる)"
+      },
+      {
+        "word": "{風潮|ふうちょう}",
+        "reading": "ふうちょう",
+        "hanviet": "Phong Triều",
+        "vi": "xu hướng, bầu không khí chung trong xã hội (xu hướng xem nhẹ thất bại: 失敗を軽く見る風潮)"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "〜てはいけない",
+        "vi": "không được… (cấm đoán, khuyên không nên làm: việc che giấu không được trở thành mục đích)",
+        "in_text": "ただし、隠すことが目的になってはいけない。"
+      },
+      {
+        "pattern": "〜のではないだろうか",
+        "vi": "chẳng phải là… hay sao? (kêu gọi đồng tình, kết luận mềm ở cuối bài)",
+        "in_text": "大切なのは、隠す期間を区切りとし、失敗から学んだことを、次の一歩に生かしていくことではないだろうか。"
+      },
+      {
+        "pattern": "〜だけでは",
+        "vi": "nếu chỉ… (mà không có gì khác) thì… (giới hạn điều kiện: chỉ kể ra thôi thì chưa đủ, còn có nguy cơ)",
+        "in_text": "しかし、失敗を話すだけでは、責任を逃れる言い訳になってしまう危険がある。"
+      },
+      {
+        "pattern": "〜どころか",
+        "vi": "chẳng những không… mà còn… (phủ định vế trước, nhấn mạnh vế sau ngược hẳn: chẳng những không tạo ra bầu không khí không sợ thất bại mà còn sinh ra xu hướng xem nhẹ thất bại)",
+        "in_text": "さらに、失敗を話すことを美化しすぎると、失敗を恐れないどころか、失敗を軽く見る風潮が生まれてしまう。"
+      },
+      {
+        "pattern": "〜とは",
+        "vi": "là… (định nghĩa: AとはBである — nêu bản chất của một khái niệm)",
+        "in_text": "つまり、失敗を隠すこととは、失敗をなかったことにするのではなく、自分の心と評価を守りながら、立ち直る時間をつくる生き方である。"
+      }
+    ],
+    "compare": [
+      {
+        "pattern": "Nhóm mức độ / giới hạn: 〜すぎる / 〜てしまう / 〜だけでは",
+        "rows": [
+          {
+            "form": "〜すぎる",
+            "join": "Vます + すぎる / Aい・N + すぎる",
+            "vi": "quá mức…",
+            "diff": "Chỉ mức độ VƯỢT QUÁ giới hạn hợp lý, mang sắc thái tiêu cực: việc tốt mà làm quá mức cũng thành xấu. Trong bài này: 神経を使いすぎると — quá CĂNG THẲNG vì chuyện che giấu thì không tập trung được vào công việc; 美化しすぎると — tô vẽ QUÁ MỨC thì sinh ra xu hướng xem nhẹ thất bại.",
+            "example_ja": "また、{失敗|しっぱい}を{隠|かく}すことに{神経|しんけい}を{使|つか}いすぎると、{仕事|しごと}に{集中|しゅうちゅう}できなくなることもある。",
+            "example_vi": "Ngoài ra, nếu quá căng thẳng vì chuyện che giấu thất bại, có khi ta không thể tập trung vào công việc."
+          },
+          {
+            "form": "〜てしまう",
+            "join": "Vて + しまう",
+            "vi": "…mất / (đáng tiếc) xảy ra…",
+            "diff": "Diễn tả kết quả KHÔNG MONG MUỐN, ngoài ý muốn, thường mang sắc thái tiếc nuối: việc xảy ra rồi không lấy lại được. Khác với 〜すぎる (chỉ mức độ quá mức), 〜てしまう chỉ HẬU QUẢ đáng tiếc của một hành động.",
+            "example_ja": "しかし、{失敗|しっぱい}を{隠|かく}し{続|つづ}けると、{同|おな}じ{失敗|しっぱい}を{繰|く}り{返|りかえ}してしまう{危険|きけん}がある。",
+            "example_vi": "Tuy nhiên, nếu cứ tiếp tục che giấu thất bại, sẽ có nguy cơ lặp lại chính thất bại đó."
+          },
+          {
+            "form": "〜だけでは",
+            "join": "Vる + だけでは / N + だけでは",
+            "vi": "nếu chỉ… thì…",
+            "diff": "Giới hạn ĐIỀU KIỆN: chỉ chừng đó thì CHƯA ĐỦ, còn thiếu yếu tố khác. Trong bài này dùng để chỉ ra GIỚI HẠN của một cách xử lý: 失敗を話すだけでは — NẾU CHỈ kể ra thất bại (mà không suy ngẫm, không rút ra bài học) thì sẽ có nguy cơ thành lời bào chữa. Khác với 〜すぎる (quá mức) và 〜てしまう (hậu quả đáng tiếc), 〜だけでは nhấn mạnh sự THIẾU SÓT khi chỉ có một yếu tố duy nhất.",
+            "example_ja": "しかし、{失敗|しっぱい}を{話|はな}すだけでは、{責任|せきにん}を{逃|のが}れる{言|い}い{訳|いわけ}になってしまう{危険|きけん}がある。",
+            "example_vi": "Tuy nhiên, nếu chỉ kể ra thất bại thôi thì có nguy cơ nó trở thành lời bào chữa để trốn tránh trách nhiệm."
+          }
+        ]
+      },
+      {
+        "pattern": "Nhóm phủ định / kết luận mềm: 〜てはいけない / 〜わけではない / 〜のではないだろうか",
+        "rows": [
+          {
+            "form": "〜てはいけない",
+            "join": "Vて + はいけない",
+            "vi": "không được…",
+            "diff": "CẤM ĐOÁN / khuyên mạnh là không nên làm: việc gì đó KHÔNG ĐƯỢC trở thành mục đích hay xảy ra. Sắc thái khẳng định mạnh nhất trong nhóm phủ định: tác giả A dùng để chặn ngay một cách hiểu sai — việc che giấu không được trở thành mục đích.",
+            "example_ja": "ただし、{隠|かく}すことが{目的|もくてき}になってはいけない。",
+            "example_vi": "Tuy nhiên, việc che giấu không được trở thành mục đích."
+          },
+          {
+            "form": "〜わけではない",
+            "join": "Vる・Aい・Nだ + というわけではない",
+            "vi": "không phải cứ… là…",
+            "diff": "PHỦ ĐỊNH một suy luận quá đà: 'không phải cứ làm A là sẽ được B'. Mềm hơn 〜てはいけない (không cấm đoán, chỉ sửa lại cách hiểu): tác giả B dùng để chặn suy nghĩ 'kể ra thất bại là tốt, vậy cứ nói ra hết mọi thứ' — KHÔNG PHẢI cứ nói ra hết mọi thứ là tốt.",
+            "example_ja": "ただし、{何|なん}でもかんでも{話|はな}せばいいというわけではない。",
+            "example_vi": "Tuy nhiên, không phải cứ nói ra hết mọi thứ là tốt."
+          },
+          {
+            "form": "〜のではないだろうか",
+            "join": "Vる・Aい・Nだ + のではないだろうか",
+            "vi": "chẳng phải là… hay sao?",
+            "diff": "KẾT LUẬN MỀM, kêu gọi đồng tình: người viết đưa ra điều quan trọng nhất của mình nhưng giữ khoảng lùi, mời người đọc cùng suy ngẫm thay vì áp đặt. Khác với 〜てはいけない (cấm đoán) và 〜わけではない (phủ định suy luận), 〜のではないだろうか dùng để KẾT BÀI: cả hai tác giả đều dùng mẫu này ở câu cuối cùng của bài mình.",
+            "example_ja": "{大切|たいせつ}なのは、{失敗|しっぱい}の{事実|じじつ}と、そこから{何|なん}を{学|まな}んだのかを、{相手|あいて}に{伝|つた}わる{形|かたち}で{話|はな}すことではないだろうか。",
+            "example_vi": "Điều quan trọng chẳng phải là nói ra sự thật của thất bại và những điều đã học được từ đó theo cách mà đối phương có thể hiểu hay sao?"
+          }
+        ]
+      }
+    ]
+  }
+}
