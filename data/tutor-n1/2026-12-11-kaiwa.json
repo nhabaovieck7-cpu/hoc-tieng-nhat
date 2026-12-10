@@ -1,0 +1,364 @@
+{
+  "lesson": 54,
+  "topic": "Lần đầu đi trượt băng ở sân băng trong nhà（スケートデビュー)",
+  "summary": "Bối cảnh: một ngày thứ Sáu ngày 11/12, trời lạnh buốt, 拓海 và 莉子 hẹn nhau cuối tuần này lần đầu đi trượt băng ở sân băng trong nhà gần ga — cả hai đều chưa từng trượt băng bao giờ, chỉ xem trên tivi thấy vận động viên trượt xoay vòng rất đẹp nên tò mò muốn thử. Buổi chiều ở quán cà phê, hai người bàn nhau chuyện ngày mai: sân băng mở cửa lúc 10 giờ, vé vào cửa kèm thuê giày khoảng 2.500 yên một người, phải mang theo găng tay và tất dài vì trong sân rất lạnh, giày trượt thuê theo cỡ chân nên nhớ mang tất dày, đồ đạc gửi ở tủ khóa ロッカー mất 300 yên, nên đi sớm vì cuối tuần đông gia đình có trẻ con. Buổi sáng thứ Bảy ở sân băng, hai người mua vé, thuê giày trượt レンタルシューズ, buộc dây giày thật chặt, gửi túi ở tủ khóa rồi bước lên mặt băng — vừa bước lên đã trơn trượt, hai người phải vịn thành 手すり mà đi từng bước nhỏ, 拓海 ngã ngồi phịch xuống băng một lần, 莉子 cười nhưng cũng suýt ngã theo, sau khoảng 30 phút cả hai mới dám buông thành ra trượt chậm chậm được vài mét. Trượt được một lúc thì mệt và lạnh, hai người ra quầy nghỉ uống ca cao nóng ココア cho ấm người, bàn nhau trượt thêm một vòng nữa rồi về, trước khi về nhắn tin báo người nhà là đang ở sân băng, khoảng 1 giờ nữa về đến nhà. Kỹ năng luyện: văn nói bạn bè khi lần đầu đi trượt băng — cách nói khi bàn nhau kế hoạch cuối tuần và chuẩn bị găng tay, tất dài, cách nói khi thuê giày trượt và gửi đồ ở tủ khóa, cách nói khi vịn thành trượt và bị ngã, cách nói khi nghỉ uống ca cao cho ấm người, cách nói khi nhắn tin báo người nhà. Thanh điệu suồng sã, câu ngắn, nhiều từ đệm và dạng rút gọn. Điểm khó/điểm mới so với bài trước: từ vựng về trượt băng (スケート, スケート場, レンタルシューズ, 手すり, 氷, 転ぶ, 滑る, ロッカー, ココア, 手袋), cách nói về thuê giày và gửi đồ (靴を借りる, 荷物を預ける, サイズを合わせる), cách nói khi trượt và ngã (手すりにつかまる, 転んでしまう, 滑ってしまう), cách phân biệt 滑る với 転ぶ và cách nói khi nghỉ cho ấm người (温まる, 休憩する).",
+  "scenes": [
+    {
+      "title": "Hội thoại 1（buổi chiều thứ Sáu ở quán cà phê: bàn nhau cuối tuần đi trượt băng lần đầu, vé + thuê giày bao nhiêu tiền, mang găng tay và tất dài, hẹn giờ đi sớm）",
+      "stage": "（Buổi chiều thứ Sáu ngày 11/12, trong quán cà phê gần ga, ngoài cửa sổ trời lạnh buốt và tối dần, đèn trang trí mùa đông nhấp nháy trên phố, trong quán ấm áp mùi cà phê và bánh ngọt. 拓海 và 莉子 đang ngồi ở bàn cạnh cửa sổ, tay cầm cốc cà phê nóng, vừa xem trang web của sân băng trong nhà trên điện thoại vừa bàn nhau ngày mai mấy giờ đi, vé bao nhiêu tiền, phải mang theo những gì.）",
+      "lines": [
+        {
+          "speaker": "拓海",
+          "ja": "ねえ、{明日|あす}さ、スケート、{行|い}ってみない？{初|はじ}めてなんだけどさ。",
+          "vi": "Này, ngày mai ấy, đi trượt băng thử không? Lần đầu đấy mà."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "いいね。ほら、{駅前|えきまえ}のさ、{室内|しつない}のスケート{場|じょう}だよね。10{時|じ}からだって。",
+          "vi": "Hay đấy. Này, sân băng trong nhà trước ga ấy đúng không. Từ 10 giờ đấy, nghe bảo thế."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "へえ、そうなんだ。ってさ、{料金|りょうきん}、いくらぐらいかな。{靴|くつ}も{借|か}りなきゃね。",
+          "vi": "Chà, ra thế. Này, tiền vé ấy, khoảng bao nhiêu nhỉ. Phải thuê giày nữa nhỉ."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "うん、{入場|にゅうじょう}{料|りょう}とさ、レンタルシューズで、2,500{円|えん}ぐらいだって。",
+          "vi": "Ừ, vé vào cửa với ấy, giày thuê, khoảng 2.500 yên đấy, nghe bảo thế."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "なるほどね。ってさ、{手袋|てぶくろ}、{持|も}ってかなきゃ。{氷|こおり}の{上|うえ}、{寒|さむ}いじゃん。",
+          "vi": "Ra thế. Này, phải mang găng tay đi đấy. Trên mặt băng ấy, lạnh mà."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "ほんとだね。ほら、{長|なが}めの{靴下|くつした}もさ、{履|は}いといたほうがいいよ。{靴擦|くつず}れしちゃうからさ。",
+          "vi": "Đúng thật. Này, tất dài cũng ấy, đi sẵn thì tốt hơn đấy. Vì sẽ bị phồng chân mà."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "お、わかったよ。ってさ、{荷物|にもつ}、どうしよっか。ロッカー、あるのかな。",
+          "vi": "Ồ, hiểu rồi. Này, đồ đạc ấy, làm sao nhỉ. Có tủ khóa không nhỉ."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "あるよ。ほら、300{円|えん}だって。{小銭|こぜに}、{持|も}ってっといてよ。",
+          "vi": "Có đấy. Này, 300 yên đấy, nghe bảo thế. Mang tiền lẻ đi sẵn nhé."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "じゃあ、9{時|じ}{半|はん}にさ、{駅|えき}で{待|ま}ち{合|ちあ}わせしよっか。{週末|しゅうまつ}、{混|こ}むかもだしさ。",
+          "vi": "Vậy 9 giờ rưỡi ấy, hẹn nhau ở ga nhé. Cuối tuần ấy, có khi đông mà."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "いいね。ほら、{転|ころ}んでもさ、{笑|わら}わないでよ。{初|はじ}めてなんだからさ。",
+          "vi": "Hay đấy. Này, dù có ngã ấy, đừng cười nhé. Lần đầu mà."
+        }
+      ]
+    },
+    {
+      "title": "Hội thoại 2（buổi sáng thứ Bảy ở sân băng: thuê giày, vịn thành trượt, ngã một lần, nghỉ uống ca cao, nhắn tin báo người nhà）",
+      "stage": "（Buổi sáng thứ Bảy, trong sân băng trong nhà gần ga, mặt băng trắng xóa phản chiếu ánh đèn, hơi lạnh phả lên mặt, tiếng lưỡi giày cào trên băng xèn xẹt, nhiều gia đình đưa trẻ con đến trượt, nhạc mùa đông phát nhẹ nhàng. 拓海 và 莉子 vừa thuê giày trượt, buộc dây giày thật chặt, gửi túi ở tủ khóa rồi bước lên mặt băng, vịn thành mà đi từng bước nhỏ. Sau khoảng 30 phút, hai người ra quầy nghỉ uống ca cao nóng cho ấm người, rồi nhắn tin báo người nhà trước khi trượt thêm một vòng nữa.）",
+      "lines": [
+        {
+          "speaker": "拓海",
+          "ja": "うわ、{氷|こおり}、つるつるじゃん。ってさ、{手|て}すり、つかまっとこうよ。",
+          "vi": "Úi, mặt băng ấy, trơn tuồn tuột nhỉ. Này, vịn thành đi nhé."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "ほんとだね。ほら、{足|あし}、{開|ひら}いちゃだめだよ。{小|ちい}さくさ、{歩|ある}く{感|かん}じで。",
+          "vi": "Đúng thật. Này, chân ấy, dang ra thì không được đâu. Bước nhỏ nhỏ ấy, như đi bộ vậy."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "へえ、なるほどね。ってさ、{靴|くつ}、きつくない？サイズ、{合|あ}ってるかな。",
+          "vi": "Chà, ra thế. Này, giày ấy, không chật chứ? Cỡ ấy, vừa không nhỉ."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "うん、{大丈夫|だいじょうぶ}だよ。ほら、{紐|ひも}、ぎゅっと{結|むす}んどいたからさ。",
+          "vi": "Ừ, không sao đâu. Này, dây giày ấy, đã buộc chặt sẵn rồi mà."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "お、ちょっと{滑|すべ}れたじゃん。ってさ、あ、やばい、{転|ころ}んじゃった。",
+          "vi": "Ồ, trượt được một chút rồi nhỉ. Này, á, chết rồi, ngã mất rồi."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "{大丈夫|だいじょうぶ}？ほら、{手|て}、{貸|か}してあげるよ。ゆっくりさ、{立|た}ち{上|ちあ}がってみて。",
+          "vi": "Không sao chứ? Này, đưa tay đây, đỡ cho. Chậm chậm ấy, đứng dậy thử xem."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "ありがとね。ってさ、お{尻|しり}、{冷|つめ}たいよ。でも、{楽|たの}しいじゃん。",
+          "vi": "Cảm ơn nhé. Này, mông ấy, lạnh quá. Nhưng mà, vui nhỉ."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "うん、そうだよ。ほら、ちょっと{休|やす}もっか。ココアでもさ、{飲|の}んで{温|あたた}まろうよ。",
+          "vi": "Ừ, đúng đấy. Này, nghỉ một chút nhé. Uống ca cao ấy, cho ấm người nhé."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "いいね。ってさ、{温|あたた}まったら、もう{一|いち}{周|しゅう}しよっか。{今度|こんど}はさ、{転|ころ}ばないようにね。",
+          "vi": "Hay đấy. Này, ấm người rồi ấy, trượt thêm một vòng nữa nhé. Lần này ấy, đừng ngã nữa nhé."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "よかったね。ほら、メッセージ、{送|おく}っとこうよ。うちの{人|ひと}にさ、1{時間|じかん}ぐらいで{帰|かえ}るって。",
+          "vi": "May quá nhỉ. Này, nhắn tin sẵn nhé. Báo người nhà là khoảng 1 giờ nữa về."
+        }
+      ]
+    }
+  ],
+  "textbook_vs_real": [
+    {
+      "textbook": "明日はスケートに行ってみませんか。初めてなのです。いいですね。駅前の室内のスケート場ですね。10時からだそうです。料金はいくらぐらいですか。靴も借りなければなりません。入場料とレンタルシューズで、2,500円ぐらいだそうです。手袋を持って行かなければなりません。",
+      "real": "明日さ、スケート、行ってみない？初めてなんだけどさ。いいね。駅前のさ、室内のスケート場だよね。10時からだって。料金、いくらぐらいかな。靴も借りなきゃね。入場料とさ、レンタルシューズで、2,500円ぐらいだって。手袋、持ってかなきゃ。",
+      "why": "Sách giáo khoa dùng 行ってみませんか và 借りなければなりません một cách trang trọng, nghe như đang đọc phần hướng dẫn về trượt băng trong một cuốn sách hướng dẫn sinh hoạt ở Nhật. Nói thật thì rủ nhau bằng 行ってみない？ và 初めてなんだけどさ, thêm ってさ để đưa chuyện tiền vé và thuê giày lên trước rồi bàn, kèm 持ってかなきゃ để nói phải mang găng tay đi đấy một cách suồng sã, nghe như hai người đang ngồi ở quán cà phê cạnh cửa sổ, tay cầm cốc cà phê nóng, đang bàn nhau ngày mai đi trượt băng lần đầu."
+    },
+    {
+      "textbook": "長めの靴下も履いておいたほうがいいです。靴擦れしてしまいますから。荷物はどうしましょうか。ロッカーはありますか。300円だそうです。小銭を持って行っておいてください。9時半に駅で待ち合わせしましょう。週末は混むかもしれません。転んでも笑わないでください。",
+      "real": "長めの靴下もさ、履いといたほうがいいよ。靴擦れしちゃうからさ。荷物、どうしよっか。ロッカー、あるのかな。300円だって。小銭、持ってっといてよ。9時半にさ、駅で待ち合わせしよっか。週末、混むかもだしさ。転んでもさ、笑わないでよ。",
+      "why": "Văn nói bạn bè dùng 履いといたほうがいいよ và どうしよっか để khuyên đi tất dài sẵn và hỏi đồ đạc làm sao nhỉ một cách suồng sã, kèm しよっか để rủ nhau hẹn ở ga lúc 9 giờ rưỡi, còn sách giáo khoa dùng 履いておいたほうがいいです và どうしましょうか cứng nhắc, nghe như đang tập đối thoại trong lớp học. Câu nói thật nghe như hai người đang xem trang web của sân băng trên điện thoại, bàn nhau phải mang theo găng tay, tất dài và tiền lẻ cho tủ khóa."
+    },
+    {
+      "textbook": "氷はつるつるですね。手すりにつかまっておきましょう。足を開いてはいけません。小さく歩く感じです。靴はきつくないですか。サイズは合っていますか。大丈夫です。紐をぎゅっと結んでおきましたから。ちょっと滑れましたね。転んでしまいました。",
+      "real": "氷、つるつるじゃん。手すり、つかまっとこうよ。足、開いちゃだめだよ。小さくさ、歩く感じで。靴、きつくない？サイズ、合ってるかな。大丈夫だよ。紐、ぎゅっと結んどいたからさ。ちょっと滑れたじゃん。転んじゃった。",
+      "why": "Văn nói dùng つるつるじゃん và つかまっとこうよ để nói mặt băng trơn tuồn tuột nhỉ và rủ nhau vịn thành đi nhé một cách thân mật, kèm 転んじゃった để nói ngã mất rồi, còn sách giáo khoa dùng つるつるですね và つかまっておきましょう trang trọng, nghe như đang viết bài cảm nhận nộp cho thầy. Câu nói thật nghe như hai người vừa bước lên mặt băng trắng xóa, hơi lạnh phả lên mặt, đang vịn thành mà đi từng bước nhỏ."
+    },
+    {
+      "textbook": "大丈夫ですか。手を貸してあげます。ゆっくり立ち上がってみてください。ありがとうございます。お尻が冷たいです。でも、楽しいですね。ちょっと休みましょうか。ココアでも飲んで温まりましょう。温まったら、もう一周しましょう。メッセージを送っておきましょう。",
+      "real": "大丈夫？手、貸してあげるよ。ゆっくりさ、立ち上がってみて。ありがとね。お尻、冷たいよ。でも、楽しいじゃん。ちょっと休もっか。ココアでもさ、飲んで温まろうよ。温まったら、もう一周しよっか。メッセージ、送っとこうよ。",
+      "why": "Văn nói dùng 貸してあげるよ và 休もっか để nói đưa tay đây đỡ cho và rủ nhau nghỉ một chút nhé một cách suồng sã, kèm 温まろうよ để nói uống ca cao cho ấm người nhé, còn sách giáo khoa dùng 貸してあげます và 休みましょうか cứng nhắc, nghe như đang đọc danh sách việc cần làm dán trên tủ lạnh. Câu nói thật nghe như hai người vừa ngã xong, đang ra quầy nghỉ uống ca cao nóng, bàn nhau trượt thêm một vòng nữa rồi nhắn tin báo người nhà."
+    },
+    {
+      "textbook": "スケート場は冬に人気があります。靴はサイズを合わせて借ります。手すりにつかまると安全です。転ぶときは手をつかないようにします。休憩のときは温かい飲み物を飲みます。手袋をしないと手が冷たくなります。",
+      "real": "スケート場はさ、冬に人気なんだよ。靴はさ、サイズを合わせて借りるんだよ。手すりにつかまるとさ、安全なんだよ。転ぶときはさ、手をつかないようにするんだよ。休憩のときはさ、温かい飲み物を飲むんだよ。手袋をしないとさ、手が冷たくなっちゃうんだよね。",
+      "why": "Văn nói dùng 人気なんだよ và 借りるんだよ để nói sân băng mùa đông được ưa chuộng và giày thuê theo cỡ chân một cách suồng sã, kèm 冷たくなっちゃうんだよね để nói không đeo găng tay thì tay sẽ lạnh buốt đấy, còn sách giáo khoa dùng 人気があります và 借ります trang trọng, nghe như đang đọc bài giảng về thể thao mùa đông trong lớp học tiếng Nhật. Câu nói thật nghe như hai người vừa về đến nhà, đang bàn nhau lần đầu trượt băng vui thật, lần sau cũng đi nữa."
+    }
+  ],
+  "spoken_dict": [
+    {
+      "form": "〜ちゃった",
+      "in_lesson": "あ、やばい、転んじゃった。",
+      "original": "〜てしまった / 〜でしまった",
+      "vi": "…mất rồi / lỡ… rồi — dạng rút gọn của 〜てしまった, nói một việc đã xảy ra ngoài ý muốn hoặc đã làm xong; 転んじゃった là ngã mất rồi, 靴擦れしちゃう là sẽ bị phồng chân mất, 冷たくなっちゃう là sẽ lạnh buốt mất, 滑っちゃった là trượt mất rồi.",
+      "use": "Dùng với bạn bè, người thân khi nói một việc đã xảy ra ngoài ý muốn — ngã mất rồi trên mặt băng, bị phồng chân vì giày chật, tay lạnh buốt vì quên găng tay.",
+      "avoid": "Tránh trong văn bản chính thức và khi nói với cấp trên hay người lạ (khi đó dùng 〜てしまいました)."
+    },
+    {
+      "form": "〜とく / 〜といて",
+      "in_lesson": "手すり、つかまっとこうよ。",
+      "original": "〜ておく / 〜ておいて",
+      "vi": "…sẵn / …trước — dạng rút gọn của 〜ておく, nói làm một việc chuẩn bị trước cho tiện về sau; つかまっとこうよ là vịn thành đi nhé, 履いといたほうがいいよ là đi tất dài sẵn thì tốt hơn đấy, 持ってっといてよ là mang tiền lẻ đi sẵn nhé, 結んどいた là đã buộc chặt sẵn rồi, 送っとこうよ là nhắn tin sẵn nhé.",
+      "use": "Dùng với bạn bè, người thân khi nói làm một việc chuẩn bị trước — vịn thành sẵn cho khỏi ngã, đi tất dài sẵn cho khỏi phồng chân, buộc dây giày chặt sẵn, nhắn tin báo người nhà sẵn.",
+      "avoid": "Tránh trong văn bản chính thức và khi nói với cấp trên hay người lạ (khi đó dùng 〜ておきます・〜ておいてください)."
+    },
+    {
+      "form": "〜てる",
+      "in_lesson": "サイズ、合ってるかな。",
+      "original": "〜ている",
+      "vi": "Đang… / …rồi — dạng rút gọn của 〜ている, nói một trạng thái đang tiếp diễn; 合ってるかな là vừa không nhỉ, 混んでるよ là đang đông đấy, 滑ってるよ là đang trượt đấy, 冷えてるよ là đang lạnh đấy.",
+      "use": "Dùng với bạn bè, người thân khi nói một trạng thái đang tiếp diễn — cỡ giày vừa không nhỉ, sân băng đang đông đấy, mặt băng đang trơn đấy.",
+      "avoid": "Tránh trong văn bản chính thức và khi nói với cấp trên hay người lạ (khi đó dùng 〜ています)."
+    },
+    {
+      "form": "〜じゃん",
+      "in_lesson": "うわ、氷、つるつるじゃん。",
+      "original": "〜じゃないか / 〜ではないか",
+      "vi": "…nhỉ / …mà — cách nói nhận xét một việc vừa mới phát hiện, mang sắc thái ngạc nhiên hoặc khẳng định với bạn; つるつるじゃん là trơn tuồn tuột nhỉ, 寒いじゃん là lạnh mà, 滑れたじゃん là trượt được rồi nhỉ, 楽しいじゃん là vui nhỉ.",
+      "use": "Dùng với bạn bè, người thân khi nhận xét một việc vừa mới phát hiện — mặt băng trơn tuồn tuột nhỉ, trượt được một chút rồi nhỉ, ngã rồi mà vẫn vui nhỉ.",
+      "avoid": "Tránh trong văn bản chính thức và khi nói với cấp trên hay người lạ (khi đó dùng 〜ですね・〜ではありませんか)."
+    },
+    {
+      "form": "〜かも",
+      "in_lesson": "週末、混むかもだしさ。",
+      "original": "〜かもしれません",
+      "vi": "Có khi… / Có lẽ… — dạng rút gọn của 〜かもしれません, nói một việc có thể xảy ra nhưng không chắc chắn; 混むかも là có khi đông, 転ぶかも là có khi ngã, 寒いかも là có khi lạnh, 行けるかも là có khi đi được.",
+      "use": "Dùng với bạn bè, người thân khi nói một việc có thể xảy ra nhưng không chắc chắn — cuối tuần sân băng có khi đông, lần đầu trượt có khi ngã, trong sân có khi lạnh buốt.",
+      "avoid": "Tránh trong văn bản chính thức và khi nói một việc đã chắc chắn (khi đó dùng 〜です・〜でしょう)."
+    },
+    {
+      "form": "〜なきゃ",
+      "in_lesson": "靴も借りなきゃね。",
+      "original": "〜なければならない / 〜なくてはならない",
+      "vi": "Phải… — dạng rút gọn của 〜なければならない, nói một việc bắt buộc phải làm; 借りなきゃね là phải thuê giày nhỉ, 持ってかなきゃ là phải mang găng tay đi đấy, 結ばなきゃ là phải buộc dây giày đấy, 気をつけなきゃ là phải cẩn thận đấy.",
+      "use": "Dùng với bạn bè, người thân khi nói một việc bắt buộc phải làm — phải thuê giày trượt, phải mang găng tay và tất dài, phải buộc dây giày thật chặt, phải cẩn thận kẻo ngã.",
+      "avoid": "Tránh trong văn bản chính thức và khi nói với cấp trên hay người lạ (khi đó dùng 〜なければなりません)."
+    }
+  ],
+  "common_phrases": [
+    {
+      "expr": "スケート{場|じょう}",
+      "reading": "すけーとじょう",
+      "vi": "Sân băng / Sân trượt băng — nơi có mặt băng để trượt băng, có sân trong nhà 室内スケート場 mở quanh năm và sân ngoài trời chỉ mở mùa đông; スケート場に行く là đi sân băng, スケート場で滑る là trượt ở sân băng, 室内のスケート場 là sân băng trong nhà; ở Nhật, các sân băng trong nhà gần ga thường mở từ khoảng 10 giờ sáng, vé vào cửa kèm thuê giày khoảng 2.000–3.000 yên một người, cuối tuần rất đông gia đình đưa trẻ con đến, trong sân lạnh khoảng 10 độ nên phải mặc áo ấm, đeo găng tay và đi tất dài, mặt băng được máy san phẳng lại sau mỗi vài giờ (整氷) nên lúc đó phải ra khỏi sân chờ; 駅前のさ、室内のスケート場だよね là sân băng trong nhà trước ga ấy đúng không, 10時からだって là từ 10 giờ đấy nghe bảo thế.",
+      "example_ja": "ねえ、{明日|あす}さ、スケート、{行|い}ってみない？{初|はじ}めてなんだけどさ。いいね。ほら、{駅前|えきまえ}のさ、{室内|しつない}のスケート{場|じょう}だよね。10{時|じ}からだって。",
+      "example_vi": "Này, ngày mai ấy, đi trượt băng thử không? Lần đầu đấy mà. Hay đấy. Này, sân băng trong nhà trước ga ấy đúng không. Từ 10 giờ đấy, nghe bảo thế."
+    },
+    {
+      "expr": "レンタルシューズ",
+      "reading": "れんたるしゅーず",
+      "vi": "Giày trượt thuê — giày trượt băng thuê tại sân băng, thuê theo cỡ chân, thường tính chung trong vé vào cửa hoặc thuê riêng khoảng 500 yên; レンタルシューズを借りる là thuê giày trượt, サイズを合わせる là chọn cỡ vừa chân, 紐を結ぶ là buộc dây giày; ở Nhật, khi thuê giày trượt phải nói cỡ giày thường đi, nhân viên đưa giày đúng cỡ, đi thử thấy chật quá hay rộng quá thì đổi ngay trước khi lên băng, dây giày phải buộc thật chặt từ dưới lên trên để cổ chân không bị lắc, đi tất dài để khỏi bị phồng chân (靴擦れ), trượt xong trả giày ở quầy rồi mới ra về; 入場料とさ、レンタルシューズで、2,500円ぐらいだって là vé vào cửa với giày thuê khoảng 2.500 yên đấy nghe bảo thế, 紐、ぎゅっと結んどいたからさ là dây giày đã buộc chặt sẵn rồi mà.",
+      "example_ja": "へえ、そうなんだ。ってさ、{料金|りょうきん}、いくらぐらいかな。{靴|くつ}も{借|か}りなきゃね。うん、{入場|にゅうじょう}{料|りょう}とさ、レンタルシューズで、2,500{円|えん}ぐらいだって。",
+      "example_vi": "Chà, ra thế. Này, tiền vé ấy, khoảng bao nhiêu nhỉ. Phải thuê giày nữa nhỉ. Ừ, vé vào cửa với ấy, giày thuê, khoảng 2.500 yên đấy, nghe bảo thế."
+    },
+    {
+      "expr": "{手|て}すり",
+      "reading": "てすり",
+      "vi": "Thành vịn / Tay vịn quanh sân băng — thanh vịn chạy quanh mép sân băng để người mới trượt vịn vào mà đi; 手すりにつかまる là vịn vào thành, 手すりから手を離す là buông tay khỏi thành, 手すりに沿って滑る là trượt dọc theo thành; ở Nhật, người lần đầu trượt băng thường vịn thành đi quanh sân vài vòng cho quen cảm giác trơn của mặt băng, sau đó mới dám buông một tay, rồi buông cả hai tay trượt chậm chậm ở giữa sân, đừng vịn thành mà kéo lê người đi vì như thế không học được cách giữ thăng bằng, và đừng đứng chắn lối ở chỗ thành vì người khác cũng cần vịn; 手すり、つかまっとこうよ là vịn thành đi nhé, 足、開いちゃだめだよ là chân dang ra thì không được đâu.",
+      "example_ja": "うわ、{氷|こおり}、つるつるじゃん。ってさ、{手|て}すり、つかまっとこうよ。ほんとだね。ほら、{足|あし}、{開|ひら}いちゃだめだよ。{小|ちい}さくさ、{歩|ある}く{感|かん}じで。",
+      "example_vi": "Úi, mặt băng ấy, trơn tuồn tuột nhỉ. Này, vịn thành đi nhé. Đúng thật. Này, chân ấy, dang ra thì không được đâu. Bước nhỏ nhỏ ấy, như đi bộ vậy."
+    },
+    {
+      "expr": "{転|ころ}ぶ",
+      "reading": "ころぶ",
+      "vi": "Ngã / Té — bị mất thăng bằng rồi ngã xuống, thường ngã ngồi hoặc ngã chống tay; 転んでしまう là ngã mất rồi, 転ばないようにする là cố gắng đừng để ngã, 転んでも笑わないで là dù có ngã đừng cười nhé; ở Nhật, khi trượt băng mà sắp ngã thì nên khuỵu gối xuống, ngã ngồi sang một bên, đừng chống tay thẳng xuống băng vì dễ bị trẹo cổ tay, ngã rồi thì chống gối đứng dậy chậm chậm, đừng ngồi lâu trên mặt băng vì lạnh và cản đường người khác, trẻ con thường đeo miếng đệm bảo vệ đầu gối và khuỷu tay; あ、やばい、転んじゃった là á, chết rồi, ngã mất rồi, 転んでもさ、笑わないでよ là dù có ngã ấy, đừng cười nhé.",
+      "example_ja": "お、ちょっと{滑|すべ}れたじゃん。ってさ、あ、やばい、{転|ころ}んじゃった。{大丈夫|だいじょうぶ}？ほら、{手|て}、{貸|か}してあげるよ。ゆっくりさ、{立|た}ち{上|ちあ}がってみて。",
+      "example_vi": "Ồ, trượt được một chút rồi nhỉ. Này, á, chết rồi, ngã mất rồi. Không sao chứ? Này, đưa tay đây, đỡ cho. Chậm chậm ấy, đứng dậy thử xem."
+    },
+    {
+      "expr": "{滑|すべ}る",
+      "reading": "すべる",
+      "vi": "Trượt / Trơn trượt — di chuyển trơn tru trên mặt băng, cũng dùng cho mặt đường trơn dễ ngã; 氷の上を滑る là trượt trên mặt băng, 滑ってしまう là trượt mất rồi, 滑りやすい là dễ trơn trượt; ở Nhật, trượt băng là môn thể thao mùa đông rất được ưa chuộng, vận động viên フィギュアスケート trượt xoay vòng và nhảy trên băng rất đẹp, người mới trượt thì bước nhỏ như đi bộ, hơi khuỵu gối, trọng tâm dồn về phía trước một chút, đừng ngả người ra sau vì như thế càng dễ ngã ngửa, trượt được vài mét không vịn thành là đã giỏi lắm rồi đối với lần đầu; ちょっと滑れたじゃん là trượt được một chút rồi nhỉ, 氷、つるつるじゃん là mặt băng trơn tuồn tuột nhỉ.",
+      "example_ja": "うん、{大丈夫|だいじょうぶ}だよ。ほら、{紐|ひも}、ぎゅっと{結|むす}んどいたからさ。お、ちょっと{滑|すべ}れたじゃん。ってさ、あ、やばい、{転|ころ}んじゃった。",
+      "example_vi": "Ừ, không sao đâu. Này, dây giày ấy, đã buộc chặt sẵn rồi mà. Ồ, trượt được một chút rồi nhỉ. Này, á, chết rồi, ngã mất rồi."
+    },
+    {
+      "expr": "{温|あたた}まる",
+      "reading": "あたたまる",
+      "vi": "Ấm người lên / Được sưởi ấm — cơ thể từ lạnh trở nên ấm, thường nhờ đồ uống nóng hay chỗ ấm; ココアを飲んで温まる là uống ca cao cho ấm người, 体が温まる là người ấm lên, 温まったらもう一周する là ấm người rồi trượt thêm một vòng nữa; ở Nhật, trong sân băng lạnh khoảng 10 độ, trượt một lúc tay chân lạnh buốt, các sân băng thường có quầy bán đồ uống nóng như ca cao ココア, trà nóng, mì cốc để người trượt nghỉ ngơi cho ấm người, nghỉ khoảng 15 phút rồi trượt tiếp, đừng nghỉ quá lâu vì cơ thể nguội đi, lên băng lại càng thấy lạnh; ココアでもさ、飲んで温まろうよ là uống ca cao ấy, cho ấm người nhé, 温まったら、もう一周しよっか là ấm người rồi ấy, trượt thêm một vòng nữa nhé.",
+      "example_ja": "うん、そうだよ。ほら、ちょっと{休|やす}もっか。ココアでもさ、{飲|の}んで{温|あたた}まろうよ。いいね。ってさ、{温|あたた}まったら、もう{一|いち}{周|しゅう}しよっか。{今度|こんど}はさ、{転|ころ}ばないようにね。",
+      "example_vi": "Ừ, đúng đấy. Này, nghỉ một chút nhé. Uống ca cao ấy, cho ấm người nhé. Hay đấy. Này, ấm người rồi ấy, trượt thêm một vòng nữa nhé. Lần này ấy, đừng ngã nữa nhé."
+    }
+  ],
+  "mindset": [
+    "Trượt băng là môn thể thao mùa đông rất quen thuộc ở Nhật: cứ đến mùa đông, các sân băng trong nhà và ngoài trời lại đông gia đình đưa trẻ con đến trượt, trên tivi chiếu thi đấu フィギュアスケート với những vòng xoay và cú nhảy rất đẹp. Trong bài, hai người lần đầu đi trượt băng ở sân băng trong nhà gần ga — vé vào cửa kèm thuê giày khoảng 2.500 yên một người, mang theo găng tay và tất dài, gửi đồ ở tủ khóa 300 yên, đi sớm lúc 9 giờ rưỡi hẹn nhau ở ga vì cuối tuần đông — lần đầu trượt băng thì đừng lo lắng quá: cứ vịn thành mà đi từng bước nhỏ, ngã vài lần là chuyện bình thường, ai cũng ngã lúc mới học, quan trọng là đeo găng tay, buộc dây giày thật chặt và trượt chậm chậm cho quen cảm giác trơn của mặt băng.",
+    "Người Nhật đi trượt băng rất coi trọng chuẩn bị trước khi lên băng: đeo găng tay để tay không lạnh buốt và ngã chống tay không bị xước, đi tất dài để khỏi bị phồng chân vì giày thuê, buộc dây giày thật chặt từ dưới lên trên để cổ chân không bị lắc, gửi túi và đồ đạc ở tủ khóa ロッカー, mang theo tiền lẻ 100 yên cho tủ khóa. Trong bài, hai người bàn nhau từ hôm trước chuyện găng tay, tất dài, tiền lẻ cho tủ khóa, đến sân thì thuê giày đúng cỡ, buộc dây chặt rồi mới bước lên băng — chuẩn bị kỹ như thế vừa an toàn vừa trượt được lâu, không phải giữa chừng lại chạy ra ngoài lấy đồ hay đổi giày.",
+    "Người Nhật trượt băng thường chia thành nhiều hiệp ngắn: trượt khoảng 30 phút, ra quầy nghỉ uống đồ nóng cho ấm người, rồi trượt tiếp một vòng nữa. Trong bài, hai người vịn thành trượt, ngã một lần, sau khoảng 30 phút mới dám buông thành ra trượt chậm chậm được vài mét, rồi ra quầy nghỉ uống ca cao nóng ココア cho ấm người, bàn nhau trượt thêm một vòng nữa rồi về, nhắn tin báo người nhà là khoảng 1 giờ nữa về đến nhà — nghỉ giải lao thì nhớ quy tắc: đừng nghỉ quá lâu vì cơ thể nguội đi, lên băng lại càng thấy lạnh, và nhớ để ý giờ san băng 整氷, lúc máy san mặt băng thì mọi người phải ra khỏi sân chờ khoảng 15 phút."
+  ],
+  "mistakes": [
+    "Đừng quên găng tay và tất dài khi đi trượt băng: trong sân băng lạnh khoảng 10 độ, không đeo găng tay thì tay lạnh buốt, ngã chống tay xuống băng còn bị xước tay, đi tất ngắn thì giày thuê cọ vào cổ chân gây phồng chân (靴擦れ) — trong bài, hai người bàn nhau từ hôm trước phải mang găng tay, đi tất dài sẵn, mang tiền lẻ cho tủ khóa; đi trượt băng thì nhớ quy tắc: chuẩn bị găng tay, tất dài, áo ấm từ hôm trước, đến sân thuê giày đúng cỡ, buộc dây thật chặt rồi mới lên băng, như thế vừa ấm vừa an toàn.",
+    "Đừng ngả người ra sau khi trượt: người mới trượt thường sợ ngã về phía trước nên ngả người ra sau, nhưng như thế trọng tâm càng lệch, càng dễ ngã ngửa xuống băng — trong bài, hai người vịn thành, bước nhỏ như đi bộ, hơi khuỵu gối, sau khoảng 30 phút mới dám buông thành ra trượt chậm chậm được vài mét; trượt băng thì nhớ quy tắc: khuỵu gối một chút, trọng tâm dồn về phía trước, bước nhỏ nhỏ, đừng dang chân quá rộng, đừng nhìn xuống chân mãi mà nhìn về phía trước.",
+    "Đừng chống tay thẳng xuống băng khi ngã: khi sắp ngã mà chống tay thẳng xuống mặt băng cứng thì dễ bị trẹo cổ tay, ngã ngồi sang một bên an toàn hơn — trong bài, 拓海 ngã ngồi phịch xuống băng, 莉子 đưa tay đỡ, hai người đứng dậy chậm chậm rồi trượt tiếp, mông lạnh nhưng không sao; trượt băng thì nhớ quy tắc: sắp ngã thì khuỵu gối xuống, ngã ngồi sang một bên, đừng ngồi lâu trên mặt băng vì lạnh và cản đường người khác, đứng dậy thì chống gối lên chậm chậm, nhờ bạn đi cùng đỡ một tay cũng được.",
+    "Đừng trượt ngược chiều với mọi người trong sân: sân băng có chiều trượt quy định, thường là ngược chiều kim đồng hồ, trượt ngược chiều thì dễ đâm vào người khác, nhất là trẻ con — trong bài, hai người vịn thành trượt theo chiều của mọi người, nghỉ uống ca cao rồi trượt thêm một vòng nữa, nhắn tin báo người nhà là khoảng 1 giờ nữa về; đi trượt băng thì nhớ quy tắc: để ý chiều trượt của sân, đừng đứng chắn lối ở giữa sân, muốn nghỉ thì ra sát thành hoặc ra quầy nghỉ, và nhớ để ý giờ san băng 整氷 để ra khỏi sân đúng lúc."
+  ],
+  "speaking_practice": [
+    "Tình huống 1: Bạn lần đầu đi trượt băng vào cuối tuần này. Hãy bàn với bạn đi cùng vào buổi chiều thứ Sáu ở quán cà phê: ngày mai mấy giờ đi, sân băng ở đâu, vé vào cửa kèm thuê giày bao nhiêu tiền, phải mang theo găng tay, tất dài và tiền lẻ cho tủ khóa như thế nào, và hẹn nhau mấy giờ ở ga để đi sớm tránh đông.",
+    "Tình huống 2: Bạn vừa đến sân băng trong nhà, đang ở quầy thuê giày, nhân viên hỏi cỡ giày thường đi. Hãy nói với bạn đi cùng: thuê giày cỡ bao nhiêu, đi thử thấy chật hay rộng, buộc dây giày thật chặt ra sao, gửi túi ở tủ khóa hết bao nhiêu tiền lẻ, rồi bước lên mặt băng vịn thành đi từng bước nhỏ như thế nào.",
+    "Tình huống 3: Bạn đang vịn thành trượt chậm chậm, bạn đi cùng vừa trượt được vài mét thì ngã ngồi xuống băng. Hãy hỏi thăm bạn ấy có sao không, đưa tay đỡ bạn ấy đứng dậy chậm chậm, rồi bàn nhau cách trượt cho khỏi ngã: khuỵu gối một chút, bước nhỏ nhỏ, đừng ngả người ra sau, đừng dang chân quá rộng.",
+    "Tình huống 4: Bạn đã trượt khoảng 30 phút, tay chân lạnh buốt, người hơi mệt, quầy nghỉ có bán ca cao nóng. Hãy rủ bạn đi cùng ra nghỉ uống ca cao cho ấm người, bàn nhau trượt thêm một vòng nữa rồi về, và nhắn tin báo người nhà là đang ở sân băng, khoảng 1 giờ nữa về đến nhà."
+  ],
+  "lines": [
+    {
+      "speaker": "拓海",
+      "ja": "ねえ、{明日|あす}さ、スケート、{行|い}ってみない？{初|はじ}めてなんだけどさ。",
+      "vi": "Này, ngày mai ấy, đi trượt băng thử không? Lần đầu đấy mà."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "いいね。ほら、{駅前|えきまえ}のさ、{室内|しつない}のスケート{場|じょう}だよね。10{時|じ}からだって。",
+      "vi": "Hay đấy. Này, sân băng trong nhà trước ga ấy đúng không. Từ 10 giờ đấy, nghe bảo thế."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "へえ、そうなんだ。ってさ、{料金|りょうきん}、いくらぐらいかな。{靴|くつ}も{借|か}りなきゃね。",
+      "vi": "Chà, ra thế. Này, tiền vé ấy, khoảng bao nhiêu nhỉ. Phải thuê giày nữa nhỉ."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "うん、{入場|にゅうじょう}{料|りょう}とさ、レンタルシューズで、2,500{円|えん}ぐらいだって。",
+      "vi": "Ừ, vé vào cửa với ấy, giày thuê, khoảng 2.500 yên đấy, nghe bảo thế."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "なるほどね。ってさ、{手袋|てぶくろ}、{持|も}ってかなきゃ。{氷|こおり}の{上|うえ}、{寒|さむ}いじゃん。",
+      "vi": "Ra thế. Này, phải mang găng tay đi đấy. Trên mặt băng ấy, lạnh mà."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "ほんとだね。ほら、{長|なが}めの{靴下|くつした}もさ、{履|は}いといたほうがいいよ。{靴擦|くつず}れしちゃうからさ。",
+      "vi": "Đúng thật. Này, tất dài cũng ấy, đi sẵn thì tốt hơn đấy. Vì sẽ bị phồng chân mà."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "お、わかったよ。ってさ、{荷物|にもつ}、どうしよっか。ロッカー、あるのかな。",
+      "vi": "Ồ, hiểu rồi. Này, đồ đạc ấy, làm sao nhỉ. Có tủ khóa không nhỉ."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "あるよ。ほら、300{円|えん}だって。{小銭|こぜに}、{持|も}ってっといてよ。",
+      "vi": "Có đấy. Này, 300 yên đấy, nghe bảo thế. Mang tiền lẻ đi sẵn nhé."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "じゃあ、9{時|じ}{半|はん}にさ、{駅|えき}で{待|ま}ち{合|ちあ}わせしよっか。{週末|しゅうまつ}、{混|こ}むかもだしさ。",
+      "vi": "Vậy 9 giờ rưỡi ấy, hẹn nhau ở ga nhé. Cuối tuần ấy, có khi đông mà."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "いいね。ほら、{転|ころ}んでもさ、{笑|わら}わないでよ。{初|はじ}めてなんだからさ。",
+      "vi": "Hay đấy. Này, dù có ngã ấy, đừng cười nhé. Lần đầu mà."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "うわ、{氷|こおり}、つるつるじゃん。ってさ、{手|て}すり、つかまっとこうよ。",
+      "vi": "Úi, mặt băng ấy, trơn tuồn tuột nhỉ. Này, vịn thành đi nhé."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "ほんとだね。ほら、{足|あし}、{開|ひら}いちゃだめだよ。{小|ちい}さくさ、{歩|ある}く{感|かん}じで。",
+      "vi": "Đúng thật. Này, chân ấy, dang ra thì không được đâu. Bước nhỏ nhỏ ấy, như đi bộ vậy."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "へえ、なるほどね。ってさ、{靴|くつ}、きつくない？サイズ、{合|あ}ってるかな。",
+      "vi": "Chà, ra thế. Này, giày ấy, không chật chứ? Cỡ ấy, vừa không nhỉ."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "うん、{大丈夫|だいじょうぶ}だよ。ほら、{紐|ひも}、ぎゅっと{結|むす}んどいたからさ。",
+      "vi": "Ừ, không sao đâu. Này, dây giày ấy, đã buộc chặt sẵn rồi mà."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "お、ちょっと{滑|すべ}れたじゃん。ってさ、あ、やばい、{転|ころ}んじゃった。",
+      "vi": "Ồ, trượt được một chút rồi nhỉ. Này, á, chết rồi, ngã mất rồi."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "{大丈夫|だいじょうぶ}？ほら、{手|て}、{貸|か}してあげるよ。ゆっくりさ、{立|た}ち{上|ちあ}がってみて。",
+      "vi": "Không sao chứ? Này, đưa tay đây, đỡ cho. Chậm chậm ấy, đứng dậy thử xem."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "ありがとね。ってさ、お{尻|しり}、{冷|つめ}たいよ。でも、{楽|たの}しいじゃん。",
+      "vi": "Cảm ơn nhé. Này, mông ấy, lạnh quá. Nhưng mà, vui nhỉ."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "うん、そうだよ。ほら、ちょっと{休|やす}もっか。ココアでもさ、{飲|の}んで{温|あたた}まろうよ。",
+      "vi": "Ừ, đúng đấy. Này, nghỉ một chút nhé. Uống ca cao ấy, cho ấm người nhé."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "いいね。ってさ、{温|あたた}まったら、もう{一|いち}{周|しゅう}しよっか。{今度|こんど}はさ、{転|ころ}ばないようにね。",
+      "vi": "Hay đấy. Này, ấm người rồi ấy, trượt thêm một vòng nữa nhé. Lần này ấy, đừng ngã nữa nhé."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "よかったね。ほら、メッセージ、{送|おく}っとこうよ。うちの{人|ひと}にさ、1{時間|じかん}ぐらいで{帰|かえ}るって。",
+      "vi": "May quá nhỉ. Này, nhắn tin sẵn nhé. Báo người nhà là khoảng 1 giờ nữa về."
+    }
+  ],
+  "notes": [
+    "Từ vựng về trượt băng lần đầu: スケート (trượt băng), スケート場 (sân băng), 室内スケート場 (sân băng trong nhà), レンタルシューズ (giày trượt thuê), 入場料 (vé vào cửa), 手すり (thành vịn quanh sân), 氷 (băng, mặt băng), 転ぶ (ngã), 滑る (trượt), ロッカー (tủ khóa), ココア (ca cao nóng), 手袋 (găng tay), 靴下 (tất), 靴擦れ (phồng chân vì giày cọ), 整氷 (san phẳng mặt băng), フィギュアスケート (trượt băng nghệ thuật); cách nói về trượt băng: スケートに行く (đi trượt băng), 靴を借りる (thuê giày), サイズを合わせる (chọn cỡ vừa chân), 紐を結ぶ (buộc dây giày), 荷物を預ける (gửi đồ), 手すりにつかまる (vịn vào thành), 転んでしまう (ngã mất rồi), 温まる (ấm người lên), メッセージを送る (nhắn tin).",
+    "Quy trình lần đầu đi trượt băng ở sân băng trong nhà: buổi chiều thứ Sáu ở quán cà phê bàn nhau cuối tuần đi trượt băng — ngày mai mấy giờ đi, sân băng ở đâu, vé bao nhiêu tiền (明日さ、スケート、行ってみない？初めてなんだけどさ) → sân băng trong nhà trước ga, mở cửa lúc 10 giờ, vé vào cửa kèm thuê giày khoảng 2.500 yên một người (駅前のさ、室内のスケート場だよね。10時からだって) → chuẩn bị găng tay, tất dài, tiền lẻ cho tủ khóa 300 yên, hẹn nhau 9 giờ rưỡi ở ga để đi sớm tránh đông cuối tuần (手袋、持ってかなきゃ。氷の上、寒いじゃん) → buổi sáng thứ Bảy đến sân, thuê giày đúng cỡ, buộc dây thật chặt, gửi túi ở tủ khóa, bước lên mặt băng vịn thành đi từng bước nhỏ (うわ、氷、つるつるじゃん。ってさ、手すり、つかまっとこうよ) → trượt được vài mét thì ngã ngồi xuống băng, bạn đi cùng đưa tay đỡ đứng dậy chậm chậm (あ、やばい、転んじゃった) → sau khoảng 30 phút dám buông thành ra trượt chậm chậm, rồi ra quầy nghỉ uống ca cao nóng cho ấm người (ココアでもさ、飲んで温まろうよ) → bàn nhau trượt thêm một vòng nữa rồi về, nhắn tin báo người nhà là khoảng 1 giờ nữa về đến nhà (メッセージ、送っとこうよ。うちの人にさ、1時間ぐらいで帰るって).",
+    "Văn hóa trượt băng ở Nhật: trượt băng là môn thể thao mùa đông rất được ưa chuộng, các sân băng trong nhà gần ga mở quanh năm, vé vào cửa kèm thuê giày khoảng 2.000–3.000 yên một người, cuối tuần đông gia đình đưa trẻ con đến, trong sân lạnh khoảng 10 độ nên phải mặc áo ấm, đeo găng tay, đi tất dài; giày trượt thuê theo cỡ chân, dây giày buộc thật chặt từ dưới lên trên để cổ chân không bị lắc, đồ đạc gửi ở tủ khóa ロッカー khoảng 300 yên, mang theo tiền lẻ; người mới trượt vịn thành 手すり đi từng bước nhỏ, khuỵu gối một chút, trọng tâm dồn về phía trước, ngã thì ngã ngồi sang một bên, đừng chống tay thẳng xuống băng; sân băng có chiều trượt quy định, thường ngược chiều kim đồng hồ, mặt băng được máy san phẳng lại sau mỗi vài giờ (整氷) nên lúc đó phải ra khỏi sân chờ; trượt khoảng 30 phút thì ra quầy nghỉ uống ca cao nóng ココア cho ấm người rồi trượt tiếp. 〜ちゃった là dạng rút gọn của 〜てしまった, nói một việc đã xảy ra ngoài ý muốn (ngã mất rồi); 〜とく・〜といて là dạng rút gọn của 〜ておく, nói làm một việc chuẩn bị trước (vịn thành đi nhé, nhắn tin sẵn nhé); 〜てる là dạng rút gọn của 〜ている, nói một trạng thái đang tiếp diễn (cỡ giày vừa không nhỉ); 〜じゃん là cách nói nhận xét một việc vừa mới phát hiện (mặt băng trơn tuồn tuột nhỉ); 〜かも là dạng rút gọn của 〜かもしれません (cuối tuần có khi đông); 〜なきゃ là dạng rút gọn của 〜なければならない, nói một việc bắt buộc phải làm (phải thuê giày, phải mang găng tay)."
+  ]
+}
