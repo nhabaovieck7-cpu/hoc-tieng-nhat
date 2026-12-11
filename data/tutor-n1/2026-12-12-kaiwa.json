@@ -1,0 +1,534 @@
+{
+  "lesson": 55,
+  "topic": "Hỗ trợ giờ ăn trưa và kiểm tra nuốt ở day service — chỉnh tư thế ngồi, xác nhận thức ăn mềm và nước có chất làm đặc, hỗ trợ cụ ăn từng miếng nhỏ, xử lý khi cụ sặc, chăm sóc răng miệng, ghi lượng ăn vào và trao đổi với người nhà",
+  "summary": "Bối cảnh: giờ ăn trưa ở day service. 高橋さん gần đây thỉnh thoảng bị sặc khi uống nước nên trong kế hoạch chăm sóc đã ghi rõ: thức ăn dạng mềm cắt nhỏ, nước uống pha chất làm đặc (とろみ), ăn từng miếng nhỏ và xác nhận đã nuốt xong mới đưa miếng tiếp theo. Bài luyện một chuỗi kỹ năng mà các bài kaigo trước chưa đi sâu: trước bữa ăn phải kiểm tra đúng khay ăn của đúng người, chỉnh ghế và tư thế ngồi thẳng, hai chân chạm sàn, kiểm tra răng giả đã đeo chắc chưa; trong bữa ăn phải nói chậm, từng bước một, không giục cụ ăn nhanh, và khi cụ bị sặc (むせ) thì dừng ngay, cho cụ cúi nhẹ về trước, chờ hết sặc rồi mới hỏi có tiếp tục được không; sau bữa ăn phải chăm sóc răng miệng, để cụ ngồi yên một lúc để tránh trào ngược, rồi ghi lượng ăn vào bằng con số cụ thể (主食・副食 mấy phần, nước bao nhiêu ml, có sặc hay không) và báo cho người nhà kèm lưu ý khi ăn ở nhà. Thanh điệu chuyển rõ theo đối tượng: kính ngữ mềm, chậm rãi với 高橋さん; suồng sã, rút gọn với đồng nghiệp 莉子 khi chia việc và xác nhận khay ăn; lịch sự, ngắn gọn với 山田主任 khi báo cáo tình trạng sặc; cẩn trọng, khiêm nhường với ご家族 vì mình đang dặn dò việc chăm sóc ở nhà. Điểm khó của bài: vừa giữ an toàn khi nuốt vừa không làm cụ cảm thấy bị quản lý như trẻ con — cụ muốn uống trà thường như mọi người, nhân viên phải giải thích nhẹ nhàng vì sao hôm nay vẫn dùng nước có とろみ, và ghi chép phải khách quan, không tự kết luận bệnh lý.",
+  "scenes": [
+    {
+      "title": "Hội thoại 1（trước bữa ăn: kiểm tra khay ăn và chỉnh tư thế ngồi）",
+      "stage": "（Sắp đến giờ ăn trưa ở day service. 拓海 và 莉子 kiểm tra khay ăn của 高橋さん theo kế hoạch chăm sóc, chỉnh ghế và tư thế ngồi cho cụ, kiểm tra răng giả, rồi xác nhận lại với 山田主任.）",
+      "lines": [
+        {
+          "speaker": "莉子",
+          "ja": "{拓海|たくみ}くん、{高橋|たかはし}さんのトレー、これだよね。おかず、きざみ{食|しょく}になってる？",
+          "vi": "Takumi này, khay ăn của bác Takahashi là cái này đúng không. Thức ăn đã cắt nhỏ chưa?"
+        },
+        {
+          "speaker": "拓海",
+          "ja": "うん、きざみ{食|しょく}で{合|あ}ってるよ。お{茶|ちゃ}のほうは、とろみ、{付|つ}いてる？",
+          "vi": "Ừ, đúng dạng cắt nhỏ rồi. Còn trà thì đã pha chất làm đặc chưa?"
+        },
+        {
+          "speaker": "莉子",
+          "ja": "{付|つ}いてるよ。とろみ、{弱|よわ}めで{確認|かくにん}{済|ず}み。あ、{名前|なまえ}の{札|ふだ}も、{高橋|たかはし}さんで{合|あ}ってる。",
+          "vi": "Pha rồi. Độ đặc nhẹ, đã kiểm tra xong. À, thẻ tên cũng đúng của bác Takahashi rồi."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "よし。{高橋|たかはし}さん、お{昼|ひる}ごはんの{時間|じかん}ですよ。{椅子|いす}、{少|すこ}し{前|まえ}に{寄|よ}せましょうか。",
+          "vi": "Tốt. Bác Takahashi ơi, đến giờ ăn trưa rồi ạ. Cháu kéo ghế lại gần bàn một chút cho bác nhé."
+        },
+        {
+          "speaker": "高橋さん",
+          "ja": "ああ、ありがとう。{今日|きょう}のおかずは、{何|なん}だい。",
+          "vi": "Ừ, cảm ơn cháu. Hôm nay món ăn là gì thế?"
+        },
+        {
+          "speaker": "拓海",
+          "ja": "{今日|きょう}は、{魚|さかな}の{煮付|につ}けと、{野菜|やさい}の{煮物|にもの}ですよ。{食|た}べやすいように、{小|ちい}さくしてあります。",
+          "vi": "Hôm nay là cá kho và rau củ hầm ạ. Đã cắt nhỏ cho bác dễ ăn rồi ạ."
+        },
+        {
+          "speaker": "高橋さん",
+          "ja": "そうかい。じゃあ、いただくよ。",
+          "vi": "Vậy à. Thế thì bác ăn đây."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "その{前|まえ}に、{足|あし}の{裏|うら}、{床|ゆか}に{付|つ}いてますか。{背中|せなか}も、まっすぐ{伸|の}ばしましょうね。",
+          "vi": "Trước đó bác cho cháu kiểm tra một chút ạ. Lòng bàn chân bác đã chạm sàn chưa ạ. Lưng bác cũng ngồi thẳng lên nhé."
+        },
+        {
+          "speaker": "高橋さん",
+          "ja": "うん、{付|つ}いてるよ。{入|い}れ{歯|れば}も、ちゃんと{入|はい}ってる。",
+          "vi": "Ừ, chạm rồi. Răng giả cũng đeo chắc rồi."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "{高橋|たかはし}さん、エプロン、{付|つ}けましょうか。{首|くび}のところ、きつくないですか。",
+          "vi": "Bác Takahashi, cháu đeo tạp dề ăn cho bác nhé. Chỗ cổ có bị chật không ạ?"
+        },
+        {
+          "speaker": "高橋さん",
+          "ja": "{大丈夫|だいじょうぶ}だよ。ありがとう。",
+          "vi": "Không sao đâu. Cảm ơn cháu."
+        },
+        {
+          "speaker": "山田主任",
+          "ja": "{高橋|たかはし}さん、{今日|きょう}は{一口|ひとくち}ずつ、ゆっくりお{願|ねが}いしますね。むせたら、すぐ{声|こえ}をかけてください。",
+          "vi": "Bác Takahashi, hôm nay bác ăn từng miếng một, chậm rãi giúp cháu nhé. Nếu bị sặc thì bác gọi cháu ngay nhé."
+        }
+      ]
+    },
+    {
+      "title": "Hội thoại 2（trong bữa ăn: hỗ trợ ăn từng miếng và xử lý khi cụ sặc）",
+      "stage": "（Giữa bữa ăn trưa. 拓海 ngồi cạnh hỗ trợ 高橋さん ăn từng miếng nhỏ, xác nhận cụ đã nuốt xong mới đưa miếng tiếp theo. Cụ bị sặc nhẹ một lần, 拓海 dừng ngay, chờ cụ ổn định rồi mới hỏi có ăn tiếp được không.）",
+      "lines": [
+        {
+          "speaker": "拓海",
+          "ja": "{高橋|たかはし}さん、まず、お{茶|ちゃ}を{一口|ひとくち}どうぞ。ゆっくり{飲|の}んでくださいね。",
+          "vi": "Bác Takahashi, trước hết bác uống một ngụm trà nhé. Bác uống chậm rãi thôi ạ."
+        },
+        {
+          "speaker": "高橋さん",
+          "ja": "うん。……このお{茶|ちゃ}、ちょっと、とろっとしてるね。",
+          "vi": "Ừ. ……Trà này hơi sánh sánh nhỉ."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "そうなんです。むせにくいように、{少|すこ}しとろみを{付|つ}けています。{飲|の}みにくくないですか。",
+          "vi": "Đúng vậy ạ. Để bác đỡ bị sặc nên cháu pha hơi sánh một chút ạ. Bác uống có khó không ạ?"
+        },
+        {
+          "speaker": "高橋さん",
+          "ja": "まあ、{大丈夫|だいじょうぶ}だよ。{普通|ふつう}のお{茶|ちゃ}のほうが、うまいけどね。",
+          "vi": "Ừm, cũng được. Nhưng trà thường thì ngon hơn."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "そうですよね。{安全|あんぜん}のために、{今日|きょう}はこれでお{願|ねが}いしますね。{次|つぎ}は、{魚|さかな}を{一口|ひとくち}どうぞ。",
+          "vi": "Đúng là vậy ạ. Vì an toàn nên hôm nay bác dùng loại này giúp cháu nhé. Tiếp theo bác ăn một miếng cá nhé."
+        },
+        {
+          "speaker": "高橋さん",
+          "ja": "うん。……よく{噛|か}んで、{飲|の}み{込|みこ}んだよ。",
+          "vi": "Ừ. ……Bác nhai kỹ rồi nuốt rồi đây."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "ありがとうございます。{飲|の}み{込|みこ}めたら、{次|つぎ}にいきましょう。{野菜|やさい}も、{一口|ひとくち}どうぞ。",
+          "vi": "Cảm ơn bác ạ. Nuốt được rồi thì mình ăn tiếp nhé. Bác ăn một miếng rau nữa nhé."
+        },
+        {
+          "speaker": "高橋さん",
+          "ja": "……げほっ、げほっ。",
+          "vi": "……Khụ, khụ."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "{高橋|たかはし}さん、{大丈夫|だいじょうぶ}ですか。{少|すこ}し{前|まえ}かがみになって、ゆっくり{息|いき}をしてください。{無理|むり}に{飲|の}み{込|みこ}まなくていいですよ。",
+          "vi": "Bác Takahashi, bác có sao không ạ. Bác cúi nhẹ về phía trước, thở chậm rãi nhé. Bác không cần cố nuốt đâu ạ."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "{拓海|たくみ}くん、タオル、{持|も}ってきたよ。{高橋|たかはし}さん、{落|お}ち{着|ちつ}くまで、ちょっと{休|やす}みましょうね。",
+          "vi": "Takumi này, tớ mang khăn tới rồi. Bác Takahashi, mình nghỉ một chút cho đến khi bác ổn định lại nhé."
+        },
+        {
+          "speaker": "高橋さん",
+          "ja": "……ふう、もう{大丈夫|だいじょうぶ}だよ。ちょっと、むせちゃっただけだ。",
+          "vi": "……Phù, bác ổn rồi. Chỉ bị sặc một chút thôi."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "よかったです。{声|こえ}も、はっきり{出|で}ていますね。{少|すこ}し{休|やす}んでから、ゆっくり{続|つづ}けましょうか。",
+          "vi": "May quá ạ. Giọng bác cũng rõ ràng rồi ạ. Mình nghỉ một lát rồi ăn tiếp chậm rãi nhé."
+        }
+      ]
+    },
+    {
+      "title": "Hội thoại 3（sau bữa ăn: chăm sóc răng miệng, ghi lượng ăn và trao đổi với người nhà）",
+      "stage": "（Sau bữa ăn trưa. 拓海 hỗ trợ 高橋さん chăm sóc răng miệng, dặn cụ ngồi yên một lúc, ghi lượng ăn vào hồ sơ cùng 莉子, rồi gặp người nhà của cụ để báo cáo và dặn lưu ý khi ăn ở nhà.）",
+      "lines": [
+        {
+          "speaker": "拓海",
+          "ja": "{高橋|たかはし}さん、お{疲|つか}れさまでした。お{口|くち}の{中|なか}、きれいにしましょうね。うがい、できますか。",
+          "vi": "Bác Takahashi, bác ăn xong rồi ạ. Mình làm sạch miệng nhé. Bác súc miệng được không ạ?"
+        },
+        {
+          "speaker": "高橋さん",
+          "ja": "うん、できるよ。……はい、すっきりした。",
+          "vi": "Ừ, được. ……Rồi, miệng sạch sẽ thoải mái rồi."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "ありがとうございます。{食後|しょくご}は、しばらく{座|すわ}ったままでいてくださいね。{横|よこ}になると、{逆流|ぎゃくりゅう}しやすいので。",
+          "vi": "Cảm ơn bác ạ. Sau khi ăn bác ngồi yên một lúc giúp cháu nhé. Vì nằm xuống ngay thì dễ bị trào ngược ạ."
+        },
+        {
+          "speaker": "高橋さん",
+          "ja": "わかったよ。テレビでも、{見|み}てるよ。",
+          "vi": "Bác biết rồi. Bác ngồi xem tivi đây."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "{拓海|たくみ}くん、{記録|きろく}、どうする？{主食|しゅしょく}は{八|はち}{割|わり}、{副食|ふくしょく}は{七|なな}{割|わり}くらいだっけ。",
+          "vi": "Takumi này, ghi hồ sơ thế nào nhỉ? Cơm ăn được tám phần, thức ăn bảy phần đúng không?"
+        },
+        {
+          "speaker": "拓海",
+          "ja": "うん。{水分|すいぶん}は、お{茶|ちゃ}と{汁物|しるもの}で{二百|にひゃく}ミリリットル。むせは{一|いち}{回|かい}、すぐ{落|お}ち{着|ちつ}いたことも、{書|か}いとくね。",
+          "vi": "Ừ. Nước thì trà với canh tổng cộng hai trăm mi-li-lít. Tớ cũng ghi cả việc bác bị sặc một lần và nhanh chóng ổn định lại nhé."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "うん、{主任|しゅにん}にも、あとで{報告|ほうこく}しとくね。{声|こえ}の{様子|ようす}も、{問題|もんだい}なかったって。",
+          "vi": "Ừ, lát nữa tớ cũng báo cáo với sếp nhé. Rằng giọng bác cũng không có vấn đề gì."
+        },
+        {
+          "speaker": "ご家族",
+          "ja": "あの、すみません。{高橋|たかはし}のお{迎|むか}えに{来|き}ました。{今日|きょう}の{食事|しょくじ}は、どうでしたか。",
+          "vi": "À, xin lỗi ạ. Tôi đến đón bác Takahashi ạ. Bữa ăn hôm nay của bác thế nào ạ?"
+        },
+        {
+          "speaker": "拓海",
+          "ja": "あ、ご{家族|かぞく}の{方|ほう}ですね。{今日|きょう}は{主食|しゅしょく}{八|はち}{割|わり}、{副食|ふくしょく}{七|なな}{割|わり}ほど{召|め}し{上|しあ}がりました。{途中|とちゅう}で{一|いち}{度|ど}、{軽|かる}くむせましたが、すぐ{落|お}ち{着|ちつ}かれました。",
+          "vi": "À, anh/chị là người nhà của bác phải không ạ. Hôm nay bác ăn được khoảng tám phần cơm và bảy phần thức ăn ạ. Giữa bữa bác có sặc nhẹ một lần nhưng nhanh chóng ổn định lại ạ."
+        },
+        {
+          "speaker": "ご家族",
+          "ja": "そうですか。{家|いえ}でも、{気|き}をつけたほうがいいですか。",
+          "vi": "Vậy ạ. Ở nhà có cần chú ý gì không ạ?"
+        },
+        {
+          "speaker": "拓海",
+          "ja": "はい。お{家|いえ}でも、{一口|ひとくち}ずつ、よく{噛|か}んでから{飲|の}み{込|みこ}むように、{声|こえ}をかけてあげてください。お{茶|ちゃ}も、とろみを{付|つ}けたほうが{安心|あんしん}です。むせが{増|ふ}えたら、すぐ{教|おし}えてくださいね。",
+          "vi": "Vâng ạ. Ở nhà anh/chị cũng nhắc bác ăn từng miếng một, nhai kỹ rồi mới nuốt ạ. Trà cũng nên pha chất làm đặc cho yên tâm ạ. Nếu bác sặc nhiều hơn thì anh/chị báo cho cháu ngay nhé."
+        },
+        {
+          "speaker": "ご家族",
+          "ja": "{分|わ}かりました。ありがとうございます。{家|いえ}でも、ゆっくり{食|た}べてもらいます。",
+          "vi": "Tôi hiểu rồi ạ. Cảm ơn anh nhiều ạ. Ở nhà tôi cũng sẽ để bác ăn chậm rãi."
+        }
+      ]
+    }
+  ],
+  "textbook_vs_real": [
+    {
+      "textbook": "ごはんを食べてください。",
+      "real": "高橋さん、まず、お茶を一口どうぞ。ゆっくり飲んでくださいね。",
+      "why": "Sách giáo khoa mời ăn chung chung, không nói ăn thế nào. Nói thật trong hỗ trợ ăn uống thì chia nhỏ từng bước: まず (trước hết), 一口 (một miếng/một ngụm), ゆっくり (chậm rãi) — cụ biết ngay mình cần làm gì, và nhân viên kiểm soát được lượng thức ăn trong miệng cụ, tránh đưa miếng mới khi miếng cũ chưa nuốt xong."
+    },
+    {
+      "textbook": "姿勢を正してください。",
+      "real": "足の裏、床に付いてますか。背中も、まっすぐ伸ばしましょうね。",
+      "why": "Sách giáo khoa ra lệnh “ngồi thẳng lên” như nhắc học sinh. Nói thật thì kiểm tra cụ thể từng điểm — lòng bàn chân có chạm sàn không, lưng có thẳng không — bằng câu hỏi và lời rủ 〜ましょうね. Tư thế ngồi thẳng, chân chạm sàn là điều kiện an toàn khi nuốt, nhưng cách nói phải như đang chăm sóc, không phải đang ra lệnh."
+    },
+    {
+      "textbook": "むせたら、休んでください。",
+      "real": "少し前かがみになって、ゆっくり息をしてください。無理に飲み込まなくていいですよ。",
+      "why": "Sách giáo khoa chỉ bảo nghỉ. Khi cụ sặc thật, nhân viên phải hướng dẫn ngay từng động tác: cúi nhẹ về trước (前かがみ), thở chậm, và quan trọng nhất là dặn không cố nuốt (無理に飲み込まなくていい) — vì phản xạ cố nuốt khi đang sặc dễ làm thức ăn lọt vào đường thở. Sau đó mới chờ cụ ổn định và kiểm tra giọng nói."
+    },
+    {
+      "textbook": "食事の記録を書きます。",
+      "real": "主食は八割、副食は七割。水分は二百ミリリットル。むせは一回、すぐ落ち着いたことも、書いとくね。",
+      "why": "Sách giáo khoa ghi chép chung chung. Ghi chép thật trong kaigo cần con số: cơm mấy phần, thức ăn mấy phần, nước bao nhiêu ml, sặc mấy lần và hồi phục ra sao. Không có số thì không phát hiện được cụ ăn ít dần hay sặc nhiều dần qua từng tuần — đó là dấu hiệu sớm của suy giảm chức năng nuốt."
+    },
+    {
+      "textbook": "家でも気をつけてください。",
+      "real": "お家でも、一口ずつ、よく噛んでから飲み込むように、声をかけてあげてください。むせが増えたら、すぐ教えてくださいね。",
+      "why": "Sách giáo khoa dặn “ở nhà cũng chú ý nhé” — người nhà nghe xong không biết chú ý cái gì. Nói thật thì dặn cụ thể: ăn từng miếng, nhai kỹ rồi mới nuốt, trà pha とろみ, và báo ngay nếu sặc tăng lên. Người nhà làm được ngay và biết khi nào phải liên lạc với cơ sở."
+    }
+  ],
+  "spoken_dict": [
+    {
+      "form": "〜ちゃった / 〜ちゃって",
+      "in_lesson": "ちょっと、むせちゃっただけだ",
+      "original": "〜てしまった / 〜てしまう",
+      "vi": "Rút gọn của てしまう: lỡ… mất rồi — kể việc ngoài ý muốn, giọng nhẹ nhàng, không đổ lỗi.",
+      "use": "Dùng khi cụ tự nói mình vừa bị sặc (むせちゃっただけだ) — cụ đang trấn an nhân viên rằng không sao. Nhân viên nghe được câu này thì vẫn phải kiểm tra giọng và hơi thở của cụ, không chỉ tin lời cụ.",
+      "avoid": "Tránh dùng trong hồ sơ và báo cáo với 主任 — khi đó ghi khách quan: むせ一回、すぐ落ち着いた."
+    },
+    {
+      "form": "〜ておく / 〜とく",
+      "in_lesson": "書いとくね / 報告しとくね",
+      "original": "〜ておく",
+      "vi": "Làm trước, ghi sẵn — rút gọn của ておく thành とく trong văn nói.",
+      "use": "Dùng giữa đồng nghiệp thân thiết khi chia việc ghi chép và báo cáo sau bữa ăn (書いとくね、報告しとくね) — nhanh, gọn, thân mật.",
+      "avoid": "Tránh dùng với 高橋さん và người nhà — với họ phải dùng dạng đầy đủ 〜ておきます."
+    },
+    {
+      "form": "〜てますか / 〜てます",
+      "in_lesson": "足の裏、床に付いてますか",
+      "original": "〜ていますか / 〜ています",
+      "vi": "Rút gọn của ています: đang… / đã… rồi — hỏi trạng thái hiện tại một cách mềm mại.",
+      "use": "Dùng khi kiểm tra tư thế ngồi và tình trạng của cụ (付いてますか) — nghe nhẹ hơn 付いていますか mà vẫn lịch sự đủ mức với người lớn tuổi.",
+      "avoid": "Tránh rút gọn quá đà thành 付いてる？ với cụ — đó là giọng suồng sã chỉ dùng với đồng nghiệp như 莉子 (きざみ食になってる？)."
+    },
+    {
+      "form": "〜んです / 〜んですが",
+      "in_lesson": "むせにくいように、少しとろみを付けています",
+      "original": "〜のです / 〜のですが",
+      "vi": "Giải thích lý do, làm mềm lời dặn — nói rõ vì sao phải làm như vậy thay vì chỉ ra lệnh.",
+      "use": "Dùng khi giải thích cho cụ vì sao trà có とろみ (むせにくいように) hoặc vì sao sau ăn không nên nằm ngay (逆流しやすいので) — cụ hiểu lý do thì mới hợp tác, không cảm thấy bị ép.",
+      "avoid": "Tránh giải thích dài dòng khi cụ đang sặc — lúc đó chỉ nói ngắn, rõ từng động tác: 前かがみになって、ゆっくり息をしてください."
+    },
+    {
+      "form": "〜ましょうか / 〜ましょうね",
+      "in_lesson": "椅子、少し前に寄せましょうか / 背中も、まっすぐ伸ばしましょうね",
+      "original": "〜ましょう",
+      "vi": "Để cháu… nhé / mình cùng… nhé — lời đề nghị nhẹ, để cụ cảm thấy mình được tham gia quyết định.",
+      "use": "Dùng khi chỉnh ghế, chỉnh tư thế, đeo tạp dề ăn cho cụ — những việc động chạm vào cơ thể và không gian của cụ đều nên mở bằng lời đề nghị, không tự ý làm.",
+      "avoid": "Tránh dùng 〜てください liên tục trong bữa ăn — nghe như ra lệnh từng miếng, làm cụ căng thẳng và càng dễ sặc."
+    },
+    {
+      "form": "〜だっけ",
+      "in_lesson": "主食は八割、副食は七割くらいだっけ",
+      "original": "〜だったか (hỏi lại để xác nhận trí nhớ)",
+      "vi": "…đúng không nhỉ — hỏi lại đồng nghiệp để xác nhận điều mình vừa nhớ, giọng thân mật.",
+      "use": "Dùng giữa đồng nghiệp khi đối chiếu số liệu ghi chép (七割くらいだっけ) — xác nhận trước khi ghi vào hồ sơ, tránh ghi sai lượng ăn của cụ.",
+      "avoid": "Tránh dùng với 主任 và người nhà — với họ phải nói chắc chắn, có số liệu: 主食八割、副食七割ほど召し上がりました."
+    }
+  ],
+  "common_phrases": [
+    {
+      "expr": "{一口|ひとくち}ずつ、ゆっくりどうぞ",
+      "reading": "ひとくちずつ、ゆっくりどうぞ",
+      "vi": "Bác ăn từng miếng một, chậm rãi nhé — câu cốt lõi của hỗ trợ ăn uống an toàn.",
+      "example_ja": "{高橋|たかはし}さん、{一口|ひとくち}ずつ、ゆっくりどうぞ。よく{噛|か}んでから、{飲|の}み{込|みこ}んでくださいね。",
+      "example_vi": "Bác Takahashi, bác ăn từng miếng một, chậm rãi nhé. Bác nhai kỹ rồi mới nuốt nhé."
+    },
+    {
+      "expr": "{飲|の}み{込|みこ}めましたか",
+      "reading": "のみこめましたか",
+      "vi": "Bác nuốt được chưa ạ — xác nhận đã nuốt xong mới đưa miếng tiếp theo.",
+      "example_ja": "{高橋|たかはし}さん、{飲|の}み{込|みこ}めましたか。{口|くち}の{中|なか}に、{残|のこ}っていませんか。",
+      "example_vi": "Bác Takahashi, bác nuốt được chưa ạ. Trong miệng bác còn sót thức ăn không ạ?"
+    },
+    {
+      "expr": "むせていませんか",
+      "reading": "むせていませんか",
+      "vi": "Bác có bị sặc không ạ — hỏi ngay khi thấy cụ ho hoặc giọng khàn sau khi nuốt.",
+      "example_ja": "{高橋|たかはし}さん、{大丈夫|だいじょうぶ}ですか。むせていませんか。{少|すこ}し{休|やす}みましょうね。",
+      "example_vi": "Bác Takahashi, bác có sao không ạ. Bác có bị sặc không ạ. Mình nghỉ một chút nhé."
+    },
+    {
+      "expr": "とろみを{付|つ}ける",
+      "reading": "とろみをつける",
+      "vi": "Pha chất làm đặc vào nước uống — giúp nước chảy chậm lại, đỡ lọt vào đường thở.",
+      "example_ja": "お{茶|ちゃ}には、むせにくいように、{少|すこ}しとろみを{付|つ}けています。",
+      "example_vi": "Trà đã được pha hơi sánh một chút để bác đỡ bị sặc ạ."
+    },
+    {
+      "expr": "{食後|しょくご}は{座|すわ}ったままでいてください",
+      "reading": "しょくごはすわったままでいてください",
+      "vi": "Sau khi ăn bác ngồi yên giúp cháu nhé — tránh trào ngược và sặc muộn.",
+      "example_ja": "{食後|しょくご}は、しばらく{座|すわ}ったままでいてくださいね。{横|よこ}になると、{逆流|ぎゃくりゅう}しやすいので。",
+      "example_vi": "Sau khi ăn bác ngồi yên một lúc giúp cháu nhé. Vì nằm xuống ngay thì dễ bị trào ngược ạ."
+    },
+    {
+      "expr": "{摂取|せっしゅ}{量|りょう}を{記録|きろく}する",
+      "reading": "せっしゅりょうをきろくする",
+      "vi": "Ghi lượng ăn vào — cơm, thức ăn mấy phần, nước bao nhiêu ml, có sặc hay không.",
+      "example_ja": "{主食|しゅしょく}{八|はち}{割|わり}、{副食|ふくしょく}{七|なな}{割|わり}、{水分|すいぶん}{二百|にひゃく}ミリリットルと、{摂取|せっしゅ}{量|りょう}を{記録|きろく}しておきますね。",
+      "example_vi": "Cháu ghi lại lượng ăn vào là cơm tám phần, thức ăn bảy phần, nước hai trăm mi-li-lít nhé."
+    }
+  ],
+  "mindset": [
+    "Người Nhật coi an toàn khi nuốt (嚥下) là một phần của chăm sóc, không phải chuyện riêng của bữa ăn: sặc khi ăn uống ở người cao tuổi có thể dẫn tới viêm phổi do hít phải thức ăn (誤嚥性肺炎) — một trong những nguyên nhân nhập viện hàng đầu. Vì vậy trước bữa ăn nhân viên kiểm tra đúng khay của đúng người, đúng hình thái thức ăn (きざみ食), đúng độ đặc của nước (とろみ), và chỉnh tư thế ngồi thẳng, chân chạm sàn. Những bước tưởng như thủ tục này chính là hàng rào an toàn đầu tiên.",
+    "Tôn trọng cảm giác ngon miệng của cụ cũng quan trọng như an toàn: 高橋さん nói thẳng “普通のお茶のほうが、うまいけどね” — trà thường ngon hơn. Nhân viên không gạt đi mà thừa nhận “そうですよね” rồi mới giải thích lý do an toàn và xin cụ hợp tác hôm nay. Trong kaigo Nhật, ép cụ ăn uống theo đúng quy định mà không lắng nghe sẽ làm cụ chán ăn, ăn ít dần; giữ được niềm vui ăn uống là giữ được sức khỏe lâu dài.",
+    "Khi cụ sặc, bình tĩnh và quan sát quan trọng hơn hành động vội: 拓海 dừng ngay việc đưa thức ăn, cho cụ cúi nhẹ về trước, dặn không cố nuốt, chờ cụ ổn định rồi kiểm tra giọng nói có rõ không (声も、はっきり出ていますね). Giọng khàn, ướt sau khi nuốt là dấu hiệu thức ăn còn đọng ở họng. Nhân viên không tự kết luận bệnh lý, mà ghi lại khách quan — sặc mấy lần, hồi phục ra sao — và báo cho 主任 để xem xét lại kế hoạch chăm sóc.",
+    "Ghi lượng ăn vào (摂取量) bằng con số là cách phát hiện suy giảm sớm: hôm nay cơm tám phần, thức ăn bảy phần, nước hai trăm ml — nếu tuần sau chỉ còn năm phần và sặc tăng lên, đó là tín hiệu cần đánh giá lại chức năng nuốt. Trao đổi với người nhà cũng vậy: không chỉ báo “hôm nay cụ ăn tốt” mà dặn cụ thể cách ăn ở nhà và khi nào phải liên lạc, vì bữa ăn ở nhà chiếm phần lớn thời gian của cụ."
+  ],
+  "mistakes": [
+    "Đừng đưa miếng tiếp theo khi cụ chưa nuốt xong miếng trước: thức ăn dồn trong miệng là nguyên nhân sặc hàng đầu. Phải xác nhận cụ đã nuốt (飲み込めましたか) và miệng không còn sót thức ăn rồi mới đưa miếng mới — chậm một chút nhưng an toàn.",
+    "Đừng giục cụ ăn nhanh vì sắp hết giờ ăn: câu “早く食べてください” làm cụ căng thẳng, nhai vội, nuốt vội và dễ sặc hơn. Nếu cụ ăn chậm, hãy báo 主任 để điều chỉnh thời gian hỗ trợ, thay vì ép cụ chạy theo lịch của cơ sở.",
+    "Đừng tự ý bỏ とろみ hoặc đổi hình thái thức ăn vì cụ thích ăn uống như bình thường: độ đặc của nước và dạng thức ăn đã ghi trong kế hoạch chăm sóc dựa trên đánh giá chức năng nuốt. Cụ muốn uống trà thường thì lắng nghe, giải thích nhẹ nhàng, và báo lại cho 主任 — không tự quyết định tại bàn ăn.",
+    "Đừng cho cụ nằm xuống ngay sau bữa ăn: nằm ngay dễ trào ngược, thức ăn và dịch dạ dày có thể quay lên họng gây sặc muộn. Dặn cụ ngồi yên một lúc (食後は、しばらく座ったままでいてくださいね) và chăm sóc răng miệng sau ăn để loại bỏ thức ăn còn sót trong miệng.",
+    "Đừng ghi chép chung chung “今日はよく食べました”: hồ sơ cần con số — 主食・副食 mấy phần, nước bao nhiêu ml, sặc mấy lần, giọng sau ăn thế nào. Ghi chung chung thì không ai phát hiện được cụ đang ăn ít dần hay sặc nhiều dần qua từng tuần."
+  ],
+  "speaking_practice": [
+    "Tình huống 1: Trước bữa ăn. Hãy kiểm tra cùng đồng nghiệp: đúng khay của đúng cụ chưa, thức ăn đã cắt nhỏ chưa, trà đã pha とろみ chưa — rồi mời cụ vào bàn, chỉnh ghế, kiểm tra chân chạm sàn, lưng thẳng và răng giả.",
+    "Tình huống 2: Cụ nói trà có とろみ không ngon, muốn uống trà thường. Hãy thừa nhận cảm giác của cụ (そうですよね), giải thích nhẹ nhàng lý do an toàn, và xin cụ hợp tác hôm nay mà không làm cụ mất vui.",
+    "Tình huống 3: Đang ăn thì cụ bị sặc. Hãy dừng ngay, hướng dẫn cụ cúi nhẹ về trước, thở chậm, dặn không cố nuốt, chờ cụ ổn định, kiểm tra giọng nói, rồi hỏi cụ có ăn tiếp chậm rãi được không.",
+    "Tình huống 4: Sau bữa ăn. Hãy hỗ trợ cụ súc miệng, dặn cụ ngồi yên một lúc kèm lý do, rồi ghi lượng ăn vào bằng con số và báo cáo ngắn gọn cho 主任.",
+    "Tình huống 5: Gặp người nhà lúc đưa cụ về. Hãy báo lượng ăn hôm nay bằng con số, kể việc cụ sặc nhẹ một lần và đã ổn định, dặn cách ăn ở nhà (từng miếng, nhai kỹ, trà pha とろみ) và khi nào cần liên lạc với cơ sở."
+  ],
+  "lines": [
+    {
+      "speaker": "莉子",
+      "ja": "{拓海|たくみ}くん、{高橋|たかはし}さんのトレー、これだよね。おかず、きざみ{食|しょく}になってる？",
+      "vi": "Takumi này, khay ăn của bác Takahashi là cái này đúng không. Thức ăn đã cắt nhỏ chưa?"
+    },
+    {
+      "speaker": "拓海",
+      "ja": "うん、きざみ{食|しょく}で{合|あ}ってるよ。お{茶|ちゃ}のほうは、とろみ、{付|つ}いてる？",
+      "vi": "Ừ, đúng dạng cắt nhỏ rồi. Còn trà thì đã pha chất làm đặc chưa?"
+    },
+    {
+      "speaker": "莉子",
+      "ja": "{付|つ}いてるよ。とろみ、{弱|よわ}めで{確認|かくにん}{済|ず}み。あ、{名前|なまえ}の{札|ふだ}も、{高橋|たかはし}さんで{合|あ}ってる。",
+      "vi": "Pha rồi. Độ đặc nhẹ, đã kiểm tra xong. À, thẻ tên cũng đúng của bác Takahashi rồi."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "よし。{高橋|たかはし}さん、お{昼|ひる}ごはんの{時間|じかん}ですよ。{椅子|いす}、{少|すこ}し{前|まえ}に{寄|よ}せましょうか。",
+      "vi": "Tốt. Bác Takahashi ơi, đến giờ ăn trưa rồi ạ. Cháu kéo ghế lại gần bàn một chút cho bác nhé."
+    },
+    {
+      "speaker": "高橋さん",
+      "ja": "ああ、ありがとう。{今日|きょう}のおかずは、{何|なん}だい。",
+      "vi": "Ừ, cảm ơn cháu. Hôm nay món ăn là gì thế?"
+    },
+    {
+      "speaker": "拓海",
+      "ja": "{今日|きょう}は、{魚|さかな}の{煮付|につ}けと、{野菜|やさい}の{煮物|にもの}ですよ。{食|た}べやすいように、{小|ちい}さくしてあります。",
+      "vi": "Hôm nay là cá kho và rau củ hầm ạ. Đã cắt nhỏ cho bác dễ ăn rồi ạ."
+    },
+    {
+      "speaker": "高橋さん",
+      "ja": "そうかい。じゃあ、いただくよ。",
+      "vi": "Vậy à. Thế thì bác ăn đây."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "その{前|まえ}に、{足|あし}の{裏|うら}、{床|ゆか}に{付|つ}いてますか。{背中|せなか}も、まっすぐ{伸|の}ばしましょうね。",
+      "vi": "Trước đó bác cho cháu kiểm tra một chút ạ. Lòng bàn chân bác đã chạm sàn chưa ạ. Lưng bác cũng ngồi thẳng lên nhé."
+    },
+    {
+      "speaker": "高橋さん",
+      "ja": "うん、{付|つ}いてるよ。{入|い}れ{歯|れば}も、ちゃんと{入|はい}ってる。",
+      "vi": "Ừ, chạm rồi. Răng giả cũng đeo chắc rồi."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "{高橋|たかはし}さん、エプロン、{付|つ}けましょうか。{首|くび}のところ、きつくないですか。",
+      "vi": "Bác Takahashi, cháu đeo tạp dề ăn cho bác nhé. Chỗ cổ có bị chật không ạ?"
+    },
+    {
+      "speaker": "高橋さん",
+      "ja": "{大丈夫|だいじょうぶ}だよ。ありがとう。",
+      "vi": "Không sao đâu. Cảm ơn cháu."
+    },
+    {
+      "speaker": "山田主任",
+      "ja": "{高橋|たかはし}さん、{今日|きょう}は{一口|ひとくち}ずつ、ゆっくりお{願|ねが}いしますね。むせたら、すぐ{声|こえ}をかけてください。",
+      "vi": "Bác Takahashi, hôm nay bác ăn từng miếng một, chậm rãi giúp cháu nhé. Nếu bị sặc thì bác gọi cháu ngay nhé."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "{高橋|たかはし}さん、まず、お{茶|ちゃ}を{一口|ひとくち}どうぞ。ゆっくり{飲|の}んでくださいね。",
+      "vi": "Bác Takahashi, trước hết bác uống một ngụm trà nhé. Bác uống chậm rãi thôi ạ."
+    },
+    {
+      "speaker": "高橋さん",
+      "ja": "うん。……このお{茶|ちゃ}、ちょっと、とろっとしてるね。",
+      "vi": "Ừ. ……Trà này hơi sánh sánh nhỉ."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "そうなんです。むせにくいように、{少|すこ}しとろみを{付|つ}けています。{飲|の}みにくくないですか。",
+      "vi": "Đúng vậy ạ. Để bác đỡ bị sặc nên cháu pha hơi sánh một chút ạ. Bác uống có khó không ạ?"
+    },
+    {
+      "speaker": "高橋さん",
+      "ja": "まあ、{大丈夫|だいじょうぶ}だよ。{普通|ふつう}のお{茶|ちゃ}のほうが、うまいけどね。",
+      "vi": "Ừm, cũng được. Nhưng trà thường thì ngon hơn."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "そうですよね。{安全|あんぜん}のために、{今日|きょう}はこれでお{願|ねが}いしますね。{次|つぎ}は、{魚|さかな}を{一口|ひとくち}どうぞ。",
+      "vi": "Đúng là vậy ạ. Vì an toàn nên hôm nay bác dùng loại này giúp cháu nhé. Tiếp theo bác ăn một miếng cá nhé."
+    },
+    {
+      "speaker": "高橋さん",
+      "ja": "うん。……よく{噛|か}んで、{飲|の}み{込|みこ}んだよ。",
+      "vi": "Ừ. ……Bác nhai kỹ rồi nuốt rồi đây."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "ありがとうございます。{飲|の}み{込|みこ}めたら、{次|つぎ}にいきましょう。{野菜|やさい}も、{一口|ひとくち}どうぞ。",
+      "vi": "Cảm ơn bác ạ. Nuốt được rồi thì mình ăn tiếp nhé. Bác ăn một miếng rau nữa nhé."
+    },
+    {
+      "speaker": "高橋さん",
+      "ja": "……げほっ、げほっ。",
+      "vi": "……Khụ, khụ."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "{高橋|たかはし}さん、{大丈夫|だいじょうぶ}ですか。{少|すこ}し{前|まえ}かがみになって、ゆっくり{息|いき}をしてください。{無理|むり}に{飲|の}み{込|みこ}まなくていいですよ。",
+      "vi": "Bác Takahashi, bác có sao không ạ. Bác cúi nhẹ về phía trước, thở chậm rãi nhé. Bác không cần cố nuốt đâu ạ."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "{拓海|たくみ}くん、タオル、{持|も}ってきたよ。{高橋|たかはし}さん、{落|お}ち{着|ちつ}くまで、ちょっと{休|やす}みましょうね。",
+      "vi": "Takumi này, tớ mang khăn tới rồi. Bác Takahashi, mình nghỉ một chút cho đến khi bác ổn định lại nhé."
+    },
+    {
+      "speaker": "高橋さん",
+      "ja": "……ふう、もう{大丈夫|だいじょうぶ}だよ。ちょっと、むせちゃっただけだ。",
+      "vi": "……Phù, bác ổn rồi. Chỉ bị sặc một chút thôi."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "よかったです。{声|こえ}も、はっきり{出|で}ていますね。{少|すこ}し{休|やす}んでから、ゆっくり{続|つづ}けましょうか。",
+      "vi": "May quá ạ. Giọng bác cũng rõ ràng rồi ạ. Mình nghỉ một lát rồi ăn tiếp chậm rãi nhé."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "{高橋|たかはし}さん、お{疲|つか}れさまでした。お{口|くち}の{中|なか}、きれいにしましょうね。うがい、できますか。",
+      "vi": "Bác Takahashi, bác ăn xong rồi ạ. Mình làm sạch miệng nhé. Bác súc miệng được không ạ?"
+    },
+    {
+      "speaker": "高橋さん",
+      "ja": "うん、できるよ。……はい、すっきりした。",
+      "vi": "Ừ, được. ……Rồi, miệng sạch sẽ thoải mái rồi."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "ありがとうございます。{食後|しょくご}は、しばらく{座|すわ}ったままでいてくださいね。{横|よこ}になると、{逆流|ぎゃくりゅう}しやすいので。",
+      "vi": "Cảm ơn bác ạ. Sau khi ăn bác ngồi yên một lúc giúp cháu nhé. Vì nằm xuống ngay thì dễ bị trào ngược ạ."
+    },
+    {
+      "speaker": "高橋さん",
+      "ja": "わかったよ。テレビでも、{見|み}てるよ。",
+      "vi": "Bác biết rồi. Bác ngồi xem tivi đây."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "{拓海|たくみ}くん、{記録|きろく}、どうする？{主食|しゅしょく}は{八|はち}{割|わり}、{副食|ふくしょく}は{七|なな}{割|わり}くらいだっけ。",
+      "vi": "Takumi này, ghi hồ sơ thế nào nhỉ? Cơm ăn được tám phần, thức ăn bảy phần đúng không?"
+    },
+    {
+      "speaker": "拓海",
+      "ja": "うん。{水分|すいぶん}は、お{茶|ちゃ}と{汁物|しるもの}で{二百|にひゃく}ミリリットル。むせは{一|いち}{回|かい}、すぐ{落|お}ち{着|ちつ}いたことも、{書|か}いとくね。",
+      "vi": "Ừ. Nước thì trà với canh tổng cộng hai trăm mi-li-lít. Tớ cũng ghi cả việc bác bị sặc một lần và nhanh chóng ổn định lại nhé."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "うん、{主任|しゅにん}にも、あとで{報告|ほうこく}しとくね。{声|こえ}の{様子|ようす}も、{問題|もんだい}なかったって。",
+      "vi": "Ừ, lát nữa tớ cũng báo cáo với sếp nhé. Rằng giọng bác cũng không có vấn đề gì."
+    },
+    {
+      "speaker": "ご家族",
+      "ja": "あの、すみません。{高橋|たかはし}のお{迎|むか}えに{来|き}ました。{今日|きょう}の{食事|しょくじ}は、どうでしたか。",
+      "vi": "À, xin lỗi ạ. Tôi đến đón bác Takahashi ạ. Bữa ăn hôm nay của bác thế nào ạ?"
+    },
+    {
+      "speaker": "拓海",
+      "ja": "あ、ご{家族|かぞく}の{方|ほう}ですね。{今日|きょう}は{主食|しゅしょく}{八|はち}{割|わり}、{副食|ふくしょく}{七|なな}{割|わり}ほど{召|め}し{上|しあ}がりました。{途中|とちゅう}で{一|いち}{度|ど}、{軽|かる}くむせましたが、すぐ{落|お}ち{着|ちつ}かれました。",
+      "vi": "À, anh/chị là người nhà của bác phải không ạ. Hôm nay bác ăn được khoảng tám phần cơm và bảy phần thức ăn ạ. Giữa bữa bác có sặc nhẹ một lần nhưng nhanh chóng ổn định lại ạ."
+    },
+    {
+      "speaker": "ご家族",
+      "ja": "そうですか。{家|いえ}でも、{気|き}をつけたほうがいいですか。",
+      "vi": "Vậy ạ. Ở nhà có cần chú ý gì không ạ?"
+    },
+    {
+      "speaker": "拓海",
+      "ja": "はい。お{家|いえ}でも、{一口|ひとくち}ずつ、よく{噛|か}んでから{飲|の}み{込|みこ}むように、{声|こえ}をかけてあげてください。お{茶|ちゃ}も、とろみを{付|つ}けたほうが{安心|あんしん}です。むせが{増|ふ}えたら、すぐ{教|おし}えてくださいね。",
+      "vi": "Vâng ạ. Ở nhà anh/chị cũng nhắc bác ăn từng miếng một, nhai kỹ rồi mới nuốt ạ. Trà cũng nên pha chất làm đặc cho yên tâm ạ. Nếu bác sặc nhiều hơn thì anh/chị báo cho cháu ngay nhé."
+    },
+    {
+      "speaker": "ご家族",
+      "ja": "{分|わ}かりました。ありがとうございます。{家|いえ}でも、ゆっくり{食|た}べてもらいます。",
+      "vi": "Tôi hiểu rồi ạ. Cảm ơn anh nhiều ạ. Ở nhà tôi cũng sẽ để bác ăn chậm rãi."
+    }
+  ],
+  "notes": [
+    "嚥下 (えんげ): nuốt — chức năng đưa thức ăn từ miệng xuống dạ dày; 誤嚥 (ごえん) là thức ăn lọt vào đường thở, có thể gây 誤嚥性肺炎 (viêm phổi do hít phải).",
+    "とろみ: độ sánh của nước uống sau khi pha chất làm đặc; とろみを付ける là pha chất làm đặc để nước chảy chậm lại, đỡ gây sặc. Độ đặc có các mức như 弱め・中間・強め theo kế hoạch chăm sóc.",
+    "きざみ食 (きざみしょく): thức ăn cắt nhỏ cho người khó nhai nuốt; các hình thái khác gồm 軟菜食 (mềm), ミキサー食 (xay nhuyễn), ゼリー食 (dạng thạch). Không tự ý thay đổi hình thái đã ghi trong kế hoạch chăm sóc.",
+    "摂取量 (せっしゅりょう): lượng ăn vào — ghi theo 主食・副食 mấy phần (割) và lượng nước (ml), kèm số lần sặc (むせ) và tình trạng sau ăn."
+  ]
+}
