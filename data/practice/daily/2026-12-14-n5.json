@@ -1,0 +1,268 @@
+{
+  "feature": "daily-test",
+  "date": "2026-12-14",
+  "level": "N5",
+  "duration_minutes": 25,
+  "questions": [
+    {
+      "level": "N5",
+      "section": "文字・語彙",
+      "question": "「天気」は 何と 読みますか。",
+      "choices": [
+        "あめ",
+        "ゆき",
+        "てんき",
+        "かぜ"
+      ],
+      "answer": 2,
+      "explain_vi": "「天気」 đọc là 「てんき」, nghĩa là thời tiết."
+    },
+    {
+      "level": "N5",
+      "section": "文字・語彙",
+      "question": "「医者」の 意味は どれですか。",
+      "choices": [
+        "bác sĩ",
+        "giáo viên",
+        "học sinh",
+        "nhân viên công ty"
+      ],
+      "answer": 0,
+      "explain_vi": "「医者」 nghĩa là bác sĩ."
+    },
+    {
+      "level": "N5",
+      "section": "文字・語彙",
+      "question": "「寒い」の 反対語は どれですか。",
+      "choices": [
+        "涼しい",
+        "暖かい",
+        "冷たい",
+        "暑い"
+      ],
+      "answer": 3,
+      "explain_vi": "「寒い」 là lạnh (thời tiết), từ trái nghĩa là 「暑い」 nóng."
+    },
+    {
+      "level": "N5",
+      "section": "文字・語彙",
+      "question": "「でんわ」の 漢字は どれですか。",
+      "choices": [
+        "電車",
+        "電話",
+        "電気",
+        "天気"
+      ],
+      "answer": 1,
+      "explain_vi": "「でんわ」 viết bằng kanji là 「電話」, nghĩa là điện thoại."
+    },
+    {
+      "level": "N5",
+      "section": "文字・語彙",
+      "question": "「部屋」は 何と 読みますか。",
+      "choices": [
+        "まち",
+        "へや",
+        "みせ",
+        "いえ"
+      ],
+      "answer": 1,
+      "explain_vi": "「部屋」 đọc là 「へや」, nghĩa là căn phòng."
+    },
+    {
+      "level": "N5",
+      "section": "文字・語彙",
+      "question": "「飲み物」の 意味は どれですか。",
+      "choices": [
+        "đồ ăn",
+        "quần áo",
+        "giày",
+        "đồ uống"
+      ],
+      "answer": 3,
+      "explain_vi": "「飲み物」 nghĩa là đồ uống."
+    },
+    {
+      "level": "N5",
+      "section": "文字・語彙",
+      "question": "「速い」の 反対語は どれですか。",
+      "choices": [
+        "遅い",
+        "重い",
+        "軽い",
+        "近い"
+      ],
+      "answer": 0,
+      "explain_vi": "「速い」 là nhanh, từ trái nghĩa là 「遅い」 chậm."
+    },
+    {
+      "level": "N5",
+      "section": "文字・語彙",
+      "question": "「今週」は 何と 読みますか。",
+      "choices": [
+        "らいしゅう",
+        "せんしゅう",
+        "こんしゅう",
+        "まいしゅう"
+      ],
+      "answer": 2,
+      "explain_vi": "「今週」 đọc là 「こんしゅう」, nghĩa là tuần này."
+    },
+    {
+      "level": "N5",
+      "section": "文法",
+      "question": "わたしは バス ___ 学校へ 行きます。",
+      "choices": [
+        "に",
+        "を",
+        "へ",
+        "で"
+      ],
+      "answer": 3,
+      "explain_vi": "Phương tiện đi lại dùng trợ từ 「で」, nên nói 「バスで学校へ行きます」."
+    },
+    {
+      "level": "N5",
+      "section": "文法",
+      "question": "この りんごは 三つ ___ 五百円です。",
+      "choices": [
+        "に",
+        "で",
+        "を",
+        "へ"
+      ],
+      "answer": 1,
+      "explain_vi": "Giá cho một số lượng dùng 「で」, như 「三つで五百円」 là ba quả giá 500 yên."
+    },
+    {
+      "level": "N5",
+      "section": "文法",
+      "question": "部屋に 猫が ___。",
+      "choices": [
+        "あります",
+        "です",
+        "います",
+        "します"
+      ],
+      "answer": 2,
+      "explain_vi": "Động vật có sự sống dùng 「います」, còn đồ vật dùng 「あります」."
+    },
+    {
+      "level": "N5",
+      "section": "文法",
+      "question": "わたしは 今 日本語を 勉強し ___ います。",
+      "choices": [
+        "て",
+        "た",
+        "ない",
+        "ます"
+      ],
+      "answer": 0,
+      "explain_vi": "Hành động đang diễn ra dùng thể 「て」 + 「います」, thành 「勉強しています」."
+    },
+    {
+      "level": "N5",
+      "section": "文法",
+      "question": "ここで 写真を 撮ら ___ ください。",
+      "choices": [
+        "ないで",
+        "なくて",
+        "ないに",
+        "なく"
+      ],
+      "answer": 0,
+      "explain_vi": "Yêu cầu không làm gì dùng 「〜ないでください」, nên là 「撮らないでください」."
+    },
+    {
+      "level": "N5",
+      "section": "文法",
+      "question": "山田さんは 背が ___ です。",
+      "choices": [
+        "高く",
+        "高いに",
+        "高い",
+        "高くて"
+      ],
+      "answer": 2,
+      "explain_vi": "Tính từ đuôi い đứng trước 「です」 giữ nguyên dạng 「高いです」."
+    },
+    {
+      "level": "N5",
+      "section": "文法",
+      "question": "わたしは 映画より 音楽の ほう ___ 好きです。",
+      "choices": [
+        "を",
+        "が",
+        "に",
+        "で"
+      ],
+      "answer": 1,
+      "explain_vi": "So sánh 「〜のほうが」 đi với trợ từ 「が」 trước 「好きです」."
+    },
+    {
+      "level": "N5",
+      "section": "読解",
+      "question": "みおさんは ゆきのはら市に 住んでいます。みおさんは 毎週 土曜日の 午前、図書館で 子どもたちに 絵本を 読みます。図書館は みおさんの 家から 歩いて 十五分です。先週の 土曜日は 雨でしたから、みおさんは バスで 図書館へ 行きました。午後は 家で 料理を しました。夜、友だちの れんさんに 電話を しました。 みおさんは いつ 子どもたちに 絵本を 読みますか。",
+      "choices": [
+        "日曜日の 午前に",
+        "土曜日の 夜に",
+        "金曜日の 午後に",
+        "土曜日の 午前に"
+      ],
+      "answer": 3,
+      "explain_vi": "Bài viết nói mỗi tuần vào sáng thứ Bảy, Mio đọc sách tranh cho trẻ em ở thư viện."
+    },
+    {
+      "level": "N5",
+      "section": "読解",
+      "question": "みおさんは ゆきのはら市に 住んでいます。みおさんは 毎週 土曜日の 午前、図書館で 子どもたちに 絵本を 読みます。図書館は みおさんの 家から 歩いて 十五分です。先週の 土曜日は 雨でしたから、みおさんは バスで 図書館へ 行きました。午後は 家で 料理を しました。夜、友だちの れんさんに 電話を しました。 図書館は みおさんの 家から 歩いて 何分ですか。",
+      "choices": [
+        "五分",
+        "十分",
+        "十五分",
+        "二十分"
+      ],
+      "answer": 2,
+      "explain_vi": "Bài viết nói thư viện cách nhà Mio mười lăm phút đi bộ."
+    },
+    {
+      "level": "N5",
+      "section": "読解",
+      "question": "みおさんは ゆきのはら市に 住んでいます。みおさんは 毎週 土曜日の 午前、図書館で 子どもたちに 絵本を 読みます。図書館は みおさんの 家から 歩いて 十五分です。先週の 土曜日は 雨でしたから、みおさんは バスで 図書館へ 行きました。午後は 家で 料理を しました。夜、友だちの れんさんに 電話を しました。 先週の 土曜日、みおさんは どうやって 図書館へ 行きましたか。",
+      "choices": [
+        "バスで",
+        "歩いて",
+        "自転車で",
+        "電車で"
+      ],
+      "answer": 0,
+      "explain_vi": "Thứ Bảy tuần trước trời mưa nên Mio đi thư viện bằng xe buýt."
+    },
+    {
+      "level": "N5",
+      "section": "読解",
+      "question": "ひかり町の センターでは、来月 料理教室が あります。教室は 十二月 二十日の 午後 二時から 四時までです。参加したい人は、十二月 十五日までに センターへ 電話を してください。料金は 千円です。当日は エプロンを 持って来てください。材料は センターが 用意します。 料理教室に 参加したい人は、いつまでに 電話を しますか。",
+      "choices": [
+        "十二月 二十日までに",
+        "十二月 十日までに",
+        "一月 十五日までに",
+        "十二月 十五日までに"
+      ],
+      "answer": 3,
+      "explain_vi": "Thông báo yêu cầu gọi điện cho trung tâm trước ngày 15 tháng 12."
+    },
+    {
+      "level": "N5",
+      "section": "読解",
+      "question": "ひかり町の センターでは、来月 料理教室が あります。教室は 十二月 二十日の 午後 二時から 四時までです。参加したい人は、十二月 十五日までに センターへ 電話を してください。料金は 千円です。当日は エプロンを 持って来てください。材料は センターが 用意します。 当日、何を 持って来ますか。",
+      "choices": [
+        "材料",
+        "エプロン",
+        "写真",
+        "本"
+      ],
+      "answer": 1,
+      "explain_vi": "Thông báo dặn hôm đó mang theo tạp dề, còn nguyên liệu do trung tâm chuẩn bị."
+    }
+  ]
+}
