@@ -1,0 +1,491 @@
+{
+  "kind": "reading",
+  "intro": "Đây là dạng 中文 trong phần đọc hiểu của đề N1 thật: một bài tiểu luận vừa khoảng 850–920 chữ, gồm 4 đoạn và 4 câu hỏi trắc nghiệm. Thứ tự học: Phần 1 — tự làm bấm giờ, ĐỌC CÂU HỎI TRƯỚC rồi mới đọc bài, gạch chân từ khóa (từ nối chuyển ý, câu định nghĩa dạng 〜とは, câu kết luận ở đoạn cuối); Phần 2 — đọc mẹo làm nhanh; Phần 3 — đọc nguyên văn kèm dịch từng câu để kiểm tra chỗ mình hiểu lệch; Phần 4 — đối chiếu đáp án và giảng giải từng lựa chọn. Mục tiêu thời gian cho bài này khoảng 8–10 phút — bài có hai tầng lập luận (hiện tượng sợ chán → chán là khoảng lặng để suy nghĩ chín → phân biệt chán tự chọn với chán bị ép → kết luận), nhưng lại dễ mất điểm vì các lựa chọn nhiễu thường lấy VÍ DỤ làm KẾT LUẬN (ví dụ trẻ con tự nghĩ trò chơi hay ý tưởng nảy ra lúc tắm chỉ minh họa cho việc suy nghĩ chín trong khoảng lặng, không phải ý chính), hoặc phóng đại một nhận định có điều kiện thành mệnh lệnh tuyệt đối ('hãy bỏ điện thoại', 'hãy nghỉ việc ngay'), hoặc bỏ mất vế phân biệt quan trọng ở đoạn 3 rồi kết luận 'chán kiểu gì cũng tốt'.",
+  "tips": [
+    {
+      "h": "Đi theo các từ nối chuyển ý: しかし・つまり・もちろん・だからこそ",
+      "body": "Mạch của bài này được dẫn bằng các từ nối: đoạn 1 dùng しかし để đặt câu hỏi ngược — chán có thật chỉ là thời gian lãng phí không; đoạn 2 dùng つまり để chốt định nghĩa — chán là khoảng trống để suy nghĩ chín; đoạn 3 dùng もちろん để tự phản biện — không phải chán kiểu gì cũng tốt, phải phân biệt chán tự chọn với chán bị ép; đoạn 4 dùng だからこそ để chốt lời khuyên — đừng vội lấp đầy khoảng trống. Chỉ cần bám theo bốn từ nối này là nắm được xương sống của bài mà không cần dịch từng chữ."
+    },
+    {
+      "h": "Câu định nghĩa 〜とは là nơi tác giả 'định nghĩa lại' khái niệm — đáp án hay nằm ở đó",
+      "body": "Bài này định nghĩa lại 退屈 hai lần: đoạn 2 câu 7 nói 退屈とは、頭が空っぽになる時間ではなく、考えが熟していくための余白なのである (chán không phải lúc đầu óc trống rỗng, mà là khoảng trống để suy nghĩ chín), và đoạn 4 câu 2 nói それは…手紙のようなものだ (nó giống như một lá thư báo tin). Câu hỏi về hàm ý của cụm từ gần như luôn bám vào hai câu định nghĩa này. Các lựa chọn nhiễu thường đảo ngược vế phủ định ('đầu óc trống rỗng') hoặc lấy ví dụ minh họa (trẻ con, lúc tắm) thay cho định nghĩa."
+    },
+    {
+      "h": "Đoạn 3 là đoạn 'phân biệt' — lựa chọn nào xóa mất sự phân biệt đều sai",
+      "body": "Đoạn 3 câu 2 phân biệt rõ: 自分で選んだ余白と、選ぶ余地のない退屈とは、まったく別物である (khoảng trống tự mình chọn và cơn chán không có quyền lựa chọn là hai thứ hoàn toàn khác nhau). Cơn chán do công việc đơn điệu kéo dài là tín hiệu cần thay đổi thực tế, không phải thứ để chịu đựng. Vì vậy, lựa chọn nào nói 'chán kiểu gì cũng tốt' hay 'công việc chán thì cứ chịu đựng' đều sai, dù nghe có vẻ hợp với nửa đầu bài. Đề N1 rất hay đặt bẫy kiểu này: lấy luận điểm chính rồi bỏ mất điều kiện giới hạn của nó."
+    },
+    {
+      "h": "Câu hỏi 'tác giả muốn nói nhất' — đáp án nằm ở đoạn 4, không phải lời khuyên phóng đại",
+      "body": "Với câu hỏi dạng 筆者が最も言いたいことは何か, đáp án nằm ở đoạn kết (đoạn 4 câu 3–5: đừng vội lấp đầy khoảng trống, hãy lắng nghe suy nghĩ nảy ra trong lúc không làm gì, khi đó mới nhận ra điều cơn chán dạy ta). Các lựa chọn phóng đại như 'nên bỏ điện thoại' hay 'nên nghỉ việc chán ngay lập tức' đều đi xa hơn điều bài viết — bài chỉ nói đừng VỘI lấp đầy, và cơn chán bị ép là tín hiệu cần thay đổi, chứ không ra mệnh lệnh cụ thể nào. Hễ thấy lựa chọn dùng giọng mệnh lệnh tuyệt đối mà bài không hề nói, hãy nghi ngờ ngay."
+    },
+    {
+      "h": "Áp dụng ngay vào bài hôm nay",
+      "body": "Bài này có 4 đoạn: đoạn 1 nêu hiện tượng — người hiện đại rất sợ chán, chờ tàu vài phút hay đi thang máy một đoạn ngắn cũng lấy điện thoại ra xem, vì thời gian không làm gì bị cảm thấy như thời gian lãng phí, và chán bị coi là kẻ thù cần xóa bỏ càng nhanh càng tốt, là khoảng trống phải lấp đầy bằng lịch trình và thông tin; nhưng tác giả hỏi ngược: chán có thật chỉ là thời gian lãng phí không, hay nó đang cố truyền đạt điều gì đó cho ta; đoạn 2 định nghĩa lại — khi kích thích từ bên ngoài đứt đoạn, trong đầu bắt đầu một hoạt động khác: câu hỏi 'mình thực sự muốn làm gì' chợt hiện lên, trẻ con kêu chán rồi tự nghĩ ra trò chơi mới, người lớn cũng hay nảy ý tưởng hay lúc tắm hay đi dạo, vì những suy nghĩ không lộ ra khi bị dồn ép sẽ dần thành hình trong thời gian yên tĩnh, nên chán không phải lúc đầu óc trống rỗng mà là khoảng trống để suy nghĩ chín; đoạn 3 phân biệt — không phải chán kiểu gì cũng tốt: khoảng trống tự chọn và cơn chán không có quyền lựa chọn là hai thứ hoàn toàn khác nhau, cơn chán do lặp lại công việc đơn điệu mà không thấy ý nghĩa là tín hiệu báo thực tế cần thay đổi chứ không phải để chịu đựng, và vấn đề là trước khi lắng nghe tín hiệu đó, ta đã vội lấp đầy khoảng trống, càng lấp càng không nghe thấy câu hỏi 'thực ra mình đang thiếu điều gì', đến mức quen với việc xóa chán rồi thì ngay cả mình bất mãn điều gì cũng không biết nữa; đoạn 4 kết luận — chán không phải kẻ thù, nó giống như lá thư báo rằng cách sống hiện tại có chỗ bất hợp lý hoặc điều mình thực sự mong muốn nằm ở nơi khác, vì vậy khi có khoảng trống đừng vội lấp đầy mà hãy để nguyên một chút, lắng nghe suy nghĩ hiện lên trong lúc không làm gì, khi đó ta mới nhận ra điều cơn chán dạy mình. Câu 1 hỏi vì sao người hiện đại tránh chán, câu 2 hỏi hàm ý của định nghĩa ở đoạn 2, câu 3 hỏi về sự phân biệt ở đoạn 3, câu 4 hỏi điều tác giả muốn nói nhất."
+    }
+  ],
+  "questions": [
+    {
+      "level": "N1",
+      "section": "読解（中文）",
+      "question": "現代人は、退屈をひどく恐れている。電車を待つ数分間、エレベーターに乗る短い時間でさえ、多くの人がスマートフォンを取り出して画面を眺める。何もしないでいる時間が、まるで無駄な時間であるかのように感じられるのだ。退屈は、早く消し去るべき敵であり、予定や情報で埋め尽くすべき空白だと考えられている。しかし、退屈とは本当に、ただの無駄な時間なのだろうか。むしろ退屈は、私たちに何かを伝えようとしているのではないだろうか。\n外からの刺激が途切れると、頭の中では別の働きが始まる。「自分は本当に何をしたいのだろう」という問いが、ふと浮かんでくるのである。子どもが「つまらない」と言いながら、そのうち自分で遊びを考え出す姿を見たことがあるだろう。大人も同じで、入浴中や散歩の途中に、よいアイデアが思い浮かぶことは少なくない。それは偶然ではない。何かに追われているときには表に出てこなかった考えが、静かな時間の中で少しずつ形を整えるからだ。つまり退屈とは、頭が空っぽになる時間ではなく、考えが熟していくための余白なのである。\nもちろん、退屈なら何でもよいというわけではない。自分で選んだ余白と、選ぶ余地のない退屈とは、まったく別物である。単調な作業を繰り返し、意味を見いだせないまま過ごす退屈は、耐えるべきものではなく、変えるべき現実を告げる信号だ。問題は、その信号に耳を傾ける前に、私たちが慌てて空白を埋めてしまうことにある。画面を眺めている間は、不満も疑問も一時的に遠ざかる。しかし、埋めれば埋めるほど、「本当は何が足りないのか」という問いは聞こえなくなっていく。退屈を消すことに慣れきると、自分が何に不満を感じているのかさえ、分からなくなってしまうのだ。\n退屈は敵ではない。それは、今の生き方のどこかに無理があること、あるいは本当に求めているものが別にあることを知らせる、手紙のようなものだ。だからこそ、空白ができたらすぐに埋めようとせず、ほんの少しだけ、そのままにしておいてほしい。何もしない時間の中で浮かんでくる考えに、静かに耳を傾けてみること。そのとき初めて、退屈が教えてくれることに、私たちは気づくことができるのではないだろうか。\n現代人が退屈を避けようとするのはなぜか。",
+      "choices": [
+        "スマートフォンの画面を見ているほうが、退屈な時間よりも楽しいからだ。",
+        "何もしない時間が無駄に感じられ、退屈は早く消すべき敵だと考えられているからだ。",
+        "退屈にしていると、周囲の人から怠け者だと思われてしまうからだ。",
+        "退屈な時間をなくせば、仕事の効率が必ず上がるからだ。"
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án ở đoạn 1 câu 3–4: 何もしないでいる時間が、まるで無駄な時間であるかのように感じられるのだ。退屈は、早く消し去るべき敵であり、予定や情報で埋め尽くすべき空白だと考えられている — người hiện đại tránh chán vì thời gian không làm gì bị cảm thấy như lãng phí, và chán bị coi là kẻ thù cần xóa bỏ càng nhanh càng tốt. Lựa chọn 1 sai vì bài chỉ kể việc xem điện thoại như BIỂU HIỆN của nỗi sợ chán (đoạn 1 câu 2), không hề nói lý do là vì xem màn hình 'vui hơn' — bẫy lấy biểu hiện làm nguyên nhân. Lựa chọn 3 sai vì bài không hề nhắc đến ánh mắt người xung quanh hay bị coi là lười biếng — bịa thêm lý do. Lựa chọn 4 sai vì bài không nói gì về hiệu quả công việc tăng lên khi xóa bỏ thời gian chán, lại còn dùng từ 絶対化 必ず (nhất định) mà bài không hề khẳng định — bẫy bịa thêm hệ quả kèm phóng đại."
+    },
+    {
+      "level": "N1",
+      "section": "読解（中文）",
+      "question": "現代人は、退屈をひどく恐れている。電車を待つ数分間、エレベーターに乗る短い時間でさえ、多くの人がスマートフォンを取り出して画面を眺める。何もしないでいる時間が、まるで無駄な時間であるかのように感じられるのだ。退屈は、早く消し去るべき敵であり、予定や情報で埋め尽くすべき空白だと考えられている。しかし、退屈とは本当に、ただの無駄な時間なのだろうか。むしろ退屈は、私たちに何かを伝えようとしているのではないだろうか。\n外からの刺激が途切れると、頭の中では別の働きが始まる。「自分は本当に何をしたいのだろう」という問いが、ふと浮かんでくるのである。子どもが「つまらない」と言いながら、そのうち自分で遊びを考え出す姿を見たことがあるだろう。大人も同じで、入浴中や散歩の途中に、よいアイデアが思い浮かぶことは少なくない。それは偶然ではない。何かに追われているときには表に出てこなかった考えが、静かな時間の中で少しずつ形を整えるからだ。つまり退屈とは、頭が空っぽになる時間ではなく、考えが熟していくための余白なのである。\nもちろん、退屈なら何でもよいというわけではない。自分で選んだ余白と、選ぶ余地のない退屈とは、まったく別物である。単調な作業を繰り返し、意味を見いだせないまま過ごす退屈は、耐えるべきものではなく、変えるべき現実を告げる信号だ。問題は、その信号に耳を傾ける前に、私たちが慌てて空白を埋めてしまうことにある。画面を眺めている間は、不満も疑問も一時的に遠ざかる。しかし、埋めれば埋めるほど、「本当は何が足りないのか」という問いは聞こえなくなっていく。退屈を消すことに慣れきると、自分が何に不満を感じているのかさえ、分からなくなってしまうのだ。\n退屈は敵ではない。それは、今の生き方のどこかに無理があること、あるいは本当に求めているものが別にあることを知らせる、手紙のようなものだ。だからこそ、空白ができたらすぐに埋めようとせず、ほんの少しだけ、そのままにしておいてほしい。何もしない時間の中で浮かんでくる考えに、静かに耳を傾けてみること。そのとき初めて、退屈が教えてくれることに、私たちは気づくことができるのではないだろうか。\n「退屈とは、頭が空っぽになる時間ではなく、考えが熟していくための余白なのである」とは、どういうことか。",
+      "choices": [
+        "退屈なときは頭が空っぽになるので、何も考えられなくなるということだ。",
+        "子どもは退屈すると新しい遊びを考え出すので、大人よりも創造的だということだ。",
+        "退屈な時間は、スマートフォンで埋めれば有意義な時間に変わるということだ。",
+        "外からの刺激がない時間にこそ、考えが少しずつ形を整えていくということだ。"
+      ],
+      "answer": 3,
+      "explain_vi": "Đáp án ở đoạn 2 câu 6–7: 何かに追われているときには表に出てこなかった考えが、静かな時間の中で少しずつ形を整えるからだ。つまり退屈とは、頭が空っぽになる時間ではなく、考えが熟していくための余白なのである — chính trong thời gian không có kích thích từ bên ngoài, những suy nghĩ không lộ ra khi bị dồn ép mới dần thành hình. Lựa chọn 1 sai vì đảo ngược đúng vế phủ định của câu định nghĩa: bài nói chán KHÔNG PHẢI lúc đầu óc trống rỗng — bẫy đảo ngược. Lựa chọn 2 sai vì trẻ con chỉ là VÍ DỤ minh họa (đoạn 2 câu 3), bài không hề so sánh trẻ con sáng tạo hơn người lớn — bẫy lấy ví dụ làm kết luận kèm so sánh bịa thêm. Lựa chọn 3 sai vì ngược với toàn bài: đoạn 3 câu 4–6 nói càng vội lấp đầy khoảng trống bằng màn hình thì càng không nghe thấy câu hỏi thật của mình — bẫy đảo ngược đánh giá của tác giả."
+    },
+    {
+      "level": "N1",
+      "section": "読解（中文）",
+      "question": "現代人は、退屈をひどく恐れている。電車を待つ数分間、エレベーターに乗る短い時間でさえ、多くの人がスマートフォンを取り出して画面を眺める。何もしないでいる時間が、まるで無駄な時間であるかのように感じられるのだ。退屈は、早く消し去るべき敵であり、予定や情報で埋め尽くすべき空白だと考えられている。しかし、退屈とは本当に、ただの無駄な時間なのだろうか。むしろ退屈は、私たちに何かを伝えようとしているのではないだろうか。\n外からの刺激が途切れると、頭の中では別の働きが始まる。「自分は本当に何をしたいのだろう」という問いが、ふと浮かんでくるのである。子どもが「つまらない」と言いながら、そのうち自分で遊びを考え出す姿を見たことがあるだろう。大人も同じで、入浴中や散歩の途中に、よいアイデアが思い浮かぶことは少なくない。それは偶然ではない。何かに追われているときには表に出てこなかった考えが、静かな時間の中で少しずつ形を整えるからだ。つまり退屈とは、頭が空っぽになる時間ではなく、考えが熟していくための余白なのである。\nもちろん、退屈なら何でもよいというわけではない。自分で選んだ余白と、選ぶ余地のない退屈とは、まったく別物である。単調な作業を繰り返し、意味を見いだせないまま過ごす退屈は、耐えるべきものではなく、変えるべき現実を告げる信号だ。問題は、その信号に耳を傾ける前に、私たちが慌てて空白を埋めてしまうことにある。画面を眺めている間は、不満も疑問も一時的に遠ざかる。しかし、埋めれば埋めるほど、「本当は何が足りないのか」という問いは聞こえなくなっていく。退屈を消すことに慣れきると、自分が何に不満を感じているのかさえ、分からなくなってしまうのだ。\n退屈は敵ではない。それは、今の生き方のどこかに無理があること、あるいは本当に求めているものが別にあることを知らせる、手紙のようなものだ。だからこそ、空白ができたらすぐに埋めようとせず、ほんの少しだけ、そのままにしておいてほしい。何もしない時間の中で浮かんでくる考えに、静かに耳を傾けてみること。そのとき初めて、退屈が教えてくれることに、私たちは気づくことができるのではないだろうか。\n退屈なら何でもよいわけではないと筆者が言うのはなぜか。",
+      "choices": [
+        "自分で選んだ余白と、選ぶ余地のない退屈とは別物で、後者は現実を変えるべきだという信号だからだ。",
+        "退屈な時間が長く続くと、人はその状態に慣れてしまい、何も感じなくなるからだ。",
+        "単調な仕事による退屈は、耐えることで人間を成長させるからだ。",
+        "自分で選んだ余白であっても、長すぎると必ず害になるからだ。"
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án ở đoạn 3 câu 2–3: 自分で選んだ余白と、選ぶ余地のない退屈とは、まったく別物である。単調な作業を繰り返し、意味を見いだせないまま過ごす退屈は、耐えるべきものではなく、変えるべき現実を告げる信号だ — khoảng trống tự chọn và cơn chán không có quyền lựa chọn là hai thứ khác nhau, và loại thứ hai là tín hiệu báo thực tế cần thay đổi. Lựa chọn 2 sai vì bài nói quen với việc XÓA BỎ cơn chán thì không còn biết mình bất mãn điều gì (đoạn 3 câu 7), chứ không nói chán kéo dài khiến người ta 'không còn cảm thấy gì' — bẫy đổi đối tượng của sự quen thuộc. Lựa chọn 3 sai vì ngược với đoạn 3 câu 3: cơn chán do công việc đơn điệu KHÔNG PHẢI thứ để chịu đựng (耐えるべきものではなく) — bẫy đảo ngược. Lựa chọn 4 sai vì bài không hề nói khoảng trống tự chọn kéo dài thì 'nhất định có hại' — bịa thêm giới hạn kèm phóng đại 必ず."
+    },
+    {
+      "level": "N1",
+      "section": "読解（中文）",
+      "question": "現代人は、退屈をひどく恐れている。電車を待つ数分間、エレベーターに乗る短い時間でさえ、多くの人がスマートフォンを取り出して画面を眺める。何もしないでいる時間が、まるで無駄な時間であるかのように感じられるのだ。退屈は、早く消し去るべき敵であり、予定や情報で埋め尽くすべき空白だと考えられている。しかし、退屈とは本当に、ただの無駄な時間なのだろうか。むしろ退屈は、私たちに何かを伝えようとしているのではないだろうか。\n外からの刺激が途切れると、頭の中では別の働きが始まる。「自分は本当に何をしたいのだろう」という問いが、ふと浮かんでくるのである。子どもが「つまらない」と言いながら、そのうち自分で遊びを考え出す姿を見たことがあるだろう。大人も同じで、入浴中や散歩の途中に、よいアイデアが思い浮かぶことは少なくない。それは偶然ではない。何かに追われているときには表に出てこなかった考えが、静かな時間の中で少しずつ形を整えるからだ。つまり退屈とは、頭が空っぽになる時間ではなく、考えが熟していくための余白なのである。\nもちろん、退屈なら何でもよいというわけではない。自分で選んだ余白と、選ぶ余地のない退屈とは、まったく別物である。単調な作業を繰り返し、意味を見いだせないまま過ごす退屈は、耐えるべきものではなく、変えるべき現実を告げる信号だ。問題は、その信号に耳を傾ける前に、私たちが慌てて空白を埋めてしまうことにある。画面を眺めている間は、不満も疑問も一時的に遠ざかる。しかし、埋めれば埋めるほど、「本当は何が足りないのか」という問いは聞こえなくなっていく。退屈を消すことに慣れきると、自分が何に不満を感じているのかさえ、分からなくなってしまうのだ。\n退屈は敵ではない。それは、今の生き方のどこかに無理があること、あるいは本当に求めているものが別にあることを知らせる、手紙のようなものだ。だからこそ、空白ができたらすぐに埋めようとせず、ほんの少しだけ、そのままにしておいてほしい。何もしない時間の中で浮かんでくる考えに、静かに耳を傾けてみること。そのとき初めて、退屈が教えてくれることに、私たちは気づくことができるのではないだろうか。\n筆者が最も言いたいことは何か。",
+      "choices": [
+        "スマートフォンは、退屈を消してしまうので、使うのをやめるべきだ。",
+        "退屈な仕事は、信号である以上、すぐに辞めるべきだ。",
+        "退屈を敵として埋めるのではなく、その声に耳を傾けることで、自分が本当に求めているものが見えてくる。",
+        "子どもには、創造力を育てるために、できるだけ退屈な時間を与えるべきだ。"
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án ở đoạn 4 câu 1–5, phần kết luận của bài: 退屈は敵ではない。それは、今の生き方のどこかに無理があること、あるいは本当に求めているものが別にあることを知らせる、手紙のようなものだ。だからこそ、空白ができたらすぐに埋めようとせず…何もしない時間の中で浮かんでくる考えに、静かに耳を傾けてみること — chán không phải kẻ thù mà là lá thư báo tin; đừng vội lấp đầy khoảng trống mà hãy lắng nghe nó. Lựa chọn 1 sai vì phóng đại: bài chỉ khuyên đừng VỘI lấp đầy khoảng trống, không hề nói nên bỏ dùng điện thoại — bẫy biến lời khuyên có điều kiện thành mệnh lệnh tuyệt đối. Lựa chọn 2 sai vì phóng đại tương tự: bài nói cơn chán bị ép là tín hiệu báo thực tế cần thay đổi (đoạn 3 câu 3), không hề nói 'nghỉ việc ngay lập tức' — bẫy phóng đại hệ quả. Lựa chọn 4 sai vì trẻ con chỉ là ví dụ minh họa ở đoạn 2 câu 3, bài không đưa ra lời khuyên nuôi dạy trẻ nào — bẫy lấy ví dụ làm kết luận."
+    }
+  ],
+  "study": {
+    "passage_title": "「『退屈』が教えてくれること」— Điều cơn chán dạy ta",
+    "structure": "Tiểu luận vừa 4 đoạn về cơn chán (退屈), theo mạch nêu hiện tượng sợ chán → định nghĩa lại: chán là khoảng lặng để suy nghĩ chín → phân biệt chán tự chọn với chán bị ép → kết luận: chán là lá thư báo tin, hãy lắng nghe nó. Đoạn 1 nêu hiện tượng: người hiện đại rất sợ chán — chờ tàu vài phút, đi thang máy một đoạn ngắn cũng lấy điện thoại ra xem màn hình; thời gian không làm gì bị cảm thấy như thời gian lãng phí; chán bị coi là kẻ thù cần xóa bỏ càng nhanh càng tốt, là khoảng trống phải lấp đầy bằng lịch trình và thông tin; nhưng tác giả hỏi ngược: chán có thật chỉ là thời gian lãng phí không, hay chẳng phải nó đang cố truyền đạt điều gì đó cho ta sao. Đoạn 2 định nghĩa lại: khi kích thích từ bên ngoài đứt đoạn, trong đầu bắt đầu một hoạt động khác — câu hỏi 'mình thực sự muốn làm gì' chợt hiện lên; trẻ con vừa kêu 'chán quá' vừa dần tự nghĩ ra trò chơi mới, người lớn cũng vậy, không ít lần ý tưởng hay cho công việc nảy ra lúc tắm hay đi dạo; đó không phải ngẫu nhiên, vì những suy nghĩ không lộ ra khi bị dồn ép sẽ dần thành hình trong thời gian yên tĩnh; nói cách khác, chán không phải là lúc đầu óc trống rỗng, mà là khoảng trống để suy nghĩ chín dần. Đoạn 3 phân biệt: dĩ nhiên không phải chán kiểu gì cũng tốt — khoảng trống tự mình chọn và cơn chán không có quyền lựa chọn là hai thứ hoàn toàn khác nhau; cơn chán do lặp lại công việc đơn điệu mà không tìm thấy ý nghĩa không phải là thứ để chịu đựng, mà là tín hiệu báo thực tế cần thay đổi; vấn đề là trước khi lắng nghe tín hiệu đó, ta đã vội vàng lấp đầy khoảng trống; trong lúc xem màn hình, bất mãn và thắc mắc tạm thời lùi xa, nhưng càng lấp đầy thì câu hỏi 'thực ra mình đang thiếu điều gì' càng không nghe thấy nữa, và khi đã quen hẳn với việc xóa bỏ cơn chán, ngay cả mình đang bất mãn điều gì cũng không còn biết nữa. Đoạn 4 kết luận: chán không phải kẻ thù; nó giống như một lá thư báo rằng trong cách sống hiện tại của mình có chỗ bất hợp lý, hoặc điều mình thực sự mong muốn nằm ở nơi khác; chính vì vậy, khi có khoảng trống, đừng vội lấp đầy mà hãy để nguyên như vậy một chút; hãy thử lặng lẽ lắng nghe những suy nghĩ hiện lên trong thời gian không làm gì; khi đó, chẳng phải lần đầu tiên ta mới có thể nhận ra điều cơn chán dạy mình hay sao.",
+    "sentence_pairs": [
+      {
+        "para": 1,
+        "no": 1,
+        "ja": "{現代|げんだい}{人|じん}は、{退屈|たいくつ}をひどく{恐|おそ}れている。",
+        "vi": "Người hiện đại rất sợ sự chán."
+      },
+      {
+        "para": 1,
+        "no": 2,
+        "ja": "{電車|でんしゃ}を{待|ま}つ{数|すう}{分間|ぷんかん}、エレベーターに{乗|の}る{短|みじか}い{時間|じかん}でさえ、{多|おお}くの{人|ひと}がスマートフォンを{取|と}り{出|りだ}して{画面|がめん}を{眺|なが}める。",
+        "vi": "Vài phút chờ tàu, hay chỉ một khoảng thời gian rất ngắn đi thang máy, nhiều người cũng lấy điện thoại thông minh ra xem màn hình."
+      },
+      {
+        "para": 1,
+        "no": 3,
+        "ja": "{何|なん}もしないでいる{時間|じかん}が、まるで{無駄|むだ}な{時間|じかん}であるかのように{感|かん}じられるのだ。",
+        "vi": "Thời gian không làm gì bị cảm thấy như thể là thời gian lãng phí."
+      },
+      {
+        "para": 1,
+        "no": 4,
+        "ja": "{退屈|たいくつ}は、{早|はや}く{消|け}し{去|しさ}るべき{敵|てき}であり、{予定|よてい}や{情報|じょうほう}で{埋|う}め{尽|つ}くすべき{空白|くうはく}だと{考|かんが}えられている。",
+        "vi": "Sự chán bị coi là kẻ thù cần xóa bỏ càng nhanh càng tốt, là khoảng trống phải lấp đầy bằng lịch trình và thông tin."
+      },
+      {
+        "para": 1,
+        "no": 5,
+        "ja": "しかし、{退屈|たいくつ}とは{本当|ほんと}に、ただの{無駄|むだ}な{時間|じかん}なのだろうか。",
+        "vi": "Thế nhưng, sự chán có thật chỉ là thời gian lãng phí hay không?"
+      },
+      {
+        "para": 1,
+        "no": 6,
+        "ja": "むしろ{退屈|たいくつ}は、{私|わたくし}たちに{何|なん}かを{伝|つた}えようとしているのではないだろうか。",
+        "vi": "Chẳng phải sự chán đang cố truyền đạt điều gì đó cho chúng ta hay sao?"
+      },
+      {
+        "para": 2,
+        "no": 1,
+        "ja": "{外|そと}からの{刺激|しげき}が{途切|とぎ}れると、{頭|あたま}の{中|なか}では{別|べつ}の{働|はたら}きが{始|はじ}まる。",
+        "vi": "Khi kích thích từ bên ngoài đứt đoạn, trong đầu bắt đầu một hoạt động khác."
+      },
+      {
+        "para": 2,
+        "no": 2,
+        "ja": "「{自分|じぶん}は{本当|ほんと}に{何|なん}をしたいのだろう」という{問|と}いが、ふと{浮|う}かんでくるのである。",
+        "vi": "Câu hỏi 'Mình thực sự muốn làm gì?' chợt hiện lên trong đầu."
+      },
+      {
+        "para": 2,
+        "no": 3,
+        "ja": "{子|こ}どもが「つまらない」と{言|い}いながら、そのうち{自分|じぶん}で{遊|あそ}びを{考|かんが}え{出|えだ}す{姿|すがた}を{見|み}たことがあるだろう。",
+        "vi": "Chắc hẳn ai cũng từng thấy cảnh trẻ con vừa kêu 'Chán quá' vừa dần tự nghĩ ra trò chơi mới."
+      },
+      {
+        "para": 2,
+        "no": 4,
+        "ja": "{大人|おとな}も{同|おな}じで、{入浴|にゅうよく}{中|ちゅう}や{散歩|さんぽ}の{途中|とちゅう}に、よいアイデアが{思|おも}い{浮|いう}かぶことは{少|すく}なくない。",
+        "vi": "Người lớn cũng vậy, không ít lần ý tưởng hay cho công việc nảy ra lúc tắm hay trong lúc đi dạo."
+      },
+      {
+        "para": 2,
+        "no": 5,
+        "ja": "それは{偶然|ぐうぜん}ではない。",
+        "vi": "Đó không phải là ngẫu nhiên."
+      },
+      {
+        "para": 2,
+        "no": 6,
+        "ja": "{何|なん}かに{追|お}われているときには{表|ひょう}に{出|で}てこなかった{考|かんが}えが、{静|しず}かな{時間|じかん}の{中|なか}で{少|すこ}しずつ{形|かたち}を{整|ととの}えるからだ。",
+        "vi": "Bởi vì những suy nghĩ không lộ ra khi bị dồn ép bởi điều gì đó sẽ dần thành hình trong thời gian yên tĩnh."
+      },
+      {
+        "para": 2,
+        "no": 7,
+        "ja": "つまり{退屈|たいくつ}とは、{頭|あたま}が{空|から}っぽになる{時間|じかん}ではなく、{考|かんが}えが{熟|じゅく}していくための{余白|よはく}なのである。",
+        "vi": "Nói cách khác, sự chán không phải là lúc đầu óc trống rỗng, mà là khoảng trống để suy nghĩ chín dần."
+      },
+      {
+        "para": 3,
+        "no": 1,
+        "ja": "もちろん、{退屈|たいくつ}なら{何|なん}でもよいというわけではない。",
+        "vi": "Dĩ nhiên, không phải cứ chán là tốt, chán kiểu gì cũng được."
+      },
+      {
+        "para": 3,
+        "no": 2,
+        "ja": "{自分|じぶん}で{選|えら}んだ{余白|よはく}と、{選|えら}ぶ{余地|よち}のない{退屈|たいくつ}とは、まったく{別物|べつもの}である。",
+        "vi": "Khoảng trống tự mình chọn và cơn chán không có quyền lựa chọn là hai thứ hoàn toàn khác nhau."
+      },
+      {
+        "para": 3,
+        "no": 3,
+        "ja": "{単調|たんちょう}な{作業|さぎょう}を{繰|く}り{返|りかえ}し、{意味|いみ}を{見|み}いだせないまま{過|す}ごす{退屈|たいくつ}は、{耐|た}えるべきものではなく、{変|か}えるべき{現実|げんじつ}を{告|つ}げる{信号|しんごう}だ。",
+        "vi": "Cơn chán do lặp lại công việc đơn điệu mà không tìm thấy ý nghĩa không phải là thứ để chịu đựng, mà là tín hiệu báo thực tế cần thay đổi."
+      },
+      {
+        "para": 3,
+        "no": 4,
+        "ja": "{問題|もんだい}は、その{信号|しんごう}に{耳|みみ}を{傾|かたむ}ける{前|まえ}に、{私|わたくし}たちが{慌|あわ}てて{空白|くうはく}を{埋|う}めてしまうことにある。",
+        "vi": "Vấn đề nằm ở chỗ, trước khi lắng nghe tín hiệu đó, chúng ta đã vội vàng lấp đầy khoảng trống."
+      },
+      {
+        "para": 3,
+        "no": 5,
+        "ja": "{画面|がめん}を{眺|なが}めている{間|あいだ}は、{不満|ふまん}も{疑問|ぎもん}も{一時|いちじ}{的|てき}に{遠|とお}ざかる。",
+        "vi": "Trong lúc xem màn hình, cả bất mãn lẫn thắc mắc đều tạm thời lùi xa."
+      },
+      {
+        "para": 3,
+        "no": 6,
+        "ja": "しかし、{埋|う}めれば{埋|う}めるほど、「{本当|ほんと}は{何|なん}が{足|た}りないのか」という{問|と}いは{聞|き}こえなくなっていく。",
+        "vi": "Thế nhưng, càng lấp đầy thì câu hỏi 'Thực ra mình đang thiếu điều gì?' càng không nghe thấy nữa."
+      },
+      {
+        "para": 3,
+        "no": 7,
+        "ja": "{退屈|たいくつ}を{消|け}すことに{慣|な}れきると、{自分|じぶん}が{何|なん}に{不満|ふまん}を{感|かん}じているのかさえ、{分|わ}からなくなってしまうのだ。",
+        "vi": "Khi đã quen hẳn với việc xóa bỏ cơn chán, ngay cả mình đang bất mãn điều gì cũng không còn biết nữa."
+      },
+      {
+        "para": 4,
+        "no": 1,
+        "ja": "{退屈|たいくつ}は{敵|てき}ではない。",
+        "vi": "Sự chán không phải là kẻ thù."
+      },
+      {
+        "para": 4,
+        "no": 2,
+        "ja": "それは、{今|いま}の{生|い}き{方|かた}のどこかに{無理|むり}があること、あるいは{本当|ほんと}に{求|もと}めているものが{別|べつ}にあることを{知|し}らせる、{手紙|てがみ}のようなものだ。",
+        "vi": "Nó giống như một lá thư báo rằng trong cách sống hiện tại của mình có chỗ bất hợp lý, hoặc điều mình thực sự mong muốn nằm ở nơi khác."
+      },
+      {
+        "para": 4,
+        "no": 3,
+        "ja": "だからこそ、{空白|くうはく}ができたらすぐに{埋|う}めようとせず、ほんの{少|すこ}しだけ、そのままにしておいてほしい。",
+        "vi": "Chính vì vậy, khi có khoảng trống, đừng vội lấp đầy mà hãy để nguyên như vậy một chút."
+      },
+      {
+        "para": 4,
+        "no": 4,
+        "ja": "{何|なん}もしない{時間|じかん}の{中|なか}で{浮|う}かんでくる{考|かんが}えに、{静|しず}かに{耳|みみ}を{傾|かたむ}けてみること。",
+        "vi": "Hãy thử lặng lẽ lắng nghe những suy nghĩ hiện lên trong thời gian không làm gì."
+      },
+      {
+        "para": 4,
+        "no": 5,
+        "ja": "そのとき{初|はじ}めて、{退屈|たいくつ}が{教|おし}えてくれることに、{私|わたくし}たちは{気|き}づくことができるのではないだろうか。",
+        "vi": "Khi đó, chẳng phải lần đầu tiên chúng ta mới có thể nhận ra điều cơn chán dạy mình hay sao?"
+      }
+    ],
+    "answer_key": "②④①③",
+    "per_question": [
+      {
+        "q": 1,
+        "answer": 1,
+        "locator": "Đ1③④",
+        "options": [
+          {
+            "text": "スマートフォンの画面を見ているほうが、退屈な時間よりも楽しいからだ。",
+            "verdict": "SAI",
+            "reason": "Lấy biểu hiện làm nguyên nhân: đoạn 1 câu 2 chỉ kể việc lấy điện thoại ra xem như BIỂU HIỆN của nỗi sợ chán, bài không hề nói lý do là vì xem màn hình 'vui hơn' thời gian chán. Nguyên nhân thật nằm ở câu 3–4: thời gian không làm gì bị cảm thấy như lãng phí."
+          },
+          {
+            "text": "何もしない時間が無駄に感じられ、退屈は早く消すべき敵だと考えられているからだ。",
+            "verdict": "ĐÚNG",
+            "reason": "Trùng khớp đoạn 1 câu 3–4: 何もしないでいる時間が、まるで無駄な時間であるかのように感じられるのだ。退屈は、早く消し去るべき敵であり、予定や情報で埋め尽くすべき空白だと考えられている — thời gian không làm gì bị cảm thấy như lãng phí, và chán bị coi là kẻ thù cần xóa bỏ càng nhanh càng tốt, là khoảng trống phải lấp đầy."
+          },
+          {
+            "text": "退屈にしていると、周囲の人から怠け者だと思われてしまうからだ。",
+            "verdict": "SAI",
+            "reason": "Không có trong bài: bài không hề nhắc đến ánh mắt người xung quanh hay nỗi sợ bị coi là lười biếng. Nỗi sợ trong bài là sợ chính cảm giác lãng phí thời gian, không phải sợ đánh giá của người khác. Bẫy bịa thêm lý do không có trong bài."
+          },
+          {
+            "text": "退屈な時間をなくせば、仕事の効率が必ず上がるからだ。",
+            "verdict": "SAI",
+            "reason": "Không có trong bài và phóng đại: bài không nói gì về hiệu quả công việc tăng lên khi xóa bỏ thời gian chán, lại còn khẳng định tuyệt đối bằng 必ず (nhất định). Thậm chí mạch bài đi ngược lại: khoảng lặng mới là nơi ý tưởng chín (đoạn 2). Bẫy bịa thêm hệ quả kèm tuyệt đối hóa."
+          }
+        ]
+      },
+      {
+        "q": 2,
+        "answer": 3,
+        "locator": "Đ2⑥⑦",
+        "options": [
+          {
+            "text": "退屈なときは頭が空っぽになるので、何も考えられなくなるということだ。",
+            "verdict": "SAI",
+            "reason": "Đảo ngược vế phủ định: đoạn 2 câu 7 nói rõ 頭が空っぽになる時間ではなく — chán KHÔNG PHẢI là lúc đầu óc trống rỗng. Lựa chọn này lấy đúng điều tác giả phủ định làm định nghĩa. Bẫy đảo ngược câu định nghĩa dạng AではなくB."
+          },
+          {
+            "text": "子どもは退屈すると新しい遊びを考え出すので、大人よりも創造的だということだ。",
+            "verdict": "SAI",
+            "reason": "Lấy ví dụ làm kết luận: trẻ con tự nghĩ trò chơi chỉ là VÍ DỤ minh họa ở đoạn 2 câu 3, và câu 4 nói người lớn cũng vậy (大人も同じで). Bài không hề so sánh trẻ con sáng tạo hơn người lớn. Bẫy phóng đại ví dụ kèm so sánh bịa thêm."
+          },
+          {
+            "text": "退屈な時間は、スマートフォンで埋めれば有意義な時間に変わるということだ。",
+            "verdict": "SAI",
+            "reason": "Ngược với toàn bài: đoạn 3 câu 4–6 nói vấn đề là ta vội lấp đầy khoảng trống trước khi lắng nghe tín hiệu, càng lấp càng không nghe thấy câu hỏi 'thực ra mình đang thiếu điều gì'. Lấp bằng điện thoại không biến chán thành thời gian có ý nghĩa theo tác giả. Bẫy đảo ngược đánh giá."
+          },
+          {
+            "text": "外からの刺激がない時間にこそ、考えが少しずつ形を整えていくということだ。",
+            "verdict": "ĐÚNG",
+            "reason": "Trùng khớp đoạn 2 câu 6–7: 何かに追われているときには表に出てこなかった考えが、静かな時間の中で少しずつ形を整えるからだ。つまり退屈とは、頭が空っぽになる時間ではなく、考えが熟していくための余白なのである — chính trong thời gian yên tĩnh không có kích thích bên ngoài, suy nghĩ mới dần thành hình và chín lại."
+          }
+        ]
+      },
+      {
+        "q": 3,
+        "answer": 0,
+        "locator": "Đ3②③",
+        "options": [
+          {
+            "text": "自分で選んだ余白と、選ぶ余地のない退屈とは別物で、後者は現実を変えるべきだという信号だからだ。",
+            "verdict": "ĐÚNG",
+            "reason": "Trùng khớp đoạn 3 câu 2–3: 自分で選んだ余白と、選ぶ余地のない退屈とは、まったく別物である。単調な作業を繰り返し、意味を見いだせないまま過ごす退屈は、耐えるべきものではなく、変えるべき現実を告げる信号だ — hai loại chán hoàn toàn khác nhau, và loại bị ép là tín hiệu báo thực tế cần thay đổi."
+          },
+          {
+            "text": "退屈な時間が長く続くと、人はその状態に慣れてしまい、何も感じなくなるからだ。",
+            "verdict": "SAI",
+            "reason": "Đổi đối tượng của sự quen thuộc: đoạn 3 câu 7 nói quen với việc XÓA BỎ cơn chán (退屈を消すことに慣れきると) thì không còn biết mình bất mãn điều gì, chứ không nói chán kéo dài khiến người ta quen và 'không còn cảm thấy gì'. Bẫy tráo đổi điều kiện."
+          },
+          {
+            "text": "単調な仕事による退屈は、耐えることで人間を成長させるからだ。",
+            "verdict": "SAI",
+            "reason": "Ngược với đoạn 3 câu 3: 耐えるべきものではなく — cơn chán do công việc đơn điệu KHÔNG PHẢI thứ để chịu đựng, mà là tín hiệu cần thay đổi thực tế. Bài cũng không nói chịu đựng giúp con người trưởng thành. Bẫy đảo ngược luận điểm."
+          },
+          {
+            "text": "自分で選んだ余白であっても、長すぎると必ず害になるからだ。",
+            "verdict": "SAI",
+            "reason": "Không có trong bài và phóng đại: bài không hề đặt giới hạn độ dài cho khoảng trống tự chọn, càng không khẳng định 'nhất định có hại' (必ず害になる). Sự phân biệt của tác giả dựa trên quyền lựa chọn, không dựa trên độ dài. Bẫy bịa thêm điều kiện kèm tuyệt đối hóa."
+          }
+        ]
+      },
+      {
+        "q": 4,
+        "answer": 2,
+        "locator": "Đ4①〜⑤",
+        "options": [
+          {
+            "text": "スマートフォンは、退屈を消してしまうので、使うのをやめるべきだ。",
+            "verdict": "SAI",
+            "reason": "Phóng đại lời khuyên: đoạn 4 câu 3 chỉ nói đừng VỘI lấp đầy khoảng trống (すぐに埋めようとせず、ほんの少しだけ、そのままにしておいてほしい), không hề nói nên bỏ dùng điện thoại. Bẫy biến lời khuyên có điều kiện, mức độ nhẹ thành mệnh lệnh tuyệt đối."
+          },
+          {
+            "text": "退屈な仕事は、信号である以上、すぐに辞めるべきだ。",
+            "verdict": "SAI",
+            "reason": "Phóng đại hệ quả: đoạn 3 câu 3 nói cơn chán bị ép là tín hiệu báo thực tế cần thay đổi (変えるべき現実を告げる信号), không hề nói 'nghỉ việc ngay lập tức' (すぐに辞めるべきだ). Thay đổi thực tế có nhiều cách, bài không chỉ định một hành động cụ thể nào. Bẫy phóng đại."
+          },
+          {
+            "text": "退屈を敵として埋めるのではなく、その声に耳を傾けることで、自分が本当に求めているものが見えてくる。",
+            "verdict": "ĐÚNG",
+            "reason": "Trùng khớp đoạn 4 câu 1–5, phần kết luận: 退屈は敵ではない。それは、今の生き方のどこかに無理があること、あるいは本当に求めているものが別にあることを知らせる、手紙のようなものだ。だからこそ、空白ができたらすぐに埋めようとせず…何もしない時間の中で浮かんでくる考えに、静かに耳を傾けてみること — đừng coi chán là kẻ thù để lấp đầy, hãy lắng nghe nó để thấy điều mình thực sự mong muốn."
+          },
+          {
+            "text": "子どもには、創造力を育てるために、できるだけ退屈な時間を与えるべきだ。",
+            "verdict": "SAI",
+            "reason": "Lấy ví dụ làm kết luận: trẻ con tự nghĩ trò chơi chỉ là ví dụ minh họa ở đoạn 2 câu 3 cho việc suy nghĩ chín trong khoảng lặng. Bài không đưa ra lời khuyên nuôi dạy trẻ nào, và kết luận thật nằm ở đoạn 4. Bẫy lấy ví dụ ở đoạn giữa làm 'điều muốn nói nhất'."
+          }
+        ]
+      }
+    ],
+    "vocab": [
+      {
+        "word": "{退屈|たいくつ}",
+        "reading": "たいくつ",
+        "hanviet": "Thoái Khuất",
+        "vi": "sự chán, buồn chán (người hiện đại 退屈をひどく恐れている — rất sợ chán)"
+      },
+      {
+        "word": "{刺激|しげき}",
+        "reading": "しげき",
+        "hanviet": "Thích Kích",
+        "vi": "kích thích (khi 刺激 từ bên ngoài đứt đoạn, trong đầu bắt đầu hoạt động khác)"
+      },
+      {
+        "word": "{余白|よはく}",
+        "reading": "よはく",
+        "hanviet": "Dư Bạch",
+        "vi": "khoảng trống, phần để trống (chán là 余白 để suy nghĩ chín dần)"
+      },
+      {
+        "word": "{熟|じゅく}す",
+        "reading": "じゅくす",
+        "hanviet": "Thục",
+        "vi": "chín (nghĩa bóng: suy nghĩ 熟していく — chín dần theo thời gian)"
+      },
+      {
+        "word": "{単調|たんちょう}",
+        "reading": "たんちょう",
+        "hanviet": "Đơn Điệu",
+        "vi": "đơn điệu (lặp lại công việc 単調 nhiều năm mà không thấy ý nghĩa)"
+      },
+      {
+        "word": "{見|み}いだす",
+        "reading": "みいだす",
+        "hanviet": "Kiến",
+        "vi": "tìm thấy, phát hiện ra (意味を見いだせない — không tìm thấy ý nghĩa)"
+      },
+      {
+        "word": "{信号|しんごう}",
+        "reading": "しんごう",
+        "hanviet": "Tín Hiệu",
+        "vi": "tín hiệu (cơn chán bị ép là 信号 báo thực tế cần thay đổi)"
+      },
+      {
+        "word": "{不満|ふまん}",
+        "reading": "ふまん",
+        "hanviet": "Bất Mãn",
+        "vi": "sự bất mãn (xem màn hình thì 不満 tạm thời lùi xa)"
+      },
+      {
+        "word": "{慌|あわ}てる",
+        "reading": "あわてる",
+        "hanviet": "Hoảng",
+        "vi": "vội vàng, cuống lên (慌てて空白を埋める — vội vàng lấp đầy khoảng trống)"
+      },
+      {
+        "word": "{耳|みみ}を{傾|かたむ}ける",
+        "reading": "みみをかたむける",
+        "hanviet": "Nhĩ Khuynh",
+        "vi": "lắng nghe chăm chú (耳を傾ける trước tín hiệu của cơn chán)"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "〜でさえ",
+        "vi": "ngay cả… cũng… (nhấn mạnh trường hợp cực đoan: ngay cả khoảng thời gian rất ngắn đi thang máy cũng lấy điện thoại ra xem)",
+        "in_text": "電車を待つ数分間、エレベーターに乗る短い時間でさえ、多くの人がスマートフォンを取り出して画面を眺める。"
+      },
+      {
+        "pattern": "〜かのように",
+        "vi": "như thể… (ví von điều không có thật: thời gian không làm gì bị cảm thấy như thể là thời gian lãng phí)",
+        "in_text": "何もしないでいる時間が、まるで無駄な時間であるかのように感じられるのだ。"
+      },
+      {
+        "pattern": "〜わけではない",
+        "vi": "không phải là… / không hẳn là… (phủ định một phần, giới hạn luận điểm: không phải cứ chán là tốt)",
+        "in_text": "もちろん、退屈なら何でもよいというわけではない。"
+      },
+      {
+        "pattern": "〜ば〜ほど",
+        "vi": "càng… càng… (hai vế tăng giảm tỉ lệ thuận: càng lấp đầy khoảng trống thì càng không nghe thấy câu hỏi thật của mình)",
+        "in_text": "しかし、埋めれば埋めるほど、「本当は何が足りないのか」という問いは聞こえなくなっていく。"
+      }
+    ],
+    "compare": [
+      {
+        "pattern": "Nhóm 'càng… càng… / theo đà…': 〜ば〜ほど / 〜につれて / 〜にしたがって",
+        "rows": [
+          {
+            "form": "〜ば〜ほど",
+            "join": "Vば + Vる + ほど",
+            "vi": "càng… càng…",
+            "diff": "Hai vế thay đổi TỈ LỆ THUẬN theo cùng một chiều: càng lấp đầy khoảng trống thì câu hỏi thật càng khó nghe thấy. Cùng một động từ được lặp lại ở hai dạng (埋めれば埋めるほど). Khác với 〜につれて (hai thay đổi diễn ra SONG SONG theo thời gian, thường là thay đổi tự nhiên, không nhấn mạnh quan hệ nhân quả tỉ lệ) và 〜にしたがって (trang trọng hơn, hay dùng cho quy luật, xu hướng chung), 〜ば〜ほど nhấn mạnh MỨC ĐỘ: vế sau tăng/giảm đúng theo mức độ của vế trước, và dùng được cả cho điều tốt lẫn điều xấu.",
+            "example_ja": "{退屈|たいくつ}を{埋|う}めれば{埋|う}めるほど、{自分|じぶん}の{本当|ほんと}の{気持|きも}ちが{分|わ}からなくなっていく。",
+            "example_vi": "Càng lấp đầy cơn chán, ta càng không hiểu được cảm xúc thật của mình."
+          },
+          {
+            "form": "〜につれて",
+            "join": "Vる / N + につれて",
+            "vi": "theo đà… / cùng với việc…",
+            "diff": "Hai thay đổi diễn ra SONG SONG, vế sau thay đổi theo vế trước một cách tự nhiên theo thời gian: theo đà tuổi tác tăng, cách cảm nhận sự chán cũng thay đổi. Khác với 〜ば〜ほど (nhấn mạnh tỉ lệ thuận về MỨC ĐỘ, lặp lại cùng một động từ) và 〜にしたがって (trang trọng, văn viết, hay đi với quy luật chung), 〜につれて trung tính, dùng được cả văn nói lẫn văn viết, và vế trước thường là một quá trình thay đổi dần (年を取る、時間がたつ) chứ không phải hành động có chủ ý lặp đi lặp lại.",
+            "example_ja": "{年|ねん}を{取|と}るにつれて、{退屈|たいくつ}な{時間|じかん}を{楽|たの}しめるようになった。",
+            "example_vi": "Theo đà tuổi tác tăng lên, tôi đã biết tận hưởng thời gian chán."
+          },
+          {
+            "form": "〜にしたがって",
+            "join": "Vる / N + にしたがって",
+            "vi": "theo đà… / theo như…",
+            "diff": "TRANG TRỌNG, văn viết, diễn tả sự thay đổi song song mang tính QUY LUẬT hay xu hướng chung: theo đà xã hội tiện lợi hơn, thời gian chán ngày càng ít đi. Khác với 〜ば〜ほど (tỉ lệ thuận về mức độ, dùng cho cả trường hợp cá nhân cụ thể) và 〜につれて (trung tính, đời thường), 〜にしたがって mang sắc thái khách quan, thường xuất hiện trong báo cáo, luận văn, và còn có nghĩa thứ hai là 'theo như (chỉ thị, quy định)' — nghĩa này 〜につれて không có.",
+            "example_ja": "{社会|しゃかい}が{便利|べんり}になるにしたがって、{退屈|たいくつ}を{感|かん}じる{機会|きかい}は{減|へ}っていった。",
+            "example_vi": "Theo đà xã hội trở nên tiện lợi hơn, cơ hội cảm thấy chán cũng ít dần đi."
+          }
+        ]
+      },
+      {
+        "pattern": "Nhóm 'không làm… mà…': 〜ずに / 〜ないで / 〜ことなく",
+        "rows": [
+          {
+            "form": "〜ずに",
+            "join": "Vない (bỏ ない) + ずに",
+            "vi": "không… mà… / đừng… mà…",
+            "diff": "Văn viết, gọn và hơi trang trọng, diễn tả việc KHÔNG làm hành động A mà làm hành động B, hoặc lời khuyên đừng làm A: đừng vội lấp đầy khoảng trống mà hãy để nguyên một chút. Khác với 〜ないで (đời thường, văn nói, hay dùng trong yêu cầu trực tiếp 'đừng…') và 〜ことなく (rất trang trọng, văn viết chính thức, nhấn mạnh việc hoàn thành B mà hoàn toàn không cần đến A), 〜ずに nằm ở giữa: dùng trong văn viết thường ngày và lời khuyên mang tính suy ngẫm. Lưu ý động từ する đổi thành せずに.",
+            "example_ja": "{空白|くうはく}をすぐに{埋|う}めようとせずに、{少|すこ}しだけそのままにしておく。",
+            "example_vi": "Đừng vội lấp đầy khoảng trống, hãy để nguyên như vậy một chút."
+          },
+          {
+            "form": "〜ないで",
+            "join": "Vない + で",
+            "vi": "không… mà… / đừng…",
+            "diff": "ĐỜI THƯỜNG, văn nói, dùng khi yêu cầu trực tiếp người nghe đừng làm gì, hoặc kể việc mình không làm A mà làm B: đừng xem điện thoại mà hãy nhìn ra ngoài cửa sổ. Khác với 〜ずに (văn viết, gọn, trang trọng hơn) và 〜ことなく (rất trang trọng, nhấn mạnh hoàn thành trọn vẹn mà không cần A), 〜ないで là cách nói tự nhiên nhất trong hội thoại hằng ngày, và khi đứng cuối câu còn mang nghĩa yêu cầu nhẹ nhàng 'đừng… nhé'.",
+            "example_ja": "{電車|でんしゃ}の{中|なか}ではスマートフォンを{見|み}ないで、{窓|まど}の{外|そと}を{眺|なが}めることにしている。",
+            "example_vi": "Trên tàu, tôi quy định cho mình không xem điện thoại mà ngắm cảnh ngoài cửa sổ."
+          },
+          {
+            "form": "〜ことなく",
+            "join": "Vる + ことなく",
+            "vi": "mà không… / không hề…",
+            "diff": "RẤT TRANG TRỌNG, văn viết chính thức, nhấn mạnh việc hoàn thành hành động B một cách trọn vẹn mà HOÀN TOÀN KHÔNG xảy ra A: trải qua một ngày mà không hề cảm thấy chán. Khác với 〜ずに (văn viết thường ngày, lời khuyên suy ngẫm) và 〜ないで (văn nói, yêu cầu trực tiếp), 〜ことなく mang sắc thái nghi thức, hay xuất hiện trong văn bản, diễn văn, và thường đi với kết quả đã hoàn thành chứ không dùng cho lời khuyên đời thường.",
+            "example_ja": "{彼|かれ}は{退屈|たいくつ}を{感|かん}じることなく、{一|いち}{日|にち}を{過|す}ごした。",
+            "example_vi": "Anh ấy đã trải qua một ngày mà không hề cảm thấy chán."
+          }
+        ]
+      }
+    ]
+  }
+}
