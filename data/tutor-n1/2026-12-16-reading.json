@@ -1,0 +1,508 @@
+{
+  "kind": "reading",
+  "intro": "Đây là dạng 長文 trong phần đọc hiểu của đề N1 thật: một bài tiểu luận dài khoảng 950–1.000 chữ, gồm 6 đoạn và 4 câu hỏi trắc nghiệm. Thứ tự học: Phần 1 — tự làm bấm giờ, ĐỌC CÂU HỎI TRƯỚC rồi mới đọc bài, gạch chân từ khóa (từ nối chuyển ý, ví dụ minh họa, câu kết luận ở đoạn cuối); Phần 2 — đọc mẹo làm nhanh; Phần 3 — đọc nguyên văn kèm dịch từng câu để kiểm tra chỗ mình hiểu lệch; Phần 4 — đối chiếu đáp án và giảng giải từng lựa chọn. Mục tiêu thời gian cho bài này khoảng 10–12 phút — dài hơn dạng 中文 vì bài có ba tầng lập luận (hiện tượng đọc nhanh → cái giá của việc đọc nhanh và bản chất của đọc sâu → mặt tích cực của tốc độ và cách đối phó → kết luận), nhưng lại dễ mất điểm vì các lựa chọn nhiễu thường lấy VÍ DỤ làm KẾT LUẬN (ví dụ đọc xong một cuốn sách trong một đêm chỉ minh họa việc hiểu không theo kịp tốc độ, không phải ý chính), hoặc biến 'đọc sâu' thành 'đọc thật chậm', hoặc lấy một ý ĐÚNG ở đoạn giữa gán thành 'điều tác giả muốn nói nhất' trong khi kết luận thật nằm ở đoạn 6: không cách đọc nào hơn hẳn, quan trọng là chọn lại cách đọc tùy theo bài viết.",
+  "tips": [
+    {
+      "h": "Đi theo các từ nối chuyển ý: しかし・だが・一方・もちろん・では",
+      "body": "Mạch của bài này được dẫn bằng các từ nối: đoạn 1 dùng しかし để chuyển từ sự tiện lợi của việc đọc nhanh sang nghi vấn về việc chỉ lướt trên bề mặt, đoạn 2 dùng だが để lật ngược niềm tự hào 'đọc xong trong một đêm', đoạn 3 dùng 一方 để chuyển sang mặt còn lại — bản chất của việc đọc sâu, đoạn 4 dùng もちろん để thừa nhận mặt tích cực của tốc độ trước khi chỉ ra vấn đề thật, đoạn 5 dùng では để chuyển sang cách đối phó, đoạn 6 chốt lại bằng kết luận. Chỉ cần bám theo các từ nối này là nắm được xương sống của bài mà không cần dịch từng chữ."
+    },
+    {
+      "h": "Phân biệt '読み終えた' với '理解した' — cặp đối lập lặp lại suốt bài",
+      "body": "Bài này dựng trên cặp đối lập 'đọc xong' và 'hiểu': đoạn 1 câu 3 nói người đọc chỉ lướt trên bề mặt mà đã '内容に触れたつもり' (tưởng như đã chạm tới nội dung), đoạn 2 câu 3 nói '理解が追いついていない' (sự hiểu không theo kịp tốc độ mắt đuổi theo chữ), đoạn 5 câu 4 cảnh báo đừng '分かったつもり' (tưởng như đã hiểu) ngay sau lần đọc đầu. Các lựa chọn nhiễu rất hay đồng nhất hai thứ này: ví dụ 'đọc xong trong một đêm nghĩa là đã nắm được toàn bộ cuốn sách' (bài nói rõ người đó không giải thích được vì sao kết thúc như vậy), hoặc 'đọc càng nhanh thì hiểu càng sâu' (đoạn 1 câu 4 phủ định thẳng: tốc độ đọc và chiều sâu suy nghĩ không nhất thiết tỉ lệ với nhau). Hễ thấy lựa chọn nào biến 'đọc xong' thành 'đã hiểu' thì nghi ngờ ngay."
+    },
+    {
+      "h": "Ví dụ 'một đêm đọc xong một cuốn sách' chỉ minh họa cái bẫy của tốc độ, không phải ý chính",
+      "body": "Đoạn 2 toàn là ví dụ: một người tự hào kể đã đọc xong một cuốn sách trong một đêm, nhưng khi được hỏi thì chỉ kể được cốt truyện, không giải thích được vì sao lại có kết thúc đó hay lòng nhân vật dao động ở đâu. Các lựa chọn nhiễu rất hay lấy ví dụ này rồi phóng đại thành kết luận chung, ví dụ 'đọc sách trong một đêm là cách đọc lý tưởng' (ngược hẳn với ý tác giả) hoặc 'cốt truyện là phần quan trọng nhất của cuốn sách' (bài không hề bàn chuyện phần nào quan trọng nhất). Hễ thấy lựa chọn nào biến ví dụ thành quy luật chung thì nghi ngờ ngay."
+    },
+    {
+      "h": "Chú ý định nghĩa phủ định ở đoạn 3: 深く読むとは、単にゆっくり読むことではない",
+      "body": "Đoạn 3 câu 1 định nghĩa 'đọc sâu' bằng cách phủ định trước: đọc sâu KHÔNG đơn thuần là dành thời gian đọc thật chậm; câu 2 mới nói nó là gì — dừng lại trước một câu đáng chú ý, tự hỏi vì sao người viết chọn từ đó, liên hệ với trải nghiệm của chính mình. Đây là chỗ bẫy hay đặt nhất của bài: lựa chọn 'đọc sâu là đọc thật chậm, thật lâu' nghe rất hợp lý nhưng lại là đúng điều tác giả vừa phủ định. Hễ thấy lựa chọn nào đồng nhất 'sâu' với 'chậm' thì loại ngay."
+    },
+    {
+      "h": "Áp dụng ngay vào bài hôm nay",
+      "body": "Bài này có 6 đoạn: đoạn 1 nêu hiện tượng — khi đọc trên internet, ta thường cố đọc xong càng nhanh càng tốt, cách đọc chỉ đuổi theo tiêu đề rồi vội tới phần kết luận rất tiện để thu thập nhiều thông tin trong thời gian hạn chế, nhưng quen đọc nhanh quá mức thì chỉ lướt trên bề mặt bài viết mà đã tưởng như chạm tới nội dung, vì tốc độ đọc và chiều sâu suy nghĩ sau khi đọc không nhất thiết tỉ lệ với nhau; đoạn 2 lấy ví dụ người tự hào đọc xong một cuốn sách trong một đêm — khi được hỏi thì kể được cốt truyện nhưng không giải thích được vì sao kết thúc như vậy hay lòng nhân vật dao động ở đâu, vì sự hiểu không theo kịp tốc độ mắt đuổi theo chữ, nên chỉ còn lại cảm giác thỏa mãn 'đã đọc nhanh' còn câu hỏi bài viết đặt ra thì tuột khỏi kẽ ngón tay; đoạn 3 chuyển sang mặt còn lại — đọc sâu không đơn thuần là dành thời gian đọc thật chậm, mà là dừng lại trước một câu đáng chú ý, nghĩ xem vì sao người viết chọn từ đó, liên hệ với trải nghiệm của mình, và khi ấy đọc cho xong tự nó không còn là mục đích nữa, chính câu hỏi nảy sinh trong lúc đọc mới mở ra cánh cửa cho suy nghĩ tiếp theo; đoạn 4 thừa nhận mặt tích cực — bản thân kỹ thuật đọc nhanh không xấu, với báo hay báo cáo cần lấy thông tin ra nhanh thì tốc độ quả là sức mạnh, vấn đề là cố xử lý mọi bài viết bằng cùng một tốc độ, vì đo cả bài viết đáng thưởng thức bằng thước đo hiệu quả thì sắc thái của từ ngữ và sự ngập ngừng ẩn giữa các dòng sẽ bị bỏ sót, và chạy đua tốc độ đọc quá mức thì chính niềm vui đọc cũng có thể héo mòn; đoạn 5 chuyển sang cách đối phó — trước khi đọc hãy xác nhận mục đích, tùy là thu thập thông tin hay muốn có chất xúc tác để suy nghĩ mà dùng tốc độ khác nhau, với bài muốn đọc sâu hãy đánh dấu chỗ ấn tượng và chừa dư dả để đọc lại, đừng tưởng đã hiểu ngay sau lần đọc đầu vì chính lần đọc thứ hai mới có phát hiện mới; đoạn 6 kết luận — đọc nhanh hay đọc sâu, không cách nào hơn hẳn cách nào, điều quan trọng là chọn lại cách đọc của mình tùy theo bài viết, không bị tốc độ đuổi theo mà đọc lướt qua, đôi khi cần dũng khí dừng lại, vì đọc không phải là tiêu thụ chữ mà là đối diện với ngôn từ và nuôi dưỡng suy nghĩ của chính mình. Câu 1 hỏi điều gì xảy ra khi quen đọc nhanh quá mức, câu 2 hỏi vì sao tác giả lấy ví dụ đọc xong trong một đêm, câu 3 hỏi 'đọc sâu' là gì, câu 4 hỏi điều tác giả muốn nói nhất."
+    }
+  ],
+  "questions": [
+    {
+      "level": "N1",
+      "section": "読解（長文）",
+      "question": "インターネットで文章を読むとき、私たちはつい、できるだけ速く読み終えようとしてしまう。見出しだけを追い、結論の部分へ急ぐ読み方は、限られた時間の中で多くの情報を集めるには便利である。しかし、速く読むことに慣れすぎると、文章の表面をなぞるだけで、内容に触れたつもりになってしまうのではないだろうか。読む速さと、読んで考える深さとは、必ずしも比例しないのである。\nたとえば、ある本を一晩で読み終えたと誇らしげに語る人がいる。だが、内容について尋ねられると、あらすじは言えても、なぜその結末になったのか、作中人物の心がどこで揺れたのかは説明できないことがある。それは、文字を目で追う速さに、理解が追いついていないからである。速く読んだという満足感だけが残り、文章が投げかけた問いは、指の間からこぼれ落ちてしまう。\n一方、深く読むとは、単に時間をかけてゆっくり読むことではない。気になる一文の前で立ち止まり、書き手がなぜその言葉を選んだのかを考えたり、自分の経験と重ね合わせたりすることである。そうした読み方では、読み終えること自体が目的ではなくなる。むしろ、読みながら生まれた疑問こそが、次の思考への扉を開いてくれる。\nもちろん、速く読む技術そのものが悪いわけではない。新聞や報告書のように、必要な情報を素早く取り出すべき場面では、速さは確かに力になる。問題なのは、すべての文章を同じ速さで処理しようとすることである。味わうべき文章まで効率の物差しで測れば、言葉の陰影や、行間に潜むためらいは見落とされてしまう。読む速さを競うあまり、読むことの喜びそのものが痩せ細っていくこともある。\nでは、どうすればよいのか。まず、読む前に目的を確かめ、情報収集なのか、考えるきっかけがほしいのかによって、速さを使い分けることが大切だ。深く読みたい文章では、印象に残った箇所に印をつけ、あとで読み返す余裕を持ちたい。一度読んで分かったつもりにならず、二度目にこそ新たな発見があると考える姿勢が、理解を一段深めてくれる。\n速く読むことも、深く読むことも、どちらか一方だけが優れているのではない。大切なのは、文章に応じて自分の読み方を選び直すことである。速さに追われて読み流すのではなく、時には立ち止まる勇気を持つことが求められる。読むとは、文字を消費することではなく、言葉と向き合い、自分の考えを育てる営みなのではないだろうか。\n速く読むことに慣れすぎると、どうなるおそれがあると筆者は述べているか。",
+      "choices": [
+        "新聞や報告書の情報を素早く取り出せなくなる。",
+        "読む速さに比例して、考える深さも増していく。",
+        "文章の表面をなぞるだけで、内容に触れたつもりになってしまう。",
+        "見出しだけを読んでも、結論が正確に分かるようになる。"
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án ở đoạn 1 câu 3: しかし、速く読むことに慣れすぎると、文章の表面をなぞるだけで、内容に触れたつもりになってしまうのではないだろうか — quen đọc nhanh quá mức thì chỉ lướt trên bề mặt bài viết mà đã tưởng như chạm tới nội dung; và câu 4 chốt lại: 読む速さと、読んで考える深さとは、必ずしも比例しない — tốc độ đọc và chiều sâu suy nghĩ không nhất thiết tỉ lệ với nhau. Lựa chọn 1 ngược với đoạn 4 câu 2: với báo hay báo cáo cần lấy thông tin nhanh, tốc độ quả là sức mạnh — bài không nói đọc nhanh làm mất khả năng đó. Lựa chọn 2 ngược hẳn đoạn 1 câu 4 (必ずしも比例しない). Lựa chọn 4 bịa thêm: bài nói cách đọc đuổi theo tiêu đề tiện để thu thập thông tin (đoạn 1 câu 2), chứ không nói chỉ đọc tiêu đề là hiểu chính xác kết luận."
+    },
+    {
+      "level": "N1",
+      "section": "読解（長文）",
+      "question": "インターネットで文章を読むとき、私たちはつい、できるだけ速く読み終えようとしてしまう。見出しだけを追い、結論の部分へ急ぐ読み方は、限られた時間の中で多くの情報を集めるには便利である。しかし、速く読むことに慣れすぎると、文章の表面をなぞるだけで、内容に触れたつもりになってしまうのではないだろうか。読む速さと、読んで考える深さとは、必ずしも比例しないのである。\nたとえば、ある本を一晩で読み終えたと誇らしげに語る人がいる。だが、内容について尋ねられると、あらすじは言えても、なぜその結末になったのか、作中人物の心がどこで揺れたのかは説明できないことがある。それは、文字を目で追う速さに、理解が追いついていないからである。速く読んだという満足感だけが残り、文章が投げかけた問いは、指の間からこぼれ落ちてしまう。\n一方、深く読むとは、単に時間をかけてゆっくり読むことではない。気になる一文の前で立ち止まり、書き手がなぜその言葉を選んだのかを考えたり、自分の経験と重ね合わせたりすることである。そうした読み方では、読み終えること自体が目的ではなくなる。むしろ、読みながら生まれた疑問こそが、次の思考への扉を開いてくれる。\nもちろん、速く読む技術そのものが悪いわけではない。新聞や報告書のように、必要な情報を素早く取り出すべき場面では、速さは確かに力になる。問題なのは、すべての文章を同じ速さで処理しようとすることである。味わうべき文章まで効率の物差しで測れば、言葉の陰影や、行間に潜むためらいは見落とされてしまう。読む速さを競うあまり、読むことの喜びそのものが痩せ細っていくこともある。\nでは、どうすればよいのか。まず、読む前に目的を確かめ、情報収集なのか、考えるきっかけがほしいのかによって、速さを使い分けることが大切だ。深く読みたい文章では、印象に残った箇所に印をつけ、あとで読み返す余裕を持ちたい。一度読んで分かったつもりにならず、二度目にこそ新たな発見があると考える姿勢が、理解を一段深めてくれる。\n速く読むことも、深く読むことも、どちらか一方だけが優れているのではない。大切なのは、文章に応じて自分の読み方を選び直すことである。速さに追われて読み流すのではなく、時には立ち止まる勇気を持つことが求められる。読むとは、文字を消費することではなく、言葉と向き合い、自分の考えを育てる営みなのではないだろうか。\n筆者が「ある本を一晩で読み終えた人」の例を挙げた理由として、最も適当なものはどれか。",
+      "choices": [
+        "速く読み終えても、理解が追いつかず、内容を説明できないことがあることを示すため。",
+        "一晩で本を読み終えることが、理想的な読み方であることを示すため。",
+        "あらすじを覚えることが、本を読むうえで最も大切であることを示すため。",
+        "作中人物の心の動きは、誰にも説明できないものであることを示すため。"
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án ở đoạn 2 câu 2–3: あらすじは言えても、なぜその結末になったのか、作中人物の心がどこで揺れたのかは説明できないことがある。それは、文字を目で追う速さに、理解が追いついていないからである — kể được cốt truyện nhưng không giải thích được vì sao kết thúc như vậy hay lòng nhân vật dao động ở đâu, vì sự hiểu không theo kịp tốc độ mắt đuổi theo chữ. Lựa chọn 2 ngược với ý tác giả: ví dụ này chỉ ra cái bẫy của tốc độ, không ca ngợi nó. Lựa chọn 3 lấy chi tiết 'kể được cốt truyện' làm điều quan trọng nhất — bài không hề nói vậy, cốt truyện chỉ là thứ người đó còn nhớ được. Lựa chọn 4 tuyệt đối hóa thành 'không ai giải thích được' — bài chỉ nói người đọc quá nhanh thì không giải thích được."
+    },
+    {
+      "level": "N1",
+      "section": "読解（長文）",
+      "question": "インターネットで文章を読むとき、私たちはつい、できるだけ速く読み終えようとしてしまう。見出しだけを追い、結論の部分へ急ぐ読み方は、限られた時間の中で多くの情報を集めるには便利である。しかし、速く読むことに慣れすぎると、文章の表面をなぞるだけで、内容に触れたつもりになってしまうのではないだろうか。読む速さと、読んで考える深さとは、必ずしも比例しないのである。\nたとえば、ある本を一晩で読み終えたと誇らしげに語る人がいる。だが、内容について尋ねられると、あらすじは言えても、なぜその結末になったのか、作中人物の心がどこで揺れたのかは説明できないことがある。それは、文字を目で追う速さに、理解が追いついていないからである。速く読んだという満足感だけが残り、文章が投げかけた問いは、指の間からこぼれ落ちてしまう。\n一方、深く読むとは、単に時間をかけてゆっくり読むことではない。気になる一文の前で立ち止まり、書き手がなぜその言葉を選んだのかを考えたり、自分の経験と重ね合わせたりすることである。そうした読み方では、読み終えること自体が目的ではなくなる。むしろ、読みながら生まれた疑問こそが、次の思考への扉を開いてくれる。\nもちろん、速く読む技術そのものが悪いわけではない。新聞や報告書のように、必要な情報を素早く取り出すべき場面では、速さは確かに力になる。問題なのは、すべての文章を同じ速さで処理しようとすることである。味わうべき文章まで効率の物差しで測れば、言葉の陰影や、行間に潜むためらいは見落とされてしまう。読む速さを競うあまり、読むことの喜びそのものが痩せ細っていくこともある。\nでは、どうすればよいのか。まず、読む前に目的を確かめ、情報収集なのか、考えるきっかけがほしいのかによって、速さを使い分けることが大切だ。深く読みたい文章では、印象に残った箇所に印をつけ、あとで読み返す余裕を持ちたい。一度読んで分かったつもりにならず、二度目にこそ新たな発見があると考える姿勢が、理解を一段深めてくれる。\n速く読むことも、深く読むことも、どちらか一方だけが優れているのではない。大切なのは、文章に応じて自分の読み方を選び直すことである。速さに追われて読み流すのではなく、時には立ち止まる勇気を持つことが求められる。読むとは、文字を消費することではなく、言葉と向き合い、自分の考えを育てる営みなのではないだろうか。\n筆者によると、「深く読む」とはどのような読み方か。",
+      "choices": [
+        "時間をかけて、できるだけゆっくり読むこと。",
+        "読み終えることを目的として、最後まで読み通すこと。",
+        "見出しと結論だけを追って、情報を集めること。",
+        "気になる一文で立ち止まり、言葉の選び方や自分の経験と結びつけて考えること。"
+      ],
+      "answer": 3,
+      "explain_vi": "Đáp án ở đoạn 3 câu 1–2: 深く読むとは、単に時間をかけてゆっくり読むことではない。気になる一文の前で立ち止まり、書き手がなぜその言葉を選んだのかを考えたり、自分の経験と重ね合わせたりすることである — đọc sâu không đơn thuần là dành thời gian đọc thật chậm, mà là dừng lại trước một câu đáng chú ý, nghĩ xem vì sao người viết chọn từ đó, liên hệ với trải nghiệm của mình. Lựa chọn 1 là đúng điều tác giả phủ định ở câu 1 — bẫy lấy ý bị phủ định làm đáp án. Lựa chọn 2 ngược đoạn 3 câu 3: với cách đọc sâu, đọc cho xong tự nó không còn là mục đích. Lựa chọn 3 là cách đọc nhanh ở đoạn 1 câu 2, không phải đọc sâu."
+    },
+    {
+      "level": "N1",
+      "section": "読解（長文）",
+      "question": "インターネットで文章を読むとき、私たちはつい、できるだけ速く読み終えようとしてしまう。見出しだけを追い、結論の部分へ急ぐ読み方は、限られた時間の中で多くの情報を集めるには便利である。しかし、速く読むことに慣れすぎると、文章の表面をなぞるだけで、内容に触れたつもりになってしまうのではないだろうか。読む速さと、読んで考える深さとは、必ずしも比例しないのである。\nたとえば、ある本を一晩で読み終えたと誇らしげに語る人がいる。だが、内容について尋ねられると、あらすじは言えても、なぜその結末になったのか、作中人物の心がどこで揺れたのかは説明できないことがある。それは、文字を目で追う速さに、理解が追いついていないからである。速く読んだという満足感だけが残り、文章が投げかけた問いは、指の間からこぼれ落ちてしまう。\n一方、深く読むとは、単に時間をかけてゆっくり読むことではない。気になる一文の前で立ち止まり、書き手がなぜその言葉を選んだのかを考えたり、自分の経験と重ね合わせたりすることである。そうした読み方では、読み終えること自体が目的ではなくなる。むしろ、読みながら生まれた疑問こそが、次の思考への扉を開いてくれる。\nもちろん、速く読む技術そのものが悪いわけではない。新聞や報告書のように、必要な情報を素早く取り出すべき場面では、速さは確かに力になる。問題なのは、すべての文章を同じ速さで処理しようとすることである。味わうべき文章まで効率の物差しで測れば、言葉の陰影や、行間に潜むためらいは見落とされてしまう。読む速さを競うあまり、読むことの喜びそのものが痩せ細っていくこともある。\nでは、どうすればよいのか。まず、読む前に目的を確かめ、情報収集なのか、考えるきっかけがほしいのかによって、速さを使い分けることが大切だ。深く読みたい文章では、印象に残った箇所に印をつけ、あとで読み返す余裕を持ちたい。一度読んで分かったつもりにならず、二度目にこそ新たな発見があると考える姿勢が、理解を一段深めてくれる。\n速く読むことも、深く読むことも、どちらか一方だけが優れているのではない。大切なのは、文章に応じて自分の読み方を選び直すことである。速さに追われて読み流すのではなく、時には立ち止まる勇気を持つことが求められる。読むとは、文字を消費することではなく、言葉と向き合い、自分の考えを育てる営みなのではないだろうか。\n筆者が最も言いたいことは何か。",
+      "choices": [
+        "速く読む技術は、読む喜びを奪うので、身につけるべきではない。",
+        "速く読むことも深く読むことも優劣はなく、文章に応じて読み方を選び直すことが大切だ。",
+        "すべての文章は、同じ速さで丁寧に読むべきだ。",
+        "読む目的は情報収集であり、速さこそが力になる。"
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án ở đoạn 6 câu 1–2: 速く読むことも、深く読むことも、どちらか一方だけが優れているのではない。大切なのは、文章に応じて自分の読み方を選び直すことである — đọc nhanh hay đọc sâu không cách nào hơn hẳn, điều quan trọng là chọn lại cách đọc tùy theo bài viết; và câu 4 chốt lại: 読むとは、文字を消費することではなく、言葉と向き合い、自分の考えを育てる営みなのではないだろうか. Lựa chọn 1 ngược đoạn 4 câu 1–2: bản thân kỹ thuật đọc nhanh không xấu, với báo hay báo cáo tốc độ quả là sức mạnh — bẫy tuyệt đối hóa. Lựa chọn 3 ngược đoạn 4 câu 3: vấn đề chính là cố xử lý mọi bài viết bằng cùng một tốc độ. Lựa chọn 4 lấy một mặt đúng ở đoạn 4 câu 2 (tốc độ là sức mạnh khi cần thông tin) gán thành ý chính, trong khi kết luận thật ở đoạn 6 nói phải chọn cách đọc tùy bài viết — bẫy lấy ý đoạn giữa làm kết luận."
+    }
+  ],
+  "study": {
+    "passage_title": "「『速く読む』ことと『深く読む』こと」— Đọc nhanh và đọc sâu: không cách nào hơn hẳn, quan trọng là chọn lại cách đọc tùy theo bài viết",
+    "structure": "Tiểu luận dài 6 đoạn về hai cách đọc — đọc nhanh và đọc sâu — theo mạch nêu hiện tượng → ví dụ về cái bẫy của tốc độ → bản chất của việc đọc sâu → thừa nhận mặt tích cực của tốc độ và chỉ ra vấn đề thật → cách đối phó → kết luận. Đoạn 1 nêu hiện tượng: khi đọc bài viết trên internet, chúng ta thường vô thức cố đọc xong càng nhanh càng tốt; cách đọc chỉ đuổi theo tiêu đề rồi vội tới phần kết luận rất tiện để thu thập nhiều thông tin trong thời gian hạn chế; thế nhưng, nếu quen với việc đọc nhanh quá mức, chẳng phải ta chỉ lướt trên bề mặt bài viết mà đã tưởng như mình chạm tới nội dung hay sao; tốc độ đọc và chiều sâu của việc suy nghĩ sau khi đọc không nhất thiết tỉ lệ với nhau. Đoạn 2 lấy ví dụ: ví dụ, có người tự hào kể rằng mình đã đọc xong một cuốn sách nào đó trong một đêm; thế nhưng, khi được hỏi về nội dung, có khi người đó kể được cốt truyện nhưng lại không giải thích được vì sao lại dẫn tới kết thúc đó, hay lòng của nhân vật trong truyện đã dao động ở chỗ nào; đó là vì sự hiểu không theo kịp tốc độ mắt đuổi theo chữ; chỉ còn lại cảm giác thỏa mãn rằng mình đã đọc nhanh, còn câu hỏi mà bài viết đặt ra thì tuột khỏi kẽ ngón tay. Đoạn 3 chuyển sang mặt còn lại: mặt khác, đọc sâu không đơn thuần là dành thời gian để đọc thật chậm; đó là việc dừng lại trước một câu đáng chú ý, nghĩ xem vì sao người viết lại chọn từ đó, hay liên hệ với trải nghiệm của chính mình; với cách đọc như vậy, việc đọc cho xong tự nó không còn là mục đích nữa; ngược lại, chính câu hỏi nảy sinh trong lúc đọc mới mở ra cánh cửa dẫn tới suy nghĩ tiếp theo. Đoạn 4 thừa nhận mặt tích cực trước khi chỉ ra vấn đề thật: dĩ nhiên, bản thân kỹ thuật đọc nhanh không phải là điều xấu; trong những tình huống cần lấy thông tin cần thiết ra một cách nhanh chóng như báo hay báo cáo, tốc độ quả thật trở thành sức mạnh; vấn đề là ở chỗ cố xử lý mọi bài viết bằng cùng một tốc độ; nếu đo cả những bài viết đáng để thưởng thức bằng thước đo hiệu quả, thì sắc thái của từ ngữ và sự ngập ngừng ẩn giữa các dòng sẽ bị bỏ sót; chạy đua về tốc độ đọc quá mức, chính niềm vui của việc đọc cũng có thể héo mòn đi. Đoạn 5 chuyển sang cách đối phó: vậy thì, nên làm thế nào? Trước hết, cần xác nhận mục đích trước khi đọc, và tùy theo đó là thu thập thông tin hay là muốn có chất xúc tác để suy nghĩ mà dùng tốc độ khác nhau; với bài viết muốn đọc sâu, hãy đánh dấu vào chỗ còn đọng lại ấn tượng và chừa ra sự dư dả để đọc lại sau; thái độ cho rằng chính ở lần đọc thứ hai mới có phát hiện mới, thay vì tưởng như đã hiểu ngay sau một lần đọc, sẽ làm cho sự hiểu sâu thêm một bậc. Đoạn 6 kết luận: đọc nhanh cũng vậy, đọc sâu cũng vậy, không phải chỉ một trong hai cách là ưu việt hơn; điều quan trọng là chọn lại cách đọc của mình tùy theo bài viết; không bị tốc độ đuổi theo mà đọc lướt qua, mà đôi khi cần có dũng khí để dừng lại; đọc, chẳng phải không phải là việc tiêu thụ chữ, mà là việc đối diện với ngôn từ và nuôi dưỡng suy nghĩ của chính mình hay sao.",
+    "sentence_pairs": [
+      {
+        "para": 1,
+        "no": 1,
+        "ja": "インターネットで{文章|ぶんしょう}を{読|よ}むとき、{私|わたくし}たちはつい、できるだけ{速|はや}く{読|よ}み{終|お}えようとしてしまう。",
+        "vi": "Khi đọc bài viết trên internet, chúng ta thường vô thức cố đọc xong càng nhanh càng tốt."
+      },
+      {
+        "para": 1,
+        "no": 2,
+        "ja": "{見出|みだ}しだけを{追|お}い、{結論|けつろん}の{部分|ぶぶん}へ{急|いそ}ぐ{読|よ}み{方|かた}は、{限|かぎ}られた{時間|じかん}の{中|なか}で{多|おお}くの{情報|じょうほう}を{集|あつ}めるには{便利|べんり}である。",
+        "vi": "Cách đọc chỉ đuổi theo tiêu đề rồi vội tới phần kết luận rất tiện để thu thập nhiều thông tin trong thời gian hạn chế."
+      },
+      {
+        "para": 1,
+        "no": 3,
+        "ja": "しかし、{速|はや}く{読|よ}むことに{慣|な}れすぎると、{文章|ぶんしょう}の{表面|ひょうめん}をなぞるだけで、{内容|ないよう}に{触|ふ}れたつもりになってしまうのではないだろうか。",
+        "vi": "Thế nhưng, nếu quen với việc đọc nhanh quá mức, chẳng phải ta chỉ lướt trên bề mặt bài viết mà đã tưởng như mình chạm tới nội dung hay sao."
+      },
+      {
+        "para": 1,
+        "no": 4,
+        "ja": "{読|よ}む{速|はや}さと、{読|よ}んで{考|かんが}える{深|ふか}さとは、{必|かなら}ずしも{比例|ひれい}しないのである。",
+        "vi": "Tốc độ đọc và chiều sâu của việc suy nghĩ sau khi đọc không nhất thiết tỉ lệ với nhau."
+      },
+      {
+        "para": 2,
+        "no": 1,
+        "ja": "たとえば、ある{本|ほん}を{一|いち}{晩|ばん}で{読|よ}み{終|お}えたと{誇|ほこ}らしげに{語|かた}る{人|ひと}がいる。",
+        "vi": "Ví dụ, có người tự hào kể rằng mình đã đọc xong một cuốn sách nào đó trong một đêm."
+      },
+      {
+        "para": 2,
+        "no": 2,
+        "ja": "だが、{内容|ないよう}について{尋|たず}ねられると、あらすじは{言|い}えても、なぜその{結末|けつまつ}になったのか、{作中|さくちゅう}{人物|じんぶつ}の{心|こころ}がどこで{揺|ゆ}れたのかは{説明|せつめい}できないことがある。",
+        "vi": "Thế nhưng, khi được hỏi về nội dung, có khi người đó kể được cốt truyện nhưng lại không giải thích được vì sao lại dẫn tới kết thúc đó, hay lòng của nhân vật trong truyện đã dao động ở chỗ nào."
+      },
+      {
+        "para": 2,
+        "no": 3,
+        "ja": "それは、{文字|もじ}を{目|め}で{追|お}う{速|はや}さに、{理解|りかい}が{追|お}いついていないからである。",
+        "vi": "Đó là vì sự hiểu không theo kịp tốc độ mắt đuổi theo chữ."
+      },
+      {
+        "para": 2,
+        "no": 4,
+        "ja": "{速|はや}く{読|よ}んだという{満足|まんぞく}{感|かん}だけが{残|のこ}り、{文章|ぶんしょう}が{投|な}げかけた{問|と}いは、{指|ゆび}の{間|あいだ}からこぼれ{落|お}ちてしまう。",
+        "vi": "Chỉ còn lại cảm giác thỏa mãn rằng mình đã đọc nhanh, còn câu hỏi mà bài viết đặt ra thì tuột khỏi kẽ ngón tay."
+      },
+      {
+        "para": 3,
+        "no": 1,
+        "ja": "{一方|いっぽう}、{深|ふか}く{読|よ}むとは、{単|たん}に{時間|じかん}をかけてゆっくり{読|よ}むことではない。",
+        "vi": "Mặt khác, đọc sâu không đơn thuần là dành thời gian để đọc thật chậm."
+      },
+      {
+        "para": 3,
+        "no": 2,
+        "ja": "{気|き}になる{一|いっ}{文|ぶん}の{前|まえ}で{立|た}ち{止|ちど}まり、{書|か}き{手|きて}がなぜその{言葉|ことば}を{選|えら}んだのかを{考|かんが}えたり、{自分|じぶん}の{経験|けいけん}と{重|かさ}ね{合|ねあ}わせたりすることである。",
+        "vi": "Đó là việc dừng lại trước một câu đáng chú ý, nghĩ xem vì sao người viết lại chọn từ đó, hay liên hệ với trải nghiệm của chính mình."
+      },
+      {
+        "para": 3,
+        "no": 3,
+        "ja": "そうした{読|よ}み{方|かた}では、{読|よ}み{終|お}えること{自体|じたい}が{目的|もくてき}ではなくなる。",
+        "vi": "Với cách đọc như vậy, việc đọc cho xong tự nó không còn là mục đích nữa."
+      },
+      {
+        "para": 3,
+        "no": 4,
+        "ja": "むしろ、{読|よ}みながら{生|う}まれた{疑問|ぎもん}こそが、{次|つぎ}の{思考|しこう}への{扉|とびら}を{開|ひら}いてくれる。",
+        "vi": "Ngược lại, chính câu hỏi nảy sinh trong lúc đọc mới mở ra cánh cửa dẫn tới suy nghĩ tiếp theo."
+      },
+      {
+        "para": 4,
+        "no": 1,
+        "ja": "もちろん、{速|はや}く{読|よ}む{技術|ぎじゅつ}そのものが{悪|わる}いわけではない。",
+        "vi": "Dĩ nhiên, bản thân kỹ thuật đọc nhanh không phải là điều xấu."
+      },
+      {
+        "para": 4,
+        "no": 2,
+        "ja": "{新聞|しんぶん}や{報告|ほうこく}{書|しょ}のように、{必要|ひつよう}な{情報|じょうほう}を{素早|すばや}く{取|と}り{出|りだ}すべき{場面|ばめん}では、{速|はや}さは{確|たし}かに{力|ちから}になる。",
+        "vi": "Trong những tình huống cần lấy thông tin cần thiết ra một cách nhanh chóng như báo hay báo cáo, tốc độ quả thật trở thành sức mạnh."
+      },
+      {
+        "para": 4,
+        "no": 3,
+        "ja": "{問題|もんだい}なのは、すべての{文章|ぶんしょう}を{同|おな}じ{速|はや}さで{処理|しょり}しようとすることである。",
+        "vi": "Vấn đề là ở chỗ cố xử lý mọi bài viết bằng cùng một tốc độ."
+      },
+      {
+        "para": 4,
+        "no": 4,
+        "ja": "{味|あじ}わうべき{文章|ぶんしょう}まで{効率|こうりつ}の{物差|ものさ}しで{測|はか}れば、{言葉|ことば}の{陰影|いんえい}や、{行間|ぎょうかん}に{潜|ひそ}むためらいは{見落|みお}とされてしまう。",
+        "vi": "Nếu đo cả những bài viết đáng để thưởng thức bằng thước đo hiệu quả, thì sắc thái của từ ngữ và sự ngập ngừng ẩn giữa các dòng sẽ bị bỏ sót."
+      },
+      {
+        "para": 4,
+        "no": 5,
+        "ja": "{読|よ}む{速|はや}さを{競|きそ}うあまり、{読|よ}むことの{喜|よろこ}びそのものが{痩|や}せ{細|せほそ}っていくこともある。",
+        "vi": "Chạy đua về tốc độ đọc quá mức, chính niềm vui của việc đọc cũng có thể héo mòn đi."
+      },
+      {
+        "para": 5,
+        "no": 1,
+        "ja": "では、どうすればよいのか。",
+        "vi": "Vậy thì, nên làm thế nào?"
+      },
+      {
+        "para": 5,
+        "no": 2,
+        "ja": "まず、{読|よ}む{前|まえ}に{目的|もくてき}を{確|たし}かめ、{情報|じょうほう}{収集|しゅうしゅう}なのか、{考|かんが}えるきっかけがほしいのかによって、{速|はや}さを{使|つか}い{分|いわ}けることが{大切|たいせつ}だ。",
+        "vi": "Trước hết, cần xác nhận mục đích trước khi đọc, và tùy theo đó là thu thập thông tin hay là muốn có chất xúc tác để suy nghĩ mà dùng tốc độ khác nhau."
+      },
+      {
+        "para": 5,
+        "no": 3,
+        "ja": "{深|ふか}く{読|よ}みたい{文章|ぶんしょう}では、{印象|いんしょう}に{残|のこ}った{箇所|かしょ}に{印|しるし}をつけ、あとで{読|よ}み{返|みかえ}す{余裕|よゆう}を{持|も}ちたい。",
+        "vi": "Với bài viết muốn đọc sâu, hãy đánh dấu vào chỗ còn đọng lại ấn tượng và chừa ra sự dư dả để đọc lại sau."
+      },
+      {
+        "para": 5,
+        "no": 4,
+        "ja": "{一|いち}{度|ど}{読|よ}んで{分|わ}かったつもりにならず、{二|に}{度|ど}{目|め}にこそ{新|あら}たな{発見|はっけん}があると{考|かんが}える{姿勢|しせい}が、{理解|りかい}を{一段|いちだん}{深|ふか}めてくれる。",
+        "vi": "Thái độ cho rằng chính ở lần đọc thứ hai mới có phát hiện mới, thay vì tưởng như đã hiểu ngay sau một lần đọc, sẽ làm cho sự hiểu sâu thêm một bậc."
+      },
+      {
+        "para": 6,
+        "no": 1,
+        "ja": "{速|はや}く{読|よ}むことも、{深|ふか}く{読|よ}むことも、どちらか{一方|いっぽう}だけが{優|すぐ}れているのではない。",
+        "vi": "Đọc nhanh cũng vậy, đọc sâu cũng vậy, không phải chỉ một trong hai cách là ưu việt hơn."
+      },
+      {
+        "para": 6,
+        "no": 2,
+        "ja": "{大切|たいせつ}なのは、{文章|ぶんしょう}に{応|おう}じて{自分|じぶん}の{読|よ}み{方|かた}を{選|えら}び{直|びなお}すことである。",
+        "vi": "Điều quan trọng là chọn lại cách đọc của mình tùy theo bài viết."
+      },
+      {
+        "para": 6,
+        "no": 3,
+        "ja": "{速|はや}さに{追|お}われて{読|よ}み{流|みなが}すのではなく、{時|とき}には{立|た}ち{止|ちど}まる{勇気|ゆうき}を{持|も}つことが{求|もと}められる。",
+        "vi": "Không bị tốc độ đuổi theo mà đọc lướt qua, mà đôi khi cần có dũng khí để dừng lại."
+      },
+      {
+        "para": 6,
+        "no": 4,
+        "ja": "{読|よ}むとは、{文字|もじ}を{消費|しょうひ}することではなく、{言葉|ことば}と{向|む}き{合|きあ}い、{自分|じぶん}の{考|かんが}えを{育|そだ}てる{営|いとな}みなのではないだろうか。",
+        "vi": "Đọc, chẳng phải không phải là việc tiêu thụ chữ, mà là việc đối diện với ngôn từ và nuôi dưỡng suy nghĩ của chính mình hay sao."
+      }
+    ],
+    "answer_key": "③①④②",
+    "per_question": [
+      {
+        "q": 1,
+        "answer": 2,
+        "locator": "Đ1③④",
+        "options": [
+          {
+            "text": "新聞や報告書の情報を素早く取り出せなくなる。",
+            "verdict": "SAI",
+            "reason": "Ngược với đoạn 4 câu 2: 新聞や報告書のように、必要な情報を素早く取り出すべき場面では、速さは確かに力になる — với báo hay báo cáo cần lấy thông tin nhanh, tốc độ quả là sức mạnh. Bài cảnh báo việc quen đọc nhanh quá mức khiến ta chỉ lướt bề mặt, chứ không nói nó làm mất khả năng lấy thông tin nhanh. Bẫy đảo ngược."
+          },
+          {
+            "text": "読む速さに比例して、考える深さも増していく。",
+            "verdict": "SAI",
+            "reason": "Ngược hẳn đoạn 1 câu 4: 読む速さと、読んで考える深さとは、必ずしも比例しないのである — tốc độ đọc và chiều sâu suy nghĩ không nhất thiết tỉ lệ với nhau. Lựa chọn này bỏ mất 必ずしも〜ない và biến thành khẳng định tỉ lệ thuận. Bẫy bỏ phủ định một phần."
+          },
+          {
+            "text": "文章の表面をなぞるだけで、内容に触れたつもりになってしまう。",
+            "verdict": "ĐÚNG",
+            "reason": "Trùng khớp đoạn 1 câu 3: しかし、速く読むことに慣れすぎると、文章の表面をなぞるだけで、内容に触れたつもりになってしまうのではないだろうか — quen đọc nhanh quá mức thì chỉ lướt trên bề mặt bài viết mà đã tưởng như chạm tới nội dung. Đây chính là nguy cơ tác giả nêu."
+          },
+          {
+            "text": "見出しだけを読んでも、結論が正確に分かるようになる。",
+            "verdict": "SAI",
+            "reason": "Không có trong bài: đoạn 1 câu 2 chỉ nói cách đọc đuổi theo tiêu đề rồi vội tới phần kết luận thì tiện để thu thập nhiều thông tin (多くの情報を集めるには便利である), chứ không nói chỉ đọc tiêu đề là hiểu chính xác kết luận. Bẫy phóng đại một ý đúng thành khẳng định mạnh hơn."
+          }
+        ]
+      },
+      {
+        "q": 2,
+        "answer": 0,
+        "locator": "Đ2②③",
+        "options": [
+          {
+            "text": "速く読み終えても、理解が追いつかず、内容を説明できないことがあることを示すため。",
+            "verdict": "ĐÚNG",
+            "reason": "Trùng khớp đoạn 2 câu 2–3: あらすじは言えても、なぜその結末になったのか、作中人物の心がどこで揺れたのかは説明できないことがある。それは、文字を目で追う速さに、理解が追いついていないからである — kể được cốt truyện nhưng không giải thích được vì sao kết thúc như vậy, vì sự hiểu không theo kịp tốc độ mắt đuổi theo chữ."
+          },
+          {
+            "text": "一晩で本を読み終えることが、理想的な読み方であることを示すため。",
+            "verdict": "SAI",
+            "reason": "Ngược với ý tác giả: ví dụ này được đưa ra để chỉ ra cái bẫy của tốc độ — chỉ còn lại cảm giác thỏa mãn 'đã đọc nhanh' còn câu hỏi bài viết đặt ra thì tuột khỏi kẽ ngón tay (đoạn 2 câu 4: 速く読んだという満足感だけが残り、文章が投げかけた問いは、指の間からこぼれ落ちてしまう). Bẫy đảo ngược ý tác giả."
+          },
+          {
+            "text": "あらすじを覚えることが、本を読むうえで最も大切であることを示すため。",
+            "verdict": "SAI",
+            "reason": "Lấy chi tiết ví dụ làm quy luật: 'kể được cốt truyện' (あらすじは言えても) chỉ là thứ người đọc nhanh còn nhớ được, đối lập với phần không giải thích được; bài không hề nói nhớ cốt truyện là điều quan trọng nhất khi đọc sách. Bẫy biến ví dụ thành kết luận chung."
+          },
+          {
+            "text": "作中人物の心の動きは、誰にも説明できないものであることを示すため。",
+            "verdict": "SAI",
+            "reason": "Tuyệt đối hóa: bài chỉ nói người đọc quá nhanh thì có khi không giải thích được lòng nhân vật dao động ở đâu (説明できないことがある — 'có khi'), chứ không nói điều đó là thứ không ai giải thích được. Bẫy biến 'có khi' thành 'không ai'."
+          }
+        ]
+      },
+      {
+        "q": 3,
+        "answer": 3,
+        "locator": "Đ3①②",
+        "options": [
+          {
+            "text": "時間をかけて、できるだけゆっくり読むこと。",
+            "verdict": "SAI",
+            "reason": "Đúng điều tác giả phủ định ở đoạn 3 câu 1: 深く読むとは、単に時間をかけてゆっくり読むことではない — đọc sâu không đơn thuần là dành thời gian đọc thật chậm. Lựa chọn này nghe hợp lý nhưng đồng nhất 'sâu' với 'chậm'. Bẫy lấy ý bị phủ định làm đáp án."
+          },
+          {
+            "text": "読み終えることを目的として、最後まで読み通すこと。",
+            "verdict": "SAI",
+            "reason": "Ngược với đoạn 3 câu 3: そうした読み方では、読み終えること自体が目的ではなくなる — với cách đọc sâu, việc đọc cho xong tự nó không còn là mục đích nữa. Bẫy đảo ngược."
+          },
+          {
+            "text": "見出しと結論だけを追って、情報を集めること。",
+            "verdict": "SAI",
+            "reason": "Đây là cách đọc nhanh ở đoạn 1 câu 2 (見出しだけを追い、結論の部分へ急ぐ読み方), tiện để thu thập thông tin, không phải 'đọc sâu' mà đoạn 3 định nghĩa. Bẫy trộn hai khái niệm đối lập trong bài."
+          },
+          {
+            "text": "気になる一文で立ち止まり、言葉の選び方や自分の経験と結びつけて考えること。",
+            "verdict": "ĐÚNG",
+            "reason": "Trùng khớp đoạn 3 câu 2: 気になる一文の前で立ち止まり、書き手がなぜその言葉を選んだのかを考えたり、自分の経験と重ね合わせたりすることである — dừng lại trước một câu đáng chú ý, nghĩ xem vì sao người viết chọn từ đó, liên hệ với trải nghiệm của chính mình."
+          }
+        ]
+      },
+      {
+        "q": 4,
+        "answer": 1,
+        "locator": "Đ6①②④",
+        "options": [
+          {
+            "text": "速く読む技術は、読む喜びを奪うので、身につけるべきではない。",
+            "verdict": "SAI",
+            "reason": "Ngược với đoạn 4 câu 1–2: もちろん、速く読む技術そのものが悪いわけではない — bản thân kỹ thuật đọc nhanh không phải điều xấu; với báo hay báo cáo, tốc độ quả là sức mạnh. Bài chỉ nói chạy đua tốc độ quá mức thì niềm vui đọc có thể héo mòn (đoạn 4 câu 5, 〜こともある — 'có khi'). Bẫy tuyệt đối hóa một ý có điều kiện thành lệnh cấm."
+          },
+          {
+            "text": "速く読むことも深く読むことも優劣はなく、文章に応じて読み方を選び直すことが大切だ。",
+            "verdict": "ĐÚNG",
+            "reason": "Trùng khớp đoạn 6 câu 1–2: 速く読むことも、深く読むことも、どちらか一方だけが優れているのではない。大切なのは、文章に応じて自分の読み方を選び直すことである — không cách nào hơn hẳn, điều quan trọng là chọn lại cách đọc tùy theo bài viết. Đây là kết luận cuối cùng của tác giả."
+          },
+          {
+            "text": "すべての文章は、同じ速さで丁寧に読むべきだ。",
+            "verdict": "SAI",
+            "reason": "Ngược với đoạn 4 câu 3: 問題なのは、すべての文章を同じ速さで処理しようとすることである — vấn đề chính là cố xử lý mọi bài viết bằng cùng một tốc độ. Thêm 丁寧に cũng không cứu được lựa chọn này, vì tác giả chủ trương thay đổi tốc độ tùy bài viết và mục đích (đoạn 5 câu 2, đoạn 6 câu 2). Bẫy đảo ngược."
+          },
+          {
+            "text": "読む目的は情報収集であり、速さこそが力になる。",
+            "verdict": "SAI",
+            "reason": "Lấy một mặt đúng ở đoạn giữa làm ý chính: đoạn 4 câu 2 nói tốc độ là sức mạnh khi cần lấy thông tin từ báo hay báo cáo, nhưng đoạn 5 câu 2 phân biệt rõ hai mục đích — thu thập thông tin hay muốn chất xúc tác để suy nghĩ — và kết luận ở đoạn 6 là chọn cách đọc tùy bài viết, đọc là đối diện với ngôn từ và nuôi dưỡng suy nghĩ. Bẫy lấy ý đoạn giữa gán thành điều tác giả muốn nói nhất."
+          }
+        ]
+      }
+    ],
+    "vocab": [
+      {
+        "word": "{見出|みだ}し",
+        "reading": "みだし",
+        "hanviet": "Kiến Xuất",
+        "vi": "tiêu đề, dòng tít (chỉ đuổi theo 見出し rồi vội tới phần kết luận)"
+      },
+      {
+        "word": "なぞる",
+        "reading": "なぞる",
+        "hanviet": "—",
+        "vi": "lướt theo, lần theo bề mặt (chỉ 表面をなぞる — lướt trên bề mặt bài viết)"
+      },
+      {
+        "word": "{比例|ひれい}",
+        "reading": "ひれい",
+        "hanviet": "Tỉ Lệ",
+        "vi": "sự tỉ lệ (tốc độ đọc và chiều sâu suy nghĩ không nhất thiết 比例しない)"
+      },
+      {
+        "word": "{誇|ほこ}らしげ",
+        "reading": "ほこらしげ",
+        "hanviet": "Khoa",
+        "vi": "vẻ tự hào, hãnh diện (誇らしげに語る: kể một cách tự hào)"
+      },
+      {
+        "word": "あらすじ",
+        "reading": "あらすじ",
+        "hanviet": "—",
+        "vi": "cốt truyện, tóm tắt nội dung (kể được あらすじ nhưng không giải thích được kết thúc)"
+      },
+      {
+        "word": "{結末|けつまつ}",
+        "reading": "けつまつ",
+        "hanviet": "Kết Mạt",
+        "vi": "kết thúc, đoạn kết (vì sao lại dẫn tới 結末 đó)"
+      },
+      {
+        "word": "{追|お}いつく",
+        "reading": "おいつく",
+        "hanviet": "Truy",
+        "vi": "đuổi kịp, theo kịp (sự hiểu không 追いついていない tốc độ mắt đuổi theo chữ)"
+      },
+      {
+        "word": "{満足|まんぞく}{感|かん}",
+        "reading": "まんぞくかん",
+        "hanviet": "Mãn Túc Cảm",
+        "vi": "cảm giác thỏa mãn (chỉ còn lại 満足感 rằng mình đã đọc nhanh)"
+      },
+      {
+        "word": "{陰影|いんえい}",
+        "reading": "いんえい",
+        "hanviet": "Âm Ảnh",
+        "vi": "sắc thái, bóng mờ tinh tế (言葉の陰影: sắc thái của từ ngữ bị bỏ sót khi đo bằng thước đo hiệu quả)"
+      },
+      {
+        "word": "{行間|ぎょうかん}",
+        "reading": "ぎょうかん",
+        "hanviet": "Hành Gian",
+        "vi": "khoảng giữa các dòng (行間に潜むためらい: sự ngập ngừng ẩn giữa các dòng)"
+      },
+      {
+        "word": "{痩|や}せ{細|せほそ}る",
+        "reading": "やせほそる",
+        "hanviet": "Sấu Tế",
+        "vi": "héo mòn, gầy mòn đi (chính niềm vui đọc cũng có thể 痩せ細っていく)"
+      },
+      {
+        "word": "{営|いとな}み",
+        "reading": "いとなみ",
+        "hanviet": "Doanh",
+        "vi": "hoạt động, việc làm thường xuyên (đọc là 営み đối diện với ngôn từ và nuôi dưỡng suy nghĩ)"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "〜てしまう",
+        "vi": "…mất / …luôn (việc xảy ra ngoài ý muốn: tưởng như đã chạm tới nội dung; câu hỏi bài viết đặt ra tuột khỏi kẽ ngón tay)",
+        "in_text": "しかし、速く読むことに慣れすぎると、文章の表面をなぞるだけで、内容に触れたつもりになってしまうのではないだろうか。"
+      },
+      {
+        "pattern": "〜のではないだろうか",
+        "vi": "chẳng phải là… hay sao / phải chăng… (câu hỏi tu từ đưa ra nghi vấn hoặc kết luận một cách mềm mỏng: cái bẫy của việc đọc nhanh; đọc là nuôi dưỡng suy nghĩ)",
+        "in_text": "読むとは、文字を消費することではなく、言葉と向き合い、自分の考えを育てる営みなのではないだろうか。"
+      },
+      {
+        "pattern": "〜わけではない",
+        "vi": "không phải là… / không hẳn là… (phủ định một phần, không phủ định toàn bộ: bản thân kỹ thuật đọc nhanh không phải là điều xấu)",
+        "in_text": "もちろん、速く読む技術そのものが悪いわけではない。"
+      },
+      {
+        "pattern": "〜あまり",
+        "vi": "vì quá… mà… (nguyên nhân do làm một việc quá mức, dẫn đến kết quả không mong muốn: chạy đua tốc độ đọc quá mức thì niềm vui đọc héo mòn)",
+        "in_text": "読む速さを競うあまり、読むことの喜びそのものが痩せ細っていくこともある。"
+      },
+      {
+        "pattern": "〜に応じて",
+        "vi": "tùy theo… / ứng với… (thay đổi cách làm cho khớp với đối tượng: chọn lại cách đọc tùy theo bài viết)",
+        "in_text": "大切なのは、文章に応じて自分の読み方を選び直すことである。"
+      }
+    ],
+    "compare": [
+      {
+        "pattern": "Nhóm 'không hẳn / không phải là': 〜とは限らない / 〜わけではない / 〜のではない",
+        "rows": [
+          {
+            "form": "〜とは限らない",
+            "join": "V普通形 / N + とは限らない",
+            "vi": "không nhất thiết là… / chưa chắc đã…",
+            "diff": "Phủ định tính TẤT YẾU: điều đó có thể đúng trong nhiều trường hợp, nhưng không phải lúc nào cũng đúng, vẫn có ngoại lệ. Trong bài, ý này xuất hiện dưới dạng 必ずしも比例しない — đọc nhanh không nhất thiết đi kèm hiểu sâu. Khác với 〜わけではない (phủ định một cách hiểu cụ thể, thường để đính chính) và 〜のではない (phủ định thẳng một mệnh đề), 〜とは限らない nhấn mạnh 'chưa chắc', để ngỏ khả năng ngược lại.",
+            "example_ja": "{速|はや}く{読|よ}めるからといって、{深|ふか}く{理解|りかい}できているとは{限|かぎ}らない。",
+            "example_vi": "Đọc nhanh được không có nghĩa là nhất thiết đã hiểu sâu."
+          },
+          {
+            "form": "〜わけではない",
+            "join": "V普通形 / Nな + わけではない",
+            "vi": "không phải là… / không hẳn là…",
+            "diff": "Phủ định MỘT PHẦN để đính chính cách hiểu quá đà: không phải là hoàn toàn như vậy, vẫn còn mặt khác. Trong bài: 速く読む技術そのものが悪いわけではない — bản thân kỹ thuật đọc nhanh không phải là điều xấu (chỉ khi dùng sai chỗ mới thành vấn đề). Khác với 〜とは限らない (chưa chắc, có ngoại lệ) và 〜のではない (phủ định thẳng), 〜わけではない thường đi sau もちろん hay một sự thừa nhận, để giữ lại phần đúng của ý vừa nói.",
+            "example_ja": "{速|はや}く{読|よ}むこと{自体|じたい}が{悪|わる}いわけではなく、{場面|ばめん}に{合|あ}わない{速|はや}さが{問題|もんだい}なのだ。",
+            "example_vi": "Bản thân việc đọc nhanh không phải là điều xấu, vấn đề là tốc độ không hợp với tình huống."
+          },
+          {
+            "form": "〜のではない",
+            "join": "V普通形 / Nな + のではない",
+            "vi": "không phải là… (phủ định thẳng)",
+            "diff": "Phủ định THẲNG một mệnh đề, thường để sửa lại định nghĩa hay kết luận: 深く読むとは、単にゆっくり読むことではない — đọc sâu không phải là đọc thật chậm. Khác với 〜わけではない (phủ định mềm, một phần) và 〜とは限らない (chưa chắc), 〜のではない dứt khoát hơn, hay đi thành cặp 〜のではなく、〜だ để đối lập hai định nghĩa.",
+            "example_ja": "{深|ふか}く{読|よ}むとは、{時間|じかん}をかけることではなく、{立|た}ち{止|ちど}まって{考|かんが}えることである。",
+            "example_vi": "Đọc sâu không phải là dành nhiều thời gian, mà là dừng lại để suy nghĩ."
+          }
+        ]
+      },
+      {
+        "pattern": "Nhóm 'tùy theo / theo đúng': 〜に応じて / 〜に即して / 〜に沿って",
+        "rows": [
+          {
+            "form": "〜に応じて",
+            "join": "N + に応じて",
+            "vi": "tùy theo… / ứng với…",
+            "diff": "Thay đổi cách làm cho KHỚP VỚI sự khác nhau của đối tượng: đối tượng khác nhau thì cách xử lý cũng khác nhau. Trong bài: 文章に応じて自分の読み方を選び直す — chọn lại cách đọc tùy theo bài viết. Khác với 〜に即して (bám sát thực tế, tình hình cụ thể) và 〜に沿って (đi theo một đường hướng, kế hoạch đã định sẵn), 〜に応じて nhấn mạnh tính LINH HOẠT tương ứng từng trường hợp.",
+            "example_ja": "{読|よ}む{目的|もくてき}に{応|おう}じて、{速|はや}さを{変|か}えることが{大切|たいせつ}だ。",
+            "example_vi": "Điều quan trọng là thay đổi tốc độ đọc tùy theo mục đích đọc."
+          },
+          {
+            "form": "〜に即して",
+            "join": "N + に即して",
+            "vi": "dựa sát vào… / theo đúng thực tế…",
+            "diff": "Bám sát THỰC TẾ, tình hình cụ thể để phán đoán hay hành động, không dựa trên lý thuyết suông: 現状に即して考える — nghĩ dựa sát vào tình hình hiện tại. Khác với 〜に応じて (thay đổi linh hoạt theo từng đối tượng) và 〜に沿って (theo đường hướng có sẵn), 〜に即して nhấn mạnh 'không xa rời thực tế', hay dùng trong văn viết trang trọng với các từ như 現実・実情・事実.",
+            "example_ja": "{自分|じぶん}の{理解|りかい}の{程度|ていど}に{即|そく}して、{読|よ}み{返|みかえ}す{箇所|かしょ}を{決|き}めたい。",
+            "example_vi": "Tôi muốn quyết định chỗ cần đọc lại dựa sát vào mức độ hiểu của chính mình."
+          },
+          {
+            "form": "〜に沿って",
+            "join": "N + に沿って",
+            "vi": "theo… / dọc theo… (đường hướng, kế hoạch)",
+            "diff": "Đi theo một ĐƯỜNG HƯỚNG, kế hoạch hay nguyên tắc đã định sẵn, không chệch ra ngoài: 計画に沿って進める — tiến hành theo kế hoạch. Khác với 〜に応じて (linh hoạt thay đổi theo đối tượng) và 〜に即して (bám sát thực tế), 〜に沿って nhấn mạnh tính TUÂN THEO một tuyến đã vẽ sẵn, gốc là nghĩa đen 'dọc theo bờ sông, con đường'.",
+            "example_ja": "あらかじめ{決|き}めた{計画|けいかく}に{沿|そ}って、{毎晩|まいばん}{少|すこ}しずつ{読|よ}み{進|みすす}めている。",
+            "example_vi": "Tôi đang đọc dần mỗi tối theo đúng kế hoạch đã định trước."
+          }
+        ]
+      }
+    ]
+  }
+}
