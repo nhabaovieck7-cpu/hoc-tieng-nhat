@@ -1,0 +1,364 @@
+{
+  "lesson": 59,
+  "topic": "Lần đầu tự đi khám răng ở nha khoa Nhật（歯医者デビュー)",
+  "summary": "Bối cảnh: một buổi chiều ngày thường, 拓海 lần đầu tự đi khám răng ở một phòng khám nha khoa gần ga ở Nhật cùng 莉子 đi theo cho đỡ lo — răng hàm dưới bên phải của 拓海 mấy hôm nay cứ ê buốt khi uống nước lạnh, lại chảy máu chân răng khi đánh răng, nên 莉子 giục đi khám sớm kẻo sâu nặng thêm. 拓海 đã đặt hẹn qua điện thoại từ hôm qua, nói rõ chỗ đau và hỏi có dùng bảo hiểm được không, hôm nay đến nơi thì xuất trình thẻ bảo hiểm 保険証 ở quầy tiếp tân, điền phiếu hỏi bệnh 問診票 ghi chỗ đau, dị ứng thuốc và bệnh đang điều trị, rồi ngồi chờ gọi tên. Vào phòng khám, bác sĩ chụp X-quang レントゲン kiểm tra, may là chưa sâu đến tủy, chỉ có cao răng 歯石 bám nhiều gây viêm nướu nhẹ, nên hôm nay lấy cao răng, gây tê nhẹ 麻酔 cho đỡ ê, dặn cách đánh răng và dùng chỉ nha khoa, hẹn tuần sau đến kiểm tra lại và trám chỗ răng hơi sâu. Khám xong miệng còn tê, nói hơi ngọng, hai người ra quầy thanh toán, nhận thẻ hẹn lần sau, rồi nhắn tin LINE báo người nhà là khám xong rồi, không sao nghiêm trọng, sắp về nhà. Kỹ năng luyện: văn nói bạn bè khi lần đầu đi khám răng ở Nhật — cách nói khi đặt hẹn qua điện thoại, cách nói về thẻ bảo hiểm và phiếu hỏi bệnh, cách nói về chụp X-quang và lấy cao răng, cách nói về gây tê và miệng tê sau khám, cách hẹn lần sau và nhắn tin báo người nhà. Thanh điệu suồng sã, câu ngắn, nhiều từ đệm và dạng rút gọn. Điểm khó/điểm mới so với bài trước: từ vựng về nha khoa (歯医者, 歯科, 予約, 保険証, 問診票, レントゲン, 歯石, 歯ぐき, 麻酔, 虫歯, 治療, 次回), cách nói về triệu chứng răng (しみる, 歯ぐきから血が出る, ずきずきする), cách nói về quá trình khám (レントゲンを撮る, 歯石を取る, 麻酔をかける) và cách phân biệt 歯医者 với 歯科, 虫歯 với 歯石.",
+  "scenes": [
+    {
+      "title": "Hội thoại 1（buổi chiều ở phòng chờ nha khoa: đặt hẹn qua điện thoại, thẻ bảo hiểm, phiếu hỏi bệnh, răng ê buốt và chảy máu chân răng）",
+      "stage": "（Buổi chiều ngày thường, trong phòng chờ một phòng khám nha khoa gần ga, ghế chờ sạch sẽ, mùi thuốc sát trùng thoang thoảng, bảng điện tử hiện số thứ tự. 拓海 lần đầu tự đi khám răng ở Nhật, hơi căng thẳng, ôm thẻ bảo hiểm và phiếu hỏi bệnh. 莉子 đi theo, ngồi cạnh động viên, nhắc lại chuyện đặt hẹn qua điện thoại hôm qua và dặn cách ghi phiếu hỏi bệnh.）",
+      "lines": [
+        {
+          "speaker": "拓海",
+          "ja": "うわ、{歯|は}{医者|いしゃ}、{久|ひさ}しぶりなんだけどさ、ちょっと{緊張|きんちょう}するわ。",
+          "vi": "Úi, nha khoa ấy, lâu lắm rồi mới đi đấy mà, hơi căng thẳng đấy."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "ほら、{昨日|きのう}さ、{電話|でんわ}で{予約|よやく}しといたから、{名前|なまえ}{言|ゆ}うだけだよ。",
+          "vi": "Này, hôm qua ấy, đã đặt hẹn qua điện thoại sẵn rồi nên, chỉ cần nói tên thôi đấy."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "まじ{助|たす}かる。{保険|ほけん}{証|しょう}、{持|も}ってきたっけ？かばんの{中|なか}だよね。",
+          "vi": "Thật là cứu tinh. Thẻ bảo hiểm ấy, đã mang theo đúng không nhỉ? Trong cặp đúng không."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "うん、{受付|うけつけ}で{見|み}せれば{大丈夫|だいじょうぶ}だよ。{問診|もんしん}{票|ひょう}もさ、{書|か}かなきゃね。",
+          "vi": "Ừ, ở quầy tiếp tân giơ ra là được đấy. Phiếu hỏi bệnh cũng ấy, phải ghi nhỉ."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "{右|みぎ}の{下|した}の{歯|は}さ、{冷|つめ}たい{水|みず}でしみるんだよね。{歯|は}ぐきから{血|ち}も{出|で}るし。",
+          "vi": "Răng hàm dưới bên phải ấy, uống nước lạnh là ê buốt đúng không. Chân răng cũng chảy máu nữa."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "それ、{歯石|しせき}たまってるかもね。レントゲン{撮|と}れば、すぐ{分|わ}かるじゃん。",
+          "vi": "Cái đó ấy, có khi cao răng bám nhiều đấy nhỉ. Chụp X-quang thì, biết ngay nhỉ."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "{虫歯|むしば}だったらどうしよ。{削|けず}るの、{痛|いた}くないかな。",
+          "vi": "Nếu sâu răng thì làm sao đây. Khoan răng ấy, có đau không nhỉ."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "{今|いま}はさ、{麻酔|ますい}かけるから、そんなに{痛|いた}くないよ。{安心|あんしん}して。",
+          "vi": "Bây giờ ấy, gây tê nên, không đau đến thế đâu. Yên tâm đi."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "あ、{名前|なまえ}{呼|よ}ばれた。{問診|もんしん}{票|ひょう}、{持|も}ってかなきゃ。",
+          "vi": "Á, gọi tên rồi. Phiếu hỏi bệnh ấy, phải mang theo."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "うん、{行|い}ってらっしゃい。{終|お}わるまで、ここで{待|ま}ってるね。",
+          "vi": "Ừ, đi nhé. Đến khi xong ấy, sẽ chờ ở đây nhỉ."
+        }
+      ]
+    },
+    {
+      "title": "Hội thoại 2（sau khi khám răng ở quầy thanh toán và trên đường về: lấy cao răng, miệng còn tê, hẹn lần sau, nhắn tin báo người nhà）",
+      "stage": "（Khoảng bốn mươi phút sau, ở quầy thanh toán của phòng khám nha khoa rồi trên đường đi bộ ra ga. 拓海 vừa khám xong, miệng còn tê vì thuốc tê, nói hơi ngọng, tay cầm thẻ hẹn lần sau và tờ hướng dẫn đánh răng. Bác sĩ nói chưa sâu đến tủy, hôm nay đã lấy cao răng, tuần sau đến trám chỗ răng hơi sâu và kiểm tra lại. Hai người bàn nhau chuyện đánh răng, dùng chỉ nha khoa, rồi nhắn tin báo người nhà là khám xong, không sao nghiêm trọng.）",
+      "lines": [
+        {
+          "speaker": "拓海",
+          "ja": "ふう、{終|お}わったわ。{口|くち}、まだ{麻酔|ますい}でしびれてるじゃん。",
+          "vi": "Phù, xong rồi đấy. Miệng ấy, vẫn còn tê vì thuốc tê nhỉ."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "お{疲|つか}れさま。{虫歯|むしば}、ひどくなかった？{先生|せんせい}、{何|なん}て{言|い}ってた？",
+          "vi": "Vất vả rồi. Sâu răng ấy, không nặng chứ? Bác sĩ ấy, nói gì vậy?"
+        },
+        {
+          "speaker": "拓海",
+          "ja": "うん、{神経|しんけい}まではいってないって。{今日|きょう}は{歯石|しせき}{取|と}ってもらったよ。",
+          "vi": "Ừ, chưa đến tủy đâu. Hôm nay đã được lấy cao răng đấy."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "よかったじゃん。{歯|は}ぐき、{腫|は}れてたもんね。{血|ち}も{出|で}てたし。",
+          "vi": "May quá nhỉ. Chân răng ấy, đã sưng đúng không. Cũng chảy máu nữa."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "{来週|らいしゅう}また{来|こ}なきゃ。ちょっと{深|ふか}いとこ、{詰|つ}めるんだって。",
+          "vi": "Tuần sau phải đến nữa. Chỗ hơi sâu ấy, sẽ trám đấy."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "{次回|じかい}の{予約|よやく}、{取|と}っといた？{忘|わす}れちゃだめだよ。",
+          "vi": "Hẹn lần sau ấy, đã đặt sẵn chưa? Đừng quên đấy."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "うん、{予約|よやく}カードもらった。{帰|かえ}る{前|まえ}にさ、うちの{人|ひと}にLINEしとこっか。",
+          "vi": "Ừ, đã nhận thẻ hẹn rồi. Trước khi về ấy, nhắn LINE cho người nhà nhé."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "いいよ。ひどくなかったって{送|おく}っとくわ。{麻酔|ますい}{切|き}れるまで、{熱|あつ}いもの{気|き}をつけてね。",
+          "vi": "Được đấy. Sẽ gửi là không nặng đâu đấy. Đến khi hết tê ấy, cẩn thận đồ nóng nhé."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "ほんとそれ。{今日|きょう}からさ、フロスもやらなきゃな。",
+          "vi": "Đúng thế thật. Từ hôm nay ấy, chỉ nha khoa cũng phải dùng nhỉ."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "うん、{寝|ね}る{前|まえ}にやっとこっか。{歯|は}、{大事|だいじ}にしなきゃね。",
+          "vi": "Ừ, trước khi ngủ làm sẵn nhé. Răng ấy, phải giữ gìn nhỉ."
+        }
+      ]
+    }
+  ],
+  "textbook_vs_real": [
+    {
+      "textbook": "歯医者は久しぶりなので少し緊張します。昨日電話で予約しておいたので、名前を言うだけです。本当に助かります。保険証を持ってきましたか。かばんの中ですよね。受付で見せれば大丈夫です。問診票も書かなければなりません。",
+      "real": "うわ、歯医者、久しぶりなんだけどさ、ちょっと緊張するわ。ほら、昨日さ、電話で予約しといたから、名前言うだけだよ。まじ助かる。保険証、持ってきたっけ？かばんの中だよね。うん、受付で見せれば大丈夫だよ。問診票もさ、書かなきゃね。",
+      "why": "Sách giáo khoa dùng 緊張します và 予約しておいたので một cách trang trọng, nghe như đang đọc phần giới thiệu phòng khám nha khoa trong một cuốn sách hướng dẫn sinh hoạt ở Nhật. Nói thật thì cảm thán bằng 緊張するわ, thêm なんだけどさ để nói lâu lắm rồi mới đi khám răng đấy mà, kèm だっけ để hỏi thẻ bảo hiểm đã mang theo đúng không nhỉ một cách suồng sã, nghe như hai người đang ngồi ở phòng chờ nha khoa, ôm thẻ bảo hiểm và phiếu hỏi bệnh chờ gọi tên."
+    },
+    {
+      "textbook": "右の下の歯は冷たい水でしみます。歯ぐきから血も出ます。それは歯石がたまっているかもしれません。レントゲンを撮ればすぐ分かります。虫歯だったらどうしましょう。削るのは痛くないでしょうか。今は麻酔をかけるので、そんなに痛くありません。",
+      "real": "右の下の歯さ、冷たい水でしみるんだよね。歯ぐきから血も出るし。それ、歯石たまってるかもね。レントゲン撮れば、すぐ分かるじゃん。虫歯だったらどうしよ。削るの、痛くないかな。今はさ、麻酔かけるから、そんなに痛くないよ。",
+      "why": "Văn nói bạn bè dùng しみるんだよね và たまってるかもね để nói răng ê buốt khi uống nước lạnh và có khi cao răng bám nhiều một cách thân mật, kèm 分かるじゃん để nói chụp X-quang thì biết ngay nhỉ, còn sách giáo khoa dùng しみます và 分かります cứng nhắc, nghe như đang tập đối thoại trong lớp học. Câu nói thật nghe như hai người đang ngồi ở phòng chờ, bàn nhau răng sâu hay chỉ là cao răng, lo khoan răng có đau không."
+    },
+    {
+      "textbook": "名前を呼ばれました。問診票を持っていかなければなりません。終わるまでここで待っています。終わりました。口はまだ麻酔でしびれています。虫歯はひどくなかったですか。先生は何と言っていましたか。",
+      "real": "あ、名前呼ばれた。問診票、持ってかなきゃ。うん、行ってらっしゃい。終わるまで、ここで待ってるね。ふう、終わったわ。口、まだ麻酔でしびれてるじゃん。お疲れさま。虫歯、ひどくなかった？先生、何て言ってた？",
+      "why": "Văn nói dùng 持ってかなきゃ và 待ってるね để nói phải mang phiếu hỏi bệnh theo và sẽ chờ ở phòng chờ một cách suồng sã, kèm しびれてるじゃん để nói miệng vẫn còn tê vì thuốc tê nhỉ, còn sách giáo khoa dùng 持っていかなければなりません và しびれています trang trọng, nghe như đang viết bài cảm nhận nộp cho thầy. Câu nói thật nghe như hai người vừa khám răng xong, miệng còn tê nói hơi ngọng, đang ở quầy thanh toán kể chuyện bác sĩ nói gì."
+    },
+    {
+      "textbook": "神経まではいっていないそうです。今日は歯石を取ってもらいました。よかったですね。歯ぐきが腫れていましたね。血も出ていました。来週また来なければなりません。少し深いところを詰めるそうです。",
+      "real": "うん、神経まではいってないって。今日は歯石取ってもらったよ。よかったじゃん。歯ぐき、腫れてたもんね。血も出てたし。来週また来なきゃ。ちょっと深いとこ、詰めるんだって。",
+      "why": "Văn nói dùng いってないって và 取ってもらったよ để nói chưa sâu đến tủy và hôm nay đã được lấy cao răng một cách suồng sã, kèm 来なきゃ để nói tuần sau phải đến nữa, còn sách giáo khoa dùng いっていないそうです và 来なければなりません cứng nhắc, nghe như đang đọc danh sách việc cần làm dán trên tủ lạnh. Câu nói thật nghe như hai người đang cầm thẻ hẹn lần sau, bàn nhau tuần sau đến trám chỗ răng hơi sâu."
+    },
+    {
+      "textbook": "次回の予約を取っておきましたか。忘れてはいけません。予約カードをもらいました。帰る前にうちの人にLINEをしておきましょう。ひどくなかったと送っておきます。麻酔が切れるまで熱いものに気をつけてください。今日からフロスもしなければなりません。寝る前にやっておきましょう。歯を大事にしなければなりませんね。",
+      "real": "次回の予約、取っといた？忘れちゃだめだよ。うん、予約カードもらった。帰る前にさ、うちの人にLINEしとこっか。いいよ。ひどくなかったって送っとくわ。麻酔切れるまで、熱いもの気をつけてね。ほんとそれ。今日からさ、フロスもやらなきゃな。うん、寝る前にやっとこっか。歯、大事にしなきゃね。",
+      "why": "Văn nói dùng 取っといた và しとこっか để hỏi hẹn lần sau đã đặt sẵn chưa và rủ nhắn LINE cho người nhà nhé một cách suồng sã, kèm やらなきゃな để nói từ hôm nay chỉ nha khoa cũng phải dùng nhỉ, còn sách giáo khoa dùng 取っておきましたか và しておきましょう trang trọng, nghe như đang đọc bài giảng về nha khoa trong lớp học tiếng Nhật. Câu nói thật nghe như hai người vừa khám răng xong, đang bàn nhau nhắn tin báo người nhà và dặn nhau dùng chỉ nha khoa trước khi ngủ."
+    }
+  ],
+  "spoken_dict": [
+    {
+      "form": "〜ちゃう / 〜ちゃ",
+      "in_lesson": "次回の予約、取っといた？忘れちゃだめだよ。",
+      "original": "〜てしまう / 〜ては",
+      "vi": "…mất / đừng … — dạng rút gọn của 〜てしまう và 〜ては, nói một việc ngoài ý muốn hoặc điều không được làm; 忘れちゃだめ là đừng quên hẹn lần sau đấy, 虫歯になっちゃった là sâu răng mất rồi, 保険証を忘れちゃった là quên thẻ bảo hiểm mất rồi, 歯ぐきが腫れちゃった là chân răng sưng mất rồi.",
+      "use": "Dùng với bạn bè, người thân khi dặn đừng quên hẹn khám lần sau, hoặc nói một việc đã xảy ra ngoài ý muốn — sâu răng, chân răng sưng, quên thẻ bảo hiểm ở nhà.",
+      "avoid": "Tránh trong văn bản chính thức và khi nói với cấp trên hay người lạ (khi đó dùng 〜てしまいました・〜てはいけません)."
+    },
+    {
+      "form": "〜とく / 〜とこう",
+      "in_lesson": "ほら、昨日さ、電話で予約しといたから、名前言うだけだよ。",
+      "original": "〜ておく / 〜ておこう",
+      "vi": "…sẵn / …trước — dạng rút gọn của 〜ておく, nói làm một việc chuẩn bị trước cho tiện về sau; 予約しといた là đã đặt hẹn qua điện thoại sẵn rồi, 次回の予約を取っといた là đã đặt hẹn lần sau sẵn rồi, LINEしとこっか là nhắn LINE cho người nhà sẵn nhé, 送っとくわ là sẽ gửi tin nhắn không nặng đâu đấy, 寝る前にやっとこっか là trước khi ngủ dùng chỉ nha khoa sẵn nhé.",
+      "use": "Dùng với bạn bè, người thân khi nói làm một việc chuẩn bị trước — đặt hẹn khám răng qua điện thoại, đặt hẹn lần sau, nhắn tin báo người nhà trước khi về.",
+      "avoid": "Tránh trong văn bản chính thức và khi nói với cấp trên hay người lạ (khi đó dùng 〜ておきます・〜ておきましょう)."
+    },
+    {
+      "form": "〜てる",
+      "in_lesson": "ふう、終わったわ。口、まだ麻酔でしびれてるじゃん。",
+      "original": "〜ている",
+      "vi": "Đang… / Có… — dạng rút gọn của 〜ている, nói một trạng thái đang tiếp diễn; しびれてるじゃん là miệng vẫn còn tê vì thuốc tê nhỉ, 歯石たまってるかもね là có khi cao răng bám nhiều đấy nhỉ, 待ってるね là sẽ chờ ở phòng chờ nhỉ, 歯ぐきが腫れてるよ là chân răng đang sưng đấy, 血が出てるよ là đang chảy máu chân răng đấy.",
+      "use": "Dùng với bạn bè, người thân khi nói một trạng thái đang tiếp diễn — miệng còn tê sau gây tê, cao răng bám nhiều, chân răng đang sưng và chảy máu.",
+      "avoid": "Tránh trong văn bản chính thức và khi nói với cấp trên hay người lạ (khi đó dùng 〜ています)."
+    },
+    {
+      "form": "〜じゃん",
+      "in_lesson": "それ、歯石たまってるかもね。レントゲン撮れば、すぐ分かるじゃん。",
+      "original": "〜じゃないか / 〜ではないか",
+      "vi": "…nhỉ / …mà — cách nói nhận xét một việc vừa mới phát hiện, mang sắc thái ngạc nhiên hoặc khẳng định với bạn; 分かるじゃん là chụp X-quang thì biết ngay nhỉ, しびれてるじゃん là miệng vẫn còn tê nhỉ, よかったじゃん là may quá chưa sâu đến tủy nhỉ, 腫れてるじゃん là chân răng đang sưng nhỉ.",
+      "use": "Dùng với bạn bè, người thân khi nhận xét một việc vừa mới phát hiện — chụp X-quang biết ngay tình trạng răng, miệng còn tê sau khám, may là sâu chưa nặng.",
+      "avoid": "Tránh trong văn bản chính thức và khi nói với cấp trên hay người lạ (khi đó dùng 〜ですね・〜ではありませんか)."
+    },
+    {
+      "form": "〜なきゃ",
+      "in_lesson": "うん、受付で見せれば大丈夫だよ。問診票もさ、書かなきゃね。",
+      "original": "〜なければならない / 〜なくてはならない",
+      "vi": "Phải… — dạng rút gọn của 〜なければならない, nói một việc bắt buộc phải làm; 問診票を書かなきゃ là phải ghi phiếu hỏi bệnh, 問診票を持ってかなきゃ là phải mang phiếu hỏi bệnh theo khi vào phòng khám, 来週また来なきゃ là tuần sau phải đến khám nữa, フロスもやらなきゃな là chỉ nha khoa cũng phải dùng nhỉ, 歯を大事にしなきゃね là răng phải giữ gìn nhỉ.",
+      "use": "Dùng với bạn bè, người thân khi nói một việc bắt buộc phải làm — ghi phiếu hỏi bệnh, đến khám lại tuần sau, dùng chỉ nha khoa trước khi ngủ.",
+      "avoid": "Tránh trong văn bản chính thức và khi nói với cấp trên hay người lạ (khi đó dùng 〜なければなりません)."
+    },
+    {
+      "form": "〜もん / 〜もんね",
+      "in_lesson": "よかったじゃん。歯ぐき、腫れてたもんね。血も出てたし。",
+      "original": "〜もの / 〜ものね",
+      "vi": "…đúng không / vì …mà — cách nói đưa ra lý do một cách thân mật, hơi nũng nịu với bạn; 腫れてたもんね là chân răng đã sưng đúng không, 痛かったもんね là răng đã đau đúng không, 緊張するもんね là lần đầu đi nha khoa ở Nhật thì căng thẳng đúng không, しみてたもんね là uống nước lạnh đã ê buốt đúng không.",
+      "use": "Dùng với bạn bè, người thân khi đưa ra lý do một cách thân mật — chân răng sưng nên chảy máu, lần đầu đi khám răng ở Nhật nên căng thẳng.",
+      "avoid": "Tránh trong văn bản chính thức và khi nói với cấp trên hay người lạ (khi đó dùng 〜ですからね・〜ものですから)."
+    }
+  ],
+  "common_phrases": [
+    {
+      "expr": "{歯|は}{医者|いしゃ}",
+      "reading": "はいしゃ",
+      "vi": "Nha khoa / bác sĩ răng — cách nói thông thường chỉ phòng khám răng hoặc bác sĩ răng, trang trọng hơn là 歯科 (しか); 歯医者に行く là đi khám răng, 歯医者デビュー là lần đầu đi khám răng; ở Nhật, phòng khám nha khoa thường phải đặt hẹn trước qua điện thoại hoặc online, nói rõ chỗ đau và triệu chứng, đến nơi xuất trình thẻ bảo hiểm, điền phiếu hỏi bệnh, khám nhiều lần chia nhỏ mỗi lần một ít răng nên cần kiên nhẫn đi đủ các buổi hẹn; 歯医者、久しぶりなんだけどさ là nha khoa lâu lắm rồi mới đi đấy mà.",
+      "example_ja": "うわ、{歯|は}{医者|いしゃ}、{久|ひさ}しぶりなんだけどさ、ちょっと{緊張|きんちょう}するわ。",
+      "example_vi": "Úi, nha khoa ấy, lâu lắm rồi mới đi đấy mà, hơi căng thẳng đấy."
+    },
+    {
+      "expr": "{保険|ほけん}{証|しょう}",
+      "reading": "ほけんしょう",
+      "vi": "Thẻ bảo hiểm y tế — thẻ chứng minh đang tham gia bảo hiểm y tế ở Nhật, xuất trình ở quầy tiếp tân khi khám bệnh và khám răng để được bảo hiểm chi trả phần lớn chi phí; 保険証を見せる là giơ thẻ bảo hiểm ra, 保険証を忘れる là quên thẻ bảo hiểm; ở Nhật, khám răng thông thường như lấy cao răng, trám răng sâu, chụp X-quang đều dùng bảo hiểm được, người bệnh thường trả khoảng 3 phần chi phí, nhưng niềng răng thẩm mỹ và răng sứ cao cấp thường không được bảo hiểm, nên hỏi trước khi điều trị; 保険証、持ってきたっけ？ là thẻ bảo hiểm đã mang theo đúng không nhỉ.",
+      "example_ja": "まじ{助|たす}かる。{保険|ほけん}{証|しょう}、{持|も}ってきたっけ？かばんの{中|なか}だよね。",
+      "example_vi": "Thật là cứu tinh. Thẻ bảo hiểm ấy, đã mang theo đúng không nhỉ? Trong cặp đúng không."
+    },
+    {
+      "expr": "{問診|もんしん}{票|ひょう}",
+      "reading": "もんしんひょう",
+      "vi": "Phiếu hỏi bệnh — tờ giấy điền lần đầu đến phòng khám, ghi chỗ đau, triệu chứng, dị ứng thuốc, bệnh đang điều trị, thuốc đang uống; 問診票を書く là ghi phiếu hỏi bệnh, 問診票を持っていく là mang phiếu hỏi bệnh vào phòng khám; ở Nhật, phiếu hỏi bệnh ở nha khoa thường hỏi răng nào đau, đau từ khi nào, có ê buốt với nước lạnh không, có dị ứng thuốc tê không, có đang mang thai hay uống thuốc chống đông máu không, ghi đúng và đầy đủ giúp bác sĩ điều trị an toàn; 問診票もさ、書かなきゃね là phiếu hỏi bệnh cũng phải ghi nhỉ.",
+      "example_ja": "うん、{受付|うけつけ}で{見|み}せれば{大丈夫|だいじょうぶ}だよ。{問診|もんしん}{票|ひょう}もさ、{書|か}かなきゃね。",
+      "example_vi": "Ừ, ở quầy tiếp tân giơ ra là được đấy. Phiếu hỏi bệnh cũng ấy, phải ghi nhỉ."
+    },
+    {
+      "expr": "{歯石|しせき}",
+      "reading": "しせき",
+      "vi": "Cao răng — mảng bám cứng bám ở chân răng, gây viêm nướu, chảy máu chân răng và hôi miệng; 歯石がたまる là cao răng bám nhiều, 歯石を取る là lấy cao răng; ở Nhật, lấy cao răng bằng máy siêu âm thường chia làm hai buổi, hàm trên và hàm dưới, mỗi buổi khoảng 30 phút, dùng bảo hiểm được, nên đi lấy cao răng định kỳ khoảng 3–6 tháng một lần kết hợp đánh răng và dùng chỉ nha khoa mỗi tối; 今日は歯石取ってもらったよ là hôm nay đã được lấy cao răng đấy.",
+      "example_ja": "うん、{神経|しんけい}まではいってないって。{今日|きょう}は{歯石|しせき}{取|と}ってもらったよ。",
+      "example_vi": "Ừ, chưa đến tủy đâu. Hôm nay đã được lấy cao răng đấy."
+    },
+    {
+      "expr": "{麻酔|ますい}",
+      "reading": "ますい",
+      "vi": "Gây tê / thuốc tê — tiêm thuốc tê vào nướu để khoan răng, lấy cao răng sâu mà không đau; 麻酔をかける là gây tê, 麻酔が切れる là hết thuốc tê, 口がしびれる là miệng tê; ở Nhật, nha khoa hiện đại gây tê rất nhẹ nhàng, trước khi tiêm còn bôi thuốc tê bề mặt, sau khám miệng tê khoảng 1–3 tiếng, trong lúc còn tê tránh ăn đồ nóng và nhai mạnh kẻo cắn vào má và lưỡi mà không biết; 口、まだ麻酔でしびれてるじゃん là miệng vẫn còn tê vì thuốc tê nhỉ.",
+      "example_ja": "ふう、{終|お}わったわ。{口|くち}、まだ{麻酔|ますい}でしびれてるじゃん。",
+      "example_vi": "Phù, xong rồi đấy. Miệng ấy, vẫn còn tê vì thuốc tê nhỉ."
+    },
+    {
+      "expr": "{次回|じかい}の{予約|よやく}",
+      "reading": "じかい の よやく",
+      "vi": "Hẹn lần sau — lịch hẹn buổi khám tiếp theo, thường ghi trên thẻ hẹn 予約カード nhận ở quầy thanh toán; 次回の予約を取る là đặt hẹn lần sau, 予約を忘れる là quên lịch hẹn; ở Nhật, điều trị răng thường chia nhiều buổi, mỗi buổi làm một ít, nên đặt hẹn lần sau ngay khi thanh toán, lưu vào điện thoại nhắc trước một ngày, nếu bận không đến được thì gọi điện báo hủy hoặc đổi lịch sớm, đừng tự ý bỏ hẹn; 次回の予約、取っといた？忘れちゃだめだよ là hẹn lần sau đã đặt sẵn chưa, đừng quên đấy.",
+      "example_ja": "{次回|じかい}の{予約|よやく}、{取|と}っといた？{忘|わす}れちゃだめだよ。",
+      "example_vi": "Hẹn lần sau ấy, đã đặt sẵn chưa? Đừng quên đấy."
+    }
+  ],
+  "mindset": [
+    "Đi khám răng ở Nhật là việc rất quen thuộc và nên làm định kỳ: đặt hẹn trước qua điện thoại, mang thẻ bảo hiểm, điền phiếu hỏi bệnh, chụp X-quang kiểm tra, lấy cao răng, hẹn lần sau điều trị tiếp từng ít một. Trong bài, 拓海 lần đầu tự đi khám răng ở Nhật cùng 莉子 đi theo — đã đặt hẹn qua điện thoại từ hôm qua, xuất trình thẻ bảo hiểm, ghi phiếu hỏi bệnh, bác sĩ chụp X-quang, lấy cao răng, hẹn tuần sau trám răng — lần đầu đi nha khoa ở Nhật thì đừng lo lắng quá: cứ đặt hẹn trước, nói rõ chỗ đau, quan trọng là đi khám sớm khi răng mới ê buốt, đừng để sâu đến tủy mới đi.",
+    "Người Nhật đi nha khoa rất coi trọng việc đi đủ các buổi hẹn và chăm sóc răng mỗi ngày: điều trị chia nhiều buổi nhỏ, mỗi buổi làm một ít răng, đặt hẹn lần sau ngay khi thanh toán, đánh răng kỹ và dùng chỉ nha khoa trước khi ngủ. Trong bài, bác sĩ lấy cao răng hôm nay, hẹn tuần sau trám chỗ răng hơi sâu, hai người dặn nhau đừng quên hẹn lần sau, từ hôm nay dùng chỉ nha khoa trước khi ngủ — giữ thói quen như thế thì răng khỏe lâu dài, người mới đi khám răng lần đầu cũng yên tâm.",
+    "Người Nhật sau khi gây tê khám răng thường cẩn thận ăn uống đến khi hết tê, và báo cho người nhà biết kết quả khám để người nhà khỏi lo. Trong bài, miệng 拓海 còn tê nói hơi ngọng, 莉子 dặn cẩn thận đồ nóng đến khi hết tê, hai người nhắn tin báo người nhà là khám xong, không nặng đâu, sắp về — nhớ quy tắc: còn tê thì tránh đồ nóng và nhai mạnh, đặt hẹn lần sau ngay, lưu lịch hẹn vào điện thoại, và nhắn tin báo người nhà khi khám xong."
+  ],
+  "mistakes": [
+    "Đừng đến nha khoa mà chưa đặt hẹn và quên thẻ bảo hiểm: phòng khám răng ở Nhật thường kín lịch hẹn, đến bất ngờ có khi phải chờ rất lâu hoặc bị hẹn sang hôm khác, quên thẻ bảo hiểm thì phải trả toàn bộ chi phí trước rồi sau mới làm thủ tục hoàn lại rất phiền — trong bài, hai người đã đặt hẹn qua điện thoại từ hôm qua, mang thẻ bảo hiểm trong cặp, đến nơi chỉ cần nói tên và xuất trình thẻ; đi khám răng thì nhớ quy tắc: đặt hẹn trước, mang thẻ bảo hiểm, đến sớm khoảng 10 phút để ghi phiếu hỏi bệnh.",
+    "Đừng giấu triệu chứng và dị ứng thuốc trong phiếu hỏi bệnh: ghi thiếu chỗ đau, dị ứng thuốc tê, thuốc đang uống có thể làm bác sĩ điều trị không an toàn, nhất là thuốc chống đông máu và bệnh tim, tiểu đường — trong bài, 拓海 ghi rõ răng hàm dưới bên phải ê buốt với nước lạnh, chân răng chảy máu, bác sĩ chụp X-quang là biết ngay tình trạng; đi khám răng thì nhớ quy tắc: ghi đúng và đầy đủ phiếu hỏi bệnh, chỗ nào không hiểu chữ Nhật thì hỏi nhân viên tiếp tân, đừng ghi qua loa.",
+    "Đừng ăn đồ nóng và nhai mạnh khi miệng còn tê sau gây tê: thuốc tê làm mất cảm giác ở môi, má và lưỡi, ăn đồ nóng dễ bỏng mà không biết, nhai mạnh dễ cắn vào má chảy máu — trong bài, miệng 拓海 còn tê nói hơi ngọng, 莉子 dặn cẩn thận đồ nóng đến khi hết tê; khám răng xong thì nhớ quy tắc: chờ khoảng 1–3 tiếng cho hết tê hẳn mới ăn uống bình thường, trong lúc chờ chỉ uống nước nguội từ từ.",
+    "Đừng tự ý bỏ hẹn lần sau và đừng quên dùng chỉ nha khoa: điều trị răng ở Nhật chia nhiều buổi, bỏ giữa chừng thì răng trám dở, cao răng lấy chưa hết, sâu răng nặng thêm thành đau dữ dội phải lấy tủy rất tốn kém — trong bài, hai người đặt hẹn lần sau ngay, nhận thẻ hẹn, dặn nhau đừng quên, từ hôm nay dùng chỉ nha khoa trước khi ngủ; đi khám răng thì nhớ quy tắc: đặt hẹn lần sau ngay khi thanh toán, lưu vào điện thoại, bận thì gọi điện đổi lịch sớm, và chăm sóc răng mỗi tối."
+  ],
+  "speaking_practice": [
+    "Tình huống 1: Bạn lần đầu tự đi khám răng ở nha khoa Nhật, răng hàm dưới ê buốt khi uống nước lạnh. Hãy nói qua điện thoại đặt hẹn: chỗ nào đau, đau từ khi nào, có dùng bảo hiểm được không, và hỏi cần mang theo gì khi đến khám.",
+    "Tình huống 2: Bạn đang ở phòng chờ nha khoa, vừa xuất trình thẻ bảo hiểm và nhận phiếu hỏi bệnh. Hãy bàn với bạn đi cùng: ghi phiếu hỏi bệnh thế nào, triệu chứng răng ra sao, và lo lắng khoan răng có đau không, gây tê có sao không.",
+    "Tình huống 3: Bạn vừa khám răng xong, miệng còn tê vì thuốc tê, bác sĩ nói chưa sâu đến tủy, hôm nay đã lấy cao răng. Hãy kể cho bạn đi cùng nghe: bác sĩ nói gì, tuần sau hẹn làm gì, và cẩn thận ăn uống thế nào đến khi hết tê.",
+    "Tình huống 4: Bạn đang ở quầy thanh toán, vừa nhận thẻ hẹn lần sau. Hãy nói với bạn đi cùng: hẹn lần sau đã đặt chưa, lưu lịch hẹn vào điện thoại thế nào, nhắn tin LINE báo người nhà là khám xong không nặng đâu, và từ hôm nay dùng chỉ nha khoa trước khi ngủ."
+  ],
+  "lines": [
+    {
+      "speaker": "拓海",
+      "ja": "うわ、{歯|は}{医者|いしゃ}、{久|ひさ}しぶりなんだけどさ、ちょっと{緊張|きんちょう}するわ。",
+      "vi": "Úi, nha khoa ấy, lâu lắm rồi mới đi đấy mà, hơi căng thẳng đấy."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "ほら、{昨日|きのう}さ、{電話|でんわ}で{予約|よやく}しといたから、{名前|なまえ}{言|ゆ}うだけだよ。",
+      "vi": "Này, hôm qua ấy, đã đặt hẹn qua điện thoại sẵn rồi nên, chỉ cần nói tên thôi đấy."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "まじ{助|たす}かる。{保険|ほけん}{証|しょう}、{持|も}ってきたっけ？かばんの{中|なか}だよね。",
+      "vi": "Thật là cứu tinh. Thẻ bảo hiểm ấy, đã mang theo đúng không nhỉ? Trong cặp đúng không."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "うん、{受付|うけつけ}で{見|み}せれば{大丈夫|だいじょうぶ}だよ。{問診|もんしん}{票|ひょう}もさ、{書|か}かなきゃね。",
+      "vi": "Ừ, ở quầy tiếp tân giơ ra là được đấy. Phiếu hỏi bệnh cũng ấy, phải ghi nhỉ."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "{右|みぎ}の{下|した}の{歯|は}さ、{冷|つめ}たい{水|みず}でしみるんだよね。{歯|は}ぐきから{血|ち}も{出|で}るし。",
+      "vi": "Răng hàm dưới bên phải ấy, uống nước lạnh là ê buốt đúng không. Chân răng cũng chảy máu nữa."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "それ、{歯石|しせき}たまってるかもね。レントゲン{撮|と}れば、すぐ{分|わ}かるじゃん。",
+      "vi": "Cái đó ấy, có khi cao răng bám nhiều đấy nhỉ. Chụp X-quang thì, biết ngay nhỉ."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "{虫歯|むしば}だったらどうしよ。{削|けず}るの、{痛|いた}くないかな。",
+      "vi": "Nếu sâu răng thì làm sao đây. Khoan răng ấy, có đau không nhỉ."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "{今|いま}はさ、{麻酔|ますい}かけるから、そんなに{痛|いた}くないよ。{安心|あんしん}して。",
+      "vi": "Bây giờ ấy, gây tê nên, không đau đến thế đâu. Yên tâm đi."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "あ、{名前|なまえ}{呼|よ}ばれた。{問診|もんしん}{票|ひょう}、{持|も}ってかなきゃ。",
+      "vi": "Á, gọi tên rồi. Phiếu hỏi bệnh ấy, phải mang theo."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "うん、{行|い}ってらっしゃい。{終|お}わるまで、ここで{待|ま}ってるね。",
+      "vi": "Ừ, đi nhé. Đến khi xong ấy, sẽ chờ ở đây nhỉ."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "ふう、{終|お}わったわ。{口|くち}、まだ{麻酔|ますい}でしびれてるじゃん。",
+      "vi": "Phù, xong rồi đấy. Miệng ấy, vẫn còn tê vì thuốc tê nhỉ."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "お{疲|つか}れさま。{虫歯|むしば}、ひどくなかった？{先生|せんせい}、{何|なん}て{言|い}ってた？",
+      "vi": "Vất vả rồi. Sâu răng ấy, không nặng chứ? Bác sĩ ấy, nói gì vậy?"
+    },
+    {
+      "speaker": "拓海",
+      "ja": "うん、{神経|しんけい}まではいってないって。{今日|きょう}は{歯石|しせき}{取|と}ってもらったよ。",
+      "vi": "Ừ, chưa đến tủy đâu. Hôm nay đã được lấy cao răng đấy."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "よかったじゃん。{歯|は}ぐき、{腫|は}れてたもんね。{血|ち}も{出|で}てたし。",
+      "vi": "May quá nhỉ. Chân răng ấy, đã sưng đúng không. Cũng chảy máu nữa."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "{来週|らいしゅう}また{来|こ}なきゃ。ちょっと{深|ふか}いとこ、{詰|つ}めるんだって。",
+      "vi": "Tuần sau phải đến nữa. Chỗ hơi sâu ấy, sẽ trám đấy."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "{次回|じかい}の{予約|よやく}、{取|と}っといた？{忘|わす}れちゃだめだよ。",
+      "vi": "Hẹn lần sau ấy, đã đặt sẵn chưa? Đừng quên đấy."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "うん、{予約|よやく}カードもらった。{帰|かえ}る{前|まえ}にさ、うちの{人|ひと}にLINEしとこっか。",
+      "vi": "Ừ, đã nhận thẻ hẹn rồi. Trước khi về ấy, nhắn LINE cho người nhà nhé."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "いいよ。ひどくなかったって{送|おく}っとくわ。{麻酔|ますい}{切|き}れるまで、{熱|あつ}いもの{気|き}をつけてね。",
+      "vi": "Được đấy. Sẽ gửi là không nặng đâu đấy. Đến khi hết tê ấy, cẩn thận đồ nóng nhé."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "ほんとそれ。{今日|きょう}からさ、フロスもやらなきゃな。",
+      "vi": "Đúng thế thật. Từ hôm nay ấy, chỉ nha khoa cũng phải dùng nhỉ."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "うん、{寝|ね}る{前|まえ}にやっとこっか。{歯|は}、{大事|だいじ}にしなきゃね。",
+      "vi": "Ừ, trước khi ngủ làm sẵn nhé. Răng ấy, phải giữ gìn nhỉ."
+    }
+  ],
+  "notes": [
+    "Từ vựng về nha khoa lần đầu: 歯医者 (nha khoa, bác sĩ răng), 歯科 (khoa răng, cách nói trang trọng), 予約 (đặt hẹn), 保険証 (thẻ bảo hiểm y tế), 受付 (quầy tiếp tân), 問診票 (phiếu hỏi bệnh), レントゲン (chụp X-quang), 歯石 (cao răng), 歯ぐき (chân răng, nướu), 虫歯 (sâu răng), 神経 (tủy răng), 麻酔 (gây tê, thuốc tê), 治療 (điều trị), 詰める (trám răng), フロス (chỉ nha khoa), 次回 (lần sau), 予約カード (thẻ hẹn); cách nói về triệu chứng và khám răng: 冷たい水でしみる (ê buốt với nước lạnh), 歯ぐきから血が出る (chảy máu chân răng), 歯ぐきが腫れる (sưng chân răng), レントゲンを撮る (chụp X-quang), 歯石を取る (lấy cao răng), 麻酔をかける (gây tê), 口がしびれる (miệng tê), 麻酔が切れる (hết thuốc tê).",
+    "Quy trình lần đầu tự đi khám răng ở nha khoa Nhật: răng hàm dưới bên phải ê buốt với nước lạnh, chân răng chảy máu, hơi căng thẳng vì lâu lắm rồi mới đi nha khoa (歯医者、久しぶりなんだけどさ、ちょっと緊張するわ) → đã đặt hẹn qua điện thoại từ hôm qua, đến nơi chỉ cần nói tên (昨日さ、電話で予約しといたから、名前言うだけだよ) → xuất trình thẻ bảo hiểm ở quầy tiếp tân, ghi phiếu hỏi bệnh (保険証、持ってきたっけ？問診票もさ、書かなきゃね) → bác sĩ chụp X-quang kiểm tra, may là chưa sâu đến tủy (レントゲン撮れば、すぐ分かるじゃん。神経まではいってないって) → hôm nay lấy cao răng, gây tê nhẹ cho đỡ ê (今日は歯石取ってもらったよ) → khám xong miệng còn tê, cẩn thận đồ nóng đến khi hết tê (口、まだ麻酔でしびれてるじゃん。麻酔切れるまで、熱いもの気をつけてね) → đặt hẹn lần sau, nhận thẻ hẹn, nhắn tin LINE báo người nhà là khám xong không nặng đâu, từ hôm nay dùng chỉ nha khoa trước khi ngủ (次回の予約、取っといた？帰る前にさ、うちの人にLINEしとこっか).",
+    "Văn hóa nha khoa ở Nhật: phòng khám răng thường phải đặt hẹn trước qua điện thoại hoặc online, mang thẻ bảo hiểm để được bảo hiểm chi trả phần lớn chi phí khám thông thường như lấy cao răng, trám răng, chụp X-quang, nhưng niềng răng thẩm mỹ và răng sứ cao cấp thường không được bảo hiểm; lần đầu đến phải ghi phiếu hỏi bệnh 問診票 về chỗ đau, dị ứng thuốc, bệnh đang điều trị; điều trị chia nhiều buổi nhỏ, mỗi buổi làm một ít, nên đặt hẹn lần sau ngay khi thanh toán và đi đủ các buổi; sau gây tê miệng tê khoảng 1–3 tiếng, tránh đồ nóng và nhai mạnh; lấy cao răng định kỳ 3–6 tháng một lần, đánh răng kỹ và dùng chỉ nha khoa mỗi tối. 〜ちゃう・〜ちゃ là dạng rút gọn của 〜てしまう・〜ては, nói một việc ngoài ý muốn hoặc điều không được làm (đừng quên hẹn lần sau đấy); 〜とく・〜とこう là dạng rút gọn của 〜ておく, nói làm một việc chuẩn bị trước (đã đặt hẹn qua điện thoại sẵn rồi, nhắn LINE cho người nhà sẵn nhé); 〜てる là dạng rút gọn của 〜ている, nói một trạng thái đang tiếp diễn (miệng vẫn còn tê vì thuốc tê nhỉ); 〜じゃん là cách nói nhận xét một việc vừa mới phát hiện (chụp X-quang thì biết ngay nhỉ); 〜なきゃ là dạng rút gọn của 〜なければならない, nói một việc bắt buộc phải làm (phải ghi phiếu hỏi bệnh, tuần sau phải đến khám nữa); 〜もん・〜もんね là cách nói đưa ra lý do một cách thân mật (chân răng đã sưng đúng không)."
+  ]
+}
