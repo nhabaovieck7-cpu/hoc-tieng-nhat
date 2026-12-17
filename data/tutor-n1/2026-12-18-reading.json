@@ -1,0 +1,506 @@
+{
+  "kind": "reading",
+  "intro": "Đây là dạng 主張理解 trong phần đọc hiểu của đề N1 thật: một bài văn nghị luận dài khoảng 900–1.000 chữ, kèm 4 câu hỏi — tất cả đều hỏi về chủ trương của tác giả, tức là điều tác giả muốn nói nhất, chứ không phải một chi tiết trong bài. Thứ tự học: Phần 1 — tự làm bấm giờ, đọc lướt nắm luận điểm rồi mới trả lời; Phần 2 — đọc mẹo làm nhanh; Phần 3 — đọc nguyên văn kèm dịch từng câu để kiểm tra chỗ mình hiểu lệch; Phần 4 — đối chiếu đáp án và giảng giải từng lựa chọn. Mục tiêu thời gian cho bài này khoảng 10–12 phút (đọc 1 bài + 4 câu hỏi). Trong đề thật, 主張理解 là dạng dễ mất điểm vì các lựa chọn nhiễu thường lấy một ví dụ trong bài làm thành kết luận, hoặc lấy đúng thứ tác giả phủ định làm đáp án — chỉ có câu kết luận ở đoạn cuối mới là chủ trương thật. Bài hôm nay đặc biệt dễ bị lừa ở chỗ tác giả THỪA NHẬN ích lợi của số liệu ở đoạn 1 và đoạn 4 trước khi phản biện, nên phải đọc hết mạch lập luận mới kết luận được.",
+  "tips": [
+    {
+      "h": "Đọc đoạn cuối trước, rồi mới đọc từ đầu",
+      "body": "Chủ trương của tác giả hầu như luôn nằm ở đoạn cuối bài, sau các từ nối kết luận như だからこそ, つまり, したがって. Bài hôm nay: đoạn 6 câu 1 (数字は結論としてではなく、手がかりとして使うべきである) và câu 3 (人を評価するとは、数字を並べることではなく、その人の歩みを理解しようとすることではないだろうか) chính là chủ trương. Đọc hai câu này trước rồi quay lại đọc từ đầu, bạn sẽ thấy các đoạn trước chỉ là bằng chứng dẫn tới chúng."
+    },
+    {
+      "h": "Tìm từ nối chuyển hướng: しかし, もちろん〜わけではない, だからこそ",
+      "body": "Tác giả bài nghị luận thường đi theo mạch: nêu một quan niệm phổ biến → しかし phủ định hoặc hạn chế nó → だからこそ đưa ra chủ trương của mình. Bài hôm nay: đoạn 1 câu 4 (しかし、人を数字だけで測ろうとすると…), đoạn 4 câu 1–3 (もちろん、数字そのものが悪いわけではない。…問題なのは、数字を人のすべてであるかのように扱い…ことである), đoạn 6 câu 1 (だからこそ、数字は結論としてではなく、手がかりとして使うべきである). Sau mỗi từ nối chuyển hướng là một luận điểm quan trọng, và sau だからこそ là chủ trương."
+    },
+    {
+      "h": "Coi chừng đoạn 'thừa nhận trước, phản biện sau'",
+      "body": "Bài hôm nay tác giả thừa nhận hai lần: đoạn 1 câu 3 (確かに、数字は分かりやすく、比べやすいため、評価の基準としては便利である) và đoạn 4 câu 1–2 (数字そのものが悪いわけではない。数字があるからこそ、私たちは問題に気づき、改善の方向を考えることができる). Đây KHÔNG phải kết luận — tác giả thừa nhận để lập luận của mình công bằng hơn, rồi mới phản biện giới hạn của số liệu. Lựa chọn nào lấy phần thừa nhận này làm điều tác giả muốn nói nhất đều là bẫy."
+    },
+    {
+      "h": "Phân biệt ví dụ và kết luận",
+      "body": "Ba ví dụ — điểm số ở trường (đoạn 2), doanh số và số vụ việc xử lý ở nơi làm việc (đoạn 3 câu 1–2), số lượt 'thích' trên mạng (đoạn 3 câu 3) — chỉ là BẰNG CHỨNG cho thấy đánh giá chỉ bằng con số làm mất đi điều gì, không phải là kết luận của tác giả. Lựa chọn nào lấy một ví dụ rồi nâng nó thành điều tác giả muốn nói nhất (ví dụ: 'ở trường nên bỏ hẳn điểm số') đều là bẫy — loại ngay."
+    },
+    {
+      "h": "Chú ý các câu phủ định — đó là nơi bẫy hay đặt",
+      "body": "Tác giả phủ định rất rõ ở nhiều chỗ: đoạn 4 câu 1 (数字そのものが悪いわけではない), đoạn 5 câu 4 (人は、数えられるものだけでできているわけではない), đoạn 6 câu 1 và câu 3 (結論としてではなく / 数字を並べることではなく). Lựa chọn nào lấy đúng điều tác giả vừa phủ định làm đáp án (ví dụ: 'con số là thứ xấu nên không nên dùng' hay 'đánh giá con người là xếp các con số lại với nhau') là bẫy đảo ngược ý tác giả."
+    },
+    {
+      "h": "Cảnh giác với từ tuyệt đối: 必ず, 常に, すべて",
+      "body": "Tác giả bài này dùng từ rất mềm: 〜ことがある, 〜かねない, 〜がちである, 〜はずだ, 〜のではないだろうか. Ông không khẳng định điều gì là tuyệt đối. Vì vậy, lựa chọn nào chứa 必ず (nhất định) mà bài không hề nói — ví dụ 'nâng điểm số lên thì nhất định sẽ có niềm vui học tập' — gần như chắc chắn là bẫy tuyệt đối hóa. Ngược lại, lựa chọn đúng thường giữ nguyên độ mềm của bài: 'có khi', 'có nguy cơ', 'dễ trở nên'."
+    }
+  ],
+  "questions": [
+    {
+      "level": "N1",
+      "section": "読解（主張理解）",
+      "question": "私たちは人を評価するとき、つい数字に頼ってしまう。学校では点数、会社では売り上げや成果、インターネットでは「いいね」の数が、その人の価値であるかのように語られることがある。確かに、数字は分かりやすく、比べやすいため、評価の基準としては便利である。しかし、人を数字だけで測ろうとすると、大切なものが見えなくなるのではないだろうか。\nたとえば、学校でテストの点数ばかりが重視されると、生徒は間違いを恐れて、難しい問題に挑戦しなくなることがある。点数を上げること自体が目的になれば、学ぶ喜びや疑問を持つ姿勢は後回しにされてしまう。逆に、点数が低くても、粘り強く考え続けたり、友達の意見に耳を傾けたりする生徒もいる。こうした姿勢は数字に表れにくいが、長い目で見れば学びを支える力になるはずだ。\n仕事の場でも、数字は大きな力を持っている。売り上げや処理した件数だけで評価されれば、目に見える成果を急ぐあまり、同僚を助けたり、新しい方法を試したりする余裕が失われかねない。また、インターネットで「いいね」の数を競うようになると、多くの人に受け入れられる言葉ばかりが増え、本当に言いたいことが言えなくなることもある。数字は結果の一部を示してはいるが、その背後にある努力や事情までは教えてくれない。\nもちろん、数字そのものが悪いわけではない。数字があるからこそ、私たちは問題に気づき、改善の方向を考えることができる。問題なのは、数字を人のすべてであるかのように扱い、数字の背景を問わなくなることである。同じ数字でも、置かれた環境や経験によって、その意味は大きく異なる。\n数字だけで自分を測るようになると、私たちは他人との比較に疲れ、自分の成長を見失いがちである。本来は昨日の自分より少し前に進めたはずなのに、順位が下がったという理由だけで、努力そのものを否定してしまうこともある。さらに、評価される数字を上げることだけを考えれば、数字は本来の目的から離れ、行動をゆがめるものにもなりかねない。人は、数えられるものだけでできているわけではないのである。\nだからこそ、数字は結論としてではなく、手がかりとして使うべきである。数字の向こう側にある過程や思いに目を向け、直接話を聞くことも忘れてはならない。人を評価するとは、数字を並べることではなく、その人の歩みを理解しようとすることではないだろうか。数字に振り回されるのではなく、数字を生かしながら、人そのものを見る社会であってほしい。\n筆者がこの文章で最も言いたいことは何か。",
+      "choices": [
+        "数字は分かりやすく比べやすいため、評価の基準として最も優れているということ。",
+        "学校では、テストの点数をなくすべきだということ。",
+        "数字は結論ではなく手がかりとして使い、その人の歩みを理解しようとすることが大切だということ。",
+        "「いいね」の数が多い言葉こそ、本当に言いたいことだということ。"
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án ở đoạn 6 câu 1: 数字は結論としてではなく、手がかりとして使うべきである, và câu 3: 人を評価するとは、数字を並べることではなく、その人の歩みを理解しようとすることではないだろうか. Lựa chọn 1 lấy phần THỪA NHẬN ở đoạn 1 câu 3 làm kết luận (bài không hề nói con số là tiêu chuẩn 'tốt nhất' — 最も優れている), lựa chọn 2 nâng ví dụ điểm số ở đoạn 2 thành đề xuất bỏ hẳn điểm, điều bài không nói."
+    },
+    {
+      "level": "N1",
+      "section": "読解（主張理解）",
+      "question": "私たちは人を評価するとき、つい数字に頼ってしまう。学校では点数、会社では売り上げや成果、インターネットでは「いいね」の数が、その人の価値であるかのように語られることがある。確かに、数字は分かりやすく、比べやすいため、評価の基準としては便利である。しかし、人を数字だけで測ろうとすると、大切なものが見えなくなるのではないだろうか。\nたとえば、学校でテストの点数ばかりが重視されると、生徒は間違いを恐れて、難しい問題に挑戦しなくなることがある。点数を上げること自体が目的になれば、学ぶ喜びや疑問を持つ姿勢は後回しにされてしまう。逆に、点数が低くても、粘り強く考え続けたり、友達の意見に耳を傾けたりする生徒もいる。こうした姿勢は数字に表れにくいが、長い目で見れば学びを支える力になるはずだ。\n仕事の場でも、数字は大きな力を持っている。売り上げや処理した件数だけで評価されれば、目に見える成果を急ぐあまり、同僚を助けたり、新しい方法を試したりする余裕が失われかねない。また、インターネットで「いいね」の数を競うようになると、多くの人に受け入れられる言葉ばかりが増え、本当に言いたいことが言えなくなることもある。数字は結果の一部を示してはいるが、その背後にある努力や事情までは教えてくれない。\nもちろん、数字そのものが悪いわけではない。数字があるからこそ、私たちは問題に気づき、改善の方向を考えることができる。問題なのは、数字を人のすべてであるかのように扱い、数字の背景を問わなくなることである。同じ数字でも、置かれた環境や経験によって、その意味は大きく異なる。\n数字だけで自分を測るようになると、私たちは他人との比較に疲れ、自分の成長を見失いがちである。本来は昨日の自分より少し前に進めたはずなのに、順位が下がったという理由だけで、努力そのものを否定してしまうこともある。さらに、評価される数字を上げることだけを考えれば、数字は本来の目的から離れ、行動をゆがめるものにもなりかねない。人は、数えられるものだけでできているわけではないのである。\nだからこそ、数字は結論としてではなく、手がかりとして使うべきである。数字の向こう側にある過程や思いに目を向け、直接話を聞くことも忘れてはならない。人を評価するとは、数字を並べることではなく、その人の歩みを理解しようとすることではないだろうか。数字に振り回されるのではなく、数字を生かしながら、人そのものを見る社会であってほしい。\n第2段落の学校の例から、筆者が示そうとしていることは何か。",
+      "choices": [
+        "点数ばかりが重視されると、難しい問題への挑戦や学ぶ姿勢が後回しにされることがあるということ。",
+        "点数が低い生徒は、努力をしていないということ。",
+        "点数を上げれば、学ぶ喜びは必ず生まれるということ。",
+        "難しい問題に挑戦すれば、点数は必ず上がるということ。"
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án ở đoạn 2 câu 1–2: 点数ばかりが重視されると、生徒は間違いを恐れて、難しい問題に挑戦しなくなることがある và 点数を上げること自体が目的になれば、学ぶ喜びや疑問を持つ姿勢は後回しにされてしまう. Lựa chọn 2 đi ngược đoạn 2 câu 3 (điểm thấp vẫn có học sinh bền bỉ suy nghĩ, lắng nghe bạn bè), lựa chọn 3 và 4 chứa 必ず là tuyệt đối hóa, không có trong bài."
+    },
+    {
+      "level": "N1",
+      "section": "読解（主張理解）",
+      "question": "私たちは人を評価するとき、つい数字に頼ってしまう。学校では点数、会社では売り上げや成果、インターネットでは「いいね」の数が、その人の価値であるかのように語られることがある。確かに、数字は分かりやすく、比べやすいため、評価の基準としては便利である。しかし、人を数字だけで測ろうとすると、大切なものが見えなくなるのではないだろうか。\nたとえば、学校でテストの点数ばかりが重視されると、生徒は間違いを恐れて、難しい問題に挑戦しなくなることがある。点数を上げること自体が目的になれば、学ぶ喜びや疑問を持つ姿勢は後回しにされてしまう。逆に、点数が低くても、粘り強く考え続けたり、友達の意見に耳を傾けたりする生徒もいる。こうした姿勢は数字に表れにくいが、長い目で見れば学びを支える力になるはずだ。\n仕事の場でも、数字は大きな力を持っている。売り上げや処理した件数だけで評価されれば、目に見える成果を急ぐあまり、同僚を助けたり、新しい方法を試したりする余裕が失われかねない。また、インターネットで「いいね」の数を競うようになると、多くの人に受け入れられる言葉ばかりが増え、本当に言いたいことが言えなくなることもある。数字は結果の一部を示してはいるが、その背後にある努力や事情までは教えてくれない。\nもちろん、数字そのものが悪いわけではない。数字があるからこそ、私たちは問題に気づき、改善の方向を考えることができる。問題なのは、数字を人のすべてであるかのように扱い、数字の背景を問わなくなることである。同じ数字でも、置かれた環境や経験によって、その意味は大きく異なる。\n数字だけで自分を測るようになると、私たちは他人との比較に疲れ、自分の成長を見失いがちである。本来は昨日の自分より少し前に進めたはずなのに、順位が下がったという理由だけで、努力そのものを否定してしまうこともある。さらに、評価される数字を上げることだけを考えれば、数字は本来の目的から離れ、行動をゆがめるものにもなりかねない。人は、数えられるものだけでできているわけではないのである。\nだからこそ、数字は結論としてではなく、手がかりとして使うべきである。数字の向こう側にある過程や思いに目を向け、直接話を聞くことも忘れてはならない。人を評価するとは、数字を並べることではなく、その人の歩みを理解しようとすることではないだろうか。数字に振り回されるのではなく、数字を生かしながら、人そのものを見る社会であってほしい。\n数字そのものについて、筆者はどのように考えているか。",
+      "choices": [
+        "数字そのものが悪いものなので、評価には使うべきではないということ。",
+        "同じ数字であれば、環境や経験が違っても意味は同じだということ。",
+        "数字があれば、その背後にある努力や事情まで分かるということ。",
+        "数字自体は悪くないが、人のすべてであるかのように扱い、背景を問わなくなることが問題だということ。"
+      ],
+      "answer": 3,
+      "explain_vi": "Đáp án ở đoạn 4 câu 1 và câu 3: 数字そのものが悪いわけではない và 問題なのは、数字を人のすべてであるかのように扱い、数字の背景を問わなくなることである. Lựa chọn 1 lấy đúng điều tác giả phủ định làm đáp án, lựa chọn 2 đi ngược đoạn 4 câu 4 (cùng một con số, ý nghĩa khác nhau tùy môi trường và kinh nghiệm), lựa chọn 3 đi ngược đoạn 3 câu 4 (con số không cho biết nỗ lực và hoàn cảnh phía sau)."
+    },
+    {
+      "level": "N1",
+      "section": "読解（主張理解）",
+      "question": "私たちは人を評価するとき、つい数字に頼ってしまう。学校では点数、会社では売り上げや成果、インターネットでは「いいね」の数が、その人の価値であるかのように語られることがある。確かに、数字は分かりやすく、比べやすいため、評価の基準としては便利である。しかし、人を数字だけで測ろうとすると、大切なものが見えなくなるのではないだろうか。\nたとえば、学校でテストの点数ばかりが重視されると、生徒は間違いを恐れて、難しい問題に挑戦しなくなることがある。点数を上げること自体が目的になれば、学ぶ喜びや疑問を持つ姿勢は後回しにされてしまう。逆に、点数が低くても、粘り強く考え続けたり、友達の意見に耳を傾けたりする生徒もいる。こうした姿勢は数字に表れにくいが、長い目で見れば学びを支える力になるはずだ。\n仕事の場でも、数字は大きな力を持っている。売り上げや処理した件数だけで評価されれば、目に見える成果を急ぐあまり、同僚を助けたり、新しい方法を試したりする余裕が失われかねない。また、インターネットで「いいね」の数を競うようになると、多くの人に受け入れられる言葉ばかりが増え、本当に言いたいことが言えなくなることもある。数字は結果の一部を示してはいるが、その背後にある努力や事情までは教えてくれない。\nもちろん、数字そのものが悪いわけではない。数字があるからこそ、私たちは問題に気づき、改善の方向を考えることができる。問題なのは、数字を人のすべてであるかのように扱い、数字の背景を問わなくなることである。同じ数字でも、置かれた環境や経験によって、その意味は大きく異なる。\n数字だけで自分を測るようになると、私たちは他人との比較に疲れ、自分の成長を見失いがちである。本来は昨日の自分より少し前に進めたはずなのに、順位が下がったという理由だけで、努力そのものを否定してしまうこともある。さらに、評価される数字を上げることだけを考えれば、数字は本来の目的から離れ、行動をゆがめるものにもなりかねない。人は、数えられるものだけでできているわけではないのである。\nだからこそ、数字は結論としてではなく、手がかりとして使うべきである。数字の向こう側にある過程や思いに目を向け、直接話を聞くことも忘れてはならない。人を評価するとは、数字を並べることではなく、その人の歩みを理解しようとすることではないだろうか。数字に振り回されるのではなく、数字を生かしながら、人そのものを見る社会であってほしい。\n「数字を手がかりとして使う」とは、どうすることか。",
+      "choices": [
+        "数字を結論として、人の順位を決めること。",
+        "数字の向こう側にある過程や思いに目を向け、その人の歩みを理解しようとすること。",
+        "数字を一切見ずに、印象だけで人を評価すること。",
+        "評価される数字を上げることだけを考えて、行動を決めること。"
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án ở đoạn 6 câu 2–3: 数字の向こう側にある過程や思いに目を向け、直接話を聞くことも忘れてはならない và 人を評価するとは、数字を並べることではなく、その人の歩みを理解しようとすることではないだろうか. Lựa chọn 1 đi ngược đoạn 6 câu 1 (結論としてではなく), lựa chọn 3 là cực đoan ngược lại — bài nói vẫn tận dụng con số (đoạn 6 câu 4: 数字を生かしながら), lựa chọn 4 là đúng điều đoạn 5 câu 3 cảnh báo."
+    }
+  ],
+  "study": {
+    "passage_title": "「数字で人を評価することへの疑問」— Con số chỉ nên là manh mối chứ không phải kết luận; đánh giá một con người là cố gắng hiểu hành trình của người đó",
+    "structure": "Bài luận thuyết 6 đoạn, đi theo mạch: hiện tượng đánh giá bằng con số → ví dụ điểm số ở trường → ví dụ doanh số và lượt 'thích' → thừa nhận ích lợi của số liệu rồi chỉ ra giới hạn → hậu quả khi tự đo mình bằng con số → chủ trương. Đoạn 1 nêu hiện tượng: khi đánh giá một con người, chúng ta thường vô thức dựa vào con số — ở trường là điểm số, ở công ty là doanh số và thành quả, trên mạng là số lượt 'thích', và những con số ấy có khi được nói đến như thể chính là giá trị của người đó; tác giả thừa nhận ở câu 3 rằng con số dễ hiểu, dễ so sánh nên tiện làm tiêu chuẩn đánh giá; nhưng rồi đặt câu hỏi bằng しかし ở câu 4: nếu cứ muốn đo con người chỉ bằng con số, chẳng phải những điều quan trọng sẽ trở nên không nhìn thấy được hay sao? Đoạn 2 đưa ví dụ thứ nhất ở trường học: nếu chỉ coi trọng điểm kiểm tra, học sinh có khi sợ sai mà không còn thử sức với bài khó; nếu việc nâng điểm tự nó trở thành mục đích, niềm vui học tập và thái độ biết đặt câu hỏi sẽ bị đẩy xuống hàng sau; ngược lại, cũng có học sinh dù điểm thấp vẫn bền bỉ suy nghĩ và lắng nghe ý kiến bạn bè; và kết luận ví dụ ở câu 4: những thái độ như thế khó hiện ra thành con số, nhưng xét về lâu dài hẳn sẽ trở thành sức mạnh nâng đỡ việc học. Đoạn 3 mở rộng sang nơi làm việc và mạng xã hội: ở nơi làm việc con số cũng có sức mạnh lớn — nếu chỉ được đánh giá bằng doanh số hay số vụ việc đã xử lý, vì quá vội chạy theo thành quả nhìn thấy được, người ta có nguy cơ đánh mất sự dư dả để giúp đồng nghiệp hay thử cách làm mới; còn khi bắt đầu tranh đua số lượt 'thích' trên mạng, có khi chỉ còn những lời dễ được nhiều người chấp nhận tăng lên và không nói được điều mình thật sự muốn nói; câu 4 rút ra giới hạn chung: con số cho thấy một phần của kết quả, nhưng không cho ta biết cả nỗ lực và hoàn cảnh phía sau nó. Đoạn 4 thừa nhận rồi phản biện: dĩ nhiên bản thân con số không phải là thứ xấu — chính vì có con số mà ta nhận ra vấn đề và nghĩ được hướng cải thiện; vấn đề nằm ở chỗ coi con số như thể là toàn bộ con người và không còn hỏi về bối cảnh phía sau con số nữa; cùng một con số nhưng tùy môi trường và kinh nghiệm của mỗi người mà ý nghĩa của nó khác nhau rất nhiều. Đoạn 5 chỉ ra hậu quả: khi bắt đầu đo chính mình chỉ bằng con số, ta dễ mệt mỏi vì so sánh với người khác và đánh mất dấu vết trưởng thành của bản thân; vốn dĩ đã tiến được một chút so với chính mình hôm qua, thế mà chỉ vì thứ hạng tụt xuống lại có khi phủ định luôn cả nỗ lực của mình; hơn nữa, nếu chỉ nghĩ đến việc nâng con số dùng để đánh giá, con số sẽ rời xa mục đích vốn có và có nguy cơ trở thành thứ làm méo mó hành động; câu 4 khẳng định: con người không phải chỉ được tạo thành từ những thứ đếm được. Đoạn 6 nêu chủ trương bằng だからこそ: chính vì vậy, con số nên được dùng như một manh mối chứ không phải như một kết luận; phải hướng mắt tới quá trình và suy nghĩ ở phía bên kia con số, và không được quên việc trực tiếp lắng nghe người đó; câu 3 là câu chủ trương: đánh giá một con người chẳng phải là cố gắng hiểu hành trình của người đó, chứ không phải là xếp các con số lại với nhau hay sao?; câu 4 khép bài bằng mong muốn: xã hội sẽ không bị con số xoay vòng, mà vừa tận dụng con số vừa nhìn vào chính con người. Chủ trương của tác giả nằm ở đoạn 6 câu 1 và câu 3, được chuẩn bị bởi đoạn 4 câu 3 (問題なのは、数字を人のすべてであるかのように扱い、数字の背景を問わなくなることである).",
+    "sentence_pairs": [
+      {
+        "para": 1,
+        "no": 1,
+        "ja": "{私|わたくし}たちは{人|ひと}を{評価|ひょうか}するとき、つい{数字|すうじ}に{頼|たよ}ってしまう。",
+        "vi": "Khi đánh giá một con người, chúng ta thường vô thức dựa vào con số."
+      },
+      {
+        "para": 1,
+        "no": 2,
+        "ja": "{学校|がっこう}では{点数|てんすう}、{会社|かいしゃ}では{売|う}り{上|りあ}げや{成果|せいか}、インターネットでは「いいね」の{数|かず}が、その{人|ひと}の{価値|かち}であるかのように{語|かた}られることがある。",
+        "vi": "Ở trường là điểm số, ở công ty là doanh số và thành quả, trên mạng là số lượt 'thích' — những con số ấy có khi được nói đến như thể chính là giá trị của người đó."
+      },
+      {
+        "para": 1,
+        "no": 3,
+        "ja": "{確|たし}かに、{数字|すうじ}は{分|わ}かりやすく、{比|くら}べやすいため、{評価|ひょうか}の{基準|きじゅん}としては{便利|べんり}である。",
+        "vi": "Quả thật, con số dễ hiểu và dễ so sánh, nên tiện làm tiêu chuẩn đánh giá."
+      },
+      {
+        "para": 1,
+        "no": 4,
+        "ja": "しかし、{人|ひと}を{数字|すうじ}だけで{測|はか}ろうとすると、{大切|たいせつ}なものが{見|み}えなくなるのではないだろうか。",
+        "vi": "Tuy nhiên, nếu cứ muốn đo con người chỉ bằng con số, chẳng phải những điều quan trọng sẽ trở nên không nhìn thấy được hay sao?"
+      },
+      {
+        "para": 2,
+        "no": 1,
+        "ja": "たとえば、{学校|がっこう}でテストの{点数|てんすう}ばかりが{重視|じゅうし}されると、{生徒|せいと}は{間違|まちが}いを{恐|おそ}れて、{難|むずか}しい{問題|もんだい}に{挑戦|ちょうせん}しなくなることがある。",
+        "vi": "Ví dụ, ở trường nếu chỉ coi trọng điểm kiểm tra, học sinh có khi sợ sai mà không còn thử sức với những bài khó nữa."
+      },
+      {
+        "para": 2,
+        "no": 2,
+        "ja": "{点数|てんすう}を{上|あ}げること{自体|じたい}が{目的|もくてき}になれば、{学|まな}ぶ{喜|よろこ}びや{疑問|ぎもん}を{持|も}つ{姿勢|しせい}は{後回|あとまわ}しにされてしまう。",
+        "vi": "Nếu việc nâng điểm tự nó trở thành mục đích, niềm vui học tập và thái độ biết đặt câu hỏi sẽ bị đẩy xuống hàng sau."
+      },
+      {
+        "para": 2,
+        "no": 3,
+        "ja": "{逆|ぎゃく}に、{点数|てんすう}が{低|ひ}くても、{粘|ねば}り{強|りづよ}く{考|かんが}え{続|つづ}けたり、{友達|ともだち}の{意見|いけん}に{耳|みみ}を{傾|かたむ}けたりする{生徒|せいと}もいる。",
+        "vi": "Ngược lại, cũng có học sinh dù điểm thấp vẫn bền bỉ suy nghĩ tiếp và lắng nghe ý kiến của bạn bè."
+      },
+      {
+        "para": 2,
+        "no": 4,
+        "ja": "こうした{姿勢|しせい}は{数字|すうじ}に{表|あらわ}れにくいが、{長|なが}い{目|め}で{見|み}れば{学|まな}びを{支|ささ}える{力|ちから}になるはずだ。",
+        "vi": "Những thái độ như thế khó hiện ra thành con số, nhưng xét về lâu dài hẳn sẽ trở thành sức mạnh nâng đỡ việc học."
+      },
+      {
+        "para": 3,
+        "no": 1,
+        "ja": "{仕事|しごと}の{場|ば}でも、{数字|すうじ}は{大|おお}きな{力|ちから}を{持|も}っている。",
+        "vi": "Ở nơi làm việc, con số cũng có sức mạnh lớn."
+      },
+      {
+        "para": 3,
+        "no": 2,
+        "ja": "{売|う}り{上|りあ}げや{処理|しょり}した{件数|けんすう}だけで{評価|ひょうか}されれば、{目|め}に{見|み}える{成果|せいか}を{急|いそ}ぐあまり、{同僚|どうりょう}を{助|たす}けたり、{新|あたら}しい{方法|ほうほう}を{試|ため}したりする{余裕|よゆう}が{失|うしな}われかねない。",
+        "vi": "Nếu chỉ được đánh giá bằng doanh số hay số vụ việc đã xử lý, vì quá vội chạy theo thành quả nhìn thấy được, người ta có nguy cơ đánh mất sự dư dả để giúp đồng nghiệp hay thử cách làm mới."
+      },
+      {
+        "para": 3,
+        "no": 3,
+        "ja": "また、インターネットで「いいね」の{数|かず}を{競|きそ}うようになると、{多|おお}くの{人|ひと}に{受|う}け{入|けい}れられる{言葉|ことば}ばかりが{増|ふ}え、{本当|ほんと}に{言|い}いたいことが{言|い}えなくなることもある。",
+        "vi": "Ngoài ra, khi bắt đầu tranh đua số lượt 'thích' trên mạng, có khi chỉ còn những lời dễ được nhiều người chấp nhận tăng lên, và người ta không nói được điều mình thật sự muốn nói."
+      },
+      {
+        "para": 3,
+        "no": 4,
+        "ja": "{数字|すうじ}は{結果|けっか}の{一部|いちぶ}を{示|しめ}してはいるが、その{背後|はいご}にある{努力|どりょく}や{事情|じじょう}までは{教|おし}えてくれない。",
+        "vi": "Con số cho thấy một phần của kết quả, nhưng không cho ta biết cả nỗ lực và hoàn cảnh phía sau nó."
+      },
+      {
+        "para": 4,
+        "no": 1,
+        "ja": "もちろん、{数字|すうじ}そのものが{悪|わる}いわけではない。",
+        "vi": "Dĩ nhiên, bản thân con số không phải là thứ xấu."
+      },
+      {
+        "para": 4,
+        "no": 2,
+        "ja": "{数字|すうじ}があるからこそ、{私|わたくし}たちは{問題|もんだい}に{気|き}づき、{改善|かいぜん}の{方向|ほうこう}を{考|かんが}えることができる。",
+        "vi": "Chính vì có con số mà chúng ta nhận ra vấn đề và nghĩ được hướng cải thiện."
+      },
+      {
+        "para": 4,
+        "no": 3,
+        "ja": "{問題|もんだい}なのは、{数字|すうじ}を{人|ひと}のすべてであるかのように{扱|あつか}い、{数字|すうじ}の{背景|はいけい}を{問|と}わなくなることである。",
+        "vi": "Vấn đề nằm ở chỗ coi con số như thể là toàn bộ con người, và không còn hỏi về bối cảnh phía sau con số nữa."
+      },
+      {
+        "para": 4,
+        "no": 4,
+        "ja": "{同|おな}じ{数字|すうじ}でも、{置|お}かれた{環境|かんきょう}や{経験|けいけん}によって、その{意味|いみ}は{大|おお}きく{異|こと}なる。",
+        "vi": "Cùng một con số, nhưng tùy vào môi trường và kinh nghiệm của mỗi người mà ý nghĩa của nó khác nhau rất nhiều."
+      },
+      {
+        "para": 5,
+        "no": 1,
+        "ja": "{数字|すうじ}だけで{自分|じぶん}を{測|はか}るようになると、{私|わたくし}たちは{他人|たにん}との{比較|ひかく}に{疲|つか}れ、{自分|じぶん}の{成長|せいちょう}を{見失|みうしな}いがちである。",
+        "vi": "Khi bắt đầu đo chính mình chỉ bằng con số, chúng ta dễ mệt mỏi vì so sánh với người khác và đánh mất dấu vết trưởng thành của bản thân."
+      },
+      {
+        "para": 5,
+        "no": 2,
+        "ja": "{本来|ほんらい}は{昨日|きのう}の{自分|じぶん}より{少|すこ}し{前|まえ}に{進|すす}めたはずなのに、{順位|じゅんい}が{下|さ}がったという{理由|りゆう}だけで、{努力|どりょく}そのものを{否定|ひてい}してしまうこともある。",
+        "vi": "Vốn dĩ đã tiến được một chút so với chính mình hôm qua, thế mà chỉ vì thứ hạng tụt xuống, có khi người ta phủ định luôn cả nỗ lực của mình."
+      },
+      {
+        "para": 5,
+        "no": 3,
+        "ja": "さらに、{評価|ひょうか}される{数字|すうじ}を{上|あ}げることだけを{考|かんが}えれば、{数字|すうじ}は{本来|ほんらい}の{目的|もくてき}から{離|はな}れ、{行動|こうどう}をゆがめるものにもなりかねない。",
+        "vi": "Hơn nữa, nếu chỉ nghĩ đến việc nâng con số dùng để đánh giá, con số sẽ rời xa mục đích vốn có và có nguy cơ trở thành thứ làm méo mó hành động."
+      },
+      {
+        "para": 5,
+        "no": 4,
+        "ja": "{人|ひと}は、{数|かぞ}えられるものだけでできているわけではないのである。",
+        "vi": "Con người không phải chỉ được tạo thành từ những thứ đếm được."
+      },
+      {
+        "para": 6,
+        "no": 1,
+        "ja": "だからこそ、{数字|すうじ}は{結論|けつろん}としてではなく、{手|て}がかりとして{使|つか}うべきである。",
+        "vi": "Chính vì vậy, con số nên được dùng như một manh mối, chứ không phải như một kết luận."
+      },
+      {
+        "para": 6,
+        "no": 2,
+        "ja": "{数字|すうじ}の{向|む}こう{側|こうがわ}にある{過程|かてい}や{思|おも}いに{目|め}を{向|む}け、{直接|ちょくせつ}{話|はなし}を{聞|き}くことも{忘|わす}れてはならない。",
+        "vi": "Phải hướng mắt tới quá trình và suy nghĩ ở phía bên kia con số, và cũng không được quên việc trực tiếp lắng nghe người đó."
+      },
+      {
+        "para": 6,
+        "no": 3,
+        "ja": "{人|ひと}を{評価|ひょうか}するとは、{数字|すうじ}を{並|なら}べることではなく、その{人|ひと}の{歩|あゆ}みを{理解|りかい}しようとすることではないだろうか。",
+        "vi": "Chẳng phải đánh giá một con người là cố gắng hiểu hành trình của người đó, chứ không phải là xếp các con số lại với nhau hay sao?"
+      },
+      {
+        "para": 6,
+        "no": 4,
+        "ja": "{数字|すうじ}に{振|ふ}り{回|りまわ}されるのではなく、{数字|すうじ}を{生|い}かしながら、{人|ひと}そのものを{見|み}る{社会|しゃかい}であってほしい。",
+        "vi": "Tôi mong xã hội sẽ không bị con số xoay vòng, mà vừa tận dụng con số vừa nhìn vào chính con người."
+      }
+    ],
+    "answer_key": "③①④②",
+    "per_question": [
+      {
+        "q": 1,
+        "answer": 2,
+        "locator": "Đ6①・Đ6③",
+        "options": [
+          {
+            "text": "数字は分かりやすく比べやすいため、評価の基準として最も優れているということ。",
+            "verdict": "SAI",
+            "reason": "Lấy phần THỪA NHẬN ở đoạn 1 câu 3 (確かに、数字は分かりやすく、比べやすいため、評価の基準としては便利である) làm kết luận, rồi còn thêm 最も優れている — 'tốt nhất' — điều bài không hề nói. Ngay sau câu thừa nhận, tác giả dùng しかし ở câu 4 để chuyển hướng: 人を数字だけで測ろうとすると、大切なものが見えなくなるのではないだろうか. Bẫy lấy ý thừa nhận ở đoạn đầu làm kết luận."
+          },
+          {
+            "text": "学校では、テストの点数をなくすべきだということ。",
+            "verdict": "SAI",
+            "reason": "Bài không hề đề xuất bỏ hẳn điểm kiểm tra: đoạn 2 chỉ chỉ ra hệ quả khi điểm số bị coi trọng QUÁ MỨC (テストの点数ばかりが重視されると — chữ ばかり là 'chỉ toàn'), và đoạn 4 câu 1–2 còn nói rõ 数字そのものが悪いわけではない, chính vì có con số mà ta nhận ra vấn đề và nghĩ được hướng cải thiện. Lựa chọn này nâng một ví dụ thành đề xuất cực đoan. Bẫy lấy ví dụ làm kết luận."
+          },
+          {
+            "text": "数字は結論ではなく手がかりとして使い、その人の歩みを理解しようとすることが大切だということ。",
+            "verdict": "ĐÚNG",
+            "reason": "Trùng khớp đoạn 6 câu 1: だからこそ、数字は結論としてではなく、手がかりとして使うべきである, và câu 3: 人を評価するとは、数字を並べることではなく、その人の歩みを理解しようとすることではないだろうか. Đây chính là chủ trương của tác giả, nằm ở đoạn kết luận."
+          },
+          {
+            "text": "「いいね」の数が多い言葉こそ、本当に言いたいことだということ。",
+            "verdict": "SAI",
+            "reason": "Đi ngược đoạn 3 câu 3: 「いいね」の数を競うようになると、多くの人に受け入れられる言葉ばかりが増え、本当に言いたいことが言えなくなることもある — khi tranh đua lượt 'thích', chỉ còn những lời dễ được chấp nhận tăng lên và người ta KHÔNG nói được điều thật sự muốn nói. Lựa chọn này đảo ngược hoàn toàn ý của ví dụ. Bẫy đảo ngược ý tác giả."
+          }
+        ]
+      },
+      {
+        "q": 2,
+        "answer": 0,
+        "locator": "Đ2①・Đ2②",
+        "options": [
+          {
+            "text": "点数ばかりが重視されると、難しい問題への挑戦や学ぶ姿勢が後回しにされることがあるということ。",
+            "verdict": "ĐÚNG",
+            "reason": "Trùng khớp đoạn 2 câu 1: 学校でテストの点数ばかりが重視されると、生徒は間違いを恐れて、難しい問題に挑戦しなくなることがある, và câu 2: 点数を上げること自体が目的になれば、学ぶ喜びや疑問を持つ姿勢は後回しにされてしまう. Tác giả dùng từ mềm 〜ことがある — 'có khi' — đúng như lựa chọn này."
+          },
+          {
+            "text": "点数が低い生徒は、努力をしていないということ。",
+            "verdict": "SAI",
+            "reason": "Đi ngược đoạn 2 câu 3: 逆に、点数が低くても、粘り強く考え続けたり、友達の意見に耳を傾けたりする生徒もいる — ngược lại, điểm thấp vẫn có học sinh bền bỉ suy nghĩ và lắng nghe bạn bè; và câu 4: こうした姿勢は数字に表れにくいが、長い目で見れば学びを支える力になるはずだ. Lựa chọn này lấy đúng cách suy luận mà tác giả phê phán làm đáp án. Bẫy đảo ngược ý tác giả."
+          },
+          {
+            "text": "点数を上げれば、学ぶ喜びは必ず生まれるということ。",
+            "verdict": "SAI",
+            "reason": "Từ 必ず là tuyệt đối hóa, không có trong bài; hơn nữa ý còn ngược với đoạn 2 câu 2: 点数を上げること自体が目的になれば、学ぶ喜びや疑問を持つ姿勢は後回しにされてしまう — khi nâng điểm trở thành mục đích, niềm vui học tập bị đẩy xuống hàng sau chứ không hề 'nhất định nảy sinh'. Bẫy tuyệt đối hóa kèm đảo ngược."
+          },
+          {
+            "text": "難しい問題に挑戦すれば、点数は必ず上がるということ。",
+            "verdict": "SAI",
+            "reason": "Từ 必ず là tuyệt đối hóa: bài chỉ nói ở đoạn 2 câu 1 rằng khi chỉ coi trọng điểm số, học sinh có khi sợ sai mà không thử sức với bài khó nữa (難しい問題に挑戦しなくなることがある), chứ không hề khẳng định cứ thử sức là điểm nhất định tăng. Lựa chọn này tự thêm quan hệ nhân quả mà bài không nói. Bẫy tuyệt đối hóa."
+          }
+        ]
+      },
+      {
+        "q": 3,
+        "answer": 3,
+        "locator": "Đ4①・Đ4③",
+        "options": [
+          {
+            "text": "数字そのものが悪いものなので、評価には使うべきではないということ。",
+            "verdict": "SAI",
+            "reason": "Đi ngược đoạn 4 câu 1: もちろん、数字そのものが悪いわけではない — tác giả nói rõ bản thân con số KHÔNG phải thứ xấu; và câu 2: 数字があるからこそ、私たちは問題に気づき、改善の方向を考えることができる — chính vì có con số mà ta nhận ra vấn đề và nghĩ được hướng cải thiện. Lựa chọn này lấy đúng điều tác giả phủ định làm đáp án. Bẫy lấy ý bị phủ định làm đáp án."
+          },
+          {
+            "text": "同じ数字であれば、環境や経験が違っても意味は同じだということ。",
+            "verdict": "SAI",
+            "reason": "Đi ngược đoạn 4 câu 4: 同じ数字でも、置かれた環境や経験によって、その意味は大きく異なる — cùng một con số nhưng tùy môi trường và kinh nghiệm mà ý nghĩa khác nhau RẤT NHIỀU. Lựa chọn này đảo ngược hoàn toàn câu văn trong bài. Bẫy đảo ngược ý tác giả."
+          },
+          {
+            "text": "数字があれば、その背後にある努力や事情まで分かるということ。",
+            "verdict": "SAI",
+            "reason": "Đi ngược đoạn 3 câu 4: 数字は結果の一部を示してはいるが、その背後にある努力や事情までは教えてくれない — con số chỉ cho thấy một phần của kết quả, KHÔNG cho biết nỗ lực và hoàn cảnh phía sau nó. Lựa chọn này lấy đúng giới hạn mà tác giả chỉ ra rồi lật ngược thành khả năng. Bẫy đảo ngược ý tác giả."
+          },
+          {
+            "text": "数字自体は悪くないが、人のすべてであるかのように扱い、背景を問わなくなることが問題だということ。",
+            "verdict": "ĐÚNG",
+            "reason": "Trùng khớp đoạn 4 câu 1: 数字そのものが悪いわけではない, và câu 3: 問題なのは、数字を人のすべてであるかのように扱い、数字の背景を問わなくなることである. Đây là luận điểm trung tâm chuẩn bị cho chủ trương ở đoạn 6."
+          }
+        ]
+      },
+      {
+        "q": 4,
+        "answer": 1,
+        "locator": "Đ6②・Đ6③",
+        "options": [
+          {
+            "text": "数字を結論として、人の順位を決めること。",
+            "verdict": "SAI",
+            "reason": "Đi ngược đoạn 6 câu 1: 数字は結論としてではなく、手がかりとして使うべきである — con số nên dùng như manh mối CHỨ KHÔNG PHẢI như kết luận; và đoạn 5 câu 2 còn cảnh báo việc chỉ vì thứ hạng tụt xuống mà phủ định cả nỗ lực của mình (順位が下がったという理由だけで、努力そのものを否定してしまうこともある). Bẫy lấy ý bị phủ định làm đáp án."
+          },
+          {
+            "text": "数字の向こう側にある過程や思いに目を向け、その人の歩みを理解しようとすること。",
+            "verdict": "ĐÚNG",
+            "reason": "Trùng khớp đoạn 6 câu 2: 数字の向こう側にある過程や思いに目を向け、直接話を聞くことも忘れてはならない, và câu 3: 人を評価するとは、数字を並べることではなく、その人の歩みを理解しようとすることではないだろうか. Dùng con số như manh mối nghĩa là từ con số nhìn tiếp vào quá trình và hành trình phía sau nó."
+          },
+          {
+            "text": "数字を一切見ずに、印象だけで人を評価すること。",
+            "verdict": "SAI",
+            "reason": "Đây là cực đoan ngược lại mà bài không hề chủ trương: đoạn 4 câu 2 nói chính vì có con số mà ta nhận ra vấn đề (数字があるからこそ、私たちは問題に気づき…), và đoạn 6 câu 4 khép bài bằng 数字を生かしながら、人そのものを見る — VỪA tận dụng con số VỪA nhìn vào chính con người. Lựa chọn này đẩy chủ trương của tác giả đi quá xa. Bẫy cực đoan hóa."
+          },
+          {
+            "text": "評価される数字を上げることだけを考えて、行動を決めること。",
+            "verdict": "SAI",
+            "reason": "Đây là đúng điều đoạn 5 câu 3 cảnh báo: 評価される数字を上げることだけを考えれば、数字は本来の目的から離れ、行動をゆがめるものにもなりかねない — nếu chỉ nghĩ đến việc nâng con số dùng để đánh giá, con số sẽ rời xa mục đích vốn có và có nguy cơ làm méo mó hành động. Bẫy lấy điều bị cảnh báo làm đáp án."
+          }
+        ]
+      }
+    ],
+    "vocab": [
+      {
+        "word": "{評価|ひょうか}",
+        "reading": "ひょうか",
+        "hanviet": "Bình Giá",
+        "vi": "đánh giá (đánh giá một con người: 人を評価する; tiêu chuẩn đánh giá: 評価の基準)"
+      },
+      {
+        "word": "{売|う}り{上|りあ}げ",
+        "reading": "うりあげ",
+        "hanviet": "Mai Thượng",
+        "vi": "doanh số bán hàng (ở công ty, doanh số và thành quả được nói đến như giá trị của người đó: 売り上げや成果)"
+      },
+      {
+        "word": "{成果|せいか}",
+        "reading": "せいか",
+        "hanviet": "Thành Quả",
+        "vi": "thành quả, kết quả đạt được (thành quả nhìn thấy được: 目に見える成果)"
+      },
+      {
+        "word": "{基準|きじゅん}",
+        "reading": "きじゅん",
+        "hanviet": "Cơ Chuẩn",
+        "vi": "tiêu chuẩn, chuẩn mực để đánh giá (con số tiện làm tiêu chuẩn đánh giá: 評価の基準としては便利である)"
+      },
+      {
+        "word": "{粘|ねば}り{強|りづよ}い",
+        "reading": "ねばりづよい",
+        "hanviet": "—",
+        "vi": "bền bỉ, kiên trì không bỏ cuộc (bền bỉ suy nghĩ tiếp: 粘り強く考え続ける)"
+      },
+      {
+        "word": "{姿勢|しせい}",
+        "reading": "しせい",
+        "hanviet": "Tư Thế",
+        "vi": "thái độ, tư thế (thái độ biết đặt câu hỏi: 疑問を持つ姿勢; những thái độ như thế khó hiện ra thành con số: 数字に表れにくい)"
+      },
+      {
+        "word": "{件数|けんすう}",
+        "reading": "けんすう",
+        "hanviet": "Kiện Số",
+        "vi": "số vụ việc, số trường hợp (số vụ việc đã xử lý: 処理した件数)"
+      },
+      {
+        "word": "{事情|じじょう}",
+        "reading": "じじょう",
+        "hanviet": "Sự Tình",
+        "vi": "hoàn cảnh, tình hình riêng phía sau (nỗ lực và hoàn cảnh phía sau con số: その背後にある努力や事情)"
+      },
+      {
+        "word": "{背景|はいけい}",
+        "reading": "はいけい",
+        "hanviet": "Bối Cảnh",
+        "vi": "bối cảnh, nền phía sau (không còn hỏi về bối cảnh phía sau con số: 数字の背景を問わなくなる)"
+      },
+      {
+        "word": "{順位|じゅんい}",
+        "reading": "じゅんい",
+        "hanviet": "Thuận Vị",
+        "vi": "thứ hạng (chỉ vì thứ hạng tụt xuống: 順位が下がったという理由だけで)"
+      },
+      {
+        "word": "{手|て}がかり",
+        "reading": "てがかり",
+        "hanviet": "—",
+        "vi": "manh mối, đầu mối để lần theo (dùng con số như manh mối chứ không phải kết luận: 手がかりとして使うべきである)"
+      },
+      {
+        "word": "{振|ふ}り{回|りまわ}される",
+        "reading": "ふりまわされる",
+        "hanviet": "—",
+        "vi": "bị xoay vòng, bị chi phối (không bị con số xoay vòng: 数字に振り回されるのではなく)"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "〜かのように",
+        "vi": "như thể là… (diễn tả trạng thái giống như một điều không phải sự thật: điểm số, doanh số, lượt 'thích' được nói đến NHƯ THỂ chính là giá trị của người đó)",
+        "in_text": "学校では点数、会社では売り上げや成果、インターネットでは「いいね」の数が、その人の価値であるかのように語られることがある。"
+      },
+      {
+        "pattern": "〜あまり",
+        "vi": "vì quá… mà… (nguyên nhân do làm một việc quá mức, dẫn đến kết quả không mong muốn: vì quá vội chạy theo thành quả nhìn thấy được mà đánh mất sự dư dả để giúp đồng nghiệp)",
+        "in_text": "売り上げや処理した件数だけで評価されれば、目に見える成果を急ぐあまり、同僚を助けたり、新しい方法を試したりする余裕が失われかねない。"
+      },
+      {
+        "pattern": "〜かねない",
+        "vi": "có nguy cơ… / e rằng sẽ… (khả năng xảy ra điều xấu: có nguy cơ đánh mất sự dư dả; con số có nguy cơ làm méo mó hành động)",
+        "in_text": "さらに、評価される数字を上げることだけを考えれば、数字は本来の目的から離れ、行動をゆがめるものにもなりかねない。"
+      },
+      {
+        "pattern": "〜わけではない",
+        "vi": "không phải là… (phủ định một phần, bác bỏ cách hiểu tuyệt đối: bản thân con số không phải là thứ xấu; con người không phải chỉ được tạo thành từ những thứ đếm được)",
+        "in_text": "もちろん、数字そのものが悪いわけではない。"
+      },
+      {
+        "pattern": "〜がちである",
+        "vi": "dễ trở nên… / thường có xu hướng… (xu hướng tiêu cực dễ xảy ra: dễ mệt mỏi vì so sánh với người khác và đánh mất dấu vết trưởng thành của bản thân)",
+        "in_text": "数字だけで自分を測るようになると、私たちは他人との比較に疲れ、自分の成長を見失いがちである。"
+      }
+    ],
+    "compare": [
+      {
+        "pattern": "Nhóm phủ định một phần / khuyên bảo: 〜わけではない / 〜べきである / 〜てはならない",
+        "rows": [
+          {
+            "form": "〜わけではない",
+            "join": "Vる・Aい・Nである + わけではない",
+            "vi": "không phải là…",
+            "diff": "PHỦ ĐỊNH MỘT PHẦN: bác bỏ cách hiểu tuyệt đối, để lại chỗ cho phần đúng còn lại. Trong bài này dùng 2 lần ở vị trí then chốt: đoạn 4 câu 1 (bản thân con số KHÔNG PHẢI là thứ xấu — tác giả không chống con số, chỉ chống cách dùng nó) và đoạn 5 câu 4 (con người KHÔNG PHẢI chỉ được tạo thành từ những thứ đếm được). Khác với 〜べきである (khuyên nên làm) và 〜てはならない (cấm làm), mẫu này chỉ THU HẸP phạm vi phủ định, không ra lệnh.",
+            "example_ja": "もちろん、{数字|すうじ}そのものが{悪|わる}いわけではない。",
+            "example_vi": "Dĩ nhiên, bản thân con số không phải là thứ xấu."
+          },
+          {
+            "form": "〜べきである",
+            "join": "Vる + べきである (する→すべきである)",
+            "vi": "nên…",
+            "diff": "KHUYÊN BẢO DỰA TRÊN LÝ LẼ: đưa ra điều nên làm theo lẽ phải, sắc thái trang trọng của văn nghị luận. Trong bài này nằm ở câu chủ trương đoạn 6 câu 1 — con số NÊN được dùng như manh mối chứ không phải kết luận. Khác với 〜てはならない (cấm đoán mạnh, 'tuyệt đối không được'), 〜べきである là lời khuyên có lý lẽ, vẫn để người đọc tự quyết.",
+            "example_ja": "だからこそ、{数字|すうじ}は{結論|けつろん}としてではなく、{手|て}がかりとして{使|つか}うべきである。",
+            "example_vi": "Chính vì vậy, con số nên được dùng như một manh mối, chứ không phải như một kết luận."
+          },
+          {
+            "form": "〜てはならない",
+            "join": "Vて + はならない",
+            "vi": "không được… / tuyệt đối không được quên…",
+            "diff": "CẤM ĐOÁN MẠNH: điều tuyệt đối không được làm, thường dùng trong quy định và văn nghị luận trang trọng. Trong bài này ở đoạn 6 câu 2, đi với 忘れる thành 忘れてはならない — KHÔNG ĐƯỢC QUÊN việc trực tiếp lắng nghe người đó. Mạnh hơn 〜べきである (nên) rất nhiều: 〜べきである chỉ đường nên đi, còn 〜てはならない đóng hẳn một con đường.",
+            "example_ja": "{数字|すうじ}の{向|む}こう{側|こうがわ}にある{過程|かてい}や{思|おも}いに{目|め}を{向|む}け、{直接|ちょくせつ}{話|はなし}を{聞|き}くことも{忘|わす}れてはならない。",
+            "example_vi": "Phải hướng mắt tới quá trình và suy nghĩ ở phía bên kia con số, và cũng không được quên việc trực tiếp lắng nghe người đó."
+          }
+        ]
+      },
+      {
+        "pattern": "Nhóm khả năng tiêu cực / xu hướng: 〜かねない / 〜がちである / 〜こともある",
+        "rows": [
+          {
+            "form": "〜かねない",
+            "join": "Vます (bỏ ます) + かねない",
+            "vi": "có nguy cơ… / e rằng sẽ…",
+            "diff": "NGUY CƠ ĐIỀU XẤU XẢY RA: nếu cứ tiếp tục như vậy thì điều không mong muốn rất có thể xảy ra, mang sắc thái cảnh báo. Trong bài này dùng 2 lần: đoạn 3 câu 2 (có nguy cơ đánh mất sự dư dả để giúp đồng nghiệp) và đoạn 5 câu 3 (con số có nguy cơ làm méo mó hành động). Khác với 〜こともある (chỉ nói 'có khi', trung tính), 〜かねない nhấn mạnh tính NGUY HIỂM của khả năng đó.",
+            "example_ja": "{売|う}り{上|りあ}げや{処理|しょり}した{件数|けんすう}だけで{評価|ひょうか}されれば、{目|め}に{見|み}える{成果|せいか}を{急|いそ}ぐあまり、{同僚|どうりょう}を{助|たす}けたり、{新|あたら}しい{方法|ほうほう}を{試|ため}したりする{余裕|よゆう}が{失|うしな}われかねない。",
+            "example_vi": "Nếu chỉ được đánh giá bằng doanh số hay số vụ việc đã xử lý, vì quá vội chạy theo thành quả nhìn thấy được, người ta có nguy cơ đánh mất sự dư dả để giúp đồng nghiệp hay thử cách làm mới."
+          },
+          {
+            "form": "〜がちである",
+            "join": "Vます (bỏ ます)・N + がちである",
+            "vi": "dễ trở nên… / thường có xu hướng…",
+            "diff": "XU HƯỚNG DỄ XẢY RA, thường là xu hướng tiêu cực lặp đi lặp lại. Trong bài này ở đoạn 5 câu 1: khi đo mình chỉ bằng con số, ta DỄ mệt mỏi vì so sánh và đánh mất dấu vết trưởng thành. Khác với 〜かねない (nguy cơ một sự việc xấu cụ thể sẽ xảy ra trong tương lai), 〜がちである nói về một TÌNH TRẠNG quen thuộc, dễ rơi vào hết lần này đến lần khác.",
+            "example_ja": "{数字|すうじ}だけで{自分|じぶん}を{測|はか}るようになると、{私|わたくし}たちは{他人|たにん}との{比較|ひかく}に{疲|つか}れ、{自分|じぶん}の{成長|せいちょう}を{見失|みうしな}いがちである。",
+            "example_vi": "Khi bắt đầu đo chính mình chỉ bằng con số, chúng ta dễ mệt mỏi vì so sánh với người khác và đánh mất dấu vết trưởng thành của bản thân."
+          },
+          {
+            "form": "〜こともある",
+            "join": "Vる + こともある",
+            "vi": "có khi…",
+            "diff": "KHẢ NĂNG MỀM NHẤT trong nhóm: chỉ nói điều đó CÓ KHI xảy ra, không khẳng định tần suất hay mức độ nguy hiểm. Trong bài này dùng nhiều lần: đoạn 2 câu 1 (học sinh có khi không thử sức với bài khó nữa), đoạn 3 câu 3 (có khi không nói được điều thật sự muốn nói), đoạn 5 câu 2 (có khi phủ định luôn cả nỗ lực). Đây là lý do lựa chọn chứa 必ず luôn sai với bài này — tác giả chỉ nói 'có khi', không bao giờ nói 'nhất định'.",
+            "example_ja": "たとえば、{学校|がっこう}でテストの{点数|てんすう}ばかりが{重視|じゅうし}されると、{生徒|せいと}は{間違|まちが}いを{恐|おそ}れて、{難|むずか}しい{問題|もんだい}に{挑戦|ちょうせん}しなくなることがある。",
+            "example_vi": "Ví dụ, ở trường nếu chỉ coi trọng điểm kiểm tra, học sinh có khi sợ sai mà không còn thử sức với những bài khó nữa."
+          }
+        ]
+      }
+    ]
+  }
+}
