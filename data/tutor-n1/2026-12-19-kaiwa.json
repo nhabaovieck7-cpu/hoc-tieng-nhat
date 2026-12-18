@@ -1,0 +1,542 @@
+{
+  "lesson": 61,
+  "topic": "Ứng phó khi cụ muốn về nhà giữa buổi ở day service (帰宅願望) — lắng nghe cảm xúc lo lắng buổi chiều, không phủ định hay phản bác, xác nhận lịch xe đưa về, liên lạc người nhà khi cần, ghi chép khách quan và bàn giao",
+  "summary": "Bối cảnh: buổi chiều ở day service, còn khoảng một tiếng nữa mới đến giờ xe đưa về. 中村さん bắt đầu đứng ngồi không yên, liên tục nhìn đồng hồ, cầm túi xách và nói muốn về nhà ngay vì lo ở nhà còn việc chưa làm, sợ người nhà đang chờ. Đây là tình huống 帰宅願望 — mong muốn về nhà mạnh lên, thường gặp vào buổi chiều khi cụ mệt, buồn ngủ, đói, cần đi vệ sinh, hoặc không nhớ rõ lịch trình trong ngày. Bài luyện một chuỗi ứng phó mà các bài kaigo trước chưa đi sâu: đầu tiên không phủ định cảm xúc của cụ bằng những câu như “まだ帰れません” hay “さっき説明しましたよ”, mà ngồi xuống ngang tầm mắt, lắng nghe cụ đang lo điều gì, nhắc lại cảm xúc ấy bằng lời của mình; tiếp theo kiểm tra những nguyên nhân cơ thể đơn giản như mệt, khát nước, muốn đi vệ sinh, rồi xác nhận lại lịch đưa về bằng thông tin cụ thể — mấy giờ xe chạy, ai đưa về, người nhà có ở nhà không; nếu cụ vẫn bất an mạnh, báo 山田主任 và liên lạc người nhà để xác nhận, không tự hứa đưa về sớm khi chưa được phép; cuối cùng ghi chép khách quan — mấy giờ cụ bắt đầu nói muốn về, nói nguyên văn câu gì, nhân viên đã làm gì, cụ dịu lại lúc nào — và bàn giao cho ca sau cùng người nhà. Thanh điệu chuyển rõ theo đối tượng: kính ngữ mềm, chậm rãi, câu ngắn với 中村さん; suồng sã, rút gọn với đồng nghiệp 莉子 khi chia nhau trông chừng và kiểm tra lịch xe; lịch sự, ngắn gọn với 山田主任 khi báo cáo và xin chỉ thị liên lạc người nhà; cẩn trọng, khiêm nhường với ご家族 vì mình đang báo một tình trạng bất an và nhờ xác nhận lịch ở nhà. Điểm khó của bài: vừa giữ an toàn — không để cụ tự ý ra ngoài, không để cụ ngã khi vội đứng dậy — vừa không làm cụ cảm thấy bị giam giữ hay bị coi như trẻ con; cảm giác “muốn về nhà” của cụ là thật, nhân viên phải tôn trọng cảm giác ấy trong khi vẫn giữ đúng lịch trình và quy định an toàn.",
+  "scenes": [
+    {
+      "title": "Hội thoại 1（buổi chiều: cụ bồn chồn, nói muốn về nhà — lắng nghe trước, không phủ định）",
+      "stage": "（Khoảng ba giờ chiều ở day service. 中村さん cầm túi xách, liên tục nhìn đồng hồ và đứng dậy khỏi ghế. 拓海 ngồi xuống ngang tầm mắt của cụ, lắng nghe cụ đang lo điều gì, đồng thời nhờ 莉子 kiểm tra lịch xe đưa về.）",
+      "lines": [
+        {
+          "speaker": "中村さん",
+          "ja": "ねえ、もう{帰|かえ}りたいんだよ。{家|いえ}で、やらなきゃいけないことがあるんだ。",
+          "vi": "Này cháu, bác muốn về nhà rồi. Ở nhà bác còn việc phải làm."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "{中村|なかむら}さん、{帰|かえ}りたいお{気持|きも}ちなんですね。{家|いえ}で、{何|なん}か{気|き}になることがありますか。",
+          "vi": "Bác Nakamura đang muốn về nhà phải không ạ. Ở nhà có việc gì làm bác lo lắng ạ?"
+        },
+        {
+          "speaker": "中村さん",
+          "ja": "うん。{洗濯|せんたく}{物|ぶつ}、{取|と}り{込|りこ}んでないし、{夕|ゆう}ごはんの{支度|したく}も、まだなんだよ。",
+          "vi": "Ừ. Quần áo phơi chưa cất vào, cơm tối cũng chưa chuẩn bị nữa."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "そうですか。{洗濯|せんたく}{物|ぶつ}と、{夕|ゆう}ごはんが{気|き}になっているんですね。{心配|しんぱい}になりますよね。",
+          "vi": "Vậy ạ. Bác đang lo chuyện quần áo phơi và cơm tối phải không ạ. Lo lắng cũng phải thôi ạ."
+        },
+        {
+          "speaker": "中村さん",
+          "ja": "そうだよ。{早|はや}く{帰|かえ}らないと、{暗|くら}くなっちゃう。",
+          "vi": "Đúng rồi. Không về nhanh thì trời tối mất."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "{分|わ}かりました。まず、ここに{座|すわ}って、{少|すこ}しお{話|はな}ししましょう。お{茶|ちゃ}でも、{飲|の}みますか。",
+          "vi": "Cháu hiểu rồi ạ. Trước hết bác ngồi ở đây, mình nói chuyện một chút nhé. Bác uống trà nhé?"
+        },
+        {
+          "speaker": "中村さん",
+          "ja": "……うん、{少|すこ}しだけ。でも、{帰|かえ}る{時間|じかん}は、いつだい。",
+          "vi": "……Ừ, một chút thôi. Nhưng mấy giờ thì về hả cháu?"
+        },
+        {
+          "speaker": "拓海",
+          "ja": "お{送|おく}りの{車|くるま}は、{四|し}{時|じ}{半|はん}に{出|で}ますよ。あと{一|いち}{時間|じかん}くらいです。{莉子|りこ}さん、{送迎|そうげい}{表|ひょう}、{確認|かくにん}してもらえる？",
+          "vi": "Xe đưa về sẽ chạy lúc bốn giờ rưỡi ạ. Còn khoảng một tiếng nữa ạ. Riko này, cậu kiểm tra bảng đưa đón giúp tớ được không?"
+        },
+        {
+          "speaker": "莉子",
+          "ja": "うん、{確認|かくにん}するね。{中村|なかむら}さん、{四|し}{時|じ}{半|はん}の{車|くるま}で{合|あ}ってるよ。",
+          "vi": "Ừ, tớ kiểm tra đây. Bác Nakamura đi xe bốn giờ rưỡi, đúng rồi."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "ありがとう。{中村|なかむら}さん、{四|し}{時|じ}{半|はん}の{車|くるま}で、ご{自宅|じたく}までお{送|おく}りしますね。お{手洗|てあら}いは、{大丈夫|だいじょうぶ}ですか。",
+          "vi": "Cảm ơn cậu. Bác Nakamura, xe bốn giờ rưỡi sẽ đưa bác về tận nhà ạ. Bác có cần đi vệ sinh không ạ?"
+        },
+        {
+          "speaker": "中村さん",
+          "ja": "お{手洗|てあら}いは、さっき{行|い}ったよ。……でも、やっぱり{心配|しんぱい}だなあ。",
+          "vi": "Vệ sinh thì bác vừa đi rồi. ……Nhưng bác vẫn lo lắm."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "{心配|しんぱい}ですよね。じゃあ、{四|し}{時|じ}{半|はん}まで、{私|わたくし}がそばにいますね。{洗濯|せんたく}{物|ぶつ}のこと、ご{家族|かぞく}にも{確認|かくにん}してみましょうか。",
+          "vi": "Bác lo cũng phải ạ. Vậy đến bốn giờ rưỡi cháu ở bên cạnh bác nhé. Chuyện quần áo phơi, mình thử xác nhận với người nhà của bác nhé?"
+        }
+      ]
+    },
+    {
+      "title": "Hội thoại 2（báo cáo 主任, liên lạc người nhà và cùng cụ chờ đến giờ xe）",
+      "stage": "（中村さん vẫn bất an, thỉnh thoảng lại đứng dậy. 拓海 báo cáo ngắn gọn cho 山田主任, được chỉ thị gọi điện xác nhận với người nhà, rồi cùng 莉子 ở bên cụ, chuyển hướng nhẹ nhàng sang hoạt động quen thuộc trong lúc chờ xe.）",
+      "lines": [
+        {
+          "speaker": "拓海",
+          "ja": "{山田|やまだ}{主任|しゅにん}、すみません。{中村|なかむら}さん、{三|さん}{時|じ}ごろから{帰宅|きたく}の{希望|きぼう}が{強|つよ}くて、{少|すこ}し{落|お}ち{着|ちつ}かない{様子|ようす}です。",
+          "vi": "Sếp Yamada, em xin lỗi ạ. Bác Nakamura từ khoảng ba giờ mong muốn về nhà rất mạnh, trông hơi bất an ạ."
+        },
+        {
+          "speaker": "山田主任",
+          "ja": "そうですか。{体調|たいちょう}はどうですか。お{手洗|てあら}いや、{水分|すいぶん}は{確認|かくにん}しましたか。",
+          "vi": "Vậy à. Tình trạng cơ thể bác thế nào? Đã kiểm tra việc đi vệ sinh và nước uống chưa?"
+        },
+        {
+          "speaker": "拓海",
+          "ja": "はい。お{手洗|てあら}いは{済|す}んでいて、お{茶|ちゃ}も{少|すこ}し{飲|の}みました。{熱|ねつ}や、{痛|いた}みの{訴|うった}えはありません。",
+          "vi": "Rồi ạ. Bác đã đi vệ sinh xong, trà cũng uống một chút rồi ạ. Bác không kêu sốt hay đau ở đâu ạ."
+        },
+        {
+          "speaker": "山田主任",
+          "ja": "{分|わ}かりました。では、ご{家族|かぞく}に{電話|でんわ}で{確認|かくにん}してください。{洗濯|せんたく}{物|ぶつ}のことと、{四|し}{時|じ}{半|はん}の{送迎|そうげい}で{大丈夫|だいじょうぶ}か、{聞|き}いてみましょう。",
+          "vi": "Tôi hiểu rồi. Vậy cậu gọi điện xác nhận với người nhà nhé. Hỏi về chuyện quần áo phơi và việc xe bốn giờ rưỡi có ổn không nhé."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "{承知|しょうち}しました。すぐ{連絡|れんらく}します。",
+          "vi": "Em rõ rồi ạ. Em liên lạc ngay ạ."
+        },
+        {
+          "speaker": "ご家族",
+          "ja": "はい、{中村|なかむら}です。いつもお{世話|せわ}になっております。どうしましたか。",
+          "vi": "Vâng, tôi là Nakamura đây ạ. Cảm ơn anh luôn chăm sóc bác ạ. Có chuyện gì vậy ạ?"
+        },
+        {
+          "speaker": "拓海",
+          "ja": "こちらこそ、お{世話|せわ}になっております。デイサービスの{拓海|たくみ}です。{中村|なかむら}さんが、{洗濯|せんたく}{物|ぶつ}と{夕|ゆう}ごはんの{支度|したく}を{心配|しんぱい}されて、{帰|かえ}りたいとおっしゃっています。{四|よん}{時|じ}{半|はん}の{車|くるま}でお{送|おく}りする{予定|よてい}ですが、ご{自宅|じたく}のほうは{大丈夫|だいじょうぶ}でしょうか。",
+          "vi": "Cháu mới là người được anh/chị giúp đỡ ạ. Cháu là Takumi ở day service ạ. Bác Nakamura đang lo chuyện quần áo phơi và chuẩn bị cơm tối, bác nói muốn về nhà ạ. Dự định xe bốn giờ rưỡi sẽ đưa bác về, ở nhà mọi việc có ổn không ạ?"
+        },
+        {
+          "speaker": "ご家族",
+          "ja": "ああ、{洗濯|せんたく}{物|ぶつ}は{私|わたくし}が{取|と}り{込|りこ}みました。{夕|ゆう}ごはんも、{私|わたくし}が{作|つく}りますので、{大丈夫|だいじょうぶ}ですよ。",
+          "vi": "À, quần áo phơi tôi đã cất vào rồi ạ. Cơm tối tôi cũng sẽ nấu nên không sao đâu ạ."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "ありがとうございます。では、そのことを{中村|なかむら}さんにお{伝|つた}えしますね。{四|よん}{時|じ}{半|はん}ごろ、ご{自宅|じたく}に{着|つ}く{予定|よてい}です。",
+          "vi": "Cháu cảm ơn anh/chị ạ. Vậy cháu sẽ truyền đạt lại việc đó cho bác Nakamura ạ. Khoảng bốn giờ rưỡi bác sẽ về đến nhà ạ."
+        },
+        {
+          "speaker": "中村さん",
+          "ja": "ねえ、{電話|でんわ}、どうだった。{洗濯|せんたく}{物|ぶつ}は、{大丈夫|だいじょうぶ}かい。",
+          "vi": "Này cháu, điện thoại thế nào rồi. Quần áo phơi có ổn không?"
+        },
+        {
+          "speaker": "拓海",
+          "ja": "{中村|なかむら}さん、ご{家族|かぞく}が{洗濯|せんたく}{物|ぶつ}を{取|と}り{込|りこ}んでくれたそうですよ。{夕|ゆう}ごはんも、ご{家族|かぞく}が{作|つく}ってくれるそうです。{安心|あんしん}してくださいね。",
+          "vi": "Bác Nakamura, người nhà nói đã cất quần áo phơi vào rồi ạ. Cơm tối người nhà cũng sẽ nấu ạ. Bác yên tâm nhé."
+        },
+        {
+          "speaker": "中村さん",
+          "ja": "そうかい。……それなら、よかった。じゃあ、{車|くるま}の{時間|じかん}まで、ここで{待|ま}ってるよ。",
+          "vi": "Vậy à. ……Thế thì tốt rồi. Vậy bác chờ ở đây đến giờ xe vậy."
+        }
+      ]
+    },
+    {
+      "title": "Hội thoại 3（chờ xe, ghi chép khách quan và bàn giao cho người nhà）",
+      "stage": "（Sau khi nghe xác nhận của người nhà, 中村さん dịu lại. 拓海 cùng cụ xem lịch và gấp khăn trong lúc chờ, 莉子 ghi chép khách quan diễn biến buổi chiều, rồi khi xe đến, 拓海 bàn giao ngắn gọn cho người nhà qua điện thoại và tiễn cụ lên xe.）",
+      "lines": [
+        {
+          "speaker": "莉子",
+          "ja": "{中村|なかむら}さん、{落|お}ち{着|ちつ}いてきたね。{拓海|たくみ}くん、{記録|きろく}、どう{書|か}く？",
+          "vi": "Bác Nakamura dịu lại rồi nhỉ. Takumi này, ghi hồ sơ thế nào đây?"
+        },
+        {
+          "speaker": "拓海",
+          "ja": "うん。{三|さん}{時|じ}ごろから{帰宅|きたく}{希望|きぼう}、{洗濯|せんたく}{物|ぶつ}と{夕|ゆう}ごはんが{心配|しんぱい}、って{書|か}いとくね。ご{家族|かぞく}に{確認|かくにん}して、{三|さん}{時|じ}{四十|よんじっ}{分|ぷん}ごろ{落|お}ち{着|ちつ}いたことも。",
+          "vi": "Ừ. Tớ ghi là từ khoảng ba giờ bác mong muốn về nhà, lo chuyện quần áo phơi và cơm tối nhé. Cả việc đã xác nhận với người nhà và khoảng ba giờ bốn mươi bác dịu lại nữa."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "うん。{立|た}ち{上|ちあ}がりも、{何|なん}{回|かい}かあったよね。{転倒|てんとう}はなかったことも、{書|か}いとくね。",
+          "vi": "Ừ. Bác cũng đứng dậy mấy lần nhỉ. Tớ ghi cả việc không có ngã nữa nhé."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "ありがとう。{中村|なかむら}さん、{車|くるま}が{来|く}るまで、タオルを{一緒|いっしょ}に{畳|たた}みましょうか。",
+          "vi": "Cảm ơn cậu. Bác Nakamura, đến khi xe đến mình cùng gấp khăn nhé?"
+        },
+        {
+          "speaker": "中村さん",
+          "ja": "うん、いいよ。……こうやって、{畳|たた}むんだよ。",
+          "vi": "Ừ, được. ……Gấp thế này này cháu."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "さすがですね。きれいに{畳|たた}めていますよ。あと{十|じゅう}{五|ご}{分|ぷん}くらいで、{車|くるま}が{来|き}ますね。",
+          "vi": "Bác giỏi quá ạ. Gấp rất đẹp ạ. Khoảng mười lăm phút nữa xe sẽ đến ạ."
+        },
+        {
+          "speaker": "中村さん",
+          "ja": "そうかい。もう{少|すこ}しだね。",
+          "vi": "Vậy à. Sắp đến giờ rồi nhỉ."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "{拓海|たくみ}くん、{送迎|そうげい}{車|しゃ}、{着|つ}いたよ。{中村|なかむら}さんの{荷物|にもつ}、{忘|わす}れ{物|れもの}ない？",
+          "vi": "Takumi này, xe đưa đón đến rồi. Đồ của bác Nakamura, không quên gì chứ?"
+        },
+        {
+          "speaker": "拓海",
+          "ja": "うん、バッグと{上着|うわぎ}、{確認|かくにん}{済|ず}み。{中村|なかむら}さん、お{疲|つか}れさまでした。{車|くるま}まで、{一緒|いっしょ}に{行|い}きましょう。{足元|あしもと}、{気|き}をつけてくださいね。",
+          "vi": "Ừ, túi xách và áo khoác đã kiểm tra xong. Bác Nakamura, hôm nay bác vất vả rồi ạ. Mình cùng đi ra xe nhé. Bác chú ý bước chân nhé."
+        },
+        {
+          "speaker": "中村さん",
+          "ja": "うん、ありがとう。{今日|きょう}は、ちょっと{心配|しんぱい}しちゃったよ。",
+          "vi": "Ừ, cảm ơn cháu. Hôm nay bác hơi lo lắng một chút."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "{心配|しんぱい}になるのは、{当然|とうぜん}ですよ。また{明日|あす}も、お{待|ま}ちしていますね。ご{家族|かぞく}の{方|ほう}にも、{今日|きょう}の{様子|ようす}を{連絡|れんらく}{帳|ちょう}でお{伝|つた}えしますね。",
+          "vi": "Lo lắng là chuyện đương nhiên ạ. Ngày mai cháu lại chờ bác đến nhé. Cháu cũng sẽ báo tình hình hôm nay cho người nhà qua sổ liên lạc ạ."
+        },
+        {
+          "speaker": "山田主任",
+          "ja": "{拓海|たくみ}くん、{今日|きょう}の{対応|たいおう}、よかったですよ。{記録|きろく}も、{主任|しゅにん}が{確認|かくにん}しておきますね。",
+          "vi": "Takumi này, cách ứng phó hôm nay tốt lắm. Hồ sơ sếp cũng sẽ kiểm tra lại nhé."
+        }
+      ]
+    }
+  ],
+  "textbook_vs_real": [
+    {
+      "textbook": "まだ帰れません。座ってください。",
+      "real": "中村さん、帰りたいお気持ちなんですね。家で、何か気になることがありますか。",
+      "why": "Sách giáo khoa phủ định ngay “chưa về được đâu, ngồi xuống đi” — cụ nghe như bị giam giữ, càng bất an và càng muốn đứng dậy. Nói thật trong kaigo thì lắng nghe trước: nhắc lại cảm xúc của cụ (帰りたいお気持ちなんですね) và hỏi cụ đang lo điều gì. Khi cảm xúc được thừa nhận, cụ mới nghe được thông tin về lịch xe sau đó."
+    },
+    {
+      "textbook": "さっき説明しましたよ。四時半です。",
+      "real": "お送りの車は、四時半に出ますよ。あと一時間くらいです。",
+      "why": "Sách giáo khoa trách khéo “vừa giải thích rồi mà” — với cụ đang lo lắng hoặc trí nhớ giảm, câu này làm cụ xấu hổ và mất niềm tin. Nói thật thì lặp lại thông tin cụ thể mỗi lần như lần đầu: xe mấy giờ chạy, còn khoảng bao lâu nữa. Con số cụ thể giúp cụ hình dung được thời gian chờ, thay vì cảm giác chờ vô định."
+    },
+    {
+      "textbook": "心配しないでください。",
+      "real": "洗濯物と、夕ごはんが気になっているんですね。心配になりますよね。",
+      "why": "Sách giáo khoa bảo “đừng lo” — nhưng lo lắng không tắt được bằng mệnh lệnh, và cụ sẽ thấy nỗi lo của mình bị coi nhẹ. Nói thật thì gọi tên đúng nỗi lo của cụ (quần áo phơi, cơm tối) và đồng cảm “心配になりますよね”. Sau đó mới kiểm chứng nỗi lo ấy bằng cách xác nhận với người nhà, thay vì chỉ trấn an bằng lời."
+    },
+    {
+      "textbook": "家族に電話します。",
+      "real": "四時半の車でお送りする予定ですが、ご自宅のほうは大丈夫でしょうか。",
+      "why": "Sách giáo khoa nói chung chung là gọi điện cho gia đình. Gọi thật thì phải báo đúng tình trạng, hỏi đúng điều cụ đang lo, và xác nhận lịch đưa về có giữ nguyên được không — đồng thời không tự hứa đưa về sớm khi chưa có chỉ thị của 主任. Người nhà nghe xong biết mình cần xác nhận điều gì và mấy giờ cụ về đến nhà."
+    },
+    {
+      "textbook": "今日は落ち着きがありませんでした。",
+      "real": "三時ごろから帰宅希望、洗濯物と夕ごはんが心配。ご家族に確認して、三時四十分ごろ落ち着いた。",
+      "why": "Sách giáo khoa ghi chép bằng cảm tưởng “hôm nay cụ không yên”. Ghi chép thật trong kaigo cần khách quan và có mốc thời gian: mấy giờ bắt đầu nói muốn về, lo điều gì, nhân viên đã làm gì, mấy giờ dịu lại, có đứng dậy hay ngã không. Không có mốc thời gian thì không phát hiện được mẫu hình lặp lại — ví dụ cứ ba giờ chiều là cụ bất an — để điều chỉnh kế hoạch chăm sóc."
+    }
+  ],
+  "spoken_dict": [
+    {
+      "form": "〜たいんだよ / 〜たいんです",
+      "in_lesson": "もう帰りたいんだよ",
+      "original": "〜たいのです",
+      "vi": "Muốn… lắm — nhấn mạnh mong muốn thật của người nói, kèm lý do hoặc cảm xúc phía sau.",
+      "use": "Nghe cụ nói 帰りたいんだよ thì hiểu đây không phải câu nói vu vơ mà là mong muốn mạnh kèm nỗi lo cụ thể ở nhà. Nhân viên đáp lại bằng cách thừa nhận cảm xúc ấy trước, không tranh luận đúng sai.",
+      "avoid": "Tránh đáp lại bằng phủ định thẳng “帰れません” — càng phủ định, mong muốn càng mạnh lên và cụ càng cố đứng dậy ra ngoài."
+    },
+    {
+      "form": "〜なきゃ / 〜なきゃいけない",
+      "in_lesson": "家で、やらなきゃいけないことがあるんだ",
+      "original": "〜なければいけない",
+      "vi": "Phải làm… — rút gọn của なければ thành なきゃ trong văn nói, thể hiện cảm giác trách nhiệm, bổn phận.",
+      "use": "Cụ nói やらなきゃいけないこと nghĩa là cụ thấy mình còn trách nhiệm ở nhà — cất quần áo, nấu cơm. Hiểu được điều này thì nhân viên xác nhận đúng những việc ấy với người nhà, thay vì trấn an chung chung.",
+      "avoid": "Tránh cười hoặc gạt đi kiểu “そんなこと、しなくていいですよ” — với cụ, đó là vai trò và lòng tự trọng của mình trong gia đình."
+    },
+    {
+      "form": "〜ちゃう / 〜ちゃった",
+      "in_lesson": "暗くなっちゃう / 心配しちゃったよ",
+      "original": "〜てしまう / 〜てしまった",
+      "vi": "Rút gọn của てしまう: sẽ… mất / lỡ… mất rồi — lo việc sắp xảy ra hoặc kể việc đã lỡ, giọng nhẹ nhàng.",
+      "use": "Cụ nói 暗くなっちゃう là đang lo trời tối trước khi về đến nhà; cuối buổi cụ nói 心配しちゃったよ là tự nhìn lại và hơi ngại. Cả hai đều là tín hiệu cảm xúc nhân viên cần nghe và đáp lại mềm mại.",
+      "avoid": "Tránh dùng trong hồ sơ và báo cáo với 主任 — khi đó ghi khách quan: 帰宅希望が強く、落ち着かない様子だった."
+    },
+    {
+      "form": "〜んです / 〜んですね",
+      "in_lesson": "帰りたいお気持ちなんですね",
+      "original": "〜のです / 〜のですね",
+      "vi": "Thì ra là… / hóa ra bác đang… — nhắc lại và xác nhận cảm xúc, tình trạng của đối phương một cách mềm mại.",
+      "use": "Dùng khi lắng nghe cụ: nhắc lại cảm xúc bằng lời của mình (帰りたいお気持ちなんですね) để cụ thấy mình được hiểu. Đây là bước đầu tiên của ứng phó 帰宅願望, trước mọi giải thích về lịch trình.",
+      "avoid": "Tránh dùng giọng tra hỏi liên tục “どうして帰りたいんですか” — hỏi dồn dập làm cụ càng căng thẳng; hỏi một câu, chờ cụ nói, rồi mới hỏi tiếp."
+    },
+    {
+      "form": "〜とく / 〜ておく",
+      "in_lesson": "書いとくね",
+      "original": "〜ておく",
+      "vi": "Ghi sẵn, làm trước — rút gọn của ておく thành とく trong văn nói thân mật.",
+      "use": "Dùng giữa đồng nghiệp khi chia việc ghi chép và bàn giao sau khi cụ dịu lại (書いとくね) — nhanh, gọn, thân mật, và đảm bảo diễn biến buổi chiều không bị quên.",
+      "avoid": "Tránh dùng với 中村さん, 主任 và người nhà — với họ phải dùng dạng đầy đủ 〜ておきます."
+    },
+    {
+      "form": "〜ましょうか / 〜ましょうね",
+      "in_lesson": "少しお話ししましょう / タオルを一緒に畳みましょうか",
+      "original": "〜ましょう",
+      "vi": "Mình cùng… nhé — lời rủ nhẹ, chuyển hướng sự chú ý của cụ sang hoạt động quen thuộc trong lúc chờ.",
+      "use": "Dùng khi mời cụ ngồi nói chuyện, uống trà, gấp khăn cùng nhân viên — hoạt động quen tay như gấp khăn giúp cụ lấy lại cảm giác mình có ích và thời gian chờ trôi nhanh hơn, thay vì ngồi nhìn đồng hồ.",
+      "avoid": "Tránh rủ cụ làm hoạt động lạ hoặc khó khi cụ đang bất an — lúc đó cụ không tập trung được, dễ thất bại và càng muốn về."
+    },
+    {
+      "form": "〜だっけ / 〜だい",
+      "in_lesson": "帰る時間は、いつだい",
+      "original": "〜ですか (hỏi thân mật của người lớn tuổi)",
+      "vi": "…hả cháu / …thế nào — cách hỏi suồng sã, thân mật thường nghe từ người cao tuổi.",
+      "use": "Nghe cụ hỏi いつだい thì hiểu cụ đang hỏi thật và cần câu trả lời cụ thể về giờ về. Nhân viên vẫn đáp bằng kính ngữ mềm, không bắt chước giọng suồng sã của cụ.",
+      "avoid": "Tránh đáp lại cụ bằng giọng suồng sã tương tự kiểu “四時半だよ” — nhân viên giữ kính ngữ lịch sự với cụ trong mọi tình huống, kể cả khi cụ nói thân mật."
+    }
+  ],
+  "common_phrases": [
+    {
+      "expr": "{帰|かえ}りたいお{気持|きも}ちなんですね",
+      "reading": "かえりたいおきもちなんですね",
+      "vi": "Bác đang muốn về nhà phải không ạ — thừa nhận cảm xúc của cụ trước khi giải thích bất cứ điều gì.",
+      "example_ja": "{中村|なかむら}さん、{帰|かえ}りたいお{気持|きも}ちなんですね。{家|いえ}で、{何|なん}か{気|き}になることがありますか。",
+      "example_vi": "Bác Nakamura đang muốn về nhà phải không ạ. Ở nhà có việc gì làm bác lo lắng ạ?"
+    },
+    {
+      "expr": "お{送|おく}りの{車|くるま}は{四|よん}{時|じ}{半|はん}に{出|で}ます",
+      "reading": "おおくりのくるまはよじはんにでます",
+      "vi": "Xe đưa về sẽ chạy lúc bốn giờ rưỡi ạ — thông tin cụ thể về lịch về, lặp lại bình tĩnh mỗi lần cụ hỏi.",
+      "example_ja": "お{送|おく}りの{車|くるま}は、{四|し}{時|じ}{半|はん}に{出|で}ますよ。あと{一|いち}{時間|じかん}くらいです。",
+      "example_vi": "Xe đưa về sẽ chạy lúc bốn giờ rưỡi ạ. Còn khoảng một tiếng nữa ạ."
+    },
+    {
+      "expr": "{一緒|いっしょ}に{待|ま}ちましょう",
+      "reading": "いっしょにまちましょう",
+      "vi": "Mình cùng chờ nhé — ở bên cạnh cụ trong lúc chờ, không để cụ ngồi một mình với nỗi lo.",
+      "example_ja": "{四|よん}{時|じ}{半|はん}まで、{私|わたくし}がそばにいますね。{一緒|いっしょ}に{待|ま}ちましょう。",
+      "example_vi": "Đến bốn giờ rưỡi cháu ở bên cạnh bác nhé. Mình cùng chờ nhé."
+    },
+    {
+      "expr": "ご{家族|かぞく}に{確認|かくにん}してみましょうか",
+      "reading": "ごかぞくにかくにんしてみましょうか",
+      "vi": "Mình thử xác nhận với người nhà nhé — kiểm chứng đúng nỗi lo của cụ thay vì chỉ trấn an bằng lời.",
+      "example_ja": "{洗濯|せんたく}{物|ぶつ}のこと、ご{家族|かぞく}にも{確認|かくにん}してみましょうか。",
+      "example_vi": "Chuyện quần áo phơi, mình thử xác nhận với người nhà của bác nhé?"
+    },
+    {
+      "expr": "{落|お}ち{着|ちつ}かない{様子|ようす}です",
+      "reading": "おちつかないようすです",
+      "vi": "Trông có vẻ bất an, không yên — cách báo cáo khách quan tình trạng của cụ cho 主任.",
+      "example_ja": "{中村|なかむら}さん、{三|さん}{時|じ}ごろから{帰宅|きたく}の{希望|きぼう}が{強|つよ}くて、{少|すこ}し{落|お}ち{着|ちつ}かない{様子|ようす}です。",
+      "example_vi": "Bác Nakamura từ khoảng ba giờ mong muốn về nhà rất mạnh, trông hơi bất an ạ."
+    },
+    {
+      "expr": "{様子|ようす}を{記録|きろく}して、{申|もう}し{送|しおく}る",
+      "reading": "ようすをきろくして、もうしおくる",
+      "vi": "Ghi lại tình hình và bàn giao — mốc thời gian, lời cụ nói, cách ứng phó và lúc cụ dịu lại.",
+      "example_ja": "{三|さん}{時|じ}ごろから{帰宅|きたく}{希望|きぼう}があったことを{記録|きろく}して、{申|もう}し{送|しおく}っておきますね。",
+      "example_vi": "Cháu ghi lại việc từ khoảng ba giờ bác mong muốn về nhà và bàn giao lại nhé."
+    }
+  ],
+  "mindset": [
+    "Người Nhật coi 帰宅願望 là một cảm xúc cần được lắng nghe, không phải hành vi cần bị dập tắt: cụ nói muốn về nhà thường vì đang lo một việc cụ thể ở nhà, mệt vào buổi chiều, không nhớ rõ lịch trình, hoặc cảm thấy nơi này không phải nhà mình. Phủ định thẳng “まだ帰れません” chỉ làm cụ thấy bị giam giữ và càng cố ra ngoài. Bước đầu tiên luôn là ngồi xuống ngang tầm mắt, thừa nhận cảm xúc và hỏi cụ đang lo điều gì.",
+    "Đằng sau câu “帰りたい” thường là vai trò và lòng tự trọng của cụ trong gia đình: 中村さん lo quần áo phơi chưa cất, cơm tối chưa nấu — đó là công việc cụ vẫn làm ở nhà bao năm. Nhân viên không gạt đi bằng “しなくていいですよ” mà xác nhận đúng những việc ấy với người nhà. Khi nghe người nhà đã cất quần áo và sẽ nấu cơm, cụ mới thật sự yên tâm, vì nỗi lo cụ thể đã được giải quyết, không phải vì bị thuyết phục.",
+    "An toàn và tôn trọng phải đi cùng nhau: cụ bất an thường đứng dậy vội, cầm túi đi ra cửa — nguy cơ ngã và tự ý ra ngoài là có thật. Nhân viên ở bên cạnh, mời cụ ngồi xuống uống trà, chuyển hướng sang hoạt động quen tay như gấp khăn, và luôn biết cụ đang ở đâu, nhưng không khóa trái, không kéo tay, không nói như ra lệnh. Giữ an toàn bằng sự hiện diện và hoạt động quen thuộc, không bằng ép buộc.",
+    "Ghi chép khách quan và bàn giao là cách biến một buổi chiều bất an thành kế hoạch chăm sóc tốt hơn: ghi mấy giờ cụ bắt đầu nói muốn về, lo điều gì, đã kiểm tra vệ sinh và nước uống chưa, liên lạc người nhà lúc nào, cụ dịu lại lúc nào. Nếu mẫu hình lặp lại — cứ ba giờ chiều là cụ bất an — cơ sở có thể điều chỉnh hoạt động buổi chiều, giờ nghỉ trưa hoặc cách thông báo lịch xe. Báo cho người nhà cũng vậy: không chỉ nói “hôm nay cụ bất an” mà kể đúng diễn biến và cách đã ứng phó, để người nhà hiểu và phối hợp ở nhà."
+  ],
+  "mistakes": [
+    "Đừng phủ định hoặc phản bác cảm xúc của cụ: những câu như “まだ帰れません”, “さっき説明しましたよ”, “心配しないでください” làm cụ thấy bị giam giữ, xấu hổ hoặc bị coi nhẹ, và mong muốn về nhà càng mạnh lên. Luôn thừa nhận cảm xúc trước — 帰りたいお気持ちなんですね — rồi mới đưa thông tin về lịch xe.",
+    "Đừng hứa đưa cụ về sớm khi chưa có chỉ thị của 主任 và chưa xác nhận với người nhà: hứa miệng để cụ dịu lại nhất thời, rồi không thực hiện được, sẽ làm cụ mất niềm tin và lần sau càng bất an hơn. Muốn thay đổi giờ đưa về phải báo 主任, xác nhận người nhà có ở nhà không, rồi mới thông báo cho cụ.",
+    "Đừng bỏ qua nguyên nhân cơ thể đơn giản: mệt, buồn ngủ, đói, khát nước, muốn đi vệ sinh, đau ở đâu đó đều có thể làm cụ bồn chồn buổi chiều. Trước khi kết luận là 帰宅願望, hãy kiểm tra vệ sinh, nước uống, nhiệt độ và lời kêu đau của cụ, rồi báo 主任 nếu có dấu hiệu bất thường.",
+    "Đừng để cụ một mình khi đang bất an, và đừng kéo tay hay chặn cửa bằng cơ thể: cụ có thể ngã khi vội đứng dậy hoặc cố ra ngoài. Ở bên cạnh, mời cụ ngồi xuống, chuyển hướng sang hoạt động quen thuộc, và nhờ đồng nghiệp hỗ trợ trông chừng trong lúc mình liên lạc người nhà.",
+    "Đừng ghi chép bằng cảm tưởng “今日は落ち着きがありませんでした”: hồ sơ cần khách quan — mấy giờ bắt đầu, cụ nói nguyên văn điều gì, lo việc gì, nhân viên đã làm gì, liên lạc người nhà lúc nào, cụ dịu lại lúc nào, có đứng dậy hay ngã không. Ghi chung chung thì không phát hiện được mẫu hình lặp lại để điều chỉnh kế hoạch chăm sóc."
+  ],
+  "speaking_practice": [
+    "Tình huống 1: Buổi chiều, cụ cầm túi xách đứng dậy nói muốn về nhà ngay vì lo việc ở nhà. Hãy ngồi xuống ngang tầm mắt, thừa nhận cảm xúc của cụ, hỏi cụ đang lo điều gì, và mời cụ ngồi xuống uống trà mà không phủ định hay phản bác.",
+    "Tình huống 2: Cụ liên tục hỏi mấy giờ về. Hãy lặp lại bình tĩnh thông tin cụ thể — xe mấy giờ chạy, còn khoảng bao lâu, ai đưa về — và kiểm tra thêm nhu cầu đi vệ sinh, nước uống của cụ.",
+    "Tình huống 3: Cụ vẫn bất an mạnh. Hãy báo cáo ngắn gọn cho 主任: mấy giờ bắt đầu, cụ lo điều gì, đã kiểm tra cơ thể ra sao, và xin chỉ thị liên lạc người nhà.",
+    "Tình huống 4: Gọi điện cho người nhà. Hãy báo đúng tình trạng của cụ, hỏi xác nhận đúng việc cụ đang lo ở nhà và lịch xe đưa về, mà không tự hứa đưa về sớm.",
+    "Tình huống 5: Sau khi cụ dịu lại và lên xe về. Hãy ghi chép khách quan diễn biến buổi chiều cùng đồng nghiệp và bàn giao cho người nhà qua sổ liên lạc: mốc thời gian, nỗi lo của cụ, cách ứng phó và lúc cụ dịu lại."
+  ],
+  "lines": [
+    {
+      "speaker": "中村さん",
+      "ja": "ねえ、もう{帰|かえ}りたいんだよ。{家|いえ}で、やらなきゃいけないことがあるんだ。",
+      "vi": "Này cháu, bác muốn về nhà rồi. Ở nhà bác còn việc phải làm."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "{中村|なかむら}さん、{帰|かえ}りたいお{気持|きも}ちなんですね。{家|いえ}で、{何|なん}か{気|き}になることがありますか。",
+      "vi": "Bác Nakamura đang muốn về nhà phải không ạ. Ở nhà có việc gì làm bác lo lắng ạ?"
+    },
+    {
+      "speaker": "中村さん",
+      "ja": "うん。{洗濯|せんたく}{物|ぶつ}、{取|と}り{込|りこ}んでないし、{夕|ゆう}ごはんの{支度|したく}も、まだなんだよ。",
+      "vi": "Ừ. Quần áo phơi chưa cất vào, cơm tối cũng chưa chuẩn bị nữa."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "そうですか。{洗濯|せんたく}{物|ぶつ}と、{夕|ゆう}ごはんが{気|き}になっているんですね。{心配|しんぱい}になりますよね。",
+      "vi": "Vậy ạ. Bác đang lo chuyện quần áo phơi và cơm tối phải không ạ. Lo lắng cũng phải thôi ạ."
+    },
+    {
+      "speaker": "中村さん",
+      "ja": "そうだよ。{早|はや}く{帰|かえ}らないと、{暗|くら}くなっちゃう。",
+      "vi": "Đúng rồi. Không về nhanh thì trời tối mất."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "{分|わ}かりました。まず、ここに{座|すわ}って、{少|すこ}しお{話|はな}ししましょう。お{茶|ちゃ}でも、{飲|の}みますか。",
+      "vi": "Cháu hiểu rồi ạ. Trước hết bác ngồi ở đây, mình nói chuyện một chút nhé. Bác uống trà nhé?"
+    },
+    {
+      "speaker": "中村さん",
+      "ja": "……うん、{少|すこ}しだけ。でも、{帰|かえ}る{時間|じかん}は、いつだい。",
+      "vi": "……Ừ, một chút thôi. Nhưng mấy giờ thì về hả cháu?"
+    },
+    {
+      "speaker": "拓海",
+      "ja": "お{送|おく}りの{車|くるま}は、{四|し}{時|じ}{半|はん}に{出|で}ますよ。あと{一|いち}{時間|じかん}くらいです。{莉子|りこ}さん、{送迎|そうげい}{表|ひょう}、{確認|かくにん}してもらえる？",
+      "vi": "Xe đưa về sẽ chạy lúc bốn giờ rưỡi ạ. Còn khoảng một tiếng nữa ạ. Riko này, cậu kiểm tra bảng đưa đón giúp tớ được không?"
+    },
+    {
+      "speaker": "莉子",
+      "ja": "うん、{確認|かくにん}するね。{中村|なかむら}さん、{四|し}{時|じ}{半|はん}の{車|くるま}で{合|あ}ってるよ。",
+      "vi": "Ừ, tớ kiểm tra đây. Bác Nakamura đi xe bốn giờ rưỡi, đúng rồi."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "ありがとう。{中村|なかむら}さん、{四|し}{時|じ}{半|はん}の{車|くるま}で、ご{自宅|じたく}までお{送|おく}りしますね。お{手洗|てあら}いは、{大丈夫|だいじょうぶ}ですか。",
+      "vi": "Cảm ơn cậu. Bác Nakamura, xe bốn giờ rưỡi sẽ đưa bác về tận nhà ạ. Bác có cần đi vệ sinh không ạ?"
+    },
+    {
+      "speaker": "中村さん",
+      "ja": "お{手洗|てあら}いは、さっき{行|い}ったよ。……でも、やっぱり{心配|しんぱい}だなあ。",
+      "vi": "Vệ sinh thì bác vừa đi rồi. ……Nhưng bác vẫn lo lắm."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "{心配|しんぱい}ですよね。じゃあ、{四|し}{時|じ}{半|はん}まで、{私|わたくし}がそばにいますね。{洗濯|せんたく}{物|ぶつ}のこと、ご{家族|かぞく}にも{確認|かくにん}してみましょうか。",
+      "vi": "Bác lo cũng phải ạ. Vậy đến bốn giờ rưỡi cháu ở bên cạnh bác nhé. Chuyện quần áo phơi, mình thử xác nhận với người nhà của bác nhé?"
+    },
+    {
+      "speaker": "拓海",
+      "ja": "{山田|やまだ}{主任|しゅにん}、すみません。{中村|なかむら}さん、{三|さん}{時|じ}ごろから{帰宅|きたく}の{希望|きぼう}が{強|つよ}くて、{少|すこ}し{落|お}ち{着|ちつ}かない{様子|ようす}です。",
+      "vi": "Sếp Yamada, em xin lỗi ạ. Bác Nakamura từ khoảng ba giờ mong muốn về nhà rất mạnh, trông hơi bất an ạ."
+    },
+    {
+      "speaker": "山田主任",
+      "ja": "そうですか。{体調|たいちょう}はどうですか。お{手洗|てあら}いや、{水分|すいぶん}は{確認|かくにん}しましたか。",
+      "vi": "Vậy à. Tình trạng cơ thể bác thế nào? Đã kiểm tra việc đi vệ sinh và nước uống chưa?"
+    },
+    {
+      "speaker": "拓海",
+      "ja": "はい。お{手洗|てあら}いは{済|す}んでいて、お{茶|ちゃ}も{少|すこ}し{飲|の}みました。{熱|ねつ}や、{痛|いた}みの{訴|うった}えはありません。",
+      "vi": "Rồi ạ. Bác đã đi vệ sinh xong, trà cũng uống một chút rồi ạ. Bác không kêu sốt hay đau ở đâu ạ."
+    },
+    {
+      "speaker": "山田主任",
+      "ja": "{分|わ}かりました。では、ご{家族|かぞく}に{電話|でんわ}で{確認|かくにん}してください。{洗濯|せんたく}{物|ぶつ}のことと、{四|し}{時|じ}{半|はん}の{送迎|そうげい}で{大丈夫|だいじょうぶ}か、{聞|き}いてみましょう。",
+      "vi": "Tôi hiểu rồi. Vậy cậu gọi điện xác nhận với người nhà nhé. Hỏi về chuyện quần áo phơi và việc xe bốn giờ rưỡi có ổn không nhé."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "{承知|しょうち}しました。すぐ{連絡|れんらく}します。",
+      "vi": "Em rõ rồi ạ. Em liên lạc ngay ạ."
+    },
+    {
+      "speaker": "ご家族",
+      "ja": "はい、{中村|なかむら}です。いつもお{世話|せわ}になっております。どうしましたか。",
+      "vi": "Vâng, tôi là Nakamura đây ạ. Cảm ơn anh luôn chăm sóc bác ạ. Có chuyện gì vậy ạ?"
+    },
+    {
+      "speaker": "拓海",
+      "ja": "こちらこそ、お{世話|せわ}になっております。デイサービスの{拓海|たくみ}です。{中村|なかむら}さんが、{洗濯|せんたく}{物|ぶつ}と{夕|ゆう}ごはんの{支度|したく}を{心配|しんぱい}されて、{帰|かえ}りたいとおっしゃっています。{四|よん}{時|じ}{半|はん}の{車|くるま}でお{送|おく}りする{予定|よてい}ですが、ご{自宅|じたく}のほうは{大丈夫|だいじょうぶ}でしょうか。",
+      "vi": "Cháu mới là người được anh/chị giúp đỡ ạ. Cháu là Takumi ở day service ạ. Bác Nakamura đang lo chuyện quần áo phơi và chuẩn bị cơm tối, bác nói muốn về nhà ạ. Dự định xe bốn giờ rưỡi sẽ đưa bác về, ở nhà mọi việc có ổn không ạ?"
+    },
+    {
+      "speaker": "ご家族",
+      "ja": "ああ、{洗濯|せんたく}{物|ぶつ}は{私|わたくし}が{取|と}り{込|りこ}みました。{夕|ゆう}ごはんも、{私|わたくし}が{作|つく}りますので、{大丈夫|だいじょうぶ}ですよ。",
+      "vi": "À, quần áo phơi tôi đã cất vào rồi ạ. Cơm tối tôi cũng sẽ nấu nên không sao đâu ạ."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "ありがとうございます。では、そのことを{中村|なかむら}さんにお{伝|つた}えしますね。{四|よん}{時|じ}{半|はん}ごろ、ご{自宅|じたく}に{着|つ}く{予定|よてい}です。",
+      "vi": "Cháu cảm ơn anh/chị ạ. Vậy cháu sẽ truyền đạt lại việc đó cho bác Nakamura ạ. Khoảng bốn giờ rưỡi bác sẽ về đến nhà ạ."
+    },
+    {
+      "speaker": "中村さん",
+      "ja": "ねえ、{電話|でんわ}、どうだった。{洗濯|せんたく}{物|ぶつ}は、{大丈夫|だいじょうぶ}かい。",
+      "vi": "Này cháu, điện thoại thế nào rồi. Quần áo phơi có ổn không?"
+    },
+    {
+      "speaker": "拓海",
+      "ja": "{中村|なかむら}さん、ご{家族|かぞく}が{洗濯|せんたく}{物|ぶつ}を{取|と}り{込|りこ}んでくれたそうですよ。{夕|ゆう}ごはんも、ご{家族|かぞく}が{作|つく}ってくれるそうです。{安心|あんしん}してくださいね。",
+      "vi": "Bác Nakamura, người nhà nói đã cất quần áo phơi vào rồi ạ. Cơm tối người nhà cũng sẽ nấu ạ. Bác yên tâm nhé."
+    },
+    {
+      "speaker": "中村さん",
+      "ja": "そうかい。……それなら、よかった。じゃあ、{車|くるま}の{時間|じかん}まで、ここで{待|ま}ってるよ。",
+      "vi": "Vậy à. ……Thế thì tốt rồi. Vậy bác chờ ở đây đến giờ xe vậy."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "{中村|なかむら}さん、{落|お}ち{着|ちつ}いてきたね。{拓海|たくみ}くん、{記録|きろく}、どう{書|か}く？",
+      "vi": "Bác Nakamura dịu lại rồi nhỉ. Takumi này, ghi hồ sơ thế nào đây?"
+    },
+    {
+      "speaker": "拓海",
+      "ja": "うん。{三|さん}{時|じ}ごろから{帰宅|きたく}{希望|きぼう}、{洗濯|せんたく}{物|ぶつ}と{夕|ゆう}ごはんが{心配|しんぱい}、って{書|か}いとくね。ご{家族|かぞく}に{確認|かくにん}して、{三|さん}{時|じ}{四十|よんじっ}{分|ぷん}ごろ{落|お}ち{着|ちつ}いたことも。",
+      "vi": "Ừ. Tớ ghi là từ khoảng ba giờ bác mong muốn về nhà, lo chuyện quần áo phơi và cơm tối nhé. Cả việc đã xác nhận với người nhà và khoảng ba giờ bốn mươi bác dịu lại nữa."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "うん。{立|た}ち{上|ちあ}がりも、{何|なん}{回|かい}かあったよね。{転倒|てんとう}はなかったことも、{書|か}いとくね。",
+      "vi": "Ừ. Bác cũng đứng dậy mấy lần nhỉ. Tớ ghi cả việc không có ngã nữa nhé."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "ありがとう。{中村|なかむら}さん、{車|くるま}が{来|く}るまで、タオルを{一緒|いっしょ}に{畳|たた}みましょうか。",
+      "vi": "Cảm ơn cậu. Bác Nakamura, đến khi xe đến mình cùng gấp khăn nhé?"
+    },
+    {
+      "speaker": "中村さん",
+      "ja": "うん、いいよ。……こうやって、{畳|たた}むんだよ。",
+      "vi": "Ừ, được. ……Gấp thế này này cháu."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "さすがですね。きれいに{畳|たた}めていますよ。あと{十|じゅう}{五|ご}{分|ぷん}くらいで、{車|くるま}が{来|き}ますね。",
+      "vi": "Bác giỏi quá ạ. Gấp rất đẹp ạ. Khoảng mười lăm phút nữa xe sẽ đến ạ."
+    },
+    {
+      "speaker": "中村さん",
+      "ja": "そうかい。もう{少|すこ}しだね。",
+      "vi": "Vậy à. Sắp đến giờ rồi nhỉ."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "{拓海|たくみ}くん、{送迎|そうげい}{車|しゃ}、{着|つ}いたよ。{中村|なかむら}さんの{荷物|にもつ}、{忘|わす}れ{物|れもの}ない？",
+      "vi": "Takumi này, xe đưa đón đến rồi. Đồ của bác Nakamura, không quên gì chứ?"
+    },
+    {
+      "speaker": "拓海",
+      "ja": "うん、バッグと{上着|うわぎ}、{確認|かくにん}{済|ず}み。{中村|なかむら}さん、お{疲|つか}れさまでした。{車|くるま}まで、{一緒|いっしょ}に{行|い}きましょう。{足元|あしもと}、{気|き}をつけてくださいね。",
+      "vi": "Ừ, túi xách và áo khoác đã kiểm tra xong. Bác Nakamura, hôm nay bác vất vả rồi ạ. Mình cùng đi ra xe nhé. Bác chú ý bước chân nhé."
+    },
+    {
+      "speaker": "中村さん",
+      "ja": "うん、ありがとう。{今日|きょう}は、ちょっと{心配|しんぱい}しちゃったよ。",
+      "vi": "Ừ, cảm ơn cháu. Hôm nay bác hơi lo lắng một chút."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "{心配|しんぱい}になるのは、{当然|とうぜん}ですよ。また{明日|あす}も、お{待|ま}ちしていますね。ご{家族|かぞく}の{方|ほう}にも、{今日|きょう}の{様子|ようす}を{連絡|れんらく}{帳|ちょう}でお{伝|つた}えしますね。",
+      "vi": "Lo lắng là chuyện đương nhiên ạ. Ngày mai cháu lại chờ bác đến nhé. Cháu cũng sẽ báo tình hình hôm nay cho người nhà qua sổ liên lạc ạ."
+    },
+    {
+      "speaker": "山田主任",
+      "ja": "{拓海|たくみ}くん、{今日|きょう}の{対応|たいおう}、よかったですよ。{記録|きろく}も、{主任|しゅにん}が{確認|かくにん}しておきますね。",
+      "vi": "Takumi này, cách ứng phó hôm nay tốt lắm. Hồ sơ sếp cũng sẽ kiểm tra lại nhé."
+    }
+  ],
+  "notes": [
+    "帰宅願望 (きたくがんぼう): mong muốn về nhà mạnh lên, thường gặp ở người cao tuổi tại day service hoặc cơ sở chăm sóc, nhất là buổi chiều. Ứng phó bắt đầu bằng lắng nghe cảm xúc và tìm nguyên nhân cụ thể, không phủ định hay phản bác.",
+    "送迎 (そうげい): đưa đón — 送迎表 là bảng lịch đưa đón, お送りの車 là xe đưa về. Thông báo lịch xe bằng giờ cụ thể và khoảng thời gian còn lại giúp cụ bớt cảm giác chờ vô định.",
+    "申し送り (もうしおくり): bàn giao giữa các ca hoặc cho người phụ trách tiếp theo — ghi khách quan mốc thời gian, lời cụ nói, cách ứng phó và kết quả, không ghi cảm tưởng chung chung.",
+    "連絡帳 (れんらくちょう): sổ liên lạc giữa cơ sở và người nhà — dùng để báo tình hình trong ngày của cụ, gồm cả diễn biến bất an buổi chiều và cách cơ sở đã ứng phó."
+  ]
+}
