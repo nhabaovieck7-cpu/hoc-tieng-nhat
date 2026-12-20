@@ -1,0 +1,364 @@
+{
+  "lesson": 62,
+  "topic": "Lần đầu đi đo mắt và cắt kính mới ở tiệm kính（初めて眼鏡を作る)",
+  "summary": "Bối cảnh: một buổi chiều thứ Hai, 拓海 cùng 莉子 đi qua ga thì phát hiện bảng chỉ dẫn ở ga trông cứ mờ mờ, dạo này mắt kém đi lúc nào không hay, có lẽ vì nhìn điện thoại quá nhiều. 拓海 chưa từng đeo kính bao giờ, hai người ghé vào một tiệm kính gần ga đang vắng khách, nhân viên đo thị lực 視力検査 cho: đầu tiên đo bằng máy, đặt cằm lên máy ngồi yên, sau đó đọc bảng thị lực có vòng tròn hở 輪っかの切れ目 chỉ hướng trên dưới trái phải, kết quả chỉ 0.3, kém hơn tưởng tượng nhiều. Đeo thử tròng kính mẫu vào thì chữ hiện rõ nét, thế giới bỗng rõ ràng đến bất ngờ. Hai người chọn gọng フレーム màu nâu trông mềm mại, hợp với khuôn mặt, chọn tròng レンズ chống ánh sáng xanh ブルーライトカット vì hay dùng máy tính, giá cả gọng lẫn tròng là một vạn hai nghìn yên nhân dịp đang giảm giá, rẻ hơn tưởng tượng, một tuần sau mới xong nên hẹn ngày nghỉ tuần sau đến lấy, nhớ giữ phiếu bảo hành 保証書 đừng làm mất, hộp đựng kính cũng được kèm theo. 拓海 nhắn tin LINE kèm ảnh báo cho người nhà là sắp đeo kính lần đầu, chắc người nhà sẽ ngạc nhiên lắm. Kỹ năng luyện: văn nói bạn bè khi lần đầu đi đo mắt cắt kính ở Nhật — cách nói mắt mờ nhìn bảng ở ga, cách nói về đo thị lực và bảng vòng tròn hở, cách chọn gọng và tròng kính, cách hỏi giá và thời gian chờ lấy kính, cách nhắn tin báo người nhà. Thanh điệu suồng sã, câu ngắn, nhiều từ đệm và dạng rút gọn. Điểm khó/điểm mới so với bài trước: từ vựng về mắt và kính (眼鏡, 視力検査, ぼやける, 看板, 輪っか, 切れ目, くっきり, 鮮明, フレーム, レンズ, ブルーライトカット, 薄型, 出来上がり, 保証書, ケース), cách nói về thị lực kém (目が悪くなる, 0.3だって, 似合う), cách phân biệt フレーム với レンズ, 視力 với 度数.",
+  "scenes": [
+    {
+      "title": "Hội thoại 1（buổi chiều ở ga và trong tiệm kính: bảng ở ga mờ mờ, ghé tiệm kính, đo thị lực bằng máy và bảng vòng tròn hở, đeo thử tròng mẫu thấy chữ rõ nét）",
+      "stage": "（Buổi chiều thứ Hai, ở ga gần nhà rồi trong một tiệm kính ngay gần ga. 拓海 nhìn bảng chỉ dẫn ở ga cứ thấy mờ mờ, chưa từng đeo kính bao giờ nên hơi hồi hộp. 莉子 đi cùng, rủ ghé tiệm kính đo thị lực thử, đứng cạnh xem nhân viên đo bằng máy rồi đọc bảng vòng tròn hở, kết quả thị lực chỉ 0.3, đeo thử tròng mẫu thì chữ rõ nét hẳn.）",
+      "lines": [
+        {
+          "speaker": "拓海",
+          "ja": "あれ、{駅|えき}の{看板|かんばん}、なんかぼやけて{見|み}えるんだけどさ。{最近|さいきん}、{目|め}{悪|わる}くなったかも。",
+          "vi": "Ủa, bảng ở ga ấy, trông cứ mờ mờ sao ấy. Dạo này, mắt có khi kém đi rồi."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "ほんと？スマホばっか{見|み}てるからじゃない？{眼鏡|めがね}{屋|や}、{寄|よ}ってみよっか。",
+          "vi": "Thật à? Chẳng phải vì cứ nhìn điện thoại suốt sao? Tiệm kính ấy, ghé thử nhé."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "{眼鏡|めがね}、かけたことないんだよね。{視力|しりょく}{検査|けんさ}って、すぐできるのかな。",
+          "vi": "Kính ấy, chưa từng đeo bao giờ nhỉ. Đo thị lực ấy, có làm ngay được không nhỉ."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "できるよ、たぶん{無料|むりょう}だし。ほら、あそこの{店|みせ}、{空|あ}いてるじゃん。",
+          "vi": "Làm được đấy, chắc là miễn phí nữa. Này, tiệm đằng kia ấy, đang vắng khách nhỉ."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "{店員|てんいん}さん、{親切|しんせつ}じゃん。まず{機械|きかい}で{測|はか}るんだって。あご{乗|の}せて、じっとしてなきゃ。",
+          "vi": "Nhân viên ấy, thân thiện nhỉ. Đầu tiên đo bằng máy đấy. Phải đặt cằm lên, ngồi yên."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "{次|つぎ}はあの{表|ひょう}だね。{輪|わ}っかの{切|き}れ{目|れめ}、{上下|じょうげ}{左右|さゆう}、{答|こた}えるやつじゃん。",
+          "vi": "Tiếp theo là bảng kia nhỉ. Chỗ hở của vòng tròn ấy, trên dưới trái phải, là cái phải trả lời nhỉ."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "うわ、{下|した}のほう、{全然|ぜんぜん}{見|み}えない。0.3だって。{思|おも}ったより{悪|わる}いじゃん。",
+          "vi": "Úi, phía dưới ấy, hoàn toàn không thấy. Nghe nói 0.3 đấy. Kém hơn tưởng tượng nhỉ."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "でしょ？そりゃ{看板|かんばん}ぼやけるわけだよ。レンズ{入|い}れると、こんなに{見|み}えるんだって。",
+          "vi": "Đúng không? Thế thì bảng mờ là phải rồi. Cho tròng vào thì, nghe nói thấy rõ thế này đấy."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "おお、{字|じ}がくっきりじゃん。{世界|せかい}、こんなに{鮮明|せんめい}だったんだ。",
+          "vi": "Ồ, chữ rõ nét nhỉ. Thế giới ấy, hóa ra rõ ràng đến thế này cơ à."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "じゃあ、フレーム{選|えら}ぼっか。うちの{人|ひと}にも{写真|しゃしん}{送|おく}って、{似合|にあ}うか{聞|き}いてみなよ。",
+          "vi": "Vậy thì, chọn gọng nhé. Gửi ảnh cho người nhà nữa, hỏi thử có hợp không đi."
+        }
+      ]
+    },
+    {
+      "title": "Hội thoại 2（trong tiệm kính và trên đường về: chọn gọng nâu, chọn tròng chống ánh sáng xanh, giá một vạn hai nghìn yên, một tuần sau lấy kính, nhắn tin báo người nhà）",
+      "stage": "（Khoảng nửa tiếng sau, vẫn trong tiệm kính rồi trên đường đi bộ về nhà. 拓海 phân vân giữa gọng đen và gọng nâu, 莉子 bảo gọng nâu trông mềm mại và hợp hơn. Hai người chọn tròng chống ánh sáng xanh vì hay dùng máy tính, giá cả gọng lẫn tròng một vạn hai nghìn yên nhân dịp giảm giá, một tuần sau kính mới xong, hẹn ngày nghỉ tuần sau đến lấy, nhớ giữ phiếu bảo hành, hộp đựng kính được kèm theo, nhắn tin LINE kèm ảnh báo người nhà là sắp đeo kính lần đầu.）",
+      "lines": [
+        {
+          "speaker": "拓海",
+          "ja": "フレーム、{種類|しゅるい}{多|おお}すぎて{迷|まよ}うんだけど。{黒|くろ}いのと{茶色|ちゃ}いの、どっちがいいかな。",
+          "vi": "Gọng ấy, nhiều loại quá nên phân vân đấy mà. Cái đen và cái nâu ấy, cái nào tốt hơn nhỉ."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "{茶色|ちゃいろ}のほうが{柔|やわ}らかく{見|み}えるよ。かけてみな。あ、{似合|にあ}ってるじゃん。",
+          "vi": "Cái nâu trông mềm mại hơn đấy. Đeo thử đi. Á, hợp lắm nhỉ."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "ほんと？じゃあこれにしよっか。レンズはさ、ブルーライトカットってどうなの。",
+          "vi": "Thật à? Vậy thì chọn cái này nhé. Tròng ấy, chống ánh sáng xanh thì thế nào vậy."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "パソコンよく{使|つか}うなら、{付|づ}けといたほうが{楽|らく}だと{思|おも}うよ。{薄型|うすがた}にもできるって。",
+          "vi": "Nếu hay dùng máy tính thì, nghĩ là gắn sẵn vào sẽ đỡ mỏi hơn đấy. Nghe nói cũng làm loại mỏng được đấy."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "{値段|ねだん}、フレームとレンズ{合|あ}わせて{一|いち}{万|まん}{二千|にせん}{円|えん}か。{思|おも}ったより{安|やす}いじゃん。",
+          "vi": "Giá ấy, cả gọng và tròng cộng lại một vạn hai nghìn yên à. Rẻ hơn tưởng tượng nhỉ."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "{今日|きょう}はセール{中|ちゅう}だって。{出来上|できあ}がりは{一|いち}{週間|しゅうかん}{後|ご}だってさ。{取|と}りに{来|こ}なきゃね。",
+          "vi": "Hôm nay nghe nói đang giảm giá đấy. Nghe nói một tuần sau mới xong đấy. Phải đến lấy nhỉ."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "{一|いち}{週間|しゅうかん}か。じゃあ{来週|らいしゅう}の{休|やす}みに{取|と}りに{来|こ}よっか。{保証|ほしょう}{書|しょ}、なくしちゃだめだね。",
+          "vi": "Một tuần à. Vậy thì ngày nghỉ tuần sau đến lấy nhé. Phiếu bảo hành ấy, đừng làm mất nhé."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "うん、ケースも{付|つ}いてくるって。うちの{人|ひと}にLINEしとく？{眼鏡|めがね}デビューだって。",
+          "vi": "Ừ, nghe nói hộp đựng cũng kèm theo đấy. Nhắn LINE cho người nhà sẵn nhé? Là lần đầu đeo kính đấy."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "するする。{写真|しゃしん}も{送|おく}っとこ。びっくりすると{思|おも}うよ。",
+          "vi": "Nhắn nhắn. Gửi ảnh sẵn luôn. Nghĩ là sẽ ngạc nhiên đấy."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "{楽|たの}しみじゃん。{来週|らいしゅう}、かけたとこ{見|み}せてね。{看板|かんばん}、ちゃんと{読|よ}めるようになるよ。",
+          "vi": "Đáng mong chờ nhỉ. Tuần sau, cho xem lúc đeo kính nhé. Bảng ấy, sẽ đọc được đàng hoàng đấy."
+        }
+      ]
+    }
+  ],
+  "textbook_vs_real": [
+    {
+      "textbook": "駅の看板がぼやけて見えるのですが。最近、目が悪くなったかもしれません。本当ですか。スマートフォンばかり見ているからではないですか。眼鏡屋に寄ってみましょう。眼鏡をかけたことがないのです。視力検査はすぐできるのでしょうか。",
+      "real": "あれ、駅の看板、なんかぼやけて見えるんだけどさ。最近、目悪くなったかも。ほんと？スマホばっか見てるからじゃない？眼鏡屋、寄ってみよっか。眼鏡、かけたことないんだよね。視力検査って、すぐできるのかな。",
+      "why": "Sách giáo khoa dùng ぼやけて見えるのですが và かもしれません một cách trang trọng, nghe như đang trình bày triệu chứng trong một bài tập hội thoại ở lớp học tiếng Nhật. Nói thật thì cảm thán bằng なんかぼやけて見えるんだけどさ, rút gọn かもしれない thành かも, kèm 寄ってみよっか để rủ ghé tiệm kính thử nhé một cách suồng sã, nghe như hai người đang đứng ở ga, nheo mắt nhìn bảng chỉ dẫn mờ mờ."
+    },
+    {
+      "textbook": "できますよ、たぶん無料ですし。あそこの店は空いていますね。店員さんは親切ですね。まず機械で測るそうです。あごを乗せて、じっとしていなければなりません。次はあの表ですね。輪の切れ目が上下左右どちらを向いているか答えるものです。",
+      "real": "できるよ、たぶん無料だし。ほら、あそこの店、空いてるじゃん。店員さん、親切じゃん。まず機械で測るんだって。あご乗せて、じっとしてなきゃ。次はあの表だね。輪っかの切れ目、上下左右、答えるやつじゃん。",
+      "why": "Văn nói bạn bè dùng 空いてるじゃん và 測るんだって để nói tiệm đang vắng khách và đầu tiên đo bằng máy một cách thân mật, kèm じっとしてなきゃ để nói phải đặt cằm lên ngồi yên, còn sách giáo khoa dùng 空いていますね và しなければなりません cứng nhắc, nghe như đang đọc hướng dẫn đo thị lực dán trên tường tiệm kính. Câu nói thật nghe như hai người đang ở trong tiệm kính, một người đặt cằm lên máy đo, người kia đứng cạnh xem."
+    },
+    {
+      "textbook": "下のほうは全然見えません。0.3だそうです。思ったより悪いですね。そうでしょう。それは看板がぼやけるわけです。レンズを入れると、こんなに見えるそうです。字がくっきりしていますね。世界はこんなに鮮明だったのですね。では、フレームを選びましょう。うちの人にも写真を送って、似合うか聞いてみてください。",
+      "real": "うわ、下のほう、全然見えない。0.3だって。思ったより悪いじゃん。でしょ？そりゃ看板ぼやけるわけだよ。レンズ入れると、こんなに見えるんだって。おお、字がくっきりじゃん。世界、こんなに鮮明だったんだ。じゃあ、フレーム選ぼっか。うちの人にも写真送って、似合うか聞いてみなよ。",
+      "why": "Văn nói dùng 全然見えない và 0.3だって để nói phía dưới bảng thị lực hoàn toàn không thấy, nghe nói chỉ 0.3 một cách suồng sã, kèm くっきりじゃん để nói đeo tròng mẫu vào chữ rõ nét hẳn, còn sách giáo khoa dùng 見えません và 選びましょう trang trọng, nghe như đang viết bài cảm nhận nộp cho thầy. Câu nói thật nghe như hai người vừa biết kết quả đo thị lực, ngạc nhiên vì thế giới bỗng rõ ràng đến thế."
+    },
+    {
+      "textbook": "フレームは種類が多すぎて迷うのですが。黒いのと茶色いの、どちらがいいでしょうか。茶色のほうが柔らかく見えますよ。かけてみてください。似合っていますね。本当ですか。ではこれにしましょう。レンズはブルーライトカットはどうなのですか。パソコンをよく使うなら、付けておいたほうが楽だと思いますよ。薄型にもできるそうです。",
+      "real": "フレーム、種類多すぎて迷うんだけど。黒いのと茶色いの、どっちがいいかな。茶色のほうが柔らかく見えるよ。かけてみな。あ、似合ってるじゃん。ほんと？じゃあこれにしよっか。レンズはさ、ブルーライトカットってどうなの。パソコンよく使うなら、付けといたほうが楽だと思うよ。薄型にもできるって。",
+      "why": "Văn nói dùng 種類多すぎて迷うんだけど và どっちがいいかな để nói gọng nhiều loại quá nên phân vân giữa đen và nâu một cách suồng sã, kèm 付けといたほうが楽 để nói tròng chống ánh sáng xanh gắn sẵn vào sẽ đỡ mỏi mắt hơn, còn sách giáo khoa dùng どちらがいいでしょうか và 付けておいたほうが cứng nhắc, nghe như đang tập đối thoại mua sắm trong lớp học. Câu nói thật nghe như hai người đang đứng trước kệ gọng kính, đeo thử từng cái soi gương."
+    },
+    {
+      "textbook": "値段はフレームとレンズを合わせて一万二千円ですか。思ったより安いですね。今日はセール中だそうです。出来上がりは一週間後だそうです。取りに来なければなりませんね。一週間ですか。では来週の休みに取りに来ましょう。保証書をなくしてはいけませんね。ケースも付いてくるそうです。うちの人にLINEをしておきますか。写真も送っておきましょう。びっくりすると思いますよ。来週、かけたところを見せてくださいね。",
+      "real": "値段、フレームとレンズ合わせて一万二千円か。思ったより安いじゃん。今日はセール中だって。出来上がりは一週間後だってさ。取りに来なきゃね。一週間か。じゃあ来週の休みに取りに来よっか。保証書、なくしちゃだめだね。うん、ケースも付いてくるって。うちの人にLINEしとく？眼鏡デビューだって。するする。写真も送っとこ。びっくりすると思うよ。楽しみじゃん。来週、かけたとこ見せてね。看板、ちゃんと読めるようになるよ。",
+      "why": "Văn nói dùng 思ったより安いじゃん và 取りに来なきゃね để nói giá cả gọng lẫn tròng rẻ hơn tưởng tượng và phải đến lấy kính sau một tuần một cách suồng sã, kèm LINEしとく và 写真も送っとこ để nói nhắn tin và gửi ảnh cho người nhà sẵn, còn sách giáo khoa dùng 安いですね và 送っておきましょう trang trọng, nghe như đang đọc hóa đơn mua kính trong lớp học tiếng Nhật. Câu nói thật nghe như hai người vừa chốt xong gọng nâu và tròng chống ánh sáng xanh, đang bàn nhau ngày lấy kính và nhắn tin báo người nhà."
+    }
+  ],
+  "spoken_dict": [
+    {
+      "form": "〜かも",
+      "in_lesson": "あれ、駅の看板、なんかぼやけて見えるんだけどさ。最近、目悪くなったかも。",
+      "original": "〜かもしれない",
+      "vi": "Có khi… / có lẽ… — dạng rút gọn của 〜かもしれない, nói một khả năng chưa chắc chắn; 目悪くなったかも là mắt có khi kém đi rồi, セール中かも là có khi đang giảm giá, フレーム似合うかも là gọng này có khi hợp, 一週間かかるかも là có khi mất một tuần mới xong kính.",
+      "use": "Dùng với bạn bè, người thân khi nói một khả năng chưa chắc chắn — mắt có khi kém đi vì nhìn điện thoại nhiều, tiệm kính có khi đang giảm giá, gọng nâu có khi hợp với khuôn mặt.",
+      "avoid": "Tránh trong văn bản chính thức và khi nói với cấp trên hay người lạ (khi đó dùng 〜かもしれません)."
+    },
+    {
+      "form": "〜ばっか",
+      "in_lesson": "ほんと？スマホばっか見てるからじゃない？眼鏡屋、寄ってみよっか。",
+      "original": "〜ばかり",
+      "vi": "Cứ… suốt / toàn… — dạng rút gọn của 〜ばかり, nói một việc lặp đi lặp lại quá nhiều; スマホばっか見てる là cứ nhìn điện thoại suốt, パソコンばっか使ってる là cứ dùng máy tính suốt, 近くのものばっか見てる là cứ nhìn vật ở gần suốt, 眼鏡ばっか見て迷う là cứ nhìn gọng kính mãi mà phân vân.",
+      "use": "Dùng với bạn bè, người thân khi nói một thói quen lặp lại quá nhiều làm mỏi mắt — cứ nhìn điện thoại suốt, cứ dùng máy tính suốt, cứ nhìn vật ở gần suốt.",
+      "avoid": "Tránh trong văn bản chính thức và khi nói với cấp trên hay người lạ (khi đó dùng 〜ばかり)."
+    },
+    {
+      "form": "〜なきゃ",
+      "in_lesson": "店員さん、親切じゃん。まず機械で測るんだって。あご乗せて、じっとしてなきゃ。",
+      "original": "〜なければならない / 〜なくてはならない",
+      "vi": "Phải… — dạng rút gọn của 〜なければならない, nói một việc bắt buộc phải làm; じっとしてなきゃ là phải đặt cằm lên máy đo ngồi yên, 取りに来なきゃね là phải đến lấy kính sau một tuần nhỉ, 保証書を持って来なきゃ là phải mang phiếu bảo hành đến, 眼鏡をかけなきゃ là phải đeo kính mới đọc được bảng ở ga.",
+      "use": "Dùng với bạn bè, người thân khi nói một việc bắt buộc phải làm — ngồi yên khi đo thị lực bằng máy, đến lấy kính đúng hẹn, mang phiếu bảo hành khi đi lấy kính.",
+      "avoid": "Tránh trong văn bản chính thức và khi nói với cấp trên hay người lạ (khi đó dùng 〜なければなりません)."
+    },
+    {
+      "form": "〜じゃん",
+      "in_lesson": "おお、字がくっきりじゃん。世界、こんなに鮮明だったんだ。",
+      "original": "〜じゃないか / 〜ではないか",
+      "vi": "…nhỉ / …mà — cách nói nhận xét một việc vừa mới phát hiện, mang sắc thái ngạc nhiên hoặc khẳng định với bạn; 字がくっきりじゃん là đeo tròng mẫu vào chữ rõ nét nhỉ, 空いてるじゃん là tiệm kính đang vắng khách nhỉ, 思ったより悪いじゃん là thị lực kém hơn tưởng tượng nhỉ, 似合ってるじゃん là gọng nâu hợp lắm nhỉ, 思ったより安いじゃん là giá rẻ hơn tưởng tượng nhỉ.",
+      "use": "Dùng với bạn bè, người thân khi nhận xét một việc vừa mới phát hiện — chữ bỗng rõ nét khi đeo tròng mẫu, thị lực chỉ 0.3 kém hơn tưởng tượng, gọng nâu hợp với khuôn mặt.",
+      "avoid": "Tránh trong văn bản chính thức và khi nói với cấp trên hay người lạ (khi đó dùng 〜ですね・〜ではありませんか)."
+    },
+    {
+      "form": "〜とく / 〜とこ",
+      "in_lesson": "うん、ケースも付いてくるって。うちの人にLINEしとく？眼鏡デビューだって。",
+      "original": "〜ておく / 〜ておこう",
+      "vi": "…sẵn / …trước — dạng rút gọn của 〜ておく, nói làm một việc chuẩn bị trước cho tiện về sau; うちの人にLINEしとく là nhắn LINE cho người nhà sẵn, 写真も送っとこ là gửi ảnh sẵn luôn, ブルーライトカットを付けといたほうが楽 là gắn sẵn chống ánh sáng xanh vào sẽ đỡ mỏi mắt hơn, 保証書をしまっとく là cất phiếu bảo hành sẵn cho khỏi mất.",
+      "use": "Dùng với bạn bè, người thân khi nói làm một việc chuẩn bị trước — nhắn tin báo người nhà sắp đeo kính, gửi ảnh gọng kính, gắn sẵn tròng chống ánh sáng xanh, cất phiếu bảo hành.",
+      "avoid": "Tránh trong văn bản chính thức và khi nói với cấp trên hay người lạ (khi đó dùng 〜ておきます・〜ておきましょう)."
+    },
+    {
+      "form": "〜ちゃだめ",
+      "in_lesson": "一週間か。じゃあ来週の休みに取りに来よっか。保証書、なくしちゃだめだね。",
+      "original": "〜てはだめ / 〜てはいけない",
+      "vi": "Đừng… — dạng rút gọn của 〜てはだめ, nói một việc không được làm; 保証書、なくしちゃだめだね là đừng làm mất phiếu bảo hành nhé, 眼鏡を落としちゃだめだよ là đừng làm rơi kính đấy, レンズを触っちゃだめだよ là đừng chạm tay vào tròng kính đấy, 取りに来るの忘れちゃだめだよ là đừng quên đến lấy kính đấy.",
+      "use": "Dùng với bạn bè, người thân khi dặn một việc không được làm — đừng làm mất phiếu bảo hành, đừng làm rơi kính mới, đừng chạm tay vào tròng kính, đừng quên ngày lấy kính.",
+      "avoid": "Tránh trong văn bản chính thức và khi nói với cấp trên hay người lạ (khi đó dùng 〜てはいけません)."
+    }
+  ],
+  "common_phrases": [
+    {
+      "expr": "{視力|しりょく}{検査|けんさ}",
+      "reading": "しりょく けんさ",
+      "vi": "Đo thị lực — kiểm tra mắt xem nhìn rõ đến đâu, ở tiệm kính Nhật thường miễn phí khi mua kính; 視力検査をする là đo thị lực, 視力検査を受ける là được đo thị lực; ở Nhật, đo thị lực ở tiệm kính gồm hai bước: đầu tiên đo bằng máy, đặt cằm lên máy ngồi yên nhìn vào hình bên trong, sau đó đọc bảng thị lực có vòng tròn hở chỉ hướng trên dưới trái phải, kết quả như 0.3, 0.7, 1.0, dưới 0.7 thường nên đeo kính khi lái xe và nhìn bảng ở ga; 視力検査って、すぐできるのかな là đo thị lực có làm ngay được không nhỉ.",
+      "example_ja": "{眼鏡|めがね}、かけたことないんだよね。{視力|しりょく}{検査|けんさ}って、すぐできるのかな。",
+      "example_vi": "Kính ấy, chưa từng đeo bao giờ nhỉ. Đo thị lực ấy, có làm ngay được không nhỉ."
+    },
+    {
+      "expr": "ぼやけて{見|み}える",
+      "reading": "ぼやけて みえる",
+      "vi": "Trông mờ mờ, nhìn không rõ — chữ và vật ở xa bị nhòe, không sắc nét, dấu hiệu mắt kém đi; 看板がぼやけて見える là bảng trông mờ mờ, 字がぼやける là chữ bị nhòe; ở Nhật, nhiều người nhận ra mắt kém khi nhìn bảng chỉ dẫn ở ga, biển hiệu cửa hàng, hoặc lái xe buổi tối thấy đèn nhòe ra, lúc đó nên đi đo thị lực sớm, đừng nheo mắt cố nhìn vì càng mỏi mắt và đau đầu; 駅の看板、なんかぼやけて見えるんだけどさ là bảng ở ga trông cứ mờ mờ sao ấy.",
+      "example_ja": "あれ、{駅|えき}の{看板|かんばん}、なんかぼやけて{見|み}えるんだけどさ。{最近|さいきん}、{目|め}{悪|わる}くなったかも。",
+      "example_vi": "Ủa, bảng ở ga ấy, trông cứ mờ mờ sao ấy. Dạo này, mắt có khi kém đi rồi."
+    },
+    {
+      "expr": "フレーム",
+      "reading": "フレーム",
+      "vi": "Gọng kính — phần khung đeo trên mặt, chọn theo màu sắc, hình dáng và độ hợp với khuôn mặt; フレームを選ぶ là chọn gọng kính, フレームが似合う là gọng hợp với khuôn mặt; ở Nhật, tiệm kính bày rất nhiều gọng đen, nâu, kim loại, nhựa, giá ghi sẵn trên gọng thường đã gồm tròng cơ bản, đeo thử soi gương, chụp ảnh gửi người nhà hỏi ý kiến là cách nhiều người làm, gọng nhẹ đeo cả ngày không đau tai và sống mũi; フレーム、種類多すぎて迷うんだけど là gọng nhiều loại quá nên phân vân đấy mà.",
+      "example_ja": "フレーム、{種類|しゅるい}{多|おお}すぎて{迷|まよ}うんだけど。{黒|くろ}いのと{茶色|ちゃ}いの、どっちがいいかな。",
+      "example_vi": "Gọng ấy, nhiều loại quá nên phân vân đấy mà. Cái đen và cái nâu ấy, cái nào tốt hơn nhỉ."
+    },
+    {
+      "expr": "レンズ",
+      "reading": "レンズ",
+      "vi": "Tròng kính — phần kính trong suốt có độ, giúp nhìn rõ, chọn loại mỏng, chống ánh sáng xanh, chống tia cực tím; レンズを入れる là cho tròng vào gọng, 薄型レンズ là tròng loại mỏng; ở Nhật, giá kính thường tính cả gọng lẫn tròng, tròng cơ bản đã gồm trong giá gọng, muốn tròng mỏng, chống ánh sáng xanh, đổi màu khi ra nắng thì trả thêm tiền, độ càng cao tròng càng dày nên người cận nặng thường chọn tròng mỏng cho nhẹ và đẹp; レンズ入れると、こんなに見えるんだって là cho tròng vào thì nghe nói thấy rõ thế này đấy.",
+      "example_ja": "でしょ？そりゃ{看板|かんばん}ぼやけるわけだよ。レンズ{入|い}れると、こんなに{見|み}えるんだって。",
+      "example_vi": "Đúng không? Thế thì bảng mờ là phải rồi. Cho tròng vào thì, nghe nói thấy rõ thế này đấy."
+    },
+    {
+      "expr": "ブルーライトカット",
+      "reading": "ブルーライトカット",
+      "vi": "Chống ánh sáng xanh — lớp phủ trên tròng kính giảm ánh sáng xanh từ điện thoại, máy tính, đỡ mỏi mắt khi nhìn màn hình lâu; ブルーライトカットを付ける là gắn thêm chống ánh sáng xanh, ブルーライトカットのレンズ là tròng chống ánh sáng xanh; ở Nhật, người hay dùng máy tính và điện thoại thường chọn thêm chống ánh sáng xanh khi cắt kính, tròng hơi ngả vàng nhẹ, ngoài ra còn có loại chống tia cực tím, chống phản quang, nhân viên tiệm kính sẽ giải thích và báo giá thêm trước khi chốt; レンズはさ、ブルーライトカットってどうなの là tròng chống ánh sáng xanh thì thế nào vậy.",
+      "example_ja": "ほんと？じゃあこれにしよっか。レンズはさ、ブルーライトカットってどうなの。",
+      "example_vi": "Thật à? Vậy thì chọn cái này nhé. Tròng ấy, chống ánh sáng xanh thì thế nào vậy."
+    },
+    {
+      "expr": "{出来上|できあ}がり",
+      "reading": "できあがり",
+      "vi": "Thời điểm làm xong, thành phẩm hoàn thành — ngày kính cắt xong đến lấy được; 出来上がりは一週間後 là một tuần sau mới xong, 出来上がりを取りに行く là đi lấy kính đã làm xong; ở Nhật, kính độ thấp có sẵn tròng thì lấy ngay trong ngày hoặc sau vài chục phút, độ cao hoặc tròng đặc biệt như chống ánh sáng xanh, loại mỏng thì chờ khoảng một tuần, tiệm sẽ đưa phiếu hẹn và phiếu bảo hành, đến lấy nhớ mang theo, đeo thử tại tiệm để nhân viên chỉnh gọng cho vừa tai và sống mũi; 出来上がりは一週間後だってさ là nghe nói một tuần sau mới xong đấy.",
+      "example_ja": "{今日|きょう}はセール{中|ちゅう}だって。{出来上|できあ}がりは{一|いち}{週間|しゅうかん}{後|ご}だってさ。{取|と}りに{来|こ}なきゃね。",
+      "example_vi": "Hôm nay nghe nói đang giảm giá đấy. Nghe nói một tuần sau mới xong đấy. Phải đến lấy nhỉ."
+    }
+  ],
+  "mindset": [
+    "Đi đo mắt cắt kính ở tiệm kính Nhật rất nhẹ nhàng và quen thuộc: ghé vào tiệm gần ga, đo thị lực miễn phí bằng máy rồi đọc bảng vòng tròn hở, đeo thử tròng mẫu xem chữ rõ đến đâu, chọn gọng đeo thử soi gương, chọn tròng, thanh toán rồi hẹn ngày lấy. Trong bài, 拓海 lần đầu đeo kính cùng 莉子 — bảng ở ga mờ mờ, đo thị lực chỉ 0.3, đeo tròng mẫu vào thế giới bỗng rõ ràng — lần đầu cắt kính thì đừng ngại: cứ nói thẳng là lần đầu đeo kính, nhân viên sẽ hướng dẫn từng bước, quan trọng là nhìn rõ và đeo thoải mái cả ngày.",
+    "Người Nhật chọn gọng kính rất coi trọng việc hợp với khuôn mặt và đeo thoải mái lâu dài: đeo thử nhiều màu, soi gương, chụp ảnh gửi người nhà hỏi ý kiến, chọn gọng nhẹ không đau tai và sống mũi. Trong bài, hai người phân vân giữa gọng đen và gọng nâu, chọn gọng nâu vì trông mềm mại và hợp hơn, còn định gửi ảnh cho người nhà xem — giữ thói quen như thế thì chọn được gọng đeo hằng ngày không chán, người nhà cũng vui vì được hỏi ý kiến.",
+    "Người Nhật sau khi đặt kính thường báo cho người nhà biết và ghi nhớ ngày lấy kính: nhắn tin kèm ảnh là sắp đeo kính lần đầu, giữ phiếu bảo hành và phiếu hẹn, đến lấy đúng ngày nghỉ, đeo thử tại tiệm để chỉnh gọng. Trong bài, hai người hẹn ngày nghỉ tuần sau đến lấy kính, dặn nhau đừng làm mất phiếu bảo hành, nhắn tin LINE kèm ảnh báo người nhà — nhớ quy tắc: giữ kỹ phiếu bảo hành, đến lấy đúng hẹn, và báo cho người nhà biết."
+  ],
+  "mistakes": [
+    "Đừng cố nheo mắt nhìn bảng mờ mà không đi đo thị lực: mắt kém để lâu càng mỏi, đau đầu, nhìn bảng ở ga và lái xe buổi tối rất nguy hiểm — trong bài, 拓海 thấy bảng ở ga mờ mờ là ghé ngay tiệm kính đo thị lực, kết quả chỉ 0.3; mắt mờ thì nhớ quy tắc: đi đo thị lực sớm ở tiệm kính hoặc phòng khám mắt, đừng tự đoán độ rồi mua kính rẻ không đúng độ.",
+    "Đừng chỉ chọn gọng đẹp mà quên đeo thử và hỏi độ hợp: gọng chật đau tai, gọng lỏng trượt xuống sống mũi, đeo cả ngày rất khó chịu — trong bài, hai người đeo thử gọng đen và gọng nâu, soi gương, chọn gọng nâu trông mềm mại và hợp hơn, còn định gửi ảnh cho người nhà; chọn gọng thì nhớ quy tắc: đeo thử, lắc đầu nhẹ xem có trượt không, chụp ảnh hỏi ý kiến người nhà trước khi chốt.",
+    "Đừng quên hỏi rõ giá cả gọng lẫn tròng và các khoản thêm: tròng mỏng, chống ánh sáng xanh, chống tia cực tím thường tính thêm tiền, không hỏi trước dễ giật mình khi thanh toán — trong bài, hai người hỏi giá cả gọng và tròng cộng lại một vạn hai nghìn yên nhân dịp giảm giá, rẻ hơn tưởng tượng; cắt kính thì nhớ quy tắc: hỏi tổng giá cuối cùng, hỏi tròng cơ bản đã gồm trong giá gọng chưa, rồi mới quyết định thêm tính năng.",
+    "Đừng làm mất phiếu bảo hành và đừng quên ngày lấy kính: kính chờ một tuần mới xong, mất phiếu hẹn và bảo hành thì lấy kính và sửa kính sau này rất phiền — trong bài, hai người hẹn ngày nghỉ tuần sau đến lấy, dặn nhau đừng làm mất phiếu bảo hành, hộp đựng kính được kèm theo, nhắn tin báo người nhà; đặt kính xong thì nhớ quy tắc: cất phiếu bảo hành vào ví, ghi ngày lấy kính vào lịch, đến lấy đeo thử để nhân viên chỉnh gọng cho vừa."
+  ],
+  "speaking_practice": [
+    "Tình huống 1: Bạn ở ga thấy bảng chỉ dẫn mờ mờ, chưa từng đeo kính bao giờ. Hãy nói với bạn đi cùng: mắt dạo này kém thế nào, vì sao có khi do nhìn điện thoại nhiều, và rủ ghé tiệm kính đo thị lực thử.",
+    "Tình huống 2: Bạn đang đo thị lực trong tiệm kính, kết quả chỉ 0.3. Hãy kể cho bạn đi cùng nghe: đo bằng máy thế nào, đọc bảng vòng tròn hở ra sao, và đeo thử tròng mẫu vào chữ rõ nét thế nào.",
+    "Tình huống 3: Bạn đang chọn gọng và tròng kính. Hãy bàn với bạn đi cùng: gọng đen hay gọng nâu hợp hơn, tròng chống ánh sáng xanh có nên gắn không, và giá cả gọng lẫn tròng là bao nhiêu.",
+    "Tình huống 4: Bạn vừa đặt kính xong, một tuần sau mới lấy được. Hãy nói với bạn đi cùng: ngày nào đến lấy kính, giữ phiếu bảo hành thế nào, và nhắn tin LINE kèm ảnh báo người nhà là sắp đeo kính lần đầu ra sao."
+  ],
+  "lines": [
+    {
+      "speaker": "拓海",
+      "ja": "あれ、{駅|えき}の{看板|かんばん}、なんかぼやけて{見|み}えるんだけどさ。{最近|さいきん}、{目|め}{悪|わる}くなったかも。",
+      "vi": "Ủa, bảng ở ga ấy, trông cứ mờ mờ sao ấy. Dạo này, mắt có khi kém đi rồi."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "ほんと？スマホばっか{見|み}てるからじゃない？{眼鏡|めがね}{屋|や}、{寄|よ}ってみよっか。",
+      "vi": "Thật à? Chẳng phải vì cứ nhìn điện thoại suốt sao? Tiệm kính ấy, ghé thử nhé."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "{眼鏡|めがね}、かけたことないんだよね。{視力|しりょく}{検査|けんさ}って、すぐできるのかな。",
+      "vi": "Kính ấy, chưa từng đeo bao giờ nhỉ. Đo thị lực ấy, có làm ngay được không nhỉ."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "できるよ、たぶん{無料|むりょう}だし。ほら、あそこの{店|みせ}、{空|あ}いてるじゃん。",
+      "vi": "Làm được đấy, chắc là miễn phí nữa. Này, tiệm đằng kia ấy, đang vắng khách nhỉ."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "{店員|てんいん}さん、{親切|しんせつ}じゃん。まず{機械|きかい}で{測|はか}るんだって。あご{乗|の}せて、じっとしてなきゃ。",
+      "vi": "Nhân viên ấy, thân thiện nhỉ. Đầu tiên đo bằng máy đấy. Phải đặt cằm lên, ngồi yên."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "{次|つぎ}はあの{表|ひょう}だね。{輪|わ}っかの{切|き}れ{目|れめ}、{上下|じょうげ}{左右|さゆう}、{答|こた}えるやつじゃん。",
+      "vi": "Tiếp theo là bảng kia nhỉ. Chỗ hở của vòng tròn ấy, trên dưới trái phải, là cái phải trả lời nhỉ."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "うわ、{下|した}のほう、{全然|ぜんぜん}{見|み}えない。0.3だって。{思|おも}ったより{悪|わる}いじゃん。",
+      "vi": "Úi, phía dưới ấy, hoàn toàn không thấy. Nghe nói 0.3 đấy. Kém hơn tưởng tượng nhỉ."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "でしょ？そりゃ{看板|かんばん}ぼやけるわけだよ。レンズ{入|い}れると、こんなに{見|み}えるんだって。",
+      "vi": "Đúng không? Thế thì bảng mờ là phải rồi. Cho tròng vào thì, nghe nói thấy rõ thế này đấy."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "おお、{字|じ}がくっきりじゃん。{世界|せかい}、こんなに{鮮明|せんめい}だったんだ。",
+      "vi": "Ồ, chữ rõ nét nhỉ. Thế giới ấy, hóa ra rõ ràng đến thế này cơ à."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "じゃあ、フレーム{選|えら}ぼっか。うちの{人|ひと}にも{写真|しゃしん}{送|おく}って、{似合|にあ}うか{聞|き}いてみなよ。",
+      "vi": "Vậy thì, chọn gọng nhé. Gửi ảnh cho người nhà nữa, hỏi thử có hợp không đi."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "フレーム、{種類|しゅるい}{多|おお}すぎて{迷|まよ}うんだけど。{黒|くろ}いのと{茶色|ちゃ}いの、どっちがいいかな。",
+      "vi": "Gọng ấy, nhiều loại quá nên phân vân đấy mà. Cái đen và cái nâu ấy, cái nào tốt hơn nhỉ."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "{茶色|ちゃいろ}のほうが{柔|やわ}らかく{見|み}えるよ。かけてみな。あ、{似合|にあ}ってるじゃん。",
+      "vi": "Cái nâu trông mềm mại hơn đấy. Đeo thử đi. Á, hợp lắm nhỉ."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "ほんと？じゃあこれにしよっか。レンズはさ、ブルーライトカットってどうなの。",
+      "vi": "Thật à? Vậy thì chọn cái này nhé. Tròng ấy, chống ánh sáng xanh thì thế nào vậy."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "パソコンよく{使|つか}うなら、{付|づ}けといたほうが{楽|らく}だと{思|おも}うよ。{薄型|うすがた}にもできるって。",
+      "vi": "Nếu hay dùng máy tính thì, nghĩ là gắn sẵn vào sẽ đỡ mỏi hơn đấy. Nghe nói cũng làm loại mỏng được đấy."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "{値段|ねだん}、フレームとレンズ{合|あ}わせて{一|いち}{万|まん}{二千|にせん}{円|えん}か。{思|おも}ったより{安|やす}いじゃん。",
+      "vi": "Giá ấy, cả gọng và tròng cộng lại một vạn hai nghìn yên à. Rẻ hơn tưởng tượng nhỉ."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "{今日|きょう}はセール{中|ちゅう}だって。{出来上|できあ}がりは{一|いち}{週間|しゅうかん}{後|ご}だってさ。{取|と}りに{来|こ}なきゃね。",
+      "vi": "Hôm nay nghe nói đang giảm giá đấy. Nghe nói một tuần sau mới xong đấy. Phải đến lấy nhỉ."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "{一|いち}{週間|しゅうかん}か。じゃあ{来週|らいしゅう}の{休|やす}みに{取|と}りに{来|こ}よっか。{保証|ほしょう}{書|しょ}、なくしちゃだめだね。",
+      "vi": "Một tuần à. Vậy thì ngày nghỉ tuần sau đến lấy nhé. Phiếu bảo hành ấy, đừng làm mất nhé."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "うん、ケースも{付|つ}いてくるって。うちの{人|ひと}にLINEしとく？{眼鏡|めがね}デビューだって。",
+      "vi": "Ừ, nghe nói hộp đựng cũng kèm theo đấy. Nhắn LINE cho người nhà sẵn nhé? Là lần đầu đeo kính đấy."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "するする。{写真|しゃしん}も{送|おく}っとこ。びっくりすると{思|おも}うよ。",
+      "vi": "Nhắn nhắn. Gửi ảnh sẵn luôn. Nghĩ là sẽ ngạc nhiên đấy."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "{楽|たの}しみじゃん。{来週|らいしゅう}、かけたとこ{見|み}せてね。{看板|かんばん}、ちゃんと{読|よ}めるようになるよ。",
+      "vi": "Đáng mong chờ nhỉ. Tuần sau, cho xem lúc đeo kính nhé. Bảng ấy, sẽ đọc được đàng hoàng đấy."
+    }
+  ],
+  "notes": [
+    "Từ vựng về lần đầu đo mắt cắt kính: 眼鏡 (kính đeo mắt), 眼鏡屋 (tiệm kính), 視力 (thị lực), 視力検査 (đo thị lực), 看板 (bảng chỉ dẫn, biển hiệu), ぼやける (mờ, nhòe), 輪っか (vòng tròn), 切れ目 (chỗ hở), 機械 (máy đo), あご (cằm), 表 (bảng thị lực), くっきり (rõ nét), 鮮明 (rõ ràng, sắc nét), フレーム (gọng kính), レンズ (tròng kính), ブルーライトカット (chống ánh sáng xanh), 薄型 (loại mỏng), 似合う (hợp với khuôn mặt), セール中 (đang giảm giá), 出来上がり (thời điểm làm xong), 保証書 (phiếu bảo hành), ケース (hộp đựng kính); cách nói về mắt kém và cắt kính: 目が悪くなる (mắt kém đi), ぼやけて見える (trông mờ mờ), 視力を測る (đo thị lực), レンズを入れる (cho tròng vào), フレームを選ぶ (chọn gọng), 取りに来る (đến lấy kính).",
+    "Quy trình lần đầu đi đo mắt và cắt kính mới ở tiệm kính Nhật: bảng ở ga mờ mờ, mắt có khi kém đi vì nhìn điện thoại nhiều (駅の看板、なんかぼやけて見えるんだけどさ。目悪くなったかも) → chưa từng đeo kính, ghé tiệm kính gần ga đang vắng khách, đo thị lực chắc miễn phí (眼鏡、かけたことないんだよね。眼鏡屋、寄ってみよっか) → đo bằng máy đặt cằm ngồi yên, rồi đọc bảng vòng tròn hở trên dưới trái phải (あご乗せて、じっとしてなきゃ。輪っかの切れ目、上下左右) → kết quả 0.3 kém hơn tưởng tượng, đeo tròng mẫu chữ rõ nét, thế giới rõ ràng (0.3だって。字がくっきりじゃん) → chọn gọng nâu trông mềm mại và hợp, gửi ảnh hỏi người nhà (茶色のほうが柔らかく見えるよ。似合ってるじゃん) → chọn tròng chống ánh sáng xanh vì hay dùng máy tính, giá cả gọng lẫn tròng một vạn hai nghìn yên đang giảm giá (ブルーライトカットってどうなの。一万二千円か) → một tuần sau kính xong, hẹn ngày nghỉ tuần sau đến lấy, giữ phiếu bảo hành, nhắn tin LINE kèm ảnh báo người nhà (出来上がりは一週間後だってさ。保証書、なくしちゃだめだね。うちの人にLINEしとく？).",
+    "Văn hóa cắt kính ở Nhật: tiệm kính gần ga và trong trung tâm thương mại rất nhiều, đo thị lực thường miễn phí khi mua kính, gồm đo bằng máy và đọc bảng vòng tròn hở ランドルト環, kết quả 1.0 là tốt, 0.7 trở xuống nên đeo kính; giá ghi trên gọng thường đã gồm tròng cơ bản, tròng mỏng, chống ánh sáng xanh ブルーライトカット, chống tia cực tím tính thêm; độ thấp lấy kính trong ngày, độ cao hoặc tròng đặc biệt chờ khoảng một tuần; đến lấy đeo thử để nhân viên chỉnh gọng, giữ phiếu bảo hành để sửa và thay tròng sau này. 〜かも là dạng rút gọn của 〜かもしれない, nói một khả năng chưa chắc chắn (mắt có khi kém đi rồi); 〜ばっか là dạng rút gọn của 〜ばかり, nói một việc lặp lại quá nhiều (cứ nhìn điện thoại suốt); 〜なきゃ là dạng rút gọn của 〜なければならない, nói một việc bắt buộc phải làm (phải ngồi yên khi đo bằng máy, phải đến lấy kính); 〜じゃん là cách nói nhận xét một việc vừa mới phát hiện (chữ rõ nét nhỉ, gọng nâu hợp lắm nhỉ); 〜とく・〜とこ là dạng rút gọn của 〜ておく, nói làm một việc chuẩn bị trước (nhắn LINE cho người nhà sẵn, gửi ảnh sẵn luôn); 〜ちゃだめ là dạng rút gọn của 〜てはだめ, nói một việc không được làm (đừng làm mất phiếu bảo hành nhé)."
+  ]
+}

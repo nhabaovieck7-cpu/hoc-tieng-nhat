@@ -1,0 +1,574 @@
+{
+  "kind": "reading",
+  "intro": "Đây là dạng 情報検索 trong phần đọc hiểu của đề N1 thật: một văn bản thông báo, quảng cáo hoặc hướng dẫn dài khoảng 900–1.000 chữ, trong đó thông tin cần tìm nằm rải rác ở nhiều đoạn khác nhau và thường phải đối chiếu hai, ba đoạn mới trả lời được. Thứ tự học: Phần 1 — tự làm bấm giờ, ĐỌC CÂU HỎI TRƯỚC rồi mới đọc bài, gạch chân từ khóa (tên sự kiện, ngày, giờ, số cuốn, điều kiện) rồi đối chiếu với bài; Phần 2 — đọc mẹo làm nhanh; Phần 3 — đọc nguyên văn kèm dịch từng câu để kiểm tra chỗ mình hiểu lệch; Phần 4 — đối chiếu đáp án và giảng giải từng lựa chọn. Mục tiêu thời gian cho bài này khoảng 8–10 phút — nhanh hơn dạng nghị luận vì KHÔNG cần đọc hiểu toàn bài, chỉ cần tìm đúng chỗ. Bài hôm nay đặc biệt nhiều điều kiện chéo: giờ mở cửa thay đổi theo từng giai đoạn ngày lễ, mượn sách đặc biệt cuối năm có ngoại lệ cho sách mới, người sống ngoài thành phố làm được thẻ nhưng không đặt chỗ được, hai sự kiện mùa đông một bên theo thứ tự đến trước còn một bên bốc thăm, một bên cần thẻ còn một bên không. Trong đề thật, 情報検索 là dạng dễ mất điểm vì các lựa chọn nhiễu thường lấy điều kiện của mục này gán cho mục kia, hoặc đổi một con số nhỏ.",
+  "tips": [
+    {
+      "h": "Đọc câu hỏi trước, gạch chân từ khóa rồi mới đọc bài",
+      "body": "Với dạng 情報検索, đừng đọc bài từ đầu đến cuối rồi mới làm câu hỏi. Hãy đọc 4 câu hỏi trước, gạch chân các từ khóa: ngày giờ (12月28日 / 1月4日 / 1月6日), tên sự kiện (おはなし会 / 読書講座), số cuốn và số tuần (15冊・4週間 / 2週間), điều kiện (市外 / 利用者カード). Sau đó quét bài để tìm đúng đoạn chứa từ khóa đó. Riêng câu 2 phải ghép đoạn 8 (ai làm được thẻ) với đoạn 4 (ai không đặt chỗ được) mới trả lời được."
+    },
+    {
+      "h": "Đối chiếu từng con số với ĐÚNG mục của nó",
+      "body": "Bẫy kinh điển của dạng này là hoán đổi thông tin giữa các mục: 15冊・4週間 là mượn đặc biệt cuối năm, 10冊・3週間 là thường ngày, 2週間 là sách mới; 定員20名 là buổi kể chuyện cho trẻ em, 30名 là buổi giảng đọc sách; 午後5時 là giờ đóng cửa ngày 28 tháng 12 và ngày 4–5 tháng 1, còn từ ngày 6 tháng 1 đóng cửa lúc 午後8時. Mỗi khi thấy một con số trong lựa chọn, hãy hỏi: con số này thuộc về mục nào, đối tượng nào, giai đoạn nào?"
+    },
+    {
+      "h": "Chú ý các từ giới hạn và ngoại lệ: ただし・対象ではなく・だけは・できません",
+      "body": "ただし、新着図書は特別貸し出しの対象ではなく (TUY NHIÊN sách mới KHÔNG thuộc diện mượn đặc biệt — đoạn 3 câu 3); ふた付きの飲み物だけは持ち込めます (CHỈ đồ uống có nắp mới được mang vào phòng học — đoạn 7 câu 4); 市外に住む方は予約できません (người sống ngoài thành phố KHÔNG đặt chỗ được — đoạn 4 câu 4); 雑誌は貸し出しをしていません (tạp chí không cho mượn — đoạn 3 câu 4). Chỉ cần đọc lướt một từ ngoại lệ là đủ làm sai cả câu."
+    },
+    {
+      "h": "Điều kiện chéo: nơi ở + nơi làm việc + độ tuổi + thẻ",
+      "body": "Bài này xếp chồng nhiều điều kiện: thẻ thư viện làm được nếu sống trong thành phố HOẶC làm việc/học tập trong thành phố (đoạn 8 câu 1), nhưng đặt chỗ thì người sống ngoài thành phố bị cấm hẳn (đoạn 4 câu 4); buổi kể chuyện cho trẻ 3 tuổi đến lớp 2, người bảo hộ chỉ 1 người cho mỗi trẻ và cần thẻ (đoạn 5); buổi giảng cho học sinh cấp ba trở lên, không cần thẻ, quá định mức thì bốc thăm (đoạn 6); phòng học chỉ từ học sinh cấp hai, tối đa 3 giờ một lần, không đặt chỗ trước được (đoạn 7). Khi câu hỏi cho một nhân vật cụ thể, hãy liệt kê mọi điều kiện của nhân vật đó rồi áp dụng từng điều kiện một."
+    },
+    {
+      "h": "Áp dụng ngay vào bài hôm nay",
+      "body": "Bài thông báo này có 8 đoạn: đoạn 1 giới thiệu chung và thẻ người dùng; đoạn 2 giờ mở cửa dịp cuối năm đầu năm (28 tháng 12 đến 5 giờ chiều, nghỉ 29 tháng 12 đến 3 tháng 1, ngày 4–5 tháng 1 đến 5 giờ chiều, từ 6 tháng 1 như thường đến 8 giờ tối; hộp trả sách dùng được khi nghỉ nhưng CD/DVD phải trả ở quầy); đoạn 3 mượn sách đặc biệt cuối năm (15–28 tháng 12, sách thường 15 cuốn 4 tuần, sách mới chỉ 2 tuần, tạp chí không cho mượn, sách có người đặt không gia hạn được); đoạn 4 đặt chỗ (mỗi thẻ 5 cuốn, giữ sách 7 ngày kể từ ngày báo, người ngoài thành phố không đặt được); đoạn 5 buổi kể chuyện mùa đông (9 tháng 1, 3 tuổi đến lớp 2, định mức 20 trẻ, miễn phí nhưng cần thẻ, thứ tự đến trước); đoạn 6 buổi giảng đọc sách đầu xuân (23 tháng 1, từ cấp ba, định mức 30 người, 500 yên đã gồm tài liệu, bốc thăm, không cần thẻ); đoạn 7 phòng học (từ cấp hai, 3 giờ một lần, không đặt chỗ, chỉ đồ uống có nắp được mang vào); đoạn 8 điều kiện làm thẻ, cấp lại thẻ 200 yên và liên hệ. Câu 1 hỏi giờ mở cửa và trả sách, câu 2 hỏi thẻ và đặt chỗ của người ngoài thành phố, câu 3 hỏi hai sự kiện mùa đông, câu 4 hỏi phòng học."
+    }
+  ],
+  "questions": [
+    {
+      "level": "N1",
+      "section": "読解（情報検索）",
+      "question": "さくら市立図書館では、年末年始の開館日と冬の催しについてお知らせします。貸し出しには利用者カードが必要で、カードがない方は住所を確認できるものを持ってカウンターで手続きしてください。\n12月28日は午後5時まで開館し、12月29日から1月3日までは休館します。1月4日と5日は午前9時から午後5時まで、1月6日からは通常通り午後8時まで開館します。休館中は返却ポストが利用できますが、CDやDVDは破損のおそれがあるため、開館日にカウンターへ返してください。\n年末の特別貸し出しとして、12月15日から28日までの間、通常の図書は1人15冊まで、貸出期間は4週間になります。通常は10冊まで3週間です。ただし、新着図書は特別貸し出しの対象ではなく、2週間までしか借りられません。雑誌は貸し出しをしていません。予約が入っている図書は延長できません。\n予約は利用者カード1枚につき5冊までで、インターネットまたはカウンターで申し込めます。予約した図書が用意できるとメールで連絡し、連絡した日から7日間取り置きます。期間内に受け取りがない場合は予約を取り消します。市外に住む方は予約できません。\n「冬のおはなし会」は1月9日土曜日午前11時から11時40分まで、3歳から小学校2年生までを対象に行います。定員は子ども20名で、保護者は子ども1名につき1名まで同席できます。申し込みは12月22日午前9時から受け付け、先着順です。参加費は無料ですが、利用者カードが必要です。\n「新春読書講座」は1月23日土曜日午後2時から3時30分まで、高校生以上を対象に行います。定員は30名、参加費は500円で、資料代が含まれています。申し込みは1月6日から18日まで受け付け、定員を超えた場合は抽選します。利用者カードは必要ありません。当日キャンセルした場合は参加費を返金しません。\n学習室は中学生以上が利用でき、1回3時間までです。利用には利用者カードが必要で、当日カウンターで受け付けます。座席は予約できず、満席の場合は利用できません。飲食は禁止ですが、ふた付きの飲み物だけは持ち込めます。\n利用者カードは、市内に住む方、または市内で働く方・学ぶ方が作れます。15歳未満の方は保護者の同意が必要です。カードの再発行には200円かかり、住所が変わった場合は新しい住所を確認できるものが必要です。お問い合わせは図書館、電話044-555-0123までお願いいたします。受付は開館日の午前9時から午後7時までです。\n年末年始の開館と返却について、正しいものはどれか。",
+      "choices": [
+        "12月29日から1月3日まで、通常通り開館する。",
+        "休館中は、CDも返却ポストに返せる。",
+        "1月4日は午後5時まで開館する。",
+        "1月6日からは午後5時で閉館する。"
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án ở đoạn 2 câu 2: 1月4日と5日は午前9時から午後5時まで — ngày 4 và 5 tháng 1 mở cửa đến 5 giờ chiều nên lựa chọn 3 đúng. Lựa chọn 1 ngược với đoạn 2 câu 1: từ 29 tháng 12 đến 3 tháng 1 thư viện nghỉ (休館します). Lựa chọn 2 sai vì CD và DVD có nguy cơ hư hỏng nên phải trả ở quầy vào ngày mở cửa, không bỏ vào hộp trả sách (đoạn 2 câu 3). Lựa chọn 4 sai vì từ ngày 6 tháng 1 mở cửa như thường lệ đến 8 giờ tối (午後8時まで, đoạn 2 câu 2); 5 giờ chiều là giờ đóng cửa của ngày 28 tháng 12 và ngày 4–5 tháng 1."
+    },
+    {
+      "level": "N1",
+      "section": "読解（情報検索）",
+      "question": "さくら市立図書館では、年末年始の開館日と冬の催しについてお知らせします。貸し出しには利用者カードが必要で、カードがない方は住所を確認できるものを持ってカウンターで手続きしてください。\n12月28日は午後5時まで開館し、12月29日から1月3日までは休館します。1月4日と5日は午前9時から午後5時まで、1月6日からは通常通り午後8時まで開館します。休館中は返却ポストが利用できますが、CDやDVDは破損のおそれがあるため、開館日にカウンターへ返してください。\n年末の特別貸し出しとして、12月15日から28日までの間、通常の図書は1人15冊まで、貸出期間は4週間になります。通常は10冊まで3週間です。ただし、新着図書は特別貸し出しの対象ではなく、2週間までしか借りられません。雑誌は貸し出しをしていません。予約が入っている図書は延長できません。\n予約は利用者カード1枚につき5冊までで、インターネットまたはカウンターで申し込めます。予約した図書が用意できるとメールで連絡し、連絡した日から7日間取り置きます。期間内に受け取りがない場合は予約を取り消します。市外に住む方は予約できません。\n「冬のおはなし会」は1月9日土曜日午前11時から11時40分まで、3歳から小学校2年生までを対象に行います。定員は子ども20名で、保護者は子ども1名につき1名まで同席できます。申し込みは12月22日午前9時から受け付け、先着順です。参加費は無料ですが、利用者カードが必要です。\n「新春読書講座」は1月23日土曜日午後2時から3時30分まで、高校生以上を対象に行います。定員は30名、参加費は500円で、資料代が含まれています。申し込みは1月6日から18日まで受け付け、定員を超えた場合は抽選します。利用者カードは必要ありません。当日キャンセルした場合は参加費を返金しません。\n学習室は中学生以上が利用でき、1回3時間までです。利用には利用者カードが必要で、当日カウンターで受け付けます。座席は予約できず、満席の場合は利用できません。飲食は禁止ですが、ふた付きの飲み物だけは持ち込めます。\n利用者カードは、市内に住む方、または市内で働く方・学ぶ方が作れます。15歳未満の方は保護者の同意が必要です。カードの再発行には200円かかり、住所が変わった場合は新しい住所を確認できるものが必要です。お問い合わせは図書館、電話044-555-0123までお願いいたします。受付は開館日の午前9時から午後7時までです。\n市外に住み、市内で働く人が12月20日に図書を借りる場合、正しいものはどれか。",
+      "choices": [
+        "利用者カードは作れるが、図書の予約はできない。",
+        "利用者カードを作れないため、本を借りられない。",
+        "通常の図書を20冊まで4週間借りられる。",
+        "新着図書も4週間借りられる。"
+      ],
+      "answer": 0,
+      "explain_vi": "Phải ghép đoạn 8 và đoạn 4: thẻ người dùng làm được cho người sống trong thành phố, hoặc người làm việc, học tập trong thành phố (市内で働く方・学ぶ方, đoạn 8 câu 1) nên người này làm được thẻ; nhưng người sống ngoài thành phố không đặt chỗ được (市外に住む方は予約できません, đoạn 4 câu 4) nên lựa chọn 1 đúng. Lựa chọn 2 sai vì làm việc trong thành phố là đủ điều kiện làm thẻ. Lựa chọn 3 sai số cuốn: mượn đặc biệt cuối năm tối đa 15 cuốn, không phải 20 cuốn (đoạn 3 câu 1). Lựa chọn 4 sai vì sách mới không thuộc diện mượn đặc biệt, chỉ mượn tối đa 2 tuần (đoạn 3 câu 3)."
+    },
+    {
+      "level": "N1",
+      "section": "読解（情報検索）",
+      "question": "さくら市立図書館では、年末年始の開館日と冬の催しについてお知らせします。貸し出しには利用者カードが必要で、カードがない方は住所を確認できるものを持ってカウンターで手続きしてください。\n12月28日は午後5時まで開館し、12月29日から1月3日までは休館します。1月4日と5日は午前9時から午後5時まで、1月6日からは通常通り午後8時まで開館します。休館中は返却ポストが利用できますが、CDやDVDは破損のおそれがあるため、開館日にカウンターへ返してください。\n年末の特別貸し出しとして、12月15日から28日までの間、通常の図書は1人15冊まで、貸出期間は4週間になります。通常は10冊まで3週間です。ただし、新着図書は特別貸し出しの対象ではなく、2週間までしか借りられません。雑誌は貸し出しをしていません。予約が入っている図書は延長できません。\n予約は利用者カード1枚につき5冊までで、インターネットまたはカウンターで申し込めます。予約した図書が用意できるとメールで連絡し、連絡した日から7日間取り置きます。期間内に受け取りがない場合は予約を取り消します。市外に住む方は予約できません。\n「冬のおはなし会」は1月9日土曜日午前11時から11時40分まで、3歳から小学校2年生までを対象に行います。定員は子ども20名で、保護者は子ども1名につき1名まで同席できます。申し込みは12月22日午前9時から受け付け、先着順です。参加費は無料ですが、利用者カードが必要です。\n「新春読書講座」は1月23日土曜日午後2時から3時30分まで、高校生以上を対象に行います。定員は30名、参加費は500円で、資料代が含まれています。申し込みは1月6日から18日まで受け付け、定員を超えた場合は抽選します。利用者カードは必要ありません。当日キャンセルした場合は参加費を返金しません。\n学習室は中学生以上が利用でき、1回3時間までです。利用には利用者カードが必要で、当日カウンターで受け付けます。座席は予約できず、満席の場合は利用できません。飲食は禁止ですが、ふた付きの飲み物だけは持ち込めます。\n利用者カードは、市内に住む方、または市内で働く方・学ぶ方が作れます。15歳未満の方は保護者の同意が必要です。カードの再発行には200円かかり、住所が変わった場合は新しい住所を確認できるものが必要です。お問い合わせは図書館、電話044-555-0123までお願いいたします。受付は開館日の午前9時から午後7時までです。\n冬の催しについて、正しいものはどれか。",
+      "choices": [
+        "「冬のおはなし会」は小学校3年生も参加できる。",
+        "「冬のおはなし会」の申し込みは抽選である。",
+        "「新春読書講座」の参加費500円には資料代が含まれていない。",
+        "「新春読書講座」は、利用者カードがなくても申し込める。"
+      ],
+      "answer": 3,
+      "explain_vi": "Đáp án ở đoạn 6 câu 4: 利用者カードは必要ありません — buổi giảng đọc sách đầu xuân không cần thẻ người dùng nên lựa chọn 4 đúng. Lựa chọn 1 sai độ tuổi: buổi kể chuyện dành cho trẻ 3 tuổi đến học sinh lớp 2 (3歳から小学校2年生まで, đoạn 5 câu 1), học sinh lớp 3 ngoài đối tượng. Lựa chọn 2 hoán đổi cách tiếp nhận: buổi kể chuyện theo thứ tự đến trước (先着順, đoạn 5 câu 3), bốc thăm (抽選) là của buổi giảng khi vượt định mức (đoạn 6 câu 3). Lựa chọn 3 ngược với đoạn 6 câu 2: phí 500 yên đã bao gồm tiền tài liệu (資料代が含まれています)."
+    },
+    {
+      "level": "N1",
+      "section": "読解（情報検索）",
+      "question": "さくら市立図書館では、年末年始の開館日と冬の催しについてお知らせします。貸し出しには利用者カードが必要で、カードがない方は住所を確認できるものを持ってカウンターで手続きしてください。\n12月28日は午後5時まで開館し、12月29日から1月3日までは休館します。1月4日と5日は午前9時から午後5時まで、1月6日からは通常通り午後8時まで開館します。休館中は返却ポストが利用できますが、CDやDVDは破損のおそれがあるため、開館日にカウンターへ返してください。\n年末の特別貸し出しとして、12月15日から28日までの間、通常の図書は1人15冊まで、貸出期間は4週間になります。通常は10冊まで3週間です。ただし、新着図書は特別貸し出しの対象ではなく、2週間までしか借りられません。雑誌は貸し出しをしていません。予約が入っている図書は延長できません。\n予約は利用者カード1枚につき5冊までで、インターネットまたはカウンターで申し込めます。予約した図書が用意できるとメールで連絡し、連絡した日から7日間取り置きます。期間内に受け取りがない場合は予約を取り消します。市外に住む方は予約できません。\n「冬のおはなし会」は1月9日土曜日午前11時から11時40分まで、3歳から小学校2年生までを対象に行います。定員は子ども20名で、保護者は子ども1名につき1名まで同席できます。申し込みは12月22日午前9時から受け付け、先着順です。参加費は無料ですが、利用者カードが必要です。\n「新春読書講座」は1月23日土曜日午後2時から3時30分まで、高校生以上を対象に行います。定員は30名、参加費は500円で、資料代が含まれています。申し込みは1月6日から18日まで受け付け、定員を超えた場合は抽選します。利用者カードは必要ありません。当日キャンセルした場合は参加費を返金しません。\n学習室は中学生以上が利用でき、1回3時間までです。利用には利用者カードが必要で、当日カウンターで受け付けます。座席は予約できず、満席の場合は利用できません。飲食は禁止ですが、ふた付きの飲み物だけは持ち込めます。\n利用者カードは、市内に住む方、または市内で働く方・学ぶ方が作れます。15歳未満の方は保護者の同意が必要です。カードの再発行には200円かかり、住所が変わった場合は新しい住所を確認できるものが必要です。お問い合わせは図書館、電話044-555-0123までお願いいたします。受付は開館日の午前9時から午後7時までです。\n学習室の利用について、正しいものはどれか。",
+      "choices": [
+        "小学生でも利用できる。",
+        "座席は予約できないため、満席の場合は利用できない。",
+        "1回5時間まで利用できる。",
+        "ふた付きの飲み物も持ち込めない。"
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án ở đoạn 7 câu 3: 座席は予約できず、満席の場合は利用できません — ghế không đặt trước được, hết chỗ thì không dùng được nên lựa chọn 2 đúng. Lựa chọn 1 sai độ tuổi: phòng học chỉ dành cho học sinh cấp hai trở lên (中学生以上, đoạn 7 câu 1). Lựa chọn 3 sai thời gian: mỗi lần tối đa 3 giờ (1回3時間まで, đoạn 7 câu 1), không phải 5 giờ. Lựa chọn 4 ngược với đoạn 7 câu 4: ăn uống bị cấm nhưng chỉ đồ uống có nắp được mang vào (ふた付きの飲み物だけは持ち込めます)."
+    }
+  ],
+  "study": {
+    "passage_title": "「さくら市立図書館 年末年始の利用案内と冬の催し」— Giờ mở cửa ngày lễ, mượn sách đặc biệt cuối năm, đặt chỗ, hai sự kiện mùa đông và phòng học",
+    "structure": "Thông báo 8 đoạn của một thư viện thành phố hư cấu (さくら市立図書館), theo mạch giới thiệu chung → giờ mở cửa ngày lễ → mượn sách đặc biệt → đặt chỗ → sự kiện cho trẻ em → buổi giảng cho người lớn → phòng học → điều kiện làm thẻ và liên hệ. Đoạn 1 giới thiệu chung: thư viện thông báo về ngày mở cửa dịp cuối năm đầu năm và các sự kiện mùa đông; mượn sách cần thẻ người dùng, người chưa có thẻ mang giấy tờ xác nhận địa chỉ đến quầy làm thủ tục. Đoạn 2 giờ mở cửa: ngày 28 tháng 12 mở đến 5 giờ chiều, từ 29 tháng 12 đến 3 tháng 1 nghỉ; ngày 4 và 5 tháng 1 mở 9 giờ sáng đến 5 giờ chiều, từ ngày 6 tháng 1 như thường lệ đến 8 giờ tối; trong ngày nghỉ dùng được hộp trả sách, nhưng CD và DVD có nguy cơ hư hỏng nên phải trả ở quầy vào ngày mở cửa. Đoạn 3 mượn sách đặc biệt cuối năm: từ 15 đến 28 tháng 12, sách thường mỗi người tối đa 15 cuốn, thời gian mượn 4 tuần; thường ngày là 10 cuốn, 3 tuần; tuy nhiên sách mới không thuộc diện mượn đặc biệt, chỉ mượn được tối đa 2 tuần; tạp chí không cho mượn; sách đã có người đặt chỗ thì không gia hạn được. Đoạn 4 đặt chỗ: mỗi thẻ đặt tối đa 5 cuốn, qua internet hoặc tại quầy; khi sách đặt đã sẵn sàng, thư viện báo bằng email và giữ sách 7 ngày kể từ ngày báo; quá hạn không đến nhận sẽ hủy đặt chỗ; người sống ngoài thành phố không đặt chỗ được. Đoạn 5 buổi kể chuyện mùa đông: thứ Bảy ngày 9 tháng 1, 11 giờ đến 11 giờ 40 sáng, đối tượng trẻ 3 tuổi đến học sinh lớp 2; định mức 20 trẻ, người bảo hộ mỗi trẻ tối đa 1 người ngồi cùng; đăng ký từ 9 giờ sáng ngày 22 tháng 12, theo thứ tự đến trước; miễn phí nhưng cần thẻ người dùng. Đoạn 6 buổi giảng đọc sách đầu xuân: thứ Bảy ngày 23 tháng 1, 2 giờ đến 3 giờ 30 chiều, đối tượng từ học sinh cấp ba trở lên; định mức 30 người, phí 500 yên đã bao gồm tiền tài liệu; đăng ký từ 6 đến 18 tháng 1, vượt định mức sẽ bốc thăm; không cần thẻ người dùng; hủy ngay hôm tổ chức không hoàn phí. Đoạn 7 phòng học: từ học sinh cấp hai trở lên dùng được, mỗi lần tối đa 3 giờ; cần thẻ người dùng, đăng ký tại quầy ngay trong ngày; ghế không đặt trước được, hết chỗ thì không dùng được; cấm ăn uống nhưng chỉ đồ uống có nắp được mang vào. Đoạn 8 điều kiện làm thẻ và liên hệ: thẻ làm được cho người sống trong thành phố, hoặc người làm việc, học tập trong thành phố; người dưới 15 tuổi cần sự đồng ý của người bảo hộ; cấp lại thẻ mất 200 yên, đổi địa chỉ cần giấy tờ xác nhận địa chỉ mới; liên hệ thư viện, điện thoại 044-555-0123; tiếp nhận vào ngày mở cửa từ 9 giờ sáng đến 7 giờ tối.",
+    "sentence_pairs": [
+      {
+        "para": 1,
+        "no": 1,
+        "ja": "さくら{市立|しりつ}{図書|としょ}{館|かん}では、{年末|ねんまつ}{年始|ねんし}の{開館|かいかん}{日|ひ}と{冬|ふゆ}の{催|もよお}しについてお{知|し}らせします。",
+        "vi": "Thư viện thành phố Sakura xin thông báo về ngày mở cửa dịp cuối năm đầu năm và các sự kiện mùa đông."
+      },
+      {
+        "para": 1,
+        "no": 2,
+        "ja": "{貸|か}し{出|しだ}しには{利用|りよう}{者|しゃ}カードが{必要|ひつよう}で、カードがない{方|かた}は{住所|じゅうしょ}を{確認|かくにん}できるものを{持|も}ってカウンターで{手続|てつづ}きしてください。",
+        "vi": "Việc mượn sách cần thẻ người dùng, người chưa có thẻ xin mang theo giấy tờ có thể xác nhận địa chỉ đến quầy làm thủ tục."
+      },
+      {
+        "para": 2,
+        "no": 1,
+        "ja": "12{月|つき}28{日|か}は{午後|ごご}5{時|じ}まで{開館|かいかん}し、12{月|つき}29{日|か}から1{月|つき}3{日|か}までは{休館|きゅうかん}します。",
+        "vi": "Ngày 28 tháng 12 thư viện mở cửa đến 5 giờ chiều, từ ngày 29 tháng 12 đến ngày 3 tháng 1 thư viện nghỉ."
+      },
+      {
+        "para": 2,
+        "no": 2,
+        "ja": "1{月|つき}4{日|か}と5{日|か}は{午前|ごぜん}9{時|じ}から{午後|ごご}5{時|じ}まで、1{月|つき}6{日|か}からは{通常|つうじょう}{通|とお}り{午後|ごご}8{時|じ}まで{開館|かいかん}します。",
+        "vi": "Ngày 4 và 5 tháng 1 mở cửa từ 9 giờ sáng đến 5 giờ chiều, từ ngày 6 tháng 1 mở cửa như thường lệ đến 8 giờ tối."
+      },
+      {
+        "para": 2,
+        "no": 3,
+        "ja": "{休館|きゅうかん}{中|ちゅう}は{返却|へんきゃく}ポストが{利用|りよう}できますが、CDやDVDは{破損|はそん}のおそれがあるため、{開館|かいかん}{日|ひ}にカウンターへ{返|かえ}してください。",
+        "vi": "Trong ngày nghỉ có thể dùng hộp trả sách, nhưng CD và DVD có nguy cơ hư hỏng nên xin trả ở quầy vào ngày mở cửa."
+      },
+      {
+        "para": 3,
+        "no": 1,
+        "ja": "{年末|ねんまつ}の{特別|とくべつ}{貸|か}し{出|しだ}しとして、12{月|つき}15{日|か}から28{日|か}までの{間|あいだ}、{通常|つうじょう}の{図書|としょ}は1{人|ひとり}15{冊|さつ}まで、{貸出|かしだし}{期間|きかん}は4{週間|しゅうかん}になります。",
+        "vi": "Là chương trình mượn sách đặc biệt cuối năm, trong khoảng từ ngày 15 đến ngày 28 tháng 12, sách thường mỗi người mượn tối đa 15 cuốn, thời gian mượn là 4 tuần."
+      },
+      {
+        "para": 3,
+        "no": 2,
+        "ja": "{通常|つうじょう}は10{冊|さつ}まで3{週間|しゅうかん}です。",
+        "vi": "Thường ngày là tối đa 10 cuốn trong 3 tuần."
+      },
+      {
+        "para": 3,
+        "no": 3,
+        "ja": "ただし、{新着|しんちゃく}{図書|としょ}は{特別|とくべつ}{貸|か}し{出|しだ}しの{対象|たいしょう}ではなく、2{週間|しゅうかん}までしか{借|か}りられません。",
+        "vi": "Tuy nhiên, sách mới không thuộc diện mượn đặc biệt, chỉ mượn được tối đa 2 tuần."
+      },
+      {
+        "para": 3,
+        "no": 4,
+        "ja": "{雑誌|ざっし}は{貸|か}し{出|しだ}しをしていません。",
+        "vi": "Tạp chí không được cho mượn."
+      },
+      {
+        "para": 3,
+        "no": 5,
+        "ja": "{予約|よやく}が{入|はい}っている{図書|としょ}は{延長|えんちょう}できません。",
+        "vi": "Sách đã có người đặt chỗ thì không thể gia hạn."
+      },
+      {
+        "para": 4,
+        "no": 1,
+        "ja": "{予約|よやく}は{利用|りよう}{者|しゃ}カード1{枚|まい}につき5{冊|さつ}までで、インターネットまたはカウンターで{申|もう}し{込|しこ}めます。",
+        "vi": "Đặt chỗ tối đa 5 cuốn cho mỗi thẻ người dùng, có thể đăng ký qua internet hoặc tại quầy."
+      },
+      {
+        "para": 4,
+        "no": 2,
+        "ja": "{予約|よやく}した{図書|としょ}が{用意|ようい}できるとメールで{連絡|れんらく}し、{連絡|れんらく}した{日|ひ}から7{日間|かかん}{取|と}り{置|りお}きます。",
+        "vi": "Khi sách đã đặt sẵn sàng, thư viện sẽ báo bằng email và giữ sách trong 7 ngày kể từ ngày báo."
+      },
+      {
+        "para": 4,
+        "no": 3,
+        "ja": "{期間|きかん}{内|ない}に{受|う}け{取|けと}りがない{場合|ばあい}は{予約|よやく}を{取|と}り{消|りけ}します。",
+        "vi": "Trong trường hợp quá thời hạn mà không đến nhận, đặt chỗ sẽ bị hủy."
+      },
+      {
+        "para": 4,
+        "no": 4,
+        "ja": "{市外|しがい}に{住|す}む{方|ほう}は{予約|よやく}できません。",
+        "vi": "Người sống ngoài thành phố không thể đặt chỗ."
+      },
+      {
+        "para": 5,
+        "no": 1,
+        "ja": "「{冬|ふゆ}のおはなし{会|かい}」は1{月|つき}9{日|か}{土曜|どよう}{日|ひ}{午前|ごぜん}11{時|じ}から11{時|じ}40{分|ぷん}まで、3{歳|さい}から{小|しょう}{学校|がっこう}2{年|ねん}{生|せい}までを{対象|たいしょう}に{行|おこな}います。",
+        "vi": "Buổi 'Kể chuyện mùa đông' được tổ chức vào thứ Bảy ngày 9 tháng 1, từ 11 giờ đến 11 giờ 40 sáng, dành cho trẻ từ 3 tuổi đến học sinh lớp 2 tiểu học."
+      },
+      {
+        "para": 5,
+        "no": 2,
+        "ja": "{定員|ていいん}は{子|こ}ども20{名|めい}で、{保護|ほご}{者|しゃ}は{子|こ}ども1{名|めい}につき1{名|めい}まで{同席|どうせき}できます。",
+        "vi": "Định mức là 20 trẻ, người bảo hộ có thể ngồi cùng tối đa 1 người cho mỗi trẻ."
+      },
+      {
+        "para": 5,
+        "no": 3,
+        "ja": "{申|もう}し{込|しこ}みは12{月|つき}22{日|か}{午前|ごぜん}9{時|じ}から{受|う}け{付|けつ}け、{先着|せんちゃく}{順|じゅん}です。",
+        "vi": "Việc đăng ký được tiếp nhận từ 9 giờ sáng ngày 22 tháng 12, theo thứ tự đến trước."
+      },
+      {
+        "para": 5,
+        "no": 4,
+        "ja": "{参加|さんか}{費|ひ}は{無料|むりょう}ですが、{利用|りよう}{者|しゃ}カードが{必要|ひつよう}です。",
+        "vi": "Phí tham gia miễn phí, nhưng cần thẻ người dùng."
+      },
+      {
+        "para": 6,
+        "no": 1,
+        "ja": "「{新春|しんしゅん}{読書|どくしょ}{講座|こうざ}」は1{月|つき}23{日|か}{土曜|どよう}{日|ひ}{午後|ごご}2{時|じ}から3{時|じ}30{分|ぷん}まで、{高校|こうこう}{生|せい}{以上|いじょう}を{対象|たいしょう}に{行|おこな}います。",
+        "vi": "Buổi 'Giảng đọc sách đầu xuân' được tổ chức vào thứ Bảy ngày 23 tháng 1, từ 2 giờ đến 3 giờ 30 chiều, dành cho học sinh cấp ba trở lên."
+      },
+      {
+        "para": 6,
+        "no": 2,
+        "ja": "{定員|ていいん}は30{名|めい}、{参加|さんか}{費|ひ}は500{円|えん}で、{資料|しりょう}{代|だい}が{含|ふく}まれています。",
+        "vi": "Định mức là 30 người, phí tham gia là 500 yên, đã bao gồm tiền tài liệu."
+      },
+      {
+        "para": 6,
+        "no": 3,
+        "ja": "{申|もう}し{込|しこ}みは1{月|つき}6{日|か}から18{日|か}まで{受|う}け{付|けつ}け、{定員|ていいん}を{超|こ}えた{場合|ばあい}は{抽選|ちゅうせん}します。",
+        "vi": "Việc đăng ký được tiếp nhận từ ngày 6 đến ngày 18 tháng 1, trong trường hợp vượt định mức sẽ bốc thăm."
+      },
+      {
+        "para": 6,
+        "no": 4,
+        "ja": "{利用|りよう}{者|しゃ}カードは{必要|ひつよう}ありません。",
+        "vi": "Không cần thẻ người dùng."
+      },
+      {
+        "para": 6,
+        "no": 5,
+        "ja": "{当日|とうじつ}キャンセルした{場合|ばあい}は{参加|さんか}{費|ひ}を{返金|へんきん}しません。",
+        "vi": "Trong trường hợp hủy ngay hôm tổ chức, phí tham gia sẽ không được hoàn lại."
+      },
+      {
+        "para": 7,
+        "no": 1,
+        "ja": "{学習|がくしゅう}{室|しつ}は{中学|ちゅうがく}{生|せい}{以上|いじょう}が{利用|りよう}でき、1{回|かい}3{時間|じかん}までです。",
+        "vi": "Phòng học có thể được sử dụng bởi học sinh cấp hai trở lên, mỗi lần tối đa 3 giờ."
+      },
+      {
+        "para": 7,
+        "no": 2,
+        "ja": "{利用|りよう}には{利用|りよう}{者|しゃ}カードが{必要|ひつよう}で、{当日|とうじつ}カウンターで{受|う}け{付|けつ}けます。",
+        "vi": "Để sử dụng cần thẻ người dùng, và đăng ký tại quầy ngay trong ngày."
+      },
+      {
+        "para": 7,
+        "no": 3,
+        "ja": "{座席|ざせき}は{予約|よやく}できず、{満席|まんせき}の{場合|ばあい}は{利用|りよう}できません。",
+        "vi": "Ghế không thể đặt trước, trong trường hợp hết chỗ thì không thể sử dụng."
+      },
+      {
+        "para": 7,
+        "no": 4,
+        "ja": "{飲食|いんしょく}は{禁止|きんし}ですが、ふた{付|つ}きの{飲|の}み{物|みもの}だけは{持|も}ち{込|ちこ}めます。",
+        "vi": "Ăn uống bị cấm, nhưng chỉ đồ uống có nắp mới được mang vào."
+      },
+      {
+        "para": 8,
+        "no": 1,
+        "ja": "{利用|りよう}{者|しゃ}カードは、{市内|しない}に{住|す}む{方|ほう}、または{市内|しない}で{働|はたら}く{方|かた}・{学|まな}ぶ{方|ほう}が{作|つく}れます。",
+        "vi": "Thẻ người dùng có thể được làm bởi người sống trong thành phố, hoặc người làm việc, học tập trong thành phố."
+      },
+      {
+        "para": 8,
+        "no": 2,
+        "ja": "15{歳|さい}{未満|みまん}の{方|ほう}は{保護|ほご}{者|しゃ}の{同意|どうい}が{必要|ひつよう}です。",
+        "vi": "Người dưới 15 tuổi cần sự đồng ý của người bảo hộ."
+      },
+      {
+        "para": 8,
+        "no": 3,
+        "ja": "カードの{再|さい}{発行|はっこう}には200{円|えん}かかり、{住所|じゅうしょ}が{変|か}わった{場合|ばあい}は{新|あたら}しい{住所|じゅうしょ}を{確認|かくにん}できるものが{必要|ひつよう}です。",
+        "vi": "Việc cấp lại thẻ mất 200 yên, trong trường hợp địa chỉ thay đổi cần giấy tờ có thể xác nhận địa chỉ mới."
+      },
+      {
+        "para": 8,
+        "no": 4,
+        "ja": "お{問|と}い{合|いあ}わせは{図書|としょ}{館|かん}、{電話|でんわ}044-555-0123までお{願|ねが}いいたします。",
+        "vi": "Mọi thắc mắc xin liên hệ thư viện, điện thoại 044-555-0123."
+      },
+      {
+        "para": 8,
+        "no": 5,
+        "ja": "{受付|うけつけ}は{開館|かいかん}{日|ひ}の{午前|ごぜん}9{時|じ}から{午後|ごご}7{時|じ}までです。",
+        "vi": "Thời gian tiếp nhận là từ 9 giờ sáng đến 7 giờ tối vào ngày mở cửa."
+      }
+    ],
+    "answer_key": "③①④②",
+    "per_question": [
+      {
+        "q": 1,
+        "answer": 2,
+        "locator": "Đ2①②③",
+        "options": [
+          {
+            "text": "12月29日から1月3日まで、通常通り開館する。",
+            "verdict": "SAI",
+            "reason": "Ngược với đoạn 2 câu 1: 12月28日は午後5時まで開館し、12月29日から1月3日までは休館します — từ 29 tháng 12 đến 3 tháng 1 thư viện nghỉ hẳn, không mở cửa như thường lệ. Bẫy đảo ngược ngày nghỉ thành ngày mở cửa."
+          },
+          {
+            "text": "休館中は、CDも返却ポストに返せる。",
+            "verdict": "SAI",
+            "reason": "Sai ngoại lệ: đoạn 2 câu 3 ghi 休館中は返却ポストが利用できますが、CDやDVDは破損のおそれがあるため、開館日にカウンターへ返してください — hộp trả sách dùng được trong ngày nghỉ, nhưng CD và DVD phải trả ở quầy vào ngày mở cửa vì có nguy cơ hư hỏng. Bẫy xóa mất ngoại lệ cho CD/DVD."
+          },
+          {
+            "text": "1月4日は午後5時まで開館する。",
+            "verdict": "ĐÚNG",
+            "reason": "Trùng khớp đoạn 2 câu 2: 1月4日と5日は午前9時から午後5時まで開館します — ngày 4 và 5 tháng 1 mở cửa từ 9 giờ sáng đến 5 giờ chiều."
+          },
+          {
+            "text": "1月6日からは午後5時で閉館する。",
+            "verdict": "SAI",
+            "reason": "Sai giờ đóng cửa: đoạn 2 câu 2 ghi 1月6日からは通常通り午後8時まで開館します — từ ngày 6 tháng 1 mở cửa như thường lệ đến 8 giờ tối. 5 giờ chiều là giờ đóng cửa của ngày 28 tháng 12 và ngày 4–5 tháng 1, bị gán nhầm sang giai đoạn từ ngày 6 tháng 1. Bẫy hoán đổi giờ giữa các giai đoạn."
+          }
+        ]
+      },
+      {
+        "q": 2,
+        "answer": 0,
+        "locator": "Đ3①③・Đ4④・Đ8①",
+        "options": [
+          {
+            "text": "利用者カードは作れるが、図書の予約はできない。",
+            "verdict": "ĐÚNG",
+            "reason": "Ghép đoạn 8 câu 1 và đoạn 4 câu 4: 利用者カードは、市内に住む方、または市内で働く方・学ぶ方が作れます nên người sống ngoài thành phố nhưng làm việc trong thành phố làm được thẻ; nhưng 市外に住む方は予約できません nên không đặt chỗ được. Hai điều kiện khác nhau cho hai việc khác nhau."
+          },
+          {
+            "text": "利用者カードを作れないため、本を借りられない。",
+            "verdict": "SAI",
+            "reason": "Sai điều kiện làm thẻ: đoạn 8 câu 1 ghi thẻ làm được cho người sống trong thành phố HOẶC người làm việc, học tập trong thành phố (市内で働く方・学ぶ方). Người này làm việc trong thành phố nên đủ điều kiện làm thẻ và mượn sách. Bẫy chỉ đọc điều kiện nơi ở, bỏ qua điều kiện nơi làm việc."
+          },
+          {
+            "text": "通常の図書を20冊まで4週間借りられる。",
+            "verdict": "SAI",
+            "reason": "Sai số cuốn: đoạn 3 câu 1 ghi mượn đặc biệt cuối năm sách thường mỗi người tối đa 15 cuốn trong 4 tuần (通常の図書は1人15冊まで、貸出期間は4週間). Con số 20 là định mức trẻ em của buổi kể chuyện ở đoạn 5 câu 2, bị gán nhầm sang số cuốn. Bẫy hoán đổi con số giữa các mục."
+          },
+          {
+            "text": "新着図書も4週間借りられる。",
+            "verdict": "SAI",
+            "reason": "Ngược với đoạn 3 câu 3: ただし、新着図書は特別貸し出しの対象ではなく、2週間までしか借りられません — sách mới không thuộc diện mượn đặc biệt, chỉ mượn tối đa 2 tuần. Bẫy xóa mất ngoại lệ của sách mới."
+          }
+        ]
+      },
+      {
+        "q": 3,
+        "answer": 3,
+        "locator": "Đ5①③・Đ6②③④",
+        "options": [
+          {
+            "text": "「冬のおはなし会」は小学校3年生も参加できる。",
+            "verdict": "SAI",
+            "reason": "Sai độ tuổi: đoạn 5 câu 1 ghi buổi kể chuyện dành cho trẻ 3歳から小学校2年生まで — từ 3 tuổi đến học sinh lớp 2. Học sinh lớp 3 nằm ngoài đối tượng. Bẫy nới rộng giới hạn độ tuổi lên một lớp."
+          },
+          {
+            "text": "「冬のおはなし会」の申し込みは抽選である。",
+            "verdict": "SAI",
+            "reason": "Hoán đổi cách tiếp nhận giữa hai sự kiện: đoạn 5 câu 3 ghi buổi kể chuyện đăng ký theo thứ tự đến trước (先着順です); bốc thăm (定員を超えた場合は抽選します) là cách của buổi giảng đọc sách ở đoạn 6 câu 3. Bẫy gán điều kiện của sự kiện này cho sự kiện kia."
+          },
+          {
+            "text": "「新春読書講座」の参加費500円には資料代が含まれていない。",
+            "verdict": "SAI",
+            "reason": "Ngược với đoạn 6 câu 2: 定員は30名、参加費は500円で、資料代が含まれています — phí 500 yên đã bao gồm tiền tài liệu. Bẫy đảo ngược điều kiện bao gồm thành không bao gồm."
+          },
+          {
+            "text": "「新春読書講座」は、利用者カードがなくても申し込める。",
+            "verdict": "ĐÚNG",
+            "reason": "Trùng khớp đoạn 6 câu 4: 利用者カードは必要ありません — buổi giảng đọc sách đầu xuân không cần thẻ người dùng. Ngược lại, buổi kể chuyện cho trẻ em miễn phí nhưng cần thẻ (参加費は無料ですが、利用者カードが必要です, đoạn 5 câu 4), hai sự kiện khác nhau ở điều kiện thẻ."
+          }
+        ]
+      },
+      {
+        "q": 4,
+        "answer": 1,
+        "locator": "Đ7①③④",
+        "options": [
+          {
+            "text": "小学生でも利用できる。",
+            "verdict": "SAI",
+            "reason": "Sai độ tuổi: đoạn 7 câu 1 ghi 学習室は中学生以上が利用でき — phòng học chỉ dành cho học sinh cấp hai trở lên. Học sinh tiểu học không dùng được. Bẫy hạ thấp giới hạn độ tuổi."
+          },
+          {
+            "text": "座席は予約できないため、満席の場合は利用できない。",
+            "verdict": "ĐÚNG",
+            "reason": "Trùng khớp đoạn 7 câu 3: 座席は予約できず、満席の場合は利用できません — ghế không thể đặt trước, trong trường hợp hết chỗ thì không thể sử dụng."
+          },
+          {
+            "text": "1回5時間まで利用できる。",
+            "verdict": "SAI",
+            "reason": "Sai thời gian: đoạn 7 câu 1 ghi 1回3時間までです — mỗi lần tối đa 3 giờ, không phải 5 giờ. Bẫy đổi con số giới hạn thời gian."
+          },
+          {
+            "text": "ふた付きの飲み物も持ち込めない。",
+            "verdict": "SAI",
+            "reason": "Ngược với đoạn 7 câu 4: 飲食は禁止ですが、ふた付きの飲み物だけは持ち込めます — ăn uống bị cấm nhưng chỉ đồ uống có nắp được mang vào. Bẫy xóa mất ngoại lệ duy nhất của quy định cấm ăn uống."
+          }
+        ]
+      }
+    ],
+    "vocab": [
+      {
+        "word": "{開館|かいかん}",
+        "reading": "かいかん",
+        "hanviet": "Khai Quán",
+        "vi": "mở cửa thư viện (ngày 4–5 tháng 1 mở đến 5 giờ chiều, từ 6 tháng 1 đến 8 giờ tối)"
+      },
+      {
+        "word": "{休館|きゅうかん}",
+        "reading": "きゅうかん",
+        "hanviet": "Hưu Quán",
+        "vi": "nghỉ, đóng cửa thư viện (29 tháng 12 đến 3 tháng 1)"
+      },
+      {
+        "word": "{返却|へんきゃく}ポスト",
+        "reading": "へんきゃくポスト",
+        "hanviet": "Phản Khước",
+        "vi": "hộp trả sách (dùng được trong ngày nghỉ, nhưng CD/DVD phải trả ở quầy)"
+      },
+      {
+        "word": "{特別|とくべつ}{貸|か}し{出|しだ}し",
+        "reading": "とくべつかしだし",
+        "hanviet": "Đặc Biệt Thải Xuất",
+        "vi": "mượn sách đặc biệt (cuối năm: 15 cuốn, 4 tuần; sách mới không thuộc diện này)"
+      },
+      {
+        "word": "{新着|しんちゃく}{図書|としょ}",
+        "reading": "しんちゃくとしょ",
+        "hanviet": "Tân Trứ Đồ Thư",
+        "vi": "sách mới về (chỉ mượn tối đa 2 tuần, không áp dụng mượn đặc biệt)"
+      },
+      {
+        "word": "{延長|えんちょう}",
+        "reading": "えんちょう",
+        "hanviet": "Diên Trường",
+        "vi": "gia hạn (sách đã có người đặt chỗ thì không gia hạn được)"
+      },
+      {
+        "word": "{取|と}り{置|りお}く",
+        "reading": "とりおく",
+        "hanviet": "Thủ Trí",
+        "vi": "giữ lại cho người đặt (giữ 7 ngày kể từ ngày báo bằng email)"
+      },
+      {
+        "word": "{同席|どうせき}",
+        "reading": "どうせき",
+        "hanviet": "Đồng Tịch",
+        "vi": "ngồi cùng (người bảo hộ mỗi trẻ tối đa 1 người ngồi cùng buổi kể chuyện)"
+      },
+      {
+        "word": "{満席|まんせき}",
+        "reading": "まんせき",
+        "hanviet": "Mãn Tịch",
+        "vi": "hết chỗ (phòng học hết chỗ thì không dùng được, ghế không đặt trước được)"
+      },
+      {
+        "word": "{再|さい}{発行|はっこう}",
+        "reading": "さいはっこう",
+        "hanviet": "Tái Phát Hành",
+        "vi": "cấp lại (cấp lại thẻ mất 200 yên)"
+      },
+      {
+        "word": "{同意|どうい}",
+        "reading": "どうい",
+        "hanviet": "Đồng Ý",
+        "vi": "sự đồng ý (người dưới 15 tuổi làm thẻ cần đồng ý của người bảo hộ)"
+      },
+      {
+        "word": "{催|もよお}し",
+        "reading": "もよおし",
+        "hanviet": "Thôi",
+        "vi": "sự kiện, chương trình (sự kiện mùa đông: buổi kể chuyện và buổi giảng đọc sách)"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "〜おそれがある",
+        "vi": "có nguy cơ… (CD/DVD bỏ hộp trả sách có nguy cơ hư hỏng)",
+        "in_text": "休館中は返却ポストが利用できますが、CDやDVDは破損のおそれがあるため、開館日にカウンターへ返してください。"
+      },
+      {
+        "pattern": "〜につき",
+        "vi": "cho mỗi… (mỗi thẻ đặt tối đa 5 cuốn; mỗi trẻ 1 người bảo hộ)",
+        "in_text": "予約は利用者カード1枚につき5冊までで、インターネットまたはカウンターで申し込めます。"
+      },
+      {
+        "pattern": "〜しか〜ない",
+        "vi": "chỉ… (sách mới chỉ mượn được tối đa 2 tuần)",
+        "in_text": "ただし、新着図書は特別貸し出しの対象ではなく、2週間までしか借りられません。"
+      },
+      {
+        "pattern": "〜を超えた場合は",
+        "vi": "trong trường hợp vượt quá… (vượt định mức thì bốc thăm)",
+        "in_text": "申し込みは1月6日から18日まで受け付け、定員を超えた場合は抽選します。"
+      }
+    ],
+    "compare": [
+      {
+        "pattern": "Nhóm 'giới hạn': 〜まで / 〜以内 / 〜未満・〜以上",
+        "rows": [
+          {
+            "form": "〜まで",
+            "join": "N（数量・時刻）+ まで",
+            "vi": "tối đa… / đến… (mốc cuối được phép)",
+            "diff": "Chỉ MỐC CUỐI được phép, bao gồm cả mốc đó: tối đa 15 cuốn, mở cửa đến 5 giờ chiều, trẻ đến lớp 2. Khác với 〜以内 (nằm trong một khoảng tính từ điểm gốc) và 〜未満 (dưới hẳn mốc, không gồm mốc), 〜まで nhấn mạnh giới hạn trên không được vượt qua.",
+            "example_ja": "{通常|つうじょう}の{図書|としょ}は、1{人|ひとり}15{冊|さつ}まで{借|か}りられます。",
+            "example_vi": "Sách thường mỗi người mượn được tối đa 15 cuốn."
+          },
+          {
+            "form": "〜以内",
+            "join": "N（期間・数量）+ 以内",
+            "vi": "trong vòng… (không vượt quá khoảng đó)",
+            "diff": "Chỉ khoảng nằm BÊN TRONG một giới hạn tính từ điểm gốc: giữ sách trong 7 ngày kể từ ngày báo, trả tiền trong vòng 1 tuần. Khác với 〜まで (mốc cuối tuyệt đối trên lịch hay thang số) và 〜未満 (dưới mốc, không gồm mốc), 〜以内 luôn cần một điểm bắt đầu để tính khoảng và bao gồm cả mốc cuối của khoảng.",
+            "example_ja": "{予約|よやく}した{図書|としょ}は、{連絡|れんらく}した{日|ひ}から7{日|か}{以内|いない}に{受|う}け{取|けと}ってください。",
+            "example_vi": "Sách đã đặt xin hãy đến nhận trong vòng 7 ngày kể từ ngày báo."
+          },
+          {
+            "form": "〜未満 / 〜以上",
+            "join": "N（数量・年齢）+ 未満 / 以上",
+            "vi": "dưới… (không gồm mốc) / từ… trở lên (gồm mốc)",
+            "diff": "Cặp đối lập về việc CÓ GỒM mốc hay không: 15歳未満 là dưới 15 tuổi, không gồm người đúng 15 tuổi; 中学生以上 là từ cấp hai trở lên, gồm cả học sinh cấp hai. Khác với 〜まで (mốc cuối được phép) và 〜以内 (khoảng tính từ điểm gốc), 〜未満/〜以上 dùng để phân loại đối tượng theo ngưỡng, và đọc sai một chữ là xếp nhầm cả nhóm người.",
+            "example_ja": "15{歳|さい}{未満|みまん}の{方|ほう}は、{保護|ほご}{者|しゃ}の{同意|どうい}が{必要|ひつよう}です。",
+            "example_vi": "Người dưới 15 tuổi cần sự đồng ý của người bảo hộ."
+          }
+        ]
+      },
+      {
+        "pattern": "Nhóm 'ngoại lệ': ただし / 〜を除く / 〜だけは",
+        "rows": [
+          {
+            "form": "ただし",
+            "join": "ただし、+ 文",
+            "vi": "tuy nhiên… (ngoại lệ cho điều vừa nói)",
+            "diff": "Đứng đầu câu, báo hiệu câu sau là NGOẠI LỆ hoặc điều kiện bổ sung cho quy định vừa nêu: mượn đặc biệt 15 cuốn 4 tuần, TUY NHIÊN sách mới chỉ 2 tuần. Khác với 〜を除く (loại trừ một đối tượng cụ thể khỏi phạm vi) và 〜だけは (chỉ một thứ duy nhất được phép), ただし không tự nó nói ngoại lệ là gì mà mở đường cho cả một câu ngoại lệ phía sau.",
+            "example_ja": "{特別|とくべつ}{貸|か}し{出|しだ}しの{期間|きかん}です。ただし、{新着|しんちゃく}{図書|としょ}は2{週間|しゅうかん}までです。",
+            "example_vi": "Đang là thời gian mượn đặc biệt. Tuy nhiên, sách mới chỉ mượn tối đa 2 tuần."
+          },
+          {
+            "form": "〜を除く",
+            "join": "N + を除く / を除いて",
+            "vi": "trừ… / ngoại trừ…",
+            "diff": "LOẠI TRỪ một đối tượng cụ thể khỏi phạm vi áp dụng: trừ ngày nghỉ, trừ sách mới. Khác với ただし (mở đầu cả câu ngoại lệ) và 〜だけは (giữ lại một thứ duy nhất được phép), 〜を除く nói rõ đối tượng nào bị gạt ra, phần còn lại vẫn theo quy định chung.",
+            "example_ja": "{休館|きゅうかん}{日|ひ}を{除|のぞ}いて、{毎日|まいにち}{開館|かいかん}しています。",
+            "example_vi": "Trừ ngày nghỉ, thư viện mở cửa mỗi ngày."
+          },
+          {
+            "form": "〜だけは",
+            "join": "N + だけは",
+            "vi": "chỉ… mới (ngoại lệ duy nhất được phép)",
+            "diff": "Nhấn mạnh MỘT thứ duy nhất được phép trong khi mọi thứ khác bị cấm hoặc không được: cấm ăn uống nhưng chỉ đồ uống có nắp được mang vào. Khác với ただし (câu ngoại lệ nói chung) và 〜を除く (gạt một đối tượng ra), 〜だけは giữ lại đúng một đối tượng và hàm ý ngoài nó ra không còn ngoại lệ nào khác.",
+            "example_ja": "{学習|がくしゅう}{室|しつ}では、ふた{付|つ}きの{飲|の}み{物|みもの}だけは{持|も}ち{込|ちこ}めます。",
+            "example_vi": "Trong phòng học, chỉ đồ uống có nắp mới được mang vào."
+          }
+        ]
+      },
+      {
+        "pattern": "Nhóm 'điều kiện': 〜場合は / 〜とき / 〜なら",
+        "rows": [
+          {
+            "form": "〜場合は",
+            "join": "Vた・Vない / Nの + 場合は",
+            "vi": "trong trường hợp… (giả định một tình huống)",
+            "diff": "Giả định một TÌNH HUỐNG có thể xảy ra và nêu cách xử lý: vượt định mức thì bốc thăm, quá hạn không nhận thì hủy đặt chỗ, hủy hôm tổ chức thì không hoàn phí. Khác với 〜とき (thời điểm một việc thực tế diễn ra) và 〜なら (điều kiện dựa trên điều người nghe vừa nói), 〜場合は là cách viết trang trọng trong thông báo, quy định cho các trường hợp giả định.",
+            "example_ja": "{定員|ていいん}を{超|こ}えた{場合|ばあい}は、{抽選|ちゅうせん}します。",
+            "example_vi": "Trong trường hợp vượt định mức, chúng tôi sẽ bốc thăm."
+          },
+          {
+            "form": "〜とき",
+            "join": "V辞書形・Vた + とき",
+            "vi": "khi… (thời điểm diễn ra)",
+            "diff": "Chỉ THỜI ĐIỂM một hành động hay trạng thái diễn ra: khi sách sẵn sàng thì báo email, khi đến thư viện thì mang thẻ. Khác với 〜場合は (tình huống giả định kèm cách xử lý trong quy định) và 〜なら (điều kiện theo ngữ cảnh hội thoại), 〜とき thiên về mốc thời gian thực tế hơn là điều kiện giả định.",
+            "example_ja": "{予約|よやく}した{図書|としょ}が{用意|ようい}できたとき、メールで{連絡|れんらく}します。",
+            "example_vi": "Khi sách đã đặt sẵn sàng, chúng tôi sẽ báo bằng email."
+          },
+          {
+            "form": "〜なら",
+            "join": "V辞書形 / N + なら",
+            "vi": "nếu… thì (điều kiện theo ngữ cảnh)",
+            "diff": "Đưa ra lời khuyên hay kết luận DỰA TRÊN điều kiện người nghe nêu hoặc tình hình đã biết: nếu sống ngoài thành phố thì không đặt chỗ được. Khác với 〜場合は (quy định cho tình huống giả định, trang trọng) và 〜とき (mốc thời gian), 〜なら thường xuất hiện trong hội thoại và mang sắc thái 'nếu đúng như vậy thì…'.",
+            "example_ja": "{市外|しがい}に{住|す}んでいるなら、{図書|としょ}の{予約|よやく}はできません。",
+            "example_vi": "Nếu sống ngoài thành phố thì không thể đặt chỗ sách."
+          }
+        ]
+      }
+    ]
+  }
+}
