@@ -1,0 +1,385 @@
+{
+  "lesson": 63,
+  "topic": "Lần đầu đi trải nghiệm làm gốm cuối tuần（初めての陶芸体験)",
+  "summary": "Bối cảnh: một buổi chiều thứ Bảy, 拓海 cùng 莉子 lần đầu đi trải nghiệm làm gốm 陶芸体験 ở một xưởng gốm nhỏ gần ga, mặc tạp dề ngồi trước bàn xoay ろくろ quay nhanh hơn tưởng tượng, đất sét 粘土 ướt trơn trơn khó nắm, phải làm ướt tay bằng nước sẵn. 拓海 định làm một chiếc chén trà 湯のみ mà hình cứ nghiêng rồi sụp bẹp ở giữa 形が崩れる, dùng lực quá tay, 莉子 bảo nhẹ nhàng đưa đất vào giữa, gọi thầy giáo đến sửa 先生に直してもらう, thầy hiền lành chỉ đổi cách đặt tay một chút là hình trở lại, làm gốm không phải bằng sức mà bằng cảm giác, bát trà 茶碗 của 莉子 làm tròn đẹp, chén của 拓海 cũng dần thành hình, hai người định gửi ảnh tay đầy đất sét cho người nhà. Cuối buổi, hai người chọn màu men 釉薬 trong bảng mẫu nhiều loại đến phân vân, 拓海 chọn màu xanh hợp với chén trà, 莉子 chọn màu trắng cho bát trà đựng cơm, nghe nói nung lên màu sẽ thay đổi một chút. Thầy dặn phải phơi khô rồi mới nung nên một tháng sau mới nung xong 焼き上がりは一か月後, lâu hơn tưởng tượng, nhờ gửi về nhà thì tốn tiền gửi 送料 khoảng một nghìn yên, tự đến lấy thì rẻ hơn và thành cớ quay lại xưởng, hai người hẹn tháng sau đến xem thành phẩm, mong là không bị nứt, gửi ảnh báo người nhà là chén trà sẽ nung thành màu xanh, một tháng sau sẽ pha trà uống bằng chén tự mình làm. Kỹ năng luyện: văn nói bạn bè khi lần đầu trải nghiệm làm gốm ở Nhật — cách nói về bàn xoay và đất sét trơn, cách nói hình bị nghiêng và sụp, cách nhờ thầy sửa và nói về cảm giác tay, cách chọn màu men cho chén trà và bát trà, cách hỏi thời gian nung xong và tiền gửi, cách gửi ảnh khoe người nhà. Thanh điệu suồng sã, câu ngắn, nhiều từ đệm và dạng rút gọn. Điểm khó/điểm mới so với bài trước: từ vựng về gốm (陶芸体験, ろくろ, 粘土, 湯のみ, 茶碗, 形, 崩れる, 釉薬, 焼き上がり, 送料, 乾かす, 焼く, 割れる), cách nói về thành phẩm đầu tay (形になってきた, 直してもらう, 焼き上がる), cách phân biệt 湯のみ với 茶碗, 釉薬 với 色, 焼き上がり với 出来上がり.",
+  "scenes": [
+    {
+      "title": "Hội thoại 1（chiều thứ Bảy ở xưởng gốm: lần đầu trải nghiệm làm gốm, ngồi bàn xoay, đất sét trơn, định làm chén trà mà hình cứ sụp）",
+      "stage": "（Buổi chiều thứ Bảy, trong một xưởng gốm nhỏ gần ga. 拓海 và 莉子 lần đầu đi trải nghiệm làm gốm cuối tuần, mặc tạp dề, ngồi trước bàn xoay ろくろ, tay đầy đất sét ướt. 拓海 định làm một chiếc chén trà 湯のみ mà hình cứ méo rồi sụp, 莉子 vừa cười vừa động viên, thầy giáo đi vòng quanh chỉ cách giữ tay.）",
+      "lines": [
+        {
+          "speaker": "拓海",
+          "ja": "{陶芸|とうげい}{体験|たいけん}、{初|はじ}めてなんだけどさ。ろくろ、{思|おも}ったより{速|はや}く{回|まわ}るじゃん。",
+          "vi": "Trải nghiệm làm gốm ấy, lần đầu đấy mà. Bàn xoay ấy, quay nhanh hơn tưởng tượng nhỉ."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "ほんと。{粘土|ねんど}、ぬるぬるして{掴|つか}みにくいね。{手|て}、{水|みず}で{濡|ぬ}らしとくといいって。",
+          "vi": "Thật nhỉ. Đất sét ấy, trơn trơn khó nắm nhỉ. Tay ấy, nghe nói làm ướt bằng nước sẵn thì tốt đấy."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "{湯|ゆ}のみ{作|つく}るつもりなんだけど、{形|かたち}、なんか{斜|なな}めになってない？",
+          "vi": "Định làm chén trà đấy mà, hình ấy, chẳng phải đang bị nghiêng sao?"
+        },
+        {
+          "speaker": "莉子",
+          "ja": "なってるなってる。{力|ちから}{入|い}れすぎじゃん。そっと{真|ま}ん{中|んなか}に{寄|よ}せてみなよ。",
+          "vi": "Đang nghiêng đang nghiêng. Dùng lực quá tay rồi nhỉ. Thử nhẹ nhàng đưa vào giữa đi."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "うわ、{崩|くず}れた。{真|ま}ん{中|んなか}、ぺちゃんこじゃん。やっぱ{難|むずか}しいね。",
+          "vi": "Úi, sụp rồi. Phần giữa ấy, bẹp dí rồi nhỉ. Quả nhiên khó nhỉ."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "{先生|せんせい}に{直|なお}してもらおっか。ほら、あっちで{教|おし}えてるよ。{呼|よ}んでみな。",
+          "vi": "Nhờ thầy sửa cho nhé. Này, đang dạy ở đằng kia đấy. Gọi thử đi."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "{先生|せんせい}、{優|やさ}しいじゃん。{手|て}の{置|お}き{方|かた}、ちょっと{変|か}えただけで{形|かたち}{戻|もど}ったよ。",
+          "vi": "Thầy ấy, hiền nhỉ. Cách đặt tay ấy, chỉ đổi một chút thôi mà hình đã trở lại rồi đấy."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "でしょ？{陶芸|とうげい}って{力|ちから}じゃなくて、{感覚|かんかく}なんだって。{私|わたくし}の{茶碗|ちゃわん}、{見|み}て{見|み}て。",
+          "vi": "Đúng không? Làm gốm ấy không phải bằng sức, mà nghe nói là bằng cảm giác đấy. Bát trà của tớ ấy, nhìn này nhìn này."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "おお、{丸|まる}くできてるじゃん。{俺|おれ}の{湯|ゆ}のみも、なんとか{形|かたち}になってきたかも。",
+          "vi": "Ồ, làm tròn được rồi nhỉ. Chén trà của tớ cũng, có khi dần thành hình rồi."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "いいじゃん。うちの{人|ひと}に{写真|しゃしん}{送|おく}っとこ。{手|て}、{粘土|ねんど}だらけのとこもね。",
+          "vi": "Tốt nhỉ. Gửi ảnh cho người nhà sẵn nhé. Chỗ tay đầy đất sét nữa nhé."
+        }
+      ]
+    },
+    {
+      "title": "Hội thoại 2（cuối buổi ở xưởng gốm: chọn màu men, nghe dặn một tháng sau mới nung xong, hỏi tiền gửi, gửi ảnh cho người nhà）",
+      "stage": "（Khoảng một tiếng sau, vẫn trong xưởng gốm, hai chiếc chén trà và bát trà đã thành hình đặt trên bàn gỗ. Hai người chọn màu men 釉薬 trong bảng mẫu, phân vân giữa xanh lam và trắng, nghe thầy dặn phải phơi khô rồi mới nung nên một tháng sau mới xong, gửi về nhà thì tốn thêm tiền gửi 送料, tự đến lấy thì không mất tiền, hai người quyết định tháng sau quay lại lấy, gửi ảnh cho người nhà khoe thành phẩm đầu tay.）",
+      "lines": [
+        {
+          "speaker": "拓海",
+          "ja": "{釉薬|ゆうやく}の{色|いろ}、{種類|しゅるい}{多|おお}すぎて{迷|まよ}うんだけど。{青|あお}いのと{白|しろ}いの、どっちがいいかな。",
+          "vi": "Màu men ấy, nhiều loại quá nên phân vân đấy mà. Cái xanh và cái trắng ấy, cái nào tốt hơn nhỉ."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "{青|あお}いほうが{湯|ゆ}のみに{合|あ}うと{思|おも}うよ。{焼|や}くと{色|いろ}、ちょっと{変|か}わるんだって。",
+          "vi": "Nghĩ là cái xanh hợp với chén trà hơn đấy. Nghe nói nung lên thì màu sẽ thay đổi một chút đấy."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "ほんと？じゃあ{青|あお}にしよっか。{莉子|りこ}の{茶碗|ちゃわん}は、{白|しろ}いのにするの？",
+          "vi": "Thật à? Vậy thì chọn màu xanh nhé. Bát trà của 莉子 ấy, chọn cái trắng à?"
+        },
+        {
+          "speaker": "莉子",
+          "ja": "うん、{白|しろ}っぽいのがいいな。ご{飯|はん}{入|い}れたら、きっとかわいいじゃん。",
+          "vi": "Ừ, thích cái trắng trắng ấy. Cho cơm vào thì, chắc chắn dễ thương nhỉ."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "{焼|や}き{上|きあ}がりは{一|いち}か{月|げつ}{後|ご}だって。{思|おも}ったより{時間|じかん}かかるじゃん。",
+          "vi": "Nghe nói một tháng sau mới nung xong đấy. Tốn thời gian hơn tưởng tượng nhỉ."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "{乾|かわ}かしてから{焼|や}くからだって。{送|おく}ってもらうと、{送料|そうりょう}かかるってさ。",
+          "vi": "Nghe nói vì phơi khô rồi mới nung đấy. Nhờ gửi về thì, nghe nói tốn tiền gửi đấy."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "{送料|そうりょう}、{千|せん}{円|えん}ぐらいか。{取|と}りに{来|き}たほうが{安|やす}いし、また{来|く}る{口実|こうじつ}になるじゃん。",
+          "vi": "Tiền gửi ấy, khoảng một nghìn yên à. Đến lấy thì rẻ hơn, lại thành cớ để đến nữa nhỉ."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "いい{考|かんが}えじゃん。{来月|らいげつ}、{焼|や}き{上|きあ}がったとこ{見|み}に{来|こ}よっか。{割|わ}れてないといいね。",
+          "vi": "Ý hay nhỉ. Tháng sau, đến xem lúc nung xong nhé. Mong là không bị nứt nhỉ."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "うちの{人|ひと}に{写真|しゃしん}{送|おく}っとこ。{湯|ゆ}のみ、{青|あお}く{焼|や}き{上|きあ}がるって{伝|つた}えたら{喜|よろこ}ぶと{思|おも}うよ。",
+          "vi": "Gửi ảnh cho người nhà sẵn nhé. Báo là chén trà sẽ nung thành màu xanh thì nghĩ là sẽ vui đấy."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "{楽|たの}しみじゃん。{一|いち}か{月|げつ}{後|ご}、お{茶入|ちゃい}れて{飲|の}もっか。{自分|じぶん}で{作|つく}った{湯|ゆ}のみでさ。",
+          "vi": "Đáng mong chờ nhỉ. Một tháng sau, cho trà vào uống nhé. Bằng chén trà tự mình làm ấy."
+        }
+      ]
+    }
+  ],
+  "textbook_vs_real": [
+    {
+      "textbook": "陶芸体験は初めてなのですが。ろくろは思ったより速く回りますね。本当ですね。粘土はぬるぬるして掴みにくいですね。手を水で濡らしておくといいそうです。湯のみを作るつもりなのですが、形が斜めになっていませんか。なっていますね。力を入れすぎですね。そっと真ん中に寄せてみてください。",
+      "real": "陶芸体験、初めてなんだけどさ。ろくろ、思ったより速く回るじゃん。ほんと。粘土、ぬるぬるして掴みにくいね。手、水で濡らしとくといいって。湯のみ作るつもりなんだけど、形、なんか斜めになってない？なってるなってる。力入れすぎじゃん。そっと真ん中に寄せてみなよ。",
+      "why": "Sách giáo khoa dùng 初めてなのですが và 寄せてみてください một cách trang trọng, nghe như đang trình bày trong bài tập hội thoại ở lớp học tiếng Nhật. Nói thật thì cảm thán bằng 初めてなんだけどさ, rút gọn 濡らしておく thành 濡らしとく, kèm 寄せてみなよ để bảo nhẹ nhàng đưa đất sét vào giữa một cách suồng sã, nghe như hai người đang ngồi trước bàn xoay, tay đầy đất sét ướt."
+    },
+    {
+      "textbook": "崩れてしまいました。真ん中がぺちゃんこですね。やはり難しいですね。先生に直してもらいましょう。あちらで教えていますよ。呼んでみてください。先生は優しいですね。手の置き方を少し変えただけで形が戻りました。陶芸は力ではなく、感覚だそうです。私の茶碗を見てください。丸くできていますね。私の湯のみも何とか形になってきたかもしれません。",
+      "real": "うわ、崩れた。真ん中、ぺちゃんこじゃん。やっぱ難しいね。先生に直してもらおっか。ほら、あっちで教えてるよ。呼んでみな。先生、優しいじゃん。手の置き方、ちょっと変えただけで形戻ったよ。でしょ？陶芸って力じゃなくて、感覚なんだって。私の茶碗、見て見て。おお、丸くできてるじゃん。俺の湯のみも、なんとか形になってきたかも。",
+      "why": "Văn nói bạn bè dùng 崩れた và ぺちゃんこじゃん để nói hình chén trà sụp bẹp ở giữa một cách thân mật, kèm 直してもらおっか để rủ nhờ thầy sửa cho, còn sách giáo khoa dùng 崩れてしまいました và 直してもらいましょう cứng nhắc, nghe như đang đọc báo cáo trải nghiệm làm gốm. Câu nói thật nghe như hai người đang ở xưởng gốm, một người vừa làm sụp chén, người kia gọi thầy đến giúp."
+    },
+    {
+      "textbook": "釉薬の色は種類が多すぎて迷うのですが。青いのと白いの、どちらがいいでしょうか。青いほうが湯のみに合うと思いますよ。焼くと色が少し変わるそうです。本当ですか。では青にしましょう。茶碗は白いのにするのですか。白っぽいのがいいですね。ご飯を入れたらきっとかわいいですね。",
+      "real": "釉薬の色、種類多すぎて迷うんだけど。青いのと白いの、どっちがいいかな。青いほうが湯のみに合うと思うよ。焼くと色、ちょっと変わるんだって。ほんと？じゃあ青にしよっか。莉子の茶碗は、白いのにするの？うん、白っぽいのがいいな。ご飯入れたら、きっとかわいいじゃん。",
+      "why": "Văn nói dùng 種類多すぎて迷うんだけど và どっちがいいかな để nói màu men nhiều loại quá nên phân vân giữa xanh và trắng một cách suồng sã, kèm 青にしよっか để chốt màu xanh cho chén trà, còn sách giáo khoa dùng どちらがいいでしょうか và 青にしましょう trang trọng, nghe như đang tập đối thoại mua sắm trong lớp học. Câu nói thật nghe như hai người đang đứng trước bảng mẫu màu men, bàn nhau màu nào hợp với chén trà và bát trà."
+    },
+    {
+      "textbook": "焼き上がりは一か月後だそうです。思ったより時間がかかりますね。乾かしてから焼くからだそうです。送ってもらうと送料がかかるそうです。送料は千円ぐらいですか。取りに来たほうが安いですし、また来る口実になりますね。来月、焼き上がったところを見に来ましょう。割れていないといいですね。うちの人に写真を送っておきましょう。一か月後、お茶を入れて飲みましょう。",
+      "real": "焼き上がりは一か月後だって。思ったより時間かかるじゃん。乾かしてから焼くからだって。送ってもらうと、送料かかるってさ。送料、千円ぐらいか。取りに来たほうが安いし、また来る口実になるじゃん。いい考えじゃん。来月、焼き上がったとこ見に来よっか。割れてないといいね。うちの人に写真送っとこ。楽しみじゃん。一か月後、お茶入れて飲もっか。自分で作った湯のみでさ。",
+      "why": "Văn nói dùng 焼き上がりは一か月後だって và 送料かかるってさ để nói một tháng sau mới nung xong và gửi về nhà tốn tiền gửi một cách suồng sã, kèm 写真送っとこ và 飲もっか để nói gửi ảnh cho người nhà sẵn và tháng sau pha trà uống bằng chén tự làm, còn sách giáo khoa dùng 時間がかかりますね và 送っておきましょう trang trọng, nghe như đang đọc hóa đơn của xưởng gốm trong lớp học tiếng Nhật. Câu nói thật nghe như hai người vừa chọn xong màu men, đang bàn nhau tháng sau quay lại lấy thành phẩm."
+    },
+    {
+      "textbook": "いいですね。うちの人に写真を送っておきましょう。手が粘土だらけのところも送りましょう。",
+      "real": "いいじゃん。うちの人に写真送っとこ。手、粘土だらけのとこもね。",
+      "why": "Văn nói dùng 写真送っとこ và 粘土だらけのとこ để nói gửi ảnh tay đầy đất sét cho người nhà sẵn một cách suồng sã, còn sách giáo khoa dùng 送っておきましょう trang trọng, nghe như đang làm bài tập viết thư. Câu nói thật nghe như hai người vừa nặn xong chén, tay còn dính đất sét đã muốn khoe người nhà ngay."
+    },
+    {
+      "textbook": "いい考えですね。来月、焼き上がったところを見に来ましょう。割れていないといいですね。",
+      "real": "いい考えじゃん。来月、焼き上がったとこ見に来よっか。割れてないといいね。",
+      "why": "Văn nói dùng 見に来よっか và 割れてないといいね để nói tháng sau đến xem thành phẩm, mong không bị nứt một cách suồng sã, còn sách giáo khoa dùng 見に来ましょう cứng nhắc. Câu nói thật nghe như hai người đang hẹn nhau quay lại xưởng gốm sau một tháng chờ đợi."
+    }
+  ],
+  "spoken_dict": [
+    {
+      "form": "〜んだけどさ",
+      "in_lesson": "陶芸体験、初めてなんだけどさ。ろくろ、思ったより速く回るじゃん。",
+      "original": "〜のだけれど / 〜のですが",
+      "vi": "…đấy mà — cách mở đầu một câu nói với bạn, vừa nêu hoàn cảnh vừa chờ người kia đáp lại; 陶芸体験、初めてなんだけどさ là trải nghiệm làm gốm lần đầu đấy mà, 湯のみ作るつもりなんだけど là định làm chén trà đấy mà, 釉薬の色、迷うんだけど là màu men phân vân đấy mà, 形、斜めになってない？ là hình chẳng phải đang nghiêng sao.",
+      "use": "Dùng với bạn bè, người thân khi mở đầu một câu nói nêu hoàn cảnh — lần đầu làm gốm, định làm chén trà, phân vân màu men xanh hay trắng.",
+      "avoid": "Tránh trong văn bản chính thức và khi nói với cấp trên hay người lạ (khi đó dùng 〜のですが)."
+    },
+    {
+      "form": "〜とく / 〜とこ",
+      "in_lesson": "ほんと。粘土、ぬるぬるして掴みにくいね。手、水で濡らしとくといいって。",
+      "original": "〜ておく / 〜ておこう",
+      "vi": "…sẵn / …trước — dạng rút gọn của 〜ておく, nói làm một việc chuẩn bị trước cho tiện về sau; 手、水で濡らしとく là làm ướt tay bằng nước sẵn, うちの人に写真送っとこ là gửi ảnh cho người nhà sẵn nhé, 釉薬の色を決めとく là quyết định màu men sẵn, 取りに来る日をメモしとく là ghi sẵn ngày đến lấy thành phẩm.",
+      "use": "Dùng với bạn bè, người thân khi nói làm một việc chuẩn bị trước — làm ướt tay trước khi nặn đất sét, gửi ảnh khoe người nhà, ghi sẵn ngày lấy chén sau một tháng.",
+      "avoid": "Tránh trong văn bản chính thức và khi nói với cấp trên hay người lạ (khi đó dùng 〜ておきます・〜ておきましょう)."
+    },
+    {
+      "form": "〜じゃん",
+      "in_lesson": "うわ、崩れた。真ん中、ぺちゃんこじゃん。やっぱ難しいね。",
+      "original": "〜じゃないか / 〜ではないか",
+      "vi": "…nhỉ / …mà — cách nói nhận xét một việc vừa mới phát hiện, mang sắc thái ngạc nhiên hoặc khẳng định với bạn; 真ん中、ぺちゃんこじゃん là phần giữa chén bẹp dí rồi nhỉ, ろくろ、速く回るじゃん là bàn xoay quay nhanh nhỉ, 先生、優しいじゃん là thầy hiền nhỉ, 丸くできてるじゃん là bát trà làm tròn được rồi nhỉ, 時間かかるじゃん là nung xong tốn thời gian nhỉ.",
+      "use": "Dùng với bạn bè, người thân khi nhận xét một việc vừa mới phát hiện — chén bị sụp bẹp, bàn xoay quay nhanh, thầy sửa tay một chút là hình trở lại.",
+      "avoid": "Tránh trong văn bản chính thức và khi nói với cấp trên hay người lạ (khi đó dùng 〜ですね・〜ではありませんか)."
+    },
+    {
+      "form": "〜てもらおっか",
+      "in_lesson": "先生に直してもらおっか。ほら、あっちで教えてるよ。呼んでみな。",
+      "original": "〜てもらいましょうか",
+      "vi": "Nhờ… cho nhé — dạng rút gọn của 〜てもらいましょうか, nói rủ bạn cùng nhờ người khác làm giúp một việc; 先生に直してもらおっか là nhờ thầy sửa chén cho nhé, 写真を撮ってもらおっか là nhờ chụp ảnh cho nhé, 送ってもらおっか là nhờ xưởng gửi thành phẩm về nhà nhé, 色を選んでもらおっか là nhờ chọn màu men cho nhé.",
+      "use": "Dùng với bạn bè, người thân khi rủ cùng nhờ người khác giúp — nhờ thầy sửa hình chén bị sụp, nhờ chụp ảnh tay đầy đất sét, nhờ xưởng gửi chén về nhà.",
+      "avoid": "Tránh trong văn bản chính thức và khi nói với cấp trên hay người lạ (khi đó dùng 〜ていただけますか)."
+    },
+    {
+      "form": "〜かも",
+      "in_lesson": "おお、丸くできてるじゃん。俺の湯のみも、なんとか形になってきたかも。",
+      "original": "〜かもしれない",
+      "vi": "Có khi… / có lẽ… — dạng rút gọn của 〜かもしれない, nói một khả năng chưa chắc chắn; 形になってきたかも là chén có khi dần thành hình rồi, 青いほうが合うかも là màu xanh có khi hợp hơn, 割れちゃうかも là có khi thành phẩm bị nứt khi nung, 一か月かかるかも là có khi mất một tháng mới nung xong.",
+      "use": "Dùng với bạn bè, người thân khi nói một khả năng chưa chắc chắn — chén dần thành hình, màu xanh hợp với chén trà, thành phẩm có khi bị nứt khi nung.",
+      "avoid": "Tránh trong văn bản chính thức và khi nói với cấp trên hay người lạ (khi đó dùng 〜かもしれません)."
+    },
+    {
+      "form": "〜っか",
+      "in_lesson": "楽しみじゃん。一か月後、お茶入れて飲もっか。自分で作った湯のみでさ。",
+      "original": "〜ましょうか / 〜ようか",
+      "vi": "…nhé — dạng rút gọn của 〜ましょうか, nói rủ bạn cùng làm một việc; お茶入れて飲もっか là cho trà vào uống nhé, 青にしよっか là chọn màu xanh nhé, 見に来よっか là tháng sau đến xem thành phẩm nhé, 写真送っとこ là gửi ảnh sẵn nhé.",
+      "use": "Dùng với bạn bè, người thân khi rủ cùng làm một việc — chọn màu men, tháng sau quay lại lấy chén, pha trà uống bằng chén tự làm.",
+      "avoid": "Tránh trong văn bản chính thức và khi nói với cấp trên hay người lạ (khi đó dùng 〜ましょうか)."
+    },
+    {
+      "form": "〜てない？",
+      "in_lesson": "湯のみ作るつもりなんだけど、形、なんか斜めになってない？",
+      "original": "〜ていないですか / 〜ていませんか",
+      "vi": "Chẳng phải đang… sao? — cách hỏi bạn xác nhận một điều mình vừa nhận ra; 形、斜めになってない？ là hình chẳng phải đang nghiêng sao, 崩れかけてない？ là chẳng phải sắp sụp sao, 色、濃くなってない？ là màu chẳng phải đậm hơn sao.",
+      "use": "Dùng với bạn bè khi nhờ xác nhận điều mình vừa nhận ra — chén bị nghiêng, hình sắp sụp, màu men đậm hơn mẫu.",
+      "avoid": "Tránh trong văn bản chính thức và khi nói với cấp trên hay người lạ (khi đó dùng 〜ていませんか)."
+    },
+    {
+      "form": "やっぱ",
+      "in_lesson": "うわ、崩れた。真ん中、ぺちゃんこじゃん。やっぱ難しいね。",
+      "original": "やはり",
+      "vi": "Quả nhiên — dạng rút gọn của やはり, nói một điều đúng như mình đã đoán; やっぱ難しいね là làm gốm quả nhiên khó nhỉ, やっぱ青がいいね là quả nhiên màu xanh tốt nhỉ, やっぱ一か月かかるね là quả nhiên mất một tháng nhỉ.",
+      "use": "Dùng với bạn bè khi nhận xét điều đúng như dự đoán — làm gốm khó, màu xanh hợp với chén trà, chờ nung lâu.",
+      "avoid": "Tránh trong văn bản chính thức và khi nói với cấp trên hay người lạ (khi đó dùng やはり)."
+    }
+  ],
+  "common_phrases": [
+    {
+      "expr": "{陶芸|とうげい}{体験|たいけん}",
+      "reading": "とうげい たいけん",
+      "vi": "Trải nghiệm làm gốm — buổi học thử làm đồ gốm trong vài tiếng ở xưởng, dành cho người mới bắt đầu; 陶芸体験をする là đi trải nghiệm làm gốm, 陶芸体験に申し込む là đăng ký trải nghiệm làm gốm; ở Nhật, nhiều xưởng gốm gần ga và khu du lịch mở lớp trải nghiệm cuối tuần, giá thường gồm đất sét, men và tiền nung một món, mặc tạp dề, làm chén trà hoặc bát trà, một tháng sau mới nhận thành phẩm vì phải phơi khô rồi nung; 陶芸体験、初めてなんだけどさ là trải nghiệm làm gốm lần đầu đấy mà.",
+      "example_ja": "{陶芸|とうげい}{体験|たいけん}、{初|はじ}めてなんだけどさ。ろくろ、{思|おも}ったより{速|はや}く{回|まわ}るじゃん。",
+      "example_vi": "Trải nghiệm làm gốm ấy, lần đầu đấy mà. Bàn xoay ấy, quay nhanh hơn tưởng tượng nhỉ."
+    },
+    {
+      "expr": "ろくろ",
+      "reading": "ろくろ",
+      "vi": "Bàn xoay làm gốm — bàn tròn quay để nặn đất sét thành chén, bát, bình; ろくろを回す là quay bàn xoay, ろくろで作る là làm bằng bàn xoay; ở Nhật, lớp trải nghiệm thường dùng bàn xoay điện, tốc độ chỉnh bằng chân đạp, tay phải giữ đất ở giữa và làm ướt tay thường xuyên, dùng lực quá tay thì hình nghiêng và sụp, thầy sẽ đứng cạnh chỉ cách đặt tay; ろくろ、思ったより速く回るじゃん là bàn xoay quay nhanh hơn tưởng tượng nhỉ.",
+      "example_ja": "{陶芸|とうげい}{体験|たいけん}、{初|はじ}めてなんだけどさ。ろくろ、{思|おも}ったより{速|はや}く{回|まわ}るじゃん。",
+      "example_vi": "Trải nghiệm làm gốm ấy, lần đầu đấy mà. Bàn xoay ấy, quay nhanh hơn tưởng tượng nhỉ."
+    },
+    {
+      "expr": "{粘土|ねんど}",
+      "reading": "ねんど",
+      "vi": "Đất sét — nguyên liệu mềm ướt để nặn thành đồ gốm, khô lại rồi nung cứng; 粘土をこねる là nhào đất sét, 粘土だらけ là đầy đất sét; ở Nhật, đất sét làm gốm khác đất nặn đồ chơi của trẻ em, khi nặn phải giữ ẩm, tay khô thì đất dính và nứt, làm xong phải phơi khô chậm rãi vài tuần trước khi nung, vội nung khi còn ẩm thì thành phẩm dễ nứt vỡ; 粘土、ぬるぬるして掴みにくいね là đất sét trơn trơn khó nắm nhỉ.",
+      "example_ja": "ほんと。{粘土|ねんど}、ぬるぬるして{掴|つか}みにくいね。{手|て}、{水|みず}で{濡|ぬ}らしとくといいって。",
+      "example_vi": "Thật nhỉ. Đất sét ấy, trơn trơn khó nắm nhỉ. Tay ấy, nghe nói làm ướt bằng nước sẵn thì tốt đấy."
+    },
+    {
+      "expr": "{形|かたち}が{崩|くず}れる",
+      "reading": "かたちが くずれる",
+      "vi": "Hình bị sụp, mất dáng — chén đang nặn bị nghiêng, bẹp hoặc đổ vì dùng lực không đều; 形が崩れる là hình bị sụp, 形を直す là sửa lại hình; ở Nhật, người mới làm gốm hầu như ai cũng làm sụp hình vài lần, thầy thường bảo đừng hoảng, đưa đất về giữa, giảm tốc độ bàn xoay, hoặc nhào lại làm từ đầu, làm gốm là bằng cảm giác tay chứ không phải bằng sức; うわ、崩れた。真ん中、ぺちゃんこじゃん là úi, sụp rồi, phần giữa bẹp dí rồi nhỉ.",
+      "example_ja": "うわ、{崩|くず}れた。{真|ま}ん{中|んなか}、ぺちゃんこじゃん。やっぱ{難|むずか}しいね。",
+      "example_vi": "Úi, sụp rồi. Phần giữa ấy, bẹp dí rồi nhỉ. Quả nhiên khó nhỉ."
+    },
+    {
+      "expr": "{釉薬|ゆうやく}",
+      "reading": "ゆうやく",
+      "vi": "Men gốm — lớp phủ màu trên bề mặt đồ gốm, nung lên thành lớp bóng và đổi màu; 釉薬の色を選ぶ là chọn màu men, 釉薬をかける là phủ men; ở Nhật, lớp trải nghiệm thường cho chọn màu men trong bảng mẫu có sẵn như xanh lam, trắng, nâu, xanh lá, màu trước khi nung và sau khi nung khác nhau khá nhiều nên phải xem mẫu đã nung xong, men cũng giúp chén không thấm nước khi đựng trà; 釉薬の色、種類多すぎて迷うんだけど là màu men nhiều loại quá nên phân vân đấy mà.",
+      "example_ja": "{釉薬|ゆうやく}の{色|いろ}、{種類|しゅるい}{多|おお}すぎて{迷|まよ}うんだけど。{青|あお}いのと{白|しろ}いの、どっちがいいかな。",
+      "example_vi": "Màu men ấy, nhiều loại quá nên phân vân đấy mà. Cái xanh và cái trắng ấy, cái nào tốt hơn nhỉ."
+    },
+    {
+      "expr": "{焼|や}き{上|きあ}がり",
+      "reading": "やきあがり",
+      "vi": "Thời điểm nung xong, thành phẩm sau khi nung — ngày đồ gốm ra lò nhận được; 焼き上がりは一か月後 là một tháng sau mới nung xong, 焼き上がりを取りに行く là đi lấy thành phẩm đã nung xong; ở Nhật, đồ gốm trải nghiệm phải phơi khô, nung lần một, phủ men, nung lần hai nên thường mất khoảng một tháng, xưởng gửi về nhà thì tốn thêm tiền gửi 送料, tự đến lấy thì không mất tiền và được xem thành phẩm ngay tại xưởng; 焼き上がりは一か月後だって là nghe nói một tháng sau mới nung xong đấy.",
+      "example_ja": "{焼|や}き{上|きあ}がりは{一|いち}か{月|げつ}{後|ご}だって。{思|おも}ったより{時間|じかん}かかるじゃん。",
+      "example_vi": "Nghe nói một tháng sau mới nung xong đấy. Tốn thời gian hơn tưởng tượng nhỉ."
+    }
+  ],
+  "mindset": [
+    "Đi trải nghiệm làm gốm cuối tuần ở Nhật là một thú vui nhẹ nhàng và quen thuộc: đăng ký lớp thử ở xưởng gần ga, mặc tạp dề, ngồi bàn xoay nặn chén trà hoặc bát trà, chọn màu men, rồi chờ một tháng nhận thành phẩm. Trong bài, 拓海 và 莉子 lần đầu làm gốm — đất sét trơn, hình chén sụp bẹp, thầy sửa tay một chút là hình trở lại — lần đầu làm gốm thì đừng ngại làm hỏng: ai cũng sụp hình vài lần, quan trọng là vui và có một món đồ tự tay làm để dùng hằng ngày.",
+    "Người Nhật làm gốm coi trọng cảm giác tay hơn sức lực: giữ đất ở giữa bàn xoay, làm ướt tay thường xuyên, dùng lực nhẹ và đều, hình nghiêng thì bình tĩnh đưa về giữa chứ không cố ép. Trong bài, 拓海 dùng lực quá tay làm chén nghiêng rồi sụp, 莉子 bảo nhẹ nhàng đưa vào giữa, thầy chỉ đổi cách đặt tay là hình trở lại — giữ thói quen như thế thì chén mới tròn đều, và bài học này cũng đúng với nhiều việc khác: nhẹ tay và kiên nhẫn hơn là dùng sức.",
+    "Người Nhật sau buổi trải nghiệm thường chờ thành phẩm với sự mong đợi và chia sẻ với người nhà: gửi ảnh tay đầy đất sét và chén vừa nặn, báo màu men đã chọn, hẹn ngày quay lại lấy, rồi pha trà uống bằng chén tự làm. Trong bài, hai người gửi ảnh cho người nhà, hẹn tháng sau đến lấy thay vì tốn tiền gửi, mong thành phẩm không bị nứt — nhớ quy tắc: ghi lại ngày lấy, giữ phiếu hẹn của xưởng, và báo cho người nhà biết để cùng chờ."
+  ],
+  "mistakes": [
+    "Đừng dùng lực quá tay khi nặn đất sét trên bàn xoay: ép mạnh và lệch một bên thì hình nghiêng, bẹp rồi sụp hẳn — trong bài, 拓海 dùng lực quá tay làm chén trà nghiêng rồi sụp bẹp ở giữa, phải nhờ thầy sửa; làm gốm thì nhớ quy tắc: làm ướt tay, giữ đất ở giữa, dùng lực nhẹ và đều, hình lệch thì giảm tốc độ bàn xoay rồi đưa về giữa.",
+    "Đừng để tay và đất sét khô khi đang nặn: tay khô thì đất dính, bề mặt nứt và khó vuốt mịn — trong bài, 莉子 nhắc làm ướt tay bằng nước sẵn vì đất sét trơn trơn khó nắm; nặn gốm thì nhớ quy tắc: bên cạnh luôn có bát nước, nhúng tay thường xuyên, nhưng cũng đừng ướt quá vì đất mềm nhũn dễ sụp.",
+    "Đừng chọn màu men chỉ theo màu lúc chưa nung: men trước khi nung và sau khi nung khác nhau khá nhiều, chọn nhầm thì thành phẩm không như tưởng tượng — trong bài, hai người xem bảng mẫu, nghe nói nung lên màu thay đổi một chút, chọn xanh cho chén trà và trắng cho bát trà; chọn men thì nhớ quy tắc: xem mẫu đã nung xong của xưởng, hỏi thầy màu sau nung sẽ đậm hay nhạt hơn.",
+    "Đừng quên hỏi thời gian nung xong và tiền gửi trước khi ra về: đồ gốm phải phơi khô rồi nung nên thường một tháng sau mới xong, gửi về nhà tốn thêm tiền gửi — trong bài, hai người nghe một tháng sau mới nung xong, tiền gửi khoảng một nghìn yên nên quyết định tháng sau tự đến lấy, gửi ảnh báo người nhà; trải nghiệm xong thì nhớ quy tắc: hỏi rõ ngày lấy, giữ phiếu hẹn, ghi vào lịch, và chọn đến lấy hay gửi về nhà ngay tại xưởng."
+  ],
+  "speaking_practice": [
+    "Tình huống 1: Bạn lần đầu đi trải nghiệm làm gốm cuối tuần cùng bạn. Hãy nói với bạn đi cùng: bàn xoay quay nhanh thế nào, đất sét trơn ra sao, và bạn định làm chén trà hay bát trà.",
+    "Tình huống 2: Chén bạn đang nặn bị nghiêng rồi sụp bẹp ở giữa. Hãy kể cho bạn đi cùng nghe: vì sao hình bị sụp, bạn nhờ thầy sửa thế nào, và thầy chỉ cách đặt tay ra sao.",
+    "Tình huống 3: Bạn đang chọn màu men cho thành phẩm. Hãy bàn với bạn đi cùng: màu xanh hay màu trắng hợp hơn, nung lên màu thay đổi thế nào, và bạn chốt màu nào.",
+    "Tình huống 4: Buổi trải nghiệm kết thúc, một tháng sau mới nung xong. Hãy nói với bạn đi cùng: tiền gửi về nhà là bao nhiêu, vì sao tự đến lấy tốt hơn, và gửi ảnh báo người nhà ra sao."
+  ],
+  "lines": [
+    {
+      "speaker": "拓海",
+      "ja": "{陶芸|とうげい}{体験|たいけん}、{初|はじ}めてなんだけどさ。ろくろ、{思|おも}ったより{速|はや}く{回|まわ}るじゃん。",
+      "vi": "Trải nghiệm làm gốm ấy, lần đầu đấy mà. Bàn xoay ấy, quay nhanh hơn tưởng tượng nhỉ."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "ほんと。{粘土|ねんど}、ぬるぬるして{掴|つか}みにくいね。{手|て}、{水|みず}で{濡|ぬ}らしとくといいって。",
+      "vi": "Thật nhỉ. Đất sét ấy, trơn trơn khó nắm nhỉ. Tay ấy, nghe nói làm ướt bằng nước sẵn thì tốt đấy."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "{湯|ゆ}のみ{作|つく}るつもりなんだけど、{形|かたち}、なんか{斜|なな}めになってない？",
+      "vi": "Định làm chén trà đấy mà, hình ấy, chẳng phải đang bị nghiêng sao?"
+    },
+    {
+      "speaker": "莉子",
+      "ja": "なってるなってる。{力|ちから}{入|い}れすぎじゃん。そっと{真|ま}ん{中|んなか}に{寄|よ}せてみなよ。",
+      "vi": "Đang nghiêng đang nghiêng. Dùng lực quá tay rồi nhỉ. Thử nhẹ nhàng đưa vào giữa đi."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "うわ、{崩|くず}れた。{真|ま}ん{中|んなか}、ぺちゃんこじゃん。やっぱ{難|むずか}しいね。",
+      "vi": "Úi, sụp rồi. Phần giữa ấy, bẹp dí rồi nhỉ. Quả nhiên khó nhỉ."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "{先生|せんせい}に{直|なお}してもらおっか。ほら、あっちで{教|おし}えてるよ。{呼|よ}んでみな。",
+      "vi": "Nhờ thầy sửa cho nhé. Này, đang dạy ở đằng kia đấy. Gọi thử đi."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "{先生|せんせい}、{優|やさ}しいじゃん。{手|て}の{置|お}き{方|かた}、ちょっと{変|か}えただけで{形|かたち}{戻|もど}ったよ。",
+      "vi": "Thầy ấy, hiền nhỉ. Cách đặt tay ấy, chỉ đổi một chút thôi mà hình đã trở lại rồi đấy."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "でしょ？{陶芸|とうげい}って{力|ちから}じゃなくて、{感覚|かんかく}なんだって。{私|わたくし}の{茶碗|ちゃわん}、{見|み}て{見|み}て。",
+      "vi": "Đúng không? Làm gốm ấy không phải bằng sức, mà nghe nói là bằng cảm giác đấy. Bát trà của tớ ấy, nhìn này nhìn này."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "おお、{丸|まる}くできてるじゃん。{俺|おれ}の{湯|ゆ}のみも、なんとか{形|かたち}になってきたかも。",
+      "vi": "Ồ, làm tròn được rồi nhỉ. Chén trà của tớ cũng, có khi dần thành hình rồi."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "いいじゃん。うちの{人|ひと}に{写真|しゃしん}{送|おく}っとこ。{手|て}、{粘土|ねんど}だらけのとこもね。",
+      "vi": "Tốt nhỉ. Gửi ảnh cho người nhà sẵn nhé. Chỗ tay đầy đất sét nữa nhé."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "{釉薬|ゆうやく}の{色|いろ}、{種類|しゅるい}{多|おお}すぎて{迷|まよ}うんだけど。{青|あお}いのと{白|しろ}いの、どっちがいいかな。",
+      "vi": "Màu men ấy, nhiều loại quá nên phân vân đấy mà. Cái xanh và cái trắng ấy, cái nào tốt hơn nhỉ."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "{青|あお}いほうが{湯|ゆ}のみに{合|あ}うと{思|おも}うよ。{焼|や}くと{色|いろ}、ちょっと{変|か}わるんだって。",
+      "vi": "Nghĩ là cái xanh hợp với chén trà hơn đấy. Nghe nói nung lên thì màu sẽ thay đổi một chút đấy."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "ほんと？じゃあ{青|あお}にしよっか。{莉子|りこ}の{茶碗|ちゃわん}は、{白|しろ}いのにするの？",
+      "vi": "Thật à? Vậy thì chọn màu xanh nhé. Bát trà của 莉子 ấy, chọn cái trắng à?"
+    },
+    {
+      "speaker": "莉子",
+      "ja": "うん、{白|しろ}っぽいのがいいな。ご{飯|はん}{入|い}れたら、きっとかわいいじゃん。",
+      "vi": "Ừ, thích cái trắng trắng ấy. Cho cơm vào thì, chắc chắn dễ thương nhỉ."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "{焼|や}き{上|きあ}がりは{一|いち}か{月|げつ}{後|ご}だって。{思|おも}ったより{時間|じかん}かかるじゃん。",
+      "vi": "Nghe nói một tháng sau mới nung xong đấy. Tốn thời gian hơn tưởng tượng nhỉ."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "{乾|かわ}かしてから{焼|や}くからだって。{送|おく}ってもらうと、{送料|そうりょう}かかるってさ。",
+      "vi": "Nghe nói vì phơi khô rồi mới nung đấy. Nhờ gửi về thì, nghe nói tốn tiền gửi đấy."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "{送料|そうりょう}、{千|せん}{円|えん}ぐらいか。{取|と}りに{来|き}たほうが{安|やす}いし、また{来|く}る{口実|こうじつ}になるじゃん。",
+      "vi": "Tiền gửi ấy, khoảng một nghìn yên à. Đến lấy thì rẻ hơn, lại thành cớ để đến nữa nhỉ."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "いい{考|かんが}えじゃん。{来月|らいげつ}、{焼|や}き{上|きあ}がったとこ{見|み}に{来|こ}よっか。{割|わ}れてないといいね。",
+      "vi": "Ý hay nhỉ. Tháng sau, đến xem lúc nung xong nhé. Mong là không bị nứt nhỉ."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "うちの{人|ひと}に{写真|しゃしん}{送|おく}っとこ。{湯|ゆ}のみ、{青|あお}く{焼|や}き{上|きあ}がるって{伝|つた}えたら{喜|よろこ}ぶと{思|おも}うよ。",
+      "vi": "Gửi ảnh cho người nhà sẵn nhé. Báo là chén trà sẽ nung thành màu xanh thì nghĩ là sẽ vui đấy."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "{楽|たの}しみじゃん。{一|いち}か{月|げつ}{後|ご}、お{茶入|ちゃい}れて{飲|の}もっか。{自分|じぶん}で{作|つく}った{湯|ゆ}のみでさ。",
+      "vi": "Đáng mong chờ nhỉ. Một tháng sau, cho trà vào uống nhé. Bằng chén trà tự mình làm ấy."
+    }
+  ],
+  "notes": [
+    "Từ vựng về lần đầu trải nghiệm làm gốm: 陶芸 (nghề gốm), 陶芸体験 (trải nghiệm làm gốm), ろくろ (bàn xoay làm gốm), 粘土 (đất sét), 湯のみ (chén trà), 茶碗 (bát trà, bát cơm), 形 (hình dáng), 崩れる (sụp, mất dáng), 斜め (nghiêng), ぺちゃんこ (bẹp dí), 釉薬 (men gốm), 焼き上がり (thời điểm nung xong), 送料 (tiền gửi), 乾かす (phơi khô), 焼く (nung), 割れる (nứt, vỡ), 口実 (cớ, lý do); cách nói về làm gốm: 形が崩れる (hình bị sụp), 先生に直してもらう (nhờ thầy sửa cho), 形になってきた (dần thành hình), 釉薬の色を選ぶ (chọn màu men), 焼き上がる (nung xong thành phẩm).",
+    "Quy trình lần đầu đi trải nghiệm làm gốm cuối tuần ở Nhật: lần đầu làm gốm, bàn xoay quay nhanh hơn tưởng tượng (陶芸体験、初めてなんだけどさ。ろくろ、思ったより速く回るじゃん) → đất sét trơn khó nắm, làm ướt tay bằng nước sẵn (粘土、ぬるぬるして掴みにくいね。手、水で濡らしとくといいって) → định làm chén trà mà hình nghiêng vì dùng lực quá tay (湯のみ作るつもりなんだけど、形、なんか斜めになってない？) → hình sụp bẹp ở giữa, nhờ thầy sửa, đổi cách đặt tay là hình trở lại (うわ、崩れた。先生に直してもらおっか。手の置き方、ちょっと変えただけで形戻ったよ) → bát trà của bạn làm tròn đẹp, chén của mình dần thành hình, gửi ảnh tay đầy đất sét cho người nhà (丸くできてるじゃん。うちの人に写真送っとこ) → chọn màu men xanh cho chén trà, trắng cho bát trà, nung lên màu thay đổi một chút (釉薬の色、種類多すぎて迷うんだけど。青にしよっか) → một tháng sau mới nung xong vì phải phơi khô rồi nung, gửi về nhà tốn tiền gửi khoảng một nghìn yên nên tháng sau tự đến lấy (焼き上がりは一か月後だって。送料、千円ぐらいか。取りに来たほうが安いじゃん) → gửi ảnh báo người nhà, hẹn pha trà uống bằng chén tự làm (うちの人に写真送っとこ。一か月後、お茶入れて飲もっか).",
+    "Văn hóa trải nghiệm làm gốm ở Nhật: nhiều xưởng gốm mở lớp 体験 cho người mới vào cuối tuần, giá thường gồm đất sét, men và tiền nung một món, làm chén trà 湯のみ, bát trà 茶碗, đĩa hoặc bình nhỏ bằng bàn xoay ろくろ hoặc nặn tay; thành phẩm phải phơi khô, nung lần một 素焼き, phủ men 釉薬, nung lần hai 本焼き nên khoảng một tháng sau mới nhận được, gửi về nhà tốn tiền gửi 送料, tự đến lấy thì miễn phí; màu men sau nung khác trước nung nên xem mẫu đã nung xong của xưởng. 〜んだけどさ là cách mở đầu nêu hoàn cảnh với bạn (lần đầu làm gốm đấy mà); 〜とく・〜とこ là dạng rút gọn của 〜ておく, nói làm một việc chuẩn bị trước (làm ướt tay sẵn, gửi ảnh cho người nhà sẵn); 〜じゃん là cách nói nhận xét một việc vừa mới phát hiện (phần giữa bẹp dí rồi nhỉ, thầy hiền nhỉ); 〜てもらおっか là dạng rút gọn của 〜てもらいましょうか, nói rủ bạn cùng nhờ người khác giúp (nhờ thầy sửa chén cho nhé); 〜かも là dạng rút gọn của 〜かもしれない, nói một khả năng chưa chắc chắn (chén có khi dần thành hình rồi); 〜っか là dạng rút gọn của 〜ましょうか, nói rủ bạn cùng làm một việc (chọn màu xanh nhé, pha trà uống nhé)."
+  ]
+}
