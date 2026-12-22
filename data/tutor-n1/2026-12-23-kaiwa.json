@@ -1,0 +1,385 @@
+{
+  "lesson": 64,
+  "topic": "Lần đầu đặt trước và đi nhận bánh Giáng sinh（クリスマスケーキの予約と受け取り)",
+  "summary": "Bối cảnh: mấy ngày trước Giáng sinh, 拓海 cùng 莉子 lần đầu đặt trước bánh Giáng sinh クリスマスケーキの予約 ở một tiệm bánh nhỏ gần ga, vì năm ngoái đến đúng ngày thì bánh đã bán hết 売り切れ. Hai người bàn chọn cỡ bánh サイズ: bốn người ăn thì cỡ năm 五号 là vừa, bánh nhiều dâu tây いちごたっぷり, phân vân giữa kem tươi 生クリーム trắng dễ thương và sô-cô-la チョコ khó bỏ, nhớ người nhà thích kem tươi nên chốt kem tươi, xin gắn khoảng năm cây nến nhỏ ろうそく. Ngày nhận bánh chốt chiều 23/12 khoảng sáu giờ, sau giờ làm ghé tiệm, đi trước khi đông người. Hai người viết phiếu đặt 予約票, cẩn thận không viết nhầm tên và số điện thoại, xác nhận lại ngày giờ nhận 受け取り日時 là ngày 23 lúc 18 giờ, dặn nhau bỏ phiếu vào ví để không làm mất. Chiều 23/12, hàng nhận bánh 受け取りの列 dài hơn tưởng tượng dù đã đặt trước, người không đặt trước còn phải chờ lâu hơn, hai người thấy đặt trước sẵn thật là tốt. Đến lượt, 拓海 chào nhân viên, nói tên người đặt và hỏi số đặt có đúng không, 莉子 nhắc đưa phiếu đặt để nhân viên xác nhận tên và số đặt. Bánh đến tay, dâu tây to hơn tưởng tượng, chưa mở hộp đã đáng mong chờ, tiệm bỏ sẵn túi đá giữ lạnh 保冷剤, về nhà khoảng ba mươi phút nên ổn. Hai người dặn nhau cách cầm: hộp mà nghiêng thì kem sụp mất, phải cầm bằng hai tay từ phía dưới, không xách túi thòng xuống. Cuối cùng, 拓海 gửi tin nhắn báo người nhà đã nhận bánh và sắp về, hẹn về nhà bỏ bánh vào tủ lạnh, tối mọi người cùng ăn. Kỹ năng luyện: văn nói bạn bè khi lần đầu đặt trước và đi nhận bánh Giáng sinh ở Nhật — cách bàn chọn cỡ bánh và vị kem, cách nói về dâu tây và nến, cách chốt ngày giờ nhận và viết phiếu đặt, cách xếp hàng nhận bánh và xác nhận tên với số đặt, cách nói về túi đá giữ lạnh và cầm hộp không nghiêng, cách nhắn tin báo người nhà. Thanh điệu suồng sã, câu ngắn, nhiều từ đệm và dạng rút gọn. Điểm khó/điểm mới so với bài trước: từ vựng về bánh Giáng sinh (クリスマスケーキ, 予約, 受け取り, サイズ, 五号, いちご, 生クリーム, チョコ, ろうそく, 受け取り日時, 予約票, 売り切れ, 受け取りの列, 予約番号, 保冷剤, 箱, 傾ける, 崩れる, 冷蔵庫), cách nói về đặt trước và nhận hàng (予約しとく, 受け取りに行く, 名前と番号を確認する), cách phân biệt 受け取り với 受け取る, 予約票 với 予約番号, 生クリーム với クリーム.",
+  "scenes": [
+    {
+      "title": "Hội thoại 1（ở tiệm bánh mấy ngày trước Giáng sinh: bàn chọn bánh, đặt trước cỡ năm, dâu tây, kem tươi, nến, ngày giờ nhận, phiếu đặt）",
+      "stage": "（Một buổi chiều mấy ngày trước Giáng sinh, trong một tiệm bánh nhỏ gần ga. 拓海 và 莉子 lần đầu đặt trước bánh Giáng sinh クリスマスケーキの予約, xem catalogue, bàn nhau chọn cỡ năm 五号 cho bốn người, nhiều dâu tây いちご, phân vân kem tươi 生クリーム trắng hay sô-cô-la チョコ, xin thêm nến ろうそく, chốt nhận bánh chiều 23/12 lúc sáu giờ sau giờ làm, viết phiếu đặt 予約票 và kiểm tra lại ngày giờ nhận 受け取り日時.）",
+      "lines": [
+        {
+          "speaker": "拓海",
+          "ja": "クリスマスケーキ、{予約|よやく}しとこっか。{今年|ことし}は{当日|とうじつ}{買|か}うの、やめとこ。",
+          "vi": "Bánh Giáng sinh ấy, đặt trước sẵn nhé. Năm nay ấy, bỏ việc mua đúng ngày đi."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "いいね。{去年|きょねん}、{売|う}り{切|りき}れてたじゃん。サイズ、どうする？{四|よ}{人|にん}で{食|た}べるなら{五|ご}{号|ごう}ぐらいかな。",
+          "vi": "Hay đấy. Năm ngoái ấy, bán hết rồi nhỉ. Cỡ ấy, làm sao? Bốn người ăn thì khoảng cỡ năm nhỉ."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "{五|ご}{号|ごう}でいいと{思|おも}う。いちごたっぷりのやつ、{見|み}て。{生|なま}クリームの{白|しろ}いの、かわいいじゃん。",
+          "vi": "Nghĩ là cỡ năm là được đấy. Cái nhiều dâu tây ấy, nhìn này. Cái kem tươi trắng ấy, dễ thương nhỉ."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "チョコのほうも{捨|す}てがたいけどさ。うちの{人|ひと}、{生|なま}クリーム{好|す}きだったよね。",
+          "vi": "Phía sô-cô-la cũng khó bỏ đấy mà. Người nhà ấy, thích kem tươi nhỉ."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "じゃあ{生|なま}クリームで{決|き}まり。ろうそく、{何|なん}{本|ぽん}つけてもらう？{小|ちい}さいの{五|ご}{本|ぽん}ぐらい？",
+          "vi": "Vậy thì kem tươi là chốt nhé. Nến ấy, xin gắn mấy cây? Cây nhỏ khoảng năm cây?"
+        },
+        {
+          "speaker": "莉子",
+          "ja": "うん、それで。{受|う}け{取|けと}りは{二十|にじゅう}{三|さん}{日|にち}の{夕方|ゆうがた}でいい？{仕事終|しごとお}わりに{寄|よ}れるじゃん。",
+          "vi": "Ừ, vậy đi. Nhận bánh ấy chiều ngày 23 là được à? Sau giờ làm ghé được nhỉ."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "いいよ。{六|ろく}{時|じ}ぐらいかな。{混|こ}む{前|まえ}に{行|い}ったほうがいいかも。",
+          "vi": "Được đấy. Khoảng sáu giờ nhỉ. Có khi đi trước khi đông thì tốt hơn."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "じゃあ{予約|よやく}{票|ひょう}、{書|か}いとこ。{名前|なまえ}と{電話|でんわ}{番号|ばんごう}、{間違|まちが}えないようにね。",
+          "vi": "Vậy thì phiếu đặt ấy, viết sẵn nhé. Tên và số điện thoại ấy, đừng viết nhầm nhé."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "{書|か}けた。{受|う}け{取|けと}り{日時|にちじ}も{確認|かくにん}しとく。{二十|にじゅう}{三|さん}{日|にち}、{十|じゅう}{八|はち}{時|じ}で{合|あ}ってる？",
+          "vi": "Viết xong rồi. Ngày giờ nhận cũng xác nhận sẵn nhé. Ngày 23, 18 giờ là đúng à?"
+        },
+        {
+          "speaker": "莉子",
+          "ja": "{合|あ}ってる。{予約|よやく}{票|ひょう}、なくさないように{財布|さいふ}に{入|い}れときなよ。",
+          "vi": "Đúng rồi. Phiếu đặt ấy, để không làm mất thì bỏ vào ví sẵn đi."
+        }
+      ]
+    },
+    {
+      "title": "Hội thoại 2（chiều 23/12 ở tiệm bánh: xếp hàng nhận bánh, xác nhận tên và số đặt, túi đá giữ lạnh, mang hộp không nghiêng, nhắn tin cho người nhà）",
+      "stage": "（Chiều 23/12 khoảng sáu giờ, trước quầy nhận bánh của tiệm bánh, hàng người đã đặt trước 受け取りの列 dài hơn tưởng tượng. 拓海 và 莉子 xếp hàng chờ, đến lượt thì đưa phiếu đặt 予約票, nhân viên xác nhận tên và số đặt 名前と予約番号の確認, bánh dâu tây kem tươi được cho vào hộp kèm túi đá giữ lạnh 保冷剤, hai người cầm hộp bằng hai tay từ phía dưới, cẩn thận không làm nghiêng hộp 箱を傾けない để kem không sụp, rồi nhắn tin báo người nhà là đã nhận bánh và sắp về.）",
+      "lines": [
+        {
+          "speaker": "拓海",
+          "ja": "うわ、{並|なら}んでるじゃん。{予約|よやく}してても、{受|う}け{取|けと}りの{列|れつ}、すごいね。",
+          "vi": "Úi, đang xếp hàng nhỉ. Dù đã đặt trước, hàng nhận bánh ấy, ghê thật nhỉ."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "ほんと。でも{予約|よやく}なしの{人|ひと}は、もっと{待|ま}ってるみたい。{予約|よやく}しといてよかったね。",
+          "vi": "Thật nhỉ. Nhưng người không đặt trước ấy, hình như đang chờ lâu hơn đấy. Đặt trước sẵn thật là tốt nhỉ."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "やっと{順番|じゅんばん}{来|き}た。すみません、{予約|よやく}した{拓海|たくみ}です。{番号|ばんごう}、これで{合|あ}ってますか。",
+          "vi": "Cuối cùng cũng đến lượt rồi. Xin lỗi, tôi là 拓海 đã đặt trước ạ. Số ấy, thế này là đúng ạ?"
+        },
+        {
+          "speaker": "莉子",
+          "ja": "{予約|よやく}{票|ひょう}、{見|み}せて。{名前|なまえ}と{番号|ばんごう}、{確認|かくにん}するって。",
+          "vi": "Phiếu đặt ấy, cho xem đi. Nghe nói xác nhận tên và số đấy."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "ケーキ、{来|き}た。いちご、{思|おも}ったより{大|おお}きいじゃん。{箱|はこ}、{開|あ}けなくても{楽|たの}しみ。",
+          "vi": "Bánh ấy, đến rồi. Dâu tây ấy, to hơn tưởng tượng nhỉ. Hộp ấy, không mở cũng đáng mong chờ."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "{保冷|ほれい}{剤|ざい}、{入|い}れてくれたって。{家|いえ}まで{三十|さんじゅう}{分|ぷん}ぐらいだから、{大丈夫|だいじょうぶ}だと{思|おも}うよ。",
+          "vi": "Nghe nói đã bỏ túi đá giữ lạnh vào cho đấy. Về đến nhà khoảng ba mươi phút nên nghĩ là ổn đấy."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "{持|も}ち{方|かた}、{気|き}をつけなきゃ。{箱|はこ}、{傾|かたむ}けたらクリーム{崩|くず}れちゃうじゃん。",
+          "vi": "Cách cầm ấy, phải cẩn thận. Hộp ấy, làm nghiêng thì kem sẽ sụp mất nhỉ."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "そうそう。{両手|りょうて}で{下|した}から{持|も}って。{袋|ふくろ}、ぶら{下|さ}げないでね。",
+          "vi": "Đúng đúng. Cầm bằng hai tay từ phía dưới đi. Túi ấy, đừng xách thòng xuống nhé."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "うちの{人|ひと}にメッセージ{送|おく}っとこ。ケーキ{受|う}け{取|けと}ったよ、{今|いま}から{帰|かえ}るねって。",
+          "vi": "Gửi tin nhắn cho người nhà sẵn nhé. Là đã nhận bánh rồi đấy, giờ về nhé."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "いいね。{帰|かえ}ったら{冷蔵|れいぞう}{庫|こ}に{入|い}れて、{夜|よる}にみんなで{食|た}べよっか。",
+          "vi": "Hay đấy. Về nhà thì bỏ vào tủ lạnh, tối mọi người cùng ăn nhé."
+        }
+      ]
+    }
+  ],
+  "textbook_vs_real": [
+    {
+      "textbook": "クリスマスケーキを予約しておきましょうか。今年は当日に買うのはやめておきましょう。いいですね。去年は売り切れていましたね。サイズはどうしますか。四人で食べるなら五号ぐらいでしょうか。",
+      "real": "クリスマスケーキ、予約しとこっか。今年は当日買うの、やめとこ。いいね。去年、売り切れてたじゃん。サイズ、どうする？四人で食べるなら五号ぐらいかな。",
+      "why": "Sách giáo khoa dùng 予約しておきましょうか và どうしますか một cách trang trọng, nghe như đang trình bày trong bài tập hội thoại ở lớp học tiếng Nhật. Nói thật thì rút gọn 予約しておこうか thành 予約しとこっか, kèm 売り切れてたじゃん để nói năm ngoái bánh bán hết rồi một cách suồng sã, nghe như hai người đang đứng trước catalogue bánh Giáng sinh ở tiệm bánh."
+    },
+    {
+      "textbook": "五号でいいと思います。いちごがたっぷりのものを見てください。生クリームの白いものはかわいいですね。チョコレートのほうも捨てがたいのですが、うちの人は生クリームが好きでしたね。では生クリームで決まりですね。ろうそくは何本つけてもらいますか。小さいものを五本ぐらいでしょうか。",
+      "real": "五号でいいと思う。いちごたっぷりのやつ、見て。生クリームの白いの、かわいいじゃん。チョコのほうも捨てがたいけどさ。うちの人、生クリーム好きだったよね。じゃあ生クリームで決まり。ろうそく、何本つけてもらう？小さいの五本ぐらい？",
+      "why": "Văn nói bạn bè dùng いちごたっぷりのやつ và かわいいじゃん để nói bánh nhiều dâu tây, kem tươi trắng dễ thương một cách thân mật, kèm 捨てがたいけどさ để nói vị sô-cô-la cũng khó bỏ, còn sách giáo khoa dùng 見てください và 捨てがたいのですが cứng nhắc, nghe như đang đọc thực đơn trong lớp học. Câu nói thật nghe như hai người đang bàn chọn bánh, nhớ người nhà thích kem tươi nên chốt kem tươi."
+    },
+    {
+      "textbook": "はい、それでお願いします。受け取りは二十三日の夕方でいいですか。仕事の終わりに寄れますね。いいですよ。六時ぐらいでしょうか。混む前に行ったほうがいいかもしれません。では予約票を書いておきましょう。名前と電話番号を間違えないようにしてください。書けました。受け取り日時も確認しておきます。二十三日の十八時で合っていますか。合っています。予約票をなくさないように財布に入れておいてください。",
+      "real": "うん、それで。受け取りは二十三日の夕方でいい？仕事終わりに寄れるじゃん。いいよ。六時ぐらいかな。混む前に行ったほうがいいかも。じゃあ予約票、書いとこ。名前と電話番号、間違えないようにね。書けた。受け取り日時も確認しとく。二十三日、十八時で合ってる？合ってる。予約票、なくさないように財布に入れときなよ。",
+      "why": "Văn nói dùng 受け取りは二十三日の夕方でいい？ và 書いとこ để chốt nhận bánh chiều 23/12 và viết phiếu đặt sẵn một cách suồng sã, kèm 入れときなよ để dặn bỏ phiếu vào ví, còn sách giáo khoa dùng 確認しておきます và 入れておいてください trang trọng, nghe như đang làm thủ tục ở quầy dịch vụ. Câu nói thật nghe như hai người vừa chốt xong ngày giờ nhận, đang kiểm tra lại phiếu đặt trước khi ra về."
+    },
+    {
+      "textbook": "並んでいますね。予約していても、受け取りの列はすごいですね。本当ですね。でも予約していない人はもっと待っているようです。予約しておいてよかったですね。やっと順番が来ました。すみません、予約した拓海です。番号はこれで合っていますか。予約票を見せてください。名前と番号を確認するそうです。",
+      "real": "うわ、並んでるじゃん。予約してても、受け取りの列、すごいね。ほんと。でも予約なしの人は、もっと待ってるみたい。予約しといてよかったね。やっと順番来た。すみません、予約した拓海です。番号、これで合ってますか。予約票、見せて。名前と番号、確認するって。",
+      "why": "Văn nói dùng 並んでるじゃん và 予約しといてよかったね để nói hàng nhận bánh dài, đặt trước sẵn thật là tốt một cách suồng sã, riêng câu chào nhân viên vẫn giữ すみません、予約した拓海です lịch sự đúng chỗ, còn sách giáo khoa dùng 並んでいますね và 予約しておいてよかったですね cứng nhắc. Câu nói thật nghe như hai người đang xếp hàng chiều 23/12, đến lượt thì đưa phiếu đặt để xác nhận tên và số đặt."
+    },
+    {
+      "textbook": "ケーキが来ました。いちごは思ったより大きいですね。箱を開けなくても楽しみです。保冷剤を入れてくれたそうです。家まで三十分ぐらいですから、大丈夫だと思いますよ。",
+      "real": "ケーキ、来た。いちご、思ったより大きいじゃん。箱、開けなくても楽しみ。保冷剤、入れてくれたって。家まで三十分ぐらいだから、大丈夫だと思うよ。",
+      "why": "Văn nói dùng いちご、思ったより大きいじゃん và 入れてくれたって để nói dâu tây to hơn tưởng tượng, tiệm bỏ sẵn túi đá giữ lạnh một cách suồng sã, còn sách giáo khoa dùng 思ったより大きいですね và 入れてくれたそうです trang trọng, nghe như đang đọc biên nhận của tiệm bánh. Câu nói thật nghe như hai người vừa nhận hộp bánh, chưa mở đã háo hức, yên tâm vì có túi đá giữ lạnh cho ba mươi phút đường về."
+    },
+    {
+      "textbook": "持ち方に気をつけなければなりません。箱を傾けたらクリームが崩れてしまいますね。そうですね。両手で下から持ってください。袋をぶら下げないでください。うちの人にメッセージを送っておきましょう。ケーキを受け取ったよ、今から帰るねと送ります。いいですね。帰ったら冷蔵庫に入れて、夜にみんなで食べましょうか。",
+      "real": "持ち方、気をつけなきゃ。箱、傾けたらクリーム崩れちゃうじゃん。そうそう。両手で下から持って。袋、ぶら下げないでね。うちの人にメッセージ送っとこ。ケーキ受け取ったよ、今から帰るねって。いいね。帰ったら冷蔵庫に入れて、夜にみんなで食べよっか。",
+      "why": "Văn nói dùng 気をつけなきゃ và クリーム崩れちゃうじゃん để nói phải cẩn thận cách cầm, hộp nghiêng là kem sụp mất một cách suồng sã, kèm メッセージ送っとこ và 食べよっか để nói nhắn tin báo người nhà sẵn và tối mọi người cùng ăn, còn sách giáo khoa dùng 気をつけなければなりません và 送っておきましょう trang trọng. Câu nói thật nghe như hai người đang cầm hộp bánh bằng hai tay, vừa đi vừa nhắn tin cho người nhà."
+    }
+  ],
+  "spoken_dict": [
+    {
+      "form": "〜しとこっか / 〜しとく",
+      "in_lesson": "クリスマスケーキ、予約しとこっか。今年は当日買うの、やめとこ。",
+      "original": "〜しておこうか / 〜しておく",
+      "vi": "…sẵn nhé / …trước — dạng rút gọn của 〜しておく, nói làm một việc chuẩn bị trước cho tiện về sau; 予約しとこっか là đặt trước bánh sẵn nhé, 予約票、書いとこ là viết phiếu đặt sẵn nhé, 受け取り日時も確認しとく là xác nhận ngày giờ nhận sẵn, メッセージ送っとこ là gửi tin nhắn cho người nhà sẵn nhé.",
+      "use": "Dùng với bạn bè, người thân khi nói làm một việc chuẩn bị trước — đặt trước bánh Giáng sinh, viết phiếu đặt, xác nhận ngày giờ nhận, nhắn tin báo người nhà.",
+      "avoid": "Tránh trong văn bản chính thức và khi nói với cấp trên hay người lạ (khi đó dùng 〜しておきます・〜しておきましょう)."
+    },
+    {
+      "form": "〜じゃん",
+      "in_lesson": "いいね。去年、売り切れてたじゃん。サイズ、どうする？四人で食べるなら五号ぐらいかな。",
+      "original": "〜じゃないか / 〜ではないか",
+      "vi": "…nhỉ / …mà — cách nói nhận xét một việc vừa mới phát hiện, mang sắc thái ngạc nhiên hoặc khẳng định với bạn; 売り切れてたじゃん là năm ngoái bánh bán hết rồi nhỉ, かわいいじゃん là bánh kem tươi trắng dễ thương nhỉ, 並んでるじゃん là đang xếp hàng nhỉ, いちご、大きいじゃん là dâu tây to nhỉ, クリーム崩れちゃうじゃん là kem sẽ sụp mất nhỉ.",
+      "use": "Dùng với bạn bè, người thân khi nhận xét một việc vừa mới phát hiện — bánh năm ngoái bán hết, hàng nhận bánh dài, dâu tây to hơn tưởng tượng.",
+      "avoid": "Tránh trong văn bản chính thức và khi nói với cấp trên hay người lạ (khi đó dùng 〜ですね・〜ではありませんか)."
+    },
+    {
+      "form": "〜かな",
+      "in_lesson": "いいよ。六時ぐらいかな。混む前に行ったほうがいいかも。",
+      "original": "〜でしょうか / 〜だろうか",
+      "vi": "…nhỉ — cách nói tự hỏi hoặc hỏi bạn một cách nhẹ nhàng khi chưa chốt; 五号ぐらいかな là khoảng cỡ năm nhỉ, 六時ぐらいかな là khoảng sáu giờ nhỉ, どっちがいいかな là cái nào tốt hơn nhỉ.",
+      "use": "Dùng với bạn bè khi bàn chọn một việc chưa chốt — cỡ bánh cho bốn người, giờ nhận bánh chiều 23/12, vị kem tươi hay sô-cô-la.",
+      "avoid": "Tránh trong văn bản chính thức và khi nói với cấp trên hay người lạ (khi đó dùng 〜でしょうか)."
+    },
+    {
+      "form": "〜けどさ",
+      "in_lesson": "チョコのほうも捨てがたいけどさ。うちの人、生クリーム好きだったよね。",
+      "original": "〜のだけれど / 〜のですが",
+      "vi": "…đấy mà — cách nêu một ý còn phân vân rồi chuyển sang ý quyết định; チョコのほうも捨てがたいけどさ là phía sô-cô-la cũng khó bỏ đấy mà, 混んでるけどさ là đông đấy mà, 高いけどさ là đắt đấy mà.",
+      "use": "Dùng với bạn bè khi nêu ý phân vân trước khi chốt — vị sô-cô-la khó bỏ nhưng người nhà thích kem tươi, tiệm đông nhưng đã đặt trước.",
+      "avoid": "Tránh trong văn bản chính thức và khi nói với cấp trên hay người lạ (khi đó dùng 〜のですが)."
+    },
+    {
+      "form": "〜てよかった",
+      "in_lesson": "ほんと。でも予約なしの人は、もっと待ってるみたい。予約しといてよかったね。",
+      "original": "〜ておいてよかった",
+      "vi": "May mà đã… / làm sẵn thật là tốt — cách nói nhẹ nhõm vì đã chuẩn bị trước; 予約しといてよかったね là đặt trước bánh sẵn thật là tốt nhỉ, 早く来てよかった là may mà đến sớm, 予約票を持ってきてよかった là may mà mang theo phiếu đặt.",
+      "use": "Dùng với bạn bè khi nhẹ nhõm vì đã chuẩn bị trước — đặt trước bánh nên không phải chờ như người không đặt, mang theo phiếu đặt để xác nhận số.",
+      "avoid": "Tránh trong văn bản chính thức và khi nói với cấp trên hay người lạ (khi đó dùng 〜ておいてよかったです)."
+    },
+    {
+      "form": "〜って",
+      "in_lesson": "保冷剤、入れてくれたって。家まで三十分ぐらいだから、大丈夫だと思うよ。",
+      "original": "〜だそうです / 〜と言っていました",
+      "vi": "Nghe nói… — dạng rút gọn của 〜だそうです, nói lại điều người khác vừa nói; 保冷剤、入れてくれたって là nghe nói đã bỏ túi đá giữ lạnh vào cho đấy, 名前と番号、確認するって là nghe nói xác nhận tên và số đấy, 今から帰るねって là nhắn là giờ về nhé.",
+      "use": "Dùng với bạn bè khi nói lại điều vừa nghe — nhân viên xác nhận tên và số đặt, tiệm bỏ sẵn túi đá giữ lạnh, nhắn cho người nhà là sắp về.",
+      "avoid": "Tránh trong văn bản chính thức và khi nói với cấp trên hay người lạ (khi đó dùng 〜だそうです)."
+    },
+    {
+      "form": "〜なきゃ / 〜ちゃう",
+      "in_lesson": "持ち方、気をつけなきゃ。箱、傾けたらクリーム崩れちゃうじゃん。",
+      "original": "〜なければなりません / 〜てしまいます",
+      "vi": "Phải… / …mất — 〜なきゃ là dạng rút gọn của 〜なければ, nói việc bắt buộc; 〜ちゃう là dạng rút gọn của 〜てしまう, nói việc lỡ xảy ra ngoài ý muốn; 気をつけなきゃ là phải cẩn thận cách cầm hộp, クリーム崩れちゃう là kem sẽ sụp mất, 予約票をなくしちゃう là làm mất phiếu đặt mất.",
+      "use": "Dùng với bạn bè khi dặn nhau việc phải làm và hậu quả lỡ tay — cầm hộp bằng hai tay, không làm nghiêng hộp kẻo kem sụp, giữ phiếu đặt trong ví.",
+      "avoid": "Tránh trong văn bản chính thức và khi nói với cấp trên hay người lạ (khi đó dùng 〜なければなりません・〜てしまいます)."
+    },
+    {
+      "form": "〜ときなよ",
+      "in_lesson": "合ってる。予約票、なくさないように財布に入れときなよ。",
+      "original": "〜ておきなさい / 〜ておいてください",
+      "vi": "…sẵn đi — dạng rút gọn của 〜ておきなさい, cách dặn bạn làm một việc chuẩn bị trước một cách thân mật; 財布に入れときなよ là bỏ phiếu đặt vào ví sẵn đi, メモしときなよ là ghi sẵn đi, 冷蔵庫に入れときなよ là bỏ bánh vào tủ lạnh sẵn đi.",
+      "use": "Dùng với bạn bè, người thân khi dặn làm việc chuẩn bị trước — bỏ phiếu đặt vào ví để không mất, ghi ngày giờ nhận, bỏ bánh vào tủ lạnh khi về.",
+      "avoid": "Tránh trong văn bản chính thức và khi nói với cấp trên hay người lạ (khi đó dùng 〜ておいてください)."
+    }
+  ],
+  "common_phrases": [
+    {
+      "expr": "{五|ご}{号|ごう}",
+      "reading": "ごごう",
+      "vi": "Cỡ năm — cỡ bánh tròn đường kính khoảng 15 cm, thường cho ba đến bốn người ăn; 五号のケーキ là bánh cỡ năm, 四人で食べるなら五号ぐらい là bốn người ăn thì khoảng cỡ năm; ở Nhật, bánh Giáng sinh bán theo cỡ 号: bốn号 khoảng 12 cm cho hai đến ba người, năm号 khoảng 15 cm, sáu号 khoảng 18 cm cho năm đến sáu người, đặt trước ở tiệm bánh hay cửa hàng tiện lợi đều ghi rõ cỡ và số người ăn gợi ý trong catalogue; 四人で食べるなら五号ぐらいかな là bốn người ăn thì khoảng cỡ năm nhỉ.",
+      "example_ja": "いいね。{去年|きょねん}、{売|う}り{切|りき}れてたじゃん。サイズ、どうする？{四|よ}{人|にん}で{食|た}べるなら{五|ご}{号|ごう}ぐらいかな。",
+      "example_vi": "Hay đấy. Năm ngoái ấy, bán hết rồi nhỉ. Cỡ ấy, làm sao? Bốn người ăn thì khoảng cỡ năm nhỉ."
+    },
+    {
+      "expr": "{生|なま}クリーム",
+      "reading": "なま クリーム",
+      "vi": "Kem tươi — kem sữa tươi đánh bông phủ bánh, trắng và nhẹ, vị bánh Giáng sinh kinh điển ở Nhật cùng dâu tây; 生クリームのケーキ là bánh kem tươi, いちごたっぷりの生クリーム là kem tươi nhiều dâu tây; ở Nhật, bánh Giáng sinh thường là cốt bông lan phủ 生クリーム trắng, xếp dâu tây いちご và gắn đồ trang trí nhỏ, ngoài ra còn vị sô-cô-la チョコ, phô mai, hạt dẻ, đặt trước thì chọn vị và cỡ trong catalogue, đến ngày chỉ việc nhận; 生クリームの白いの、かわいいじゃん là cái kem tươi trắng dễ thương nhỉ.",
+      "example_ja": "{五|ご}{号|ごう}でいいと{思|おも}う。いちごたっぷりのやつ、{見|み}て。{生|なま}クリームの{白|しろ}いの、かわいいじゃん。",
+      "example_vi": "Nghĩ là cỡ năm là được đấy. Cái nhiều dâu tây ấy, nhìn này. Cái kem tươi trắng ấy, dễ thương nhỉ."
+    },
+    {
+      "expr": "ろうそく",
+      "reading": "ろうそく",
+      "vi": "Nến — cây nến nhỏ gắn trên bánh, xin tiệm gắn kèm khi đặt hoặc nhận bánh; ろうそくを何本つけてもらう là xin gắn mấy cây nến, ろうそくに火をつける là châm lửa nến; ở Nhật, bánh Giáng sinh thường được tiệm hỏi có cần nến không, nến nhỏ nhiều màu, số cây tùy ý chứ không theo tuổi như bánh sinh nhật, cũng có thể xin thêm đĩa giấy và dĩa nhựa khi nhận bánh; ろうそく、何本つけてもらう？ là nến ấy, xin gắn mấy cây?",
+      "example_ja": "じゃあ{生|なま}クリームで{決|き}まり。ろうそく、{何|なん}{本|ぽん}つけてもらう？{小|ちい}さいの{五|ご}{本|ぽん}ぐらい？",
+      "example_vi": "Vậy thì kem tươi là chốt nhé. Nến ấy, xin gắn mấy cây? Cây nhỏ khoảng năm cây?"
+    },
+    {
+      "expr": "{受|う}け{取|けと}り{日時|にちじ}",
+      "reading": "うけとり にちじ",
+      "vi": "Ngày giờ nhận hàng — ngày và giờ hẹn đến lấy bánh đã đặt trước; 受け取り日時を確認する là xác nhận ngày giờ nhận, 受け取りは二十三日の夕方 là nhận bánh chiều ngày 23; ở Nhật, đặt bánh Giáng sinh thường chọn ngày nhận 23, 24 hoặc 25/12 và khung giờ nhận, chiều 24/12 là đông nhất nên nhiều người nhận từ chiều 23/12 sau giờ làm, ghi rõ trên phiếu đặt để tránh nhầm ngày; 受け取り日時も確認しとく。二十三日、十八時で合ってる？ là ngày giờ nhận cũng xác nhận sẵn, ngày 23 lúc 18 giờ đúng à?",
+      "example_ja": "{書|か}けた。{受|う}け{取|けと}り{日時|にちじ}も{確認|かくにん}しとく。{二十|にじゅう}{三|さん}{日|にち}、{十|じゅう}{八|はち}{時|じ}で{合|あ}ってる？",
+      "example_vi": "Viết xong rồi. Ngày giờ nhận cũng xác nhận sẵn nhé. Ngày 23, 18 giờ là đúng à?"
+    },
+    {
+      "expr": "{予約|よやく}{票|ひょう}",
+      "reading": "よやくひょう",
+      "vi": "Phiếu đặt trước — tờ phiếu ghi tên, số điện thoại, loại bánh, ngày giờ nhận và số đặt, mang theo khi đến nhận bánh; 予約票を書く là viết phiếu đặt, 予約票を見せる là đưa phiếu đặt cho xem; ở Nhật, đặt bánh ở tiệm bánh hay cửa hàng tiện lợi đều nhận phiếu đặt hoặc biên nhận có số đặt 予約番号, khi nhận bánh nhân viên đối chiếu tên và số trên phiếu, mất phiếu thì phải xác nhận bằng tên và số điện thoại nên giữ phiếu trong ví; 予約票、なくさないように財布に入れときなよ là phiếu đặt ấy, để không làm mất thì bỏ vào ví sẵn đi.",
+      "example_ja": "{合|あ}ってる。{予約|よやく}{票|ひょう}、なくさないように{財布|さいふ}に{入|い}れときなよ。",
+      "example_vi": "Đúng rồi. Phiếu đặt ấy, để không làm mất thì bỏ vào ví sẵn đi."
+    },
+    {
+      "expr": "{保冷|ほれい}{剤|ざい}",
+      "reading": "ほれいざい",
+      "vi": "Túi đá giữ lạnh — túi gel lạnh bỏ kèm hộp bánh để kem không chảy trên đường về; 保冷剤を入れてくれる là bỏ túi đá giữ lạnh vào cho, 保冷剤をつけてもらう là xin gắn kèm túi đá giữ lạnh; ở Nhật, nhận bánh kem tươi tiệm thường hỏi thời gian về nhà và bỏ túi đá giữ lạnh tương ứng, về đến nhà thì bỏ bánh vào tủ lạnh ngay, cầm hộp bằng hai tay từ phía dưới và không làm nghiêng để kem và dâu tây không sụp; 保冷剤、入れてくれたって là nghe nói đã bỏ túi đá giữ lạnh vào cho đấy.",
+      "example_ja": "{保冷|ほれい}{剤|ざい}、{入|い}れてくれたって。{家|いえ}まで{三十|さんじゅう}{分|ぷん}ぐらいだから、{大丈夫|だいじょうぶ}だと{思|おも}うよ。",
+      "example_vi": "Nghe nói đã bỏ túi đá giữ lạnh vào cho đấy. Về đến nhà khoảng ba mươi phút nên nghĩ là ổn đấy."
+    }
+  ],
+  "mindset": [
+    "Đặt trước bánh Giáng sinh ở Nhật là việc quen thuộc mỗi tháng mười hai: xem catalogue ở tiệm bánh, cửa hàng tiện lợi hoặc siêu thị, chọn cỡ bánh theo số người ăn, vị kem tươi hay sô-cô-la, ngày giờ nhận, rồi giữ phiếu đặt đến ngày nhận. Trong bài, 拓海 và 莉子 lần đầu đặt trước vì năm ngoái đến đúng ngày bánh đã bán hết — đặt trước thì chắc chắn có bánh đúng vị mình thích, không phải chạy nhiều tiệm trong ngày đông nhất.",
+    "Người Nhật nhận bánh Giáng sinh coi trọng đúng hẹn và giữ bánh nguyên vẹn: đến đúng khung giờ đã hẹn, đưa phiếu đặt để xác nhận tên và số đặt, nhận túi đá giữ lạnh, cầm hộp bằng hai tay từ phía dưới, không làm nghiêng hộp, về nhà bỏ tủ lạnh ngay. Trong bài, hai người xếp hàng chiều 23/12, xác nhận tên và số đặt, dặn nhau không xách túi thòng xuống — kem tươi mềm, chỉ nghiêng hộp một chút là dâu tây và kem sụp, uổng cả chiếc bánh đã chờ mấy ngày.",
+    "Người Nhật sau khi nhận bánh thường báo cho người nhà và hẹn giờ cùng ăn: nhắn tin đã nhận bánh, giờ về, bỏ tủ lạnh, tối thắp nến và cắt bánh cùng mọi người. Trong bài, 拓海 nhắn tin báo người nhà đã nhận bánh và sắp về, 莉子 hẹn tối mọi người cùng ăn — nhớ quy tắc: báo trước để người nhà chuẩn bị đĩa và đồ uống, bánh kem tươi ăn trong ngày hoặc hôm sau là ngon nhất, đừng để lâu trong tủ lạnh làm cốt bánh khô."
+  ],
+  "mistakes": [
+    "Đừng để đến đúng ngày Giáng sinh mới đi mua bánh: chiều 24/12 tiệm bánh nào cũng đông, bánh ngon bán hết sớm, chỉ còn bánh không đúng vị mình thích — trong bài, năm ngoái bánh đã bán hết nên năm nay hai người đặt trước sẵn; mua bánh Giáng sinh thì nhớ quy tắc: đặt trước từ đầu tháng mười hai, chọn cỡ bánh theo số người ăn, chốt ngày giờ nhận tránh khung giờ đông nhất.",
+    "Đừng viết nhầm tên, số điện thoại và ngày giờ nhận trên phiếu đặt: nhầm một số là nhân viên khó đối chiếu, nhầm ngày là đến nơi không có bánh — trong bài, hai người dặn nhau viết phiếu cẩn thận, xác nhận lại ngày 23 lúc 18 giờ, bỏ phiếu vào ví để không làm mất; đặt bánh thì nhớ quy tắc: viết xong đọc lại phiếu một lượt, chụp ảnh phiếu lưu trong điện thoại, mang theo phiếu khi đi nhận.",
+    "Đừng xách túi bánh thòng xuống hay cầm hộp một tay: hộp nghiêng thì kem tươi và dâu tây trượt sụp, bánh đến nhà mất hết hình dáng — trong bài, hai người dặn nhau cầm hộp bằng hai tay từ phía dưới, không làm nghiêng hộp; mang bánh về thì nhớ quy tắc: giữ hộp ngang bằng, đi chậm qua chỗ đông, trên tàu hay xe buýt đặt hộp trên đùi, không để đồ khác đè lên hộp.",
+    "Đừng quên túi đá giữ lạnh và tủ lạnh khi về nhà: kem tươi để ngoài lâu sẽ chảy, bánh mất ngon và dễ hỏng — trong bài, tiệm bỏ sẵn túi đá giữ lạnh cho ba mươi phút đường về, hai người hẹn về nhà bỏ bánh vào tủ lạnh rồi tối cùng ăn; nhận bánh thì nhớ quy tắc: nói rõ thời gian về nhà để tiệm bỏ đủ túi đá giữ lạnh, về đến nhà bỏ tủ lạnh ngay, ăn trong ngày hoặc hôm sau."
+  ],
+  "speaking_practice": [
+    "Tình huống 1: Bạn lần đầu đặt trước bánh Giáng sinh cùng bạn. Hãy bàn với bạn đi cùng: chọn cỡ bánh nào cho số người ăn, vị kem tươi hay sô-cô-la, và xin gắn mấy cây nến.",
+    "Tình huống 2: Bạn đang viết phiếu đặt ở tiệm bánh. Hãy nói với bạn đi cùng: ngày giờ nhận bánh là khi nào, vì sao nhận chiều 23/12 tốt hơn, và giữ phiếu đặt ở đâu để không mất.",
+    "Tình huống 3: Chiều 23/12 bạn đến nhận bánh, hàng chờ rất dài. Hãy kể cho bạn đi cùng nghe: vì sao đặt trước sẵn là tốt, nhân viên xác nhận tên và số đặt thế nào, và bánh trông ra sao.",
+    "Tình huống 4: Bạn đang mang hộp bánh về nhà. Hãy dặn bạn đi cùng: cầm hộp thế nào để kem không sụp, túi đá giữ lạnh giữ được bao lâu, và nhắn tin báo người nhà ra sao."
+  ],
+  "lines": [
+    {
+      "speaker": "拓海",
+      "ja": "クリスマスケーキ、{予約|よやく}しとこっか。{今年|ことし}は{当日|とうじつ}{買|か}うの、やめとこ。",
+      "vi": "Bánh Giáng sinh ấy, đặt trước sẵn nhé. Năm nay ấy, bỏ việc mua đúng ngày đi."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "いいね。{去年|きょねん}、{売|う}り{切|りき}れてたじゃん。サイズ、どうする？{四|よ}{人|にん}で{食|た}べるなら{五|ご}{号|ごう}ぐらいかな。",
+      "vi": "Hay đấy. Năm ngoái ấy, bán hết rồi nhỉ. Cỡ ấy, làm sao? Bốn người ăn thì khoảng cỡ năm nhỉ."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "{五|ご}{号|ごう}でいいと{思|おも}う。いちごたっぷりのやつ、{見|み}て。{生|なま}クリームの{白|しろ}いの、かわいいじゃん。",
+      "vi": "Nghĩ là cỡ năm là được đấy. Cái nhiều dâu tây ấy, nhìn này. Cái kem tươi trắng ấy, dễ thương nhỉ."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "チョコのほうも{捨|す}てがたいけどさ。うちの{人|ひと}、{生|なま}クリーム{好|す}きだったよね。",
+      "vi": "Phía sô-cô-la cũng khó bỏ đấy mà. Người nhà ấy, thích kem tươi nhỉ."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "じゃあ{生|なま}クリームで{決|き}まり。ろうそく、{何|なん}{本|ぽん}つけてもらう？{小|ちい}さいの{五|ご}{本|ぽん}ぐらい？",
+      "vi": "Vậy thì kem tươi là chốt nhé. Nến ấy, xin gắn mấy cây? Cây nhỏ khoảng năm cây?"
+    },
+    {
+      "speaker": "莉子",
+      "ja": "うん、それで。{受|う}け{取|けと}りは{二十|にじゅう}{三|さん}{日|にち}の{夕方|ゆうがた}でいい？{仕事終|しごとお}わりに{寄|よ}れるじゃん。",
+      "vi": "Ừ, vậy đi. Nhận bánh ấy chiều ngày 23 là được à? Sau giờ làm ghé được nhỉ."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "いいよ。{六|ろく}{時|じ}ぐらいかな。{混|こ}む{前|まえ}に{行|い}ったほうがいいかも。",
+      "vi": "Được đấy. Khoảng sáu giờ nhỉ. Có khi đi trước khi đông thì tốt hơn."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "じゃあ{予約|よやく}{票|ひょう}、{書|か}いとこ。{名前|なまえ}と{電話|でんわ}{番号|ばんごう}、{間違|まちが}えないようにね。",
+      "vi": "Vậy thì phiếu đặt ấy, viết sẵn nhé. Tên và số điện thoại ấy, đừng viết nhầm nhé."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "{書|か}けた。{受|う}け{取|けと}り{日時|にちじ}も{確認|かくにん}しとく。{二十|にじゅう}{三|さん}{日|にち}、{十|じゅう}{八|はち}{時|じ}で{合|あ}ってる？",
+      "vi": "Viết xong rồi. Ngày giờ nhận cũng xác nhận sẵn nhé. Ngày 23, 18 giờ là đúng à?"
+    },
+    {
+      "speaker": "莉子",
+      "ja": "{合|あ}ってる。{予約|よやく}{票|ひょう}、なくさないように{財布|さいふ}に{入|い}れときなよ。",
+      "vi": "Đúng rồi. Phiếu đặt ấy, để không làm mất thì bỏ vào ví sẵn đi."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "うわ、{並|なら}んでるじゃん。{予約|よやく}してても、{受|う}け{取|けと}りの{列|れつ}、すごいね。",
+      "vi": "Úi, đang xếp hàng nhỉ. Dù đã đặt trước, hàng nhận bánh ấy, ghê thật nhỉ."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "ほんと。でも{予約|よやく}なしの{人|ひと}は、もっと{待|ま}ってるみたい。{予約|よやく}しといてよかったね。",
+      "vi": "Thật nhỉ. Nhưng người không đặt trước ấy, hình như đang chờ lâu hơn đấy. Đặt trước sẵn thật là tốt nhỉ."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "やっと{順番|じゅんばん}{来|き}た。すみません、{予約|よやく}した{拓海|たくみ}です。{番号|ばんごう}、これで{合|あ}ってますか。",
+      "vi": "Cuối cùng cũng đến lượt rồi. Xin lỗi, tôi là 拓海 đã đặt trước ạ. Số ấy, thế này là đúng ạ?"
+    },
+    {
+      "speaker": "莉子",
+      "ja": "{予約|よやく}{票|ひょう}、{見|み}せて。{名前|なまえ}と{番号|ばんごう}、{確認|かくにん}するって。",
+      "vi": "Phiếu đặt ấy, cho xem đi. Nghe nói xác nhận tên và số đấy."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "ケーキ、{来|き}た。いちご、{思|おも}ったより{大|おお}きいじゃん。{箱|はこ}、{開|あ}けなくても{楽|たの}しみ。",
+      "vi": "Bánh ấy, đến rồi. Dâu tây ấy, to hơn tưởng tượng nhỉ. Hộp ấy, không mở cũng đáng mong chờ."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "{保冷|ほれい}{剤|ざい}、{入|い}れてくれたって。{家|いえ}まで{三十|さんじゅう}{分|ぷん}ぐらいだから、{大丈夫|だいじょうぶ}だと{思|おも}うよ。",
+      "vi": "Nghe nói đã bỏ túi đá giữ lạnh vào cho đấy. Về đến nhà khoảng ba mươi phút nên nghĩ là ổn đấy."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "{持|も}ち{方|かた}、{気|き}をつけなきゃ。{箱|はこ}、{傾|かたむ}けたらクリーム{崩|くず}れちゃうじゃん。",
+      "vi": "Cách cầm ấy, phải cẩn thận. Hộp ấy, làm nghiêng thì kem sẽ sụp mất nhỉ."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "そうそう。{両手|りょうて}で{下|した}から{持|も}って。{袋|ふくろ}、ぶら{下|さ}げないでね。",
+      "vi": "Đúng đúng. Cầm bằng hai tay từ phía dưới đi. Túi ấy, đừng xách thòng xuống nhé."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "うちの{人|ひと}にメッセージ{送|おく}っとこ。ケーキ{受|う}け{取|けと}ったよ、{今|いま}から{帰|かえ}るねって。",
+      "vi": "Gửi tin nhắn cho người nhà sẵn nhé. Là đã nhận bánh rồi đấy, giờ về nhé."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "いいね。{帰|かえ}ったら{冷蔵|れいぞう}{庫|こ}に{入|い}れて、{夜|よる}にみんなで{食|た}べよっか。",
+      "vi": "Hay đấy. Về nhà thì bỏ vào tủ lạnh, tối mọi người cùng ăn nhé."
+    }
+  ],
+  "notes": [
+    "Từ vựng về lần đầu đặt trước và đi nhận bánh Giáng sinh: クリスマスケーキ (bánh Giáng sinh), 予約 (đặt trước), 受け取り (việc nhận hàng), 受け取る (nhận), サイズ (cỡ), 五号 (cỡ năm, khoảng 15 cm), いちご (dâu tây), 生クリーム (kem tươi), チョコ (sô-cô-la), ろうそく (nến), 受け取り日時 (ngày giờ nhận), 予約票 (phiếu đặt), 予約番号 (số đặt), 売り切れ (bán hết), 列 (hàng chờ), 順番 (lượt), 保冷剤 (túi đá giữ lạnh), 箱 (hộp), 傾ける (làm nghiêng), 崩れる (sụp), 冷蔵庫 (tủ lạnh), 財布 (ví); cách nói về đặt và nhận bánh: 予約しとく (đặt trước sẵn), 受け取りに行く (đi nhận bánh), 名前と番号を確認する (xác nhận tên và số đặt), 箱を傾けない (không làm nghiêng hộp).",
+    "Quy trình lần đầu đặt trước và đi nhận bánh Giáng sinh ở Nhật: đặt trước bánh sẵn, năm nay bỏ mua đúng ngày (クリスマスケーキ、予約しとこっか。今年は当日買うの、やめとこ) → năm ngoái bánh bán hết, bốn người ăn thì cỡ năm (去年、売り切れてたじゃん。四人で食べるなら五号ぐらいかな) → bánh nhiều dâu tây, kem tươi trắng dễ thương, sô-cô-la cũng khó bỏ nhưng người nhà thích kem tươi nên chốt kem tươi, xin năm cây nến nhỏ (いちごたっぷりのやつ、見て。生クリームで決まり。ろうそく、小さいの五本ぐらい？) → nhận bánh chiều 23/12 khoảng sáu giờ sau giờ làm, viết phiếu đặt, xác nhận ngày giờ nhận, bỏ phiếu vào ví (受け取りは二十三日の夕方でいい？予約票、書いとこ。財布に入れときなよ) → chiều 23/12 hàng nhận bánh dài, đặt trước sẵn thật là tốt (並んでるじゃん。予約しといてよかったね) → đến lượt, chào nhân viên, đưa phiếu đặt xác nhận tên và số đặt (すみません、予約した拓海です。予約票、見せて) → bánh đến tay, dâu tây to, có túi đá giữ lạnh cho ba mươi phút đường về (いちご、思ったより大きいじゃん。保冷剤、入れてくれたって) → cầm hộp hai tay từ phía dưới, không nghiêng hộp kẻo kem sụp, nhắn tin báo người nhà, về bỏ tủ lạnh tối cùng ăn (箱、傾けたらクリーム崩れちゃうじゃん。うちの人にメッセージ送っとこ。夜にみんなで食べよっか).",
+    "Văn hóa bánh Giáng sinh ở Nhật: bánh Giáng sinh クリスマスケーキ thường là cốt bông lan phủ kem tươi 生クリーム trắng, xếp dâu tây いちご, gắn nến ろうそく và đồ trang trí, bán theo cỡ 号 (bốn号 khoảng 12 cm, năm号 khoảng 15 cm, sáu号 khoảng 18 cm); đặt trước 予約 ở tiệm bánh, cửa hàng tiện lợi, siêu thị từ đầu tháng mười hai, chọn ngày nhận 受け取り日時 23, 24 hoặc 25/12, giữ phiếu đặt 予約票 có số đặt 予約番号, chiều 24/12 là đông nhất; nhận bánh có túi đá giữ lạnh 保冷剤, cầm hộp 箱 bằng hai tay không làm nghiêng 傾ける, về nhà bỏ tủ lạnh 冷蔵庫 và ăn trong ngày. 〜しとこっか・〜しとく là dạng rút gọn của 〜しておく, nói làm một việc chuẩn bị trước (đặt trước bánh sẵn, viết phiếu đặt sẵn, nhắn tin cho người nhà sẵn); 〜じゃん là cách nói nhận xét một việc vừa mới phát hiện (năm ngoái bánh bán hết rồi nhỉ, dâu tây to nhỉ); 〜かな là cách tự hỏi nhẹ nhàng khi chưa chốt (cỡ năm nhỉ, sáu giờ nhỉ); 〜けどさ là cách nêu ý phân vân rồi chuyển ý (sô-cô-la cũng khó bỏ đấy mà); 〜てよかった là cách nói nhẹ nhõm vì đã chuẩn bị trước (đặt trước sẵn thật là tốt); 〜って là dạng rút gọn của 〜だそうです, nói lại điều vừa nghe (nghe nói bỏ sẵn túi đá giữ lạnh đấy); 〜なきゃ・〜ちゃう là dạng rút gọn của 〜なければ・〜てしまう (phải cẩn thận, kem sẽ sụp mất)."
+  ]
+}
