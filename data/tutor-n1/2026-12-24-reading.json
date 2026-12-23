@@ -1,0 +1,512 @@
+{
+  "kind": "reading",
+  "intro": "Đây là dạng 長文 trong phần đọc hiểu của đề N1 thật: một bài tiểu luận dài khoảng 950–1.000 chữ, gồm 6 đoạn và 4 câu hỏi trắc nghiệm. Thứ tự học: Phần 1 — tự làm bấm giờ, ĐỌC CÂU HỎI TRƯỚC rồi mới đọc bài, gạch chân từ khóa (từ nối chuyển ý, ví dụ minh họa, câu kết luận ở đoạn cuối); Phần 2 — đọc mẹo làm nhanh; Phần 3 — đọc nguyên văn kèm dịch từng câu để kiểm tra chỗ mình hiểu lệch; Phần 4 — đối chiếu đáp án và giảng giải từng lựa chọn. Mục tiêu thời gian cho bài này khoảng 10–12 phút. Bài hôm nay bàn về gợi ý của thuật toán — cơ chế dự đoán sở thích rồi chỉ đưa ra những thứ ta có vẻ sẽ thích — và cái giá của sự tiện lợi đó: cơ hội gặp gỡ tình cờ với thế giới mình chưa biết đang giảm đi. Điểm dễ mất điểm nhất là tác giả THỪA NHẬN sự tiện lợi ở đoạn 1 và đoạn 3 trước khi phản biện, nên lựa chọn nào lấy phần thừa nhận làm kết luận, hoặc đẩy ý tác giả thành 'phải bỏ hẳn chức năng gợi ý', đều là bẫy; kết luận thật nằm ở đoạn 6: đừng chỉ dựa vào lựa chọn được chọn sẵn, hãy tự mời gọi sự gặp gỡ tình cờ.",
+  "tips": [
+    {
+      "h": "Đi theo các từ nối chuyển ý: しかし・もちろん・問題なのは・では・大切なのは",
+      "body": "Mạch bài được dẫn bằng các từ nối: đoạn 1 dùng しかし để chuyển từ sự tiện lợi của gợi ý sang nghi vấn về việc cơ hội gặp thế giới chưa biết giảm đi, đoạn 2 nêu giá trị của gặp gỡ tình cờ, đoạn 3 dùng もちろん thừa nhận cơ chế gợi ý không xấu rồi dùng 問題なのは chỉ ra vấn đề thật, đoạn 4 nói cách tạo ra tình cờ, đoạn 5 dùng では chuyển sang cách chung sống với cơ chế tiện lợi, đoạn 6 chốt bằng 大切なのは. Bám theo các từ nối này là nắm được xương sống của bài."
+    },
+    {
+      "h": "Cặp đối lập trung tâm: 選ばれたもの (thứ được chọn sẵn) và 偶然の出会い (gặp gỡ tình cờ)",
+      "body": "Toàn bài dựng trên cặp đối lập này: đoạn 1 câu 4 nói bị bao quanh bởi những thứ được chọn sẵn thì cơ hội gặp thế giới chưa biết giảm đi, đoạn 2 câu 4 nói chính thứ mình hẳn đã không tự chọn mới là chất xúc tác mở rộng cách nghĩ, đoạn 6 câu 3 kết luận thứ mở rộng thế giới của mình không phải sở thích được dự đoán mà là cuộc gặp gỡ bất ngờ. Lựa chọn nhiễu hay đồng nhất hai phía, ví dụ 'gợi ý càng chính xác thì thế giới càng mở rộng' — bài nói ngược lại."
+    },
+    {
+      "h": "Coi chừng đoạn 'thừa nhận trước, phản biện sau'",
+      "body": "Tác giả thừa nhận hai lần: đoạn 1 câu 3 (探す手間が省け、失敗も少ないため、多くの人にとって便利な機能だと言える) và đoạn 3 câu 1–2 (もちろん、おすすめの仕組みそのものが悪いわけではない。忙しい日々の中で、必要な情報を素早く見つけられることは大きな助けになる). Đây KHÔNG phải kết luận — tác giả thừa nhận để lập luận công bằng hơn, rồi mới chỉ ra vấn đề ở đoạn 3 câu 3. Lựa chọn nào lấy phần thừa nhận làm điều tác giả muốn nói nhất, hoặc ngược lại kết luận 'phải bỏ hẳn gợi ý', đều là bẫy."
+    },
+    {
+      "h": "Ví dụ hiệu sách và chuyến đi chỉ minh họa giá trị của tình cờ",
+      "body": "Đoạn 2 có hai ví dụ: cuốn sách tình cờ đập vào mắt khi đang tìm sách khác ở hiệu sách có khi làm thay đổi cuộc đời, và việc lạc đường khi đi du lịch, bắt chuyện với người lạ có khi dẫn tới giao lưu bất ngờ. Chúng chỉ là BẰNG CHỨNG cho luận điểm ở đoạn 2 câu 3–4 (偶然の出会いは、効率だけでは測れない価値を持っている), không phải kết luận. Lựa chọn nào nâng một ví dụ thành quy luật, ví dụ 'đi lạc đường là cách tốt nhất để kết bạn', đều là bẫy."
+    },
+    {
+      "h": "Chú ý định nghĩa phủ định và từ tuyệt đối",
+      "body": "Tác giả phủ định rất rõ: đoạn 3 câu 1 (おすすめの仕組みそのものが悪いわけではない), đoạn 6 câu 1 (便利さを求めることは決して悪いことではない), đoạn 6 câu 3 (自分の世界を広げるのは、予測された好みではなく、思いがけない出会いなのではないだろうか). Đồng thời tác giả dùng từ mềm: 〜こともあった, 〜かねない, 〜はずだ, 〜のではないだろうか. Lựa chọn nào lấy đúng điều bị phủ định làm đáp án, hoặc chứa 必ず・すべて mà bài không nói, gần như chắc chắn là bẫy."
+    },
+    {
+      "h": "Áp dụng ngay vào bài hôm nay",
+      "body": "Bài này có 6 đoạn: đoạn 1 nêu hiện tượng — khi mua sắm hay nghe nhạc trên mạng, màn hình liên tục hiện 'gợi ý dành cho bạn', cơ chế dự đoán sở thích từ hành vi quá khứ rồi chỉ chọn đưa ra thứ ta có vẻ sẽ thích; đỡ công tìm kiếm, ít thất bại nên tiện lợi, nhưng bị bao quanh bởi thứ được chọn sẵn thì cơ hội gặp thế giới chưa biết có giảm đi không; đoạn 2 nêu giá trị của tình cờ — cuốn sách tình cờ thấy ở hiệu sách, cuộc trò chuyện khi lạc đường, và chính thứ mình hẳn đã không chọn mới mở rộng cách nghĩ; đoạn 3 thừa nhận rồi phản biện — bản thân cơ chế gợi ý không xấu, vấn đề là khép kín trong sở thích được dự đoán và kết luận vội 'không liên quan đến mình' trước khi chạm tới cái mới, khiến sự đa dạng của thế gian khó nhìn thấy; đoạn 4 nói tình cờ không tự đến khi chỉ chờ đợi — đi nghe buổi nói chuyện thuộc lĩnh vực không hứng thú, đi con đường thường ngày không qua, chính trong việc không như ý mới ẩn hạt giống thay đổi bản thân; đoạn 5 chuyển sang cách đối phó — tham khảo gợi ý nhưng đôi khi tự tay tìm và chọn, thử chạm vào thể loại tưởng mình không hợp, giữ thái độ đón nhận tình cờ; đoạn 6 kết luận — tìm kiếm tiện lợi không hề xấu, điều quan trọng là không chỉ dựa vào lựa chọn được chọn sẵn mà tự mời gọi gặp gỡ tình cờ, bước một bước tới thế giới chưa biết. Câu 1 hỏi điều gì giảm đi khi bị bao quanh bởi gợi ý, câu 2 hỏi vì sao tác giả đưa ví dụ hiệu sách và chuyến đi, câu 3 hỏi vấn đề thật nằm ở đâu, câu 4 hỏi điều tác giả muốn nói nhất."
+    }
+  ],
+  "questions": [
+    {
+      "level": "N1",
+      "section": "読解（長文）",
+      "question": "インターネットで買い物をするときや音楽を聴くとき、画面には「あなたへのおすすめ」が次々に現れる。過去の行動をもとに好みを予測し、気に入りそうなものだけを選んで示す仕組みである。探す手間が省け、失敗も少ないため、多くの人にとって便利な機能だと言える。しかし、選ばれたものばかりに囲まれていると、自分の知らない世界に出会う機会が減ってしまうのではないだろうか。\nかつては、書店で目的の本を探す途中に、偶然目に入った一冊が人生を変えることもあった。旅行先で道に迷い、知らない人に声をかけたことが、思いがけない交流につながる場合も少なくなかった。こうした偶然の出会いは、効率だけでは測れない価値を持っている。なぜなら、自分では選ばなかったはずのものこそが、考え方を広げるきっかけになるからである。\nもちろん、おすすめの仕組みそのものが悪いわけではない。忙しい日々の中で、必要な情報を素早く見つけられることは大きな助けになる。問題なのは、予測された好みの中に閉じこもり、新しいものに触れる前に「自分には関係ない」と決めつけてしまうことである。同じような意見や作品ばかりに触れていると、世の中の多様さが見えにくくなりかねない。知らないことを知らないまま過ごす怖さは、気づきにくいだけに根が深い。\n偶然は、待っているだけでは訪れにくいものである。興味のない分野の講演に足を運んだり、普段は通らない道を歩いたりする小さな行動が、その入り口になる。失敗や遠回りを恐れすぎると、予定通りの結果しか得られなくなる。むしろ、思い通りにならない出来事の中にこそ、自分を変える種が潜んでいるのではないだろうか。\nでは、便利な仕組みとどう付き合えばよいのだろうか。まず、おすすめを参考にしつつも、ときには自分の手で探し、選ぶ余裕を持ちたい。あえて苦手だと思っていたジャンルに触れてみることも、視野を広げる方法の一つである。偶然を受け入れる姿勢があれば、予測の外側にある出会いにも気づけるはずだ。\n便利さを求めることは決して悪いことではない。大切なのは、選ばれた選択肢だけに頼らず、偶然の出会いを自ら招き入れることである。自分の世界を広げるのは、予測された好みではなく、思いがけない出会いなのではないだろうか。効率の向こう側にある偶然を大切にしながら、知らない世界へ一歩を踏み出す社会であってほしい。\n選ばれたものばかりに囲まれていると、どうなるおそれがあると筆者は述べているか。",
+      "choices": [
+        "探す手間が増え、買い物や音楽の失敗が多くなる。",
+        "好みの予測が外れて、気に入らないものばかり示されるようになる。",
+        "自分の知らない世界に出会う機会が減ってしまう。",
+        "過去の行動が記録されなくなり、おすすめが表示されなくなる。"
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án ở đoạn 1 câu 4: しかし、選ばれたものばかりに囲まれていると、自分の知らない世界に出会う機会が減ってしまうのではないだろうか — bị bao quanh bởi thứ được chọn sẵn thì cơ hội gặp thế giới chưa biết giảm đi. Lựa chọn 1 ngược đoạn 1 câu 3: gợi ý giúp đỡ công tìm kiếm, ít thất bại. Lựa chọn 2 và 4 bịa thêm: bài không nói dự đoán sai hay việc ghi lại hành vi ngừng lại."
+    },
+    {
+      "level": "N1",
+      "section": "読解（長文）",
+      "question": "インターネットで買い物をするときや音楽を聴くとき、画面には「あなたへのおすすめ」が次々に現れる。過去の行動をもとに好みを予測し、気に入りそうなものだけを選んで示す仕組みである。探す手間が省け、失敗も少ないため、多くの人にとって便利な機能だと言える。しかし、選ばれたものばかりに囲まれていると、自分の知らない世界に出会う機会が減ってしまうのではないだろうか。\nかつては、書店で目的の本を探す途中に、偶然目に入った一冊が人生を変えることもあった。旅行先で道に迷い、知らない人に声をかけたことが、思いがけない交流につながる場合も少なくなかった。こうした偶然の出会いは、効率だけでは測れない価値を持っている。なぜなら、自分では選ばなかったはずのものこそが、考え方を広げるきっかけになるからである。\nもちろん、おすすめの仕組みそのものが悪いわけではない。忙しい日々の中で、必要な情報を素早く見つけられることは大きな助けになる。問題なのは、予測された好みの中に閉じこもり、新しいものに触れる前に「自分には関係ない」と決めつけてしまうことである。同じような意見や作品ばかりに触れていると、世の中の多様さが見えにくくなりかねない。知らないことを知らないまま過ごす怖さは、気づきにくいだけに根が深い。\n偶然は、待っているだけでは訪れにくいものである。興味のない分野の講演に足を運んだり、普段は通らない道を歩いたりする小さな行動が、その入り口になる。失敗や遠回りを恐れすぎると、予定通りの結果しか得られなくなる。むしろ、思い通りにならない出来事の中にこそ、自分を変える種が潜んでいるのではないだろうか。\nでは、便利な仕組みとどう付き合えばよいのだろうか。まず、おすすめを参考にしつつも、ときには自分の手で探し、選ぶ余裕を持ちたい。あえて苦手だと思っていたジャンルに触れてみることも、視野を広げる方法の一つである。偶然を受け入れる姿勢があれば、予測の外側にある出会いにも気づけるはずだ。\n便利さを求めることは決して悪いことではない。大切なのは、選ばれた選択肢だけに頼らず、偶然の出会いを自ら招き入れることである。自分の世界を広げるのは、予測された好みではなく、思いがけない出会いなのではないだろうか。効率の向こう側にある偶然を大切にしながら、知らない世界へ一歩を踏み出す社会であってほしい。\n筆者が書店や旅行先の例を挙げた理由として、最も適当なものはどれか。",
+      "choices": [
+        "自分では選ばなかったはずのものとの偶然の出会いが、考え方を広げることを示すため。",
+        "書店で本を探したり旅行で道に迷ったりすることが、最も効率的な方法であることを示すため。",
+        "人生を変える本は、必ず書店で偶然見つかるものであることを示すため。",
+        "知らない人に声をかけることが、誰にとっても安全で楽しいことを示すため。"
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án ở đoạn 2 câu 3–4: こうした偶然の出会いは、効率だけでは測れない価値を持っている。なぜなら、自分では選ばなかったはずのものこそが、考え方を広げるきっかけになるからである. Lựa chọn 2 ngược ý tác giả: giá trị của tình cờ nằm ở chỗ không đo bằng hiệu quả. Lựa chọn 3 chứa 必ず là tuyệt đối hóa — bài chỉ nói 〜こともあった 'có khi'. Lựa chọn 4 bịa thêm về an toàn, bài không bàn."
+    },
+    {
+      "level": "N1",
+      "section": "読解（長文）",
+      "question": "インターネットで買い物をするときや音楽を聴くとき、画面には「あなたへのおすすめ」が次々に現れる。過去の行動をもとに好みを予測し、気に入りそうなものだけを選んで示す仕組みである。探す手間が省け、失敗も少ないため、多くの人にとって便利な機能だと言える。しかし、選ばれたものばかりに囲まれていると、自分の知らない世界に出会う機会が減ってしまうのではないだろうか。\nかつては、書店で目的の本を探す途中に、偶然目に入った一冊が人生を変えることもあった。旅行先で道に迷い、知らない人に声をかけたことが、思いがけない交流につながる場合も少なくなかった。こうした偶然の出会いは、効率だけでは測れない価値を持っている。なぜなら、自分では選ばなかったはずのものこそが、考え方を広げるきっかけになるからである。\nもちろん、おすすめの仕組みそのものが悪いわけではない。忙しい日々の中で、必要な情報を素早く見つけられることは大きな助けになる。問題なのは、予測された好みの中に閉じこもり、新しいものに触れる前に「自分には関係ない」と決めつけてしまうことである。同じような意見や作品ばかりに触れていると、世の中の多様さが見えにくくなりかねない。知らないことを知らないまま過ごす怖さは、気づきにくいだけに根が深い。\n偶然は、待っているだけでは訪れにくいものである。興味のない分野の講演に足を運んだり、普段は通らない道を歩いたりする小さな行動が、その入り口になる。失敗や遠回りを恐れすぎると、予定通りの結果しか得られなくなる。むしろ、思い通りにならない出来事の中にこそ、自分を変える種が潜んでいるのではないだろうか。\nでは、便利な仕組みとどう付き合えばよいのだろうか。まず、おすすめを参考にしつつも、ときには自分の手で探し、選ぶ余裕を持ちたい。あえて苦手だと思っていたジャンルに触れてみることも、視野を広げる方法の一つである。偶然を受け入れる姿勢があれば、予測の外側にある出会いにも気づけるはずだ。\n便利さを求めることは決して悪いことではない。大切なのは、選ばれた選択肢だけに頼らず、偶然の出会いを自ら招き入れることである。自分の世界を広げるのは、予測された好みではなく、思いがけない出会いなのではないだろうか。効率の向こう側にある偶然を大切にしながら、知らない世界へ一歩を踏み出す社会であってほしい。\nおすすめの仕組みについて、筆者が問題だと考えているのはどのようなことか。",
+      "choices": [
+        "おすすめの仕組みそのものが悪いものであること。",
+        "忙しい日々の中で、必要な情報を素早く見つけられること。",
+        "便利さを求めること自体が、決して許されないこと。",
+        "予測された好みの中に閉じこもり、新しいものを「関係ない」と決めつけてしまうこと。"
+      ],
+      "answer": 3,
+      "explain_vi": "Đáp án ở đoạn 3 câu 3: 問題なのは、予測された好みの中に閉じこもり、新しいものに触れる前に「自分には関係ない」と決めつけてしまうことである. Lựa chọn 1 ngược đoạn 3 câu 1 (仕組みそのものが悪いわけではない), lựa chọn 2 là điều tác giả thừa nhận là trợ giúp lớn ở câu 2, lựa chọn 3 ngược đoạn 6 câu 1 (便利さを求めることは決して悪いことではない)."
+    },
+    {
+      "level": "N1",
+      "section": "読解（長文）",
+      "question": "インターネットで買い物をするときや音楽を聴くとき、画面には「あなたへのおすすめ」が次々に現れる。過去の行動をもとに好みを予測し、気に入りそうなものだけを選んで示す仕組みである。探す手間が省け、失敗も少ないため、多くの人にとって便利な機能だと言える。しかし、選ばれたものばかりに囲まれていると、自分の知らない世界に出会う機会が減ってしまうのではないだろうか。\nかつては、書店で目的の本を探す途中に、偶然目に入った一冊が人生を変えることもあった。旅行先で道に迷い、知らない人に声をかけたことが、思いがけない交流につながる場合も少なくなかった。こうした偶然の出会いは、効率だけでは測れない価値を持っている。なぜなら、自分では選ばなかったはずのものこそが、考え方を広げるきっかけになるからである。\nもちろん、おすすめの仕組みそのものが悪いわけではない。忙しい日々の中で、必要な情報を素早く見つけられることは大きな助けになる。問題なのは、予測された好みの中に閉じこもり、新しいものに触れる前に「自分には関係ない」と決めつけてしまうことである。同じような意見や作品ばかりに触れていると、世の中の多様さが見えにくくなりかねない。知らないことを知らないまま過ごす怖さは、気づきにくいだけに根が深い。\n偶然は、待っているだけでは訪れにくいものである。興味のない分野の講演に足を運んだり、普段は通らない道を歩いたりする小さな行動が、その入り口になる。失敗や遠回りを恐れすぎると、予定通りの結果しか得られなくなる。むしろ、思い通りにならない出来事の中にこそ、自分を変える種が潜んでいるのではないだろうか。\nでは、便利な仕組みとどう付き合えばよいのだろうか。まず、おすすめを参考にしつつも、ときには自分の手で探し、選ぶ余裕を持ちたい。あえて苦手だと思っていたジャンルに触れてみることも、視野を広げる方法の一つである。偶然を受け入れる姿勢があれば、予測の外側にある出会いにも気づけるはずだ。\n便利さを求めることは決して悪いことではない。大切なのは、選ばれた選択肢だけに頼らず、偶然の出会いを自ら招き入れることである。自分の世界を広げるのは、予測された好みではなく、思いがけない出会いなのではないだろうか。効率の向こう側にある偶然を大切にしながら、知らない世界へ一歩を踏み出す社会であってほしい。\n筆者が最も言いたいことは何か。",
+      "choices": [
+        "おすすめの仕組みは、偶然の出会いを奪うので、使うべきではない。",
+        "選ばれた選択肢だけに頼らず、偶然の出会いを自ら招き入れることが大切だ。",
+        "偶然は待っていれば必ず訪れるので、何もしないで待つべきだ。",
+        "予測された好みに合うものだけに触れれば、自分の世界は広がっていく。"
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án ở đoạn 6 câu 2: 大切なのは、選ばれた選択肢だけに頼らず、偶然の出会いを自ら招き入れることである; và câu 3: 自分の世界を広げるのは、予測された好みではなく、思いがけない出会いなのではないだろうか. Lựa chọn 1 cực đoan hóa — tác giả nói cơ chế gợi ý không xấu (đoạn 3 câu 1) và vẫn tham khảo gợi ý (đoạn 5 câu 2). Lựa chọn 3 ngược đoạn 4 câu 1 (待っているだけでは訪れにくい) và chứa 必ず. Lựa chọn 4 ngược đoạn 6 câu 3."
+    }
+  ],
+  "study": {
+    "passage_title": "「『偶然の出会い』が減る社会」— Xã hội mà những cuộc gặp gỡ tình cờ đang giảm đi: đừng chỉ dựa vào lựa chọn được chọn sẵn, hãy tự mời gọi sự tình cờ",
+    "structure": "Tiểu luận dài 6 đoạn về gợi ý của thuật toán và sự gặp gỡ tình cờ, theo mạch nêu hiện tượng → giá trị của tình cờ → thừa nhận mặt tiện lợi rồi chỉ ra vấn đề thật → cách tạo ra tình cờ → cách chung sống với cơ chế tiện lợi → kết luận. Đoạn 1 nêu hiện tượng: khi mua sắm hay nghe nhạc trên mạng, màn hình liên tục hiện 'gợi ý dành cho bạn'; đó là cơ chế dự đoán sở thích dựa trên hành vi quá khứ rồi chỉ chọn đưa ra những thứ ta có vẻ sẽ thích; vì đỡ công tìm kiếm và ít thất bại nên có thể nói đó là chức năng tiện lợi đối với nhiều người; thế nhưng, nếu cứ bị bao quanh bởi toàn những thứ được chọn sẵn, chẳng phải cơ hội gặp gỡ thế giới mình chưa biết sẽ giảm đi hay sao. Đoạn 2 nêu giá trị của gặp gỡ tình cờ qua hai ví dụ: ngày xưa, trong lúc tìm cuốn sách mình cần ở hiệu sách, có khi một cuốn sách tình cờ đập vào mắt lại làm thay đổi cuộc đời; ở nơi du lịch, việc lạc đường rồi bắt chuyện với người không quen cũng không ít lần dẫn tới cuộc giao lưu bất ngờ; những cuộc gặp gỡ tình cờ như thế mang giá trị không thể đo chỉ bằng hiệu quả; bởi vì chính thứ mà mình hẳn đã không tự chọn mới trở thành chất xúc tác mở rộng cách nghĩ. Đoạn 3 thừa nhận rồi phản biện: dĩ nhiên, bản thân cơ chế gợi ý không phải là điều xấu; trong những ngày bận rộn, việc tìm thấy nhanh thông tin cần thiết là sự trợ giúp lớn; vấn đề nằm ở chỗ khép kín trong sở thích đã được dự đoán, và trước khi chạm tới cái mới đã vội kết luận 'không liên quan đến mình'; nếu chỉ chạm vào những ý kiến và tác phẩm giống nhau, sự đa dạng của thế gian có nguy cơ trở nên khó nhìn thấy; nỗi đáng sợ của việc cứ sống mà không biết điều mình không biết, chính vì khó nhận ra nên mới ăn sâu. Đoạn 4 nói tình cờ không tự đến: tình cờ là thứ khó ghé thăm nếu chỉ ngồi chờ; những hành động nhỏ như đến nghe buổi nói chuyện thuộc lĩnh vực mình không hứng thú, hay đi bộ trên con đường thường ngày không qua, sẽ trở thành lối vào của nó; nếu sợ thất bại và đường vòng quá mức, ta sẽ chỉ thu được kết quả đúng như dự định; ngược lại, chẳng phải chính trong những sự việc không như ý mới ẩn giấu hạt giống làm thay đổi bản thân hay sao. Đoạn 5 chuyển sang cách đối phó: vậy thì, nên chung sống thế nào với cơ chế tiện lợi? Trước hết, vừa tham khảo gợi ý, vừa đôi khi muốn giữ sự dư dả để tự tay tìm kiếm và lựa chọn; thử chạm vào thể loại mà mình vẫn tưởng là không hợp cũng là một cách mở rộng tầm nhìn; nếu có thái độ đón nhận tình cờ, hẳn ta sẽ nhận ra cả những cuộc gặp gỡ nằm ngoài dự đoán. Đoạn 6 kết luận: việc tìm kiếm sự tiện lợi tuyệt đối không phải là điều xấu; điều quan trọng là không chỉ dựa vào những lựa chọn đã được chọn sẵn, mà tự mình mời gọi sự gặp gỡ tình cờ; chẳng phải thứ mở rộng thế giới của mình không phải là sở thích được dự đoán, mà là cuộc gặp gỡ bất ngờ hay sao; tôi mong một xã hội vừa trân trọng sự tình cờ ở phía bên kia hiệu quả, vừa bước một bước tới thế giới chưa biết.",
+    "sentence_pairs": [
+      {
+        "para": 1,
+        "no": 1,
+        "ja": "インターネットで{買|か}い{物|いもの}をするときや{音楽|おんがく}を{聴|き}くとき、{画面|がめん}には「あなたへのおすすめ」が{次々|つぎつぎ}に{現|あらわ}れる。",
+        "vi": "Khi mua sắm hay nghe nhạc trên mạng, trên màn hình liên tục hiện ra 'gợi ý dành cho bạn'."
+      },
+      {
+        "para": 1,
+        "no": 2,
+        "ja": "{過去|かこ}の{行動|こうどう}をもとに{好|この}みを{予測|よそく}し、{気|き}に{入|はい}りそうなものだけを{選|えら}んで{示|しめ}す{仕組|しく}みである。",
+        "vi": "Đó là cơ chế dự đoán sở thích dựa trên hành vi trong quá khứ, rồi chỉ chọn đưa ra những thứ ta có vẻ sẽ thích."
+      },
+      {
+        "para": 1,
+        "no": 3,
+        "ja": "{探|さが}す{手間|てま}が{省|はぶ}け、{失敗|しっぱい}も{少|すく}ないため、{多|おお}くの{人|ひと}にとって{便利|べんり}な{機能|きのう}だと{言|い}える。",
+        "vi": "Vì đỡ công tìm kiếm và cũng ít thất bại, nên có thể nói đó là chức năng tiện lợi đối với nhiều người."
+      },
+      {
+        "para": 1,
+        "no": 4,
+        "ja": "しかし、{選|えら}ばれたものばかりに{囲|かこ}まれていると、{自分|じぶん}の{知|し}らない{世界|せかい}に{出会|であ}う{機会|きかい}が{減|へ}ってしまうのではないだろうか。",
+        "vi": "Thế nhưng, nếu cứ bị bao quanh bởi toàn những thứ được chọn sẵn, chẳng phải cơ hội gặp gỡ thế giới mình chưa biết sẽ giảm đi hay sao."
+      },
+      {
+        "para": 2,
+        "no": 1,
+        "ja": "かつては、{書店|しょてん}で{目的|もくてき}の{本|ほん}を{探|さが}す{途中|とちゅう}に、{偶然|ぐうぜん}{目|め}に{入|はい}った{一|いっ}{冊|さつ}が{人生|じんせい}を{変|か}えることもあった。",
+        "vi": "Ngày xưa, trong lúc tìm cuốn sách mình cần ở hiệu sách, có khi một cuốn sách tình cờ đập vào mắt lại làm thay đổi cuộc đời."
+      },
+      {
+        "para": 2,
+        "no": 2,
+        "ja": "{旅行|りょこう}{先|さき}で{道|みち}に{迷|まよ}い、{知|し}らない{人|ひと}に{声|こえ}をかけたことが、{思|おも}いがけない{交流|こうりゅう}につながる{場合|ばあい}も{少|すく}なくなかった。",
+        "vi": "Ở nơi du lịch, việc lạc đường rồi bắt chuyện với người không quen cũng không ít lần dẫn tới cuộc giao lưu bất ngờ."
+      },
+      {
+        "para": 2,
+        "no": 3,
+        "ja": "こうした{偶然|ぐうぜん}の{出会|であ}いは、{効率|こうりつ}だけでは{測|はか}れない{価値|かち}を{持|も}っている。",
+        "vi": "Những cuộc gặp gỡ tình cờ như thế mang giá trị không thể đo chỉ bằng hiệu quả."
+      },
+      {
+        "para": 2,
+        "no": 4,
+        "ja": "なぜなら、{自分|じぶん}では{選|えら}ばなかったはずのものこそが、{考|かんが}え{方|かた}を{広|ひろ}げるきっかけになるからである。",
+        "vi": "Bởi vì chính thứ mà mình hẳn đã không tự chọn mới trở thành chất xúc tác mở rộng cách nghĩ."
+      },
+      {
+        "para": 3,
+        "no": 1,
+        "ja": "もちろん、おすすめの{仕組|しく}みそのものが{悪|わる}いわけではない。",
+        "vi": "Dĩ nhiên, bản thân cơ chế gợi ý không phải là điều xấu."
+      },
+      {
+        "para": 3,
+        "no": 2,
+        "ja": "{忙|いそが}しい{日々|ひび}の{中|なか}で、{必要|ひつよう}な{情報|じょうほう}を{素早|すばや}く{見|み}つけられることは{大|おお}きな{助|たす}けになる。",
+        "vi": "Trong những ngày bận rộn, việc tìm thấy nhanh thông tin cần thiết là sự trợ giúp lớn."
+      },
+      {
+        "para": 3,
+        "no": 3,
+        "ja": "{問題|もんだい}なのは、{予測|よそく}された{好|この}みの{中|なか}に{閉|と}じこもり、{新|あたら}しいものに{触|ふ}れる{前|まえ}に「{自分|じぶん}には{関係|かんけい}ない」と{決|き}めつけてしまうことである。",
+        "vi": "Vấn đề nằm ở chỗ khép kín trong sở thích đã được dự đoán, và trước khi chạm tới cái mới đã vội kết luận 'không liên quan đến mình'."
+      },
+      {
+        "para": 3,
+        "no": 4,
+        "ja": "{同|おな}じような{意見|いけん}や{作品|さくひん}ばかりに{触|ふ}れていると、{世|よ}の{中|のなか}の{多様|たよう}さが{見|み}えにくくなりかねない。",
+        "vi": "Nếu chỉ chạm vào những ý kiến và tác phẩm giống nhau, sự đa dạng của thế gian có nguy cơ trở nên khó nhìn thấy."
+      },
+      {
+        "para": 3,
+        "no": 5,
+        "ja": "{知|し}らないことを{知|し}らないまま{過|す}ごす{怖|こわ}さは、{気|き}づきにくいだけに{根|ね}が{深|ぶか}い。",
+        "vi": "Nỗi đáng sợ của việc cứ sống mà không biết điều mình không biết, chính vì khó nhận ra nên mới ăn sâu."
+      },
+      {
+        "para": 4,
+        "no": 1,
+        "ja": "{偶然|ぐうぜん}は、{待|ま}っているだけでは{訪|おとず}れにくいものである。",
+        "vi": "Tình cờ là thứ khó ghé thăm nếu chỉ ngồi chờ."
+      },
+      {
+        "para": 4,
+        "no": 2,
+        "ja": "{興味|きょうみ}のない{分野|ぶんや}の{講演|こうえん}に{足|あし}を{運|はこ}んだり、{普段|ふだん}は{通|とお}らない{道|みち}を{歩|ある}いたりする{小|ちい}さな{行動|こうどう}が、その{入|い}り{口|りぐち}になる。",
+        "vi": "Những hành động nhỏ như đến nghe buổi nói chuyện thuộc lĩnh vực mình không hứng thú, hay đi bộ trên con đường thường ngày không qua, sẽ trở thành lối vào của nó."
+      },
+      {
+        "para": 4,
+        "no": 3,
+        "ja": "{失敗|しっぱい}や{遠回|とおまわ}りを{恐|おそ}れすぎると、{予定|よてい}{通|とお}りの{結果|けっか}しか{得|え}られなくなる。",
+        "vi": "Nếu sợ thất bại và đường vòng quá mức, ta sẽ chỉ thu được kết quả đúng như dự định."
+      },
+      {
+        "para": 4,
+        "no": 4,
+        "ja": "むしろ、{思|おも}い{通|とお}りにならない{出来事|できごと}の{中|なか}にこそ、{自分|じぶん}を{変|か}える{種|しゅ}が{潜|ひそ}んでいるのではないだろうか。",
+        "vi": "Ngược lại, chẳng phải chính trong những sự việc không như ý mới ẩn giấu hạt giống làm thay đổi bản thân hay sao."
+      },
+      {
+        "para": 5,
+        "no": 1,
+        "ja": "では、{便利|べんり}な{仕組|しく}みとどう{付|つ}き{合|きあ}えばよいのだろうか。",
+        "vi": "Vậy thì, nên chung sống thế nào với cơ chế tiện lợi?"
+      },
+      {
+        "para": 5,
+        "no": 2,
+        "ja": "まず、おすすめを{参考|さんこう}にしつつも、ときには{自分|じぶん}の{手|て}で{探|さが}し、{選|えら}ぶ{余裕|よゆう}を{持|も}ちたい。",
+        "vi": "Trước hết, vừa tham khảo gợi ý, vừa đôi khi muốn giữ sự dư dả để tự tay tìm kiếm và lựa chọn."
+      },
+      {
+        "para": 5,
+        "no": 3,
+        "ja": "あえて{苦手|にがて}だと{思|おも}っていたジャンルに{触|ふ}れてみることも、{視野|しや}を{広|ひろ}げる{方法|ほうほう}の{一|ひと}つである。",
+        "vi": "Thử chạm vào thể loại mà mình vẫn tưởng là không hợp cũng là một cách mở rộng tầm nhìn."
+      },
+      {
+        "para": 5,
+        "no": 4,
+        "ja": "{偶然|ぐうぜん}を{受|う}け{入|けい}れる{姿勢|しせい}があれば、{予測|よそく}の{外側|そとがわ}にある{出会|であ}いにも{気|き}づけるはずだ。",
+        "vi": "Nếu có thái độ đón nhận tình cờ, hẳn ta sẽ nhận ra cả những cuộc gặp gỡ nằm ngoài dự đoán."
+      },
+      {
+        "para": 6,
+        "no": 1,
+        "ja": "{便利|べんり}さを{求|もと}めることは{決|けっ}して{悪|わる}いことではない。",
+        "vi": "Việc tìm kiếm sự tiện lợi tuyệt đối không phải là điều xấu."
+      },
+      {
+        "para": 6,
+        "no": 2,
+        "ja": "{大切|たいせつ}なのは、{選|えら}ばれた{選択|せんたく}{肢|し}だけに{頼|たよ}らず、{偶然|ぐうぜん}の{出会|であ}いを{自|みずか}ら{招|まね}き{入|きい}れることである。",
+        "vi": "Điều quan trọng là không chỉ dựa vào những lựa chọn đã được chọn sẵn, mà tự mình mời gọi sự gặp gỡ tình cờ."
+      },
+      {
+        "para": 6,
+        "no": 3,
+        "ja": "{自分|じぶん}の{世界|せかい}を{広|ひろ}げるのは、{予測|よそく}された{好|この}みではなく、{思|おも}いがけない{出会|であ}いなのではないだろうか。",
+        "vi": "Chẳng phải thứ mở rộng thế giới của mình không phải là sở thích được dự đoán, mà là cuộc gặp gỡ bất ngờ hay sao."
+      },
+      {
+        "para": 6,
+        "no": 4,
+        "ja": "{効率|こうりつ}の{向|む}こう{側|こうがわ}にある{偶然|ぐうぜん}を{大切|たいせつ}にしながら、{知|し}らない{世界|せかい}へ{一|いっ}{歩|ぽ}を{踏|ふ}み{出|みだ}す{社会|しゃかい}であってほしい。",
+        "vi": "Tôi mong một xã hội vừa trân trọng sự tình cờ ở phía bên kia hiệu quả, vừa bước một bước tới thế giới chưa biết."
+      }
+    ],
+    "answer_key": "③①④②",
+    "per_question": [
+      {
+        "q": 1,
+        "answer": 2,
+        "locator": "Đ1④",
+        "options": [
+          {
+            "text": "探す手間が増え、買い物や音楽の失敗が多くなる。",
+            "verdict": "SAI",
+            "reason": "Ngược với đoạn 1 câu 3: 探す手間が省け、失敗も少ないため、多くの人にとって便利な機能だと言える — gợi ý giúp ĐỠ công tìm kiếm và ÍT thất bại, đó là mặt tiện lợi tác giả thừa nhận. Nguy cơ tác giả nêu nằm ở câu 4, không phải ở công sức hay thất bại. Bẫy đảo ngược phần thừa nhận."
+          },
+          {
+            "text": "好みの予測が外れて、気に入らないものばかり示されるようになる。",
+            "verdict": "SAI",
+            "reason": "Không có trong bài: đoạn 1 câu 2 chỉ giải thích cơ chế — 過去の行動をもとに好みを予測し、気に入りそうなものだけを選んで示す仕組みである — chứ không nói dự đoán sẽ sai hay toàn đưa ra thứ không thích. Vấn đề của tác giả là gợi ý quá 'đúng gu' nên thế giới bị thu hẹp. Bẫy bịa thêm chi tiết."
+          },
+          {
+            "text": "自分の知らない世界に出会う機会が減ってしまう。",
+            "verdict": "ĐÚNG",
+            "reason": "Trùng khớp đoạn 1 câu 4: しかし、選ばれたものばかりに囲まれていると、自分の知らない世界に出会う機会が減ってしまうのではないだろうか — bị bao quanh bởi toàn thứ được chọn sẵn thì cơ hội gặp gỡ thế giới mình chưa biết giảm đi. Đây là nghi vấn trung tâm mở đầu toàn bài."
+          },
+          {
+            "text": "過去の行動が記録されなくなり、おすすめが表示されなくなる。",
+            "verdict": "SAI",
+            "reason": "Không có trong bài: tác giả không bàn việc ghi lại hành vi có ngừng hay không, cũng không nói gợi ý sẽ biến mất; ngược lại, toàn bài giả định gợi ý vẫn hoạt động tốt và bàn cách chung sống với nó (đoạn 5 câu 1: 便利な仕組みとどう付き合えばよいのか). Bẫy bịa thêm chi tiết ngoài bài."
+          }
+        ]
+      },
+      {
+        "q": 2,
+        "answer": 0,
+        "locator": "Đ2③④",
+        "options": [
+          {
+            "text": "自分では選ばなかったはずのものとの偶然の出会いが、考え方を広げることを示すため。",
+            "verdict": "ĐÚNG",
+            "reason": "Trùng khớp đoạn 2 câu 3–4: こうした偶然の出会いは、効率だけでは測れない価値を持っている。なぜなら、自分では選ばなかったはずのものこそが、考え方を広げるきっかけになるからである — chính thứ mình hẳn đã không chọn mới mở rộng cách nghĩ. Hai ví dụ ở câu 1–2 là bằng chứng cho luận điểm này."
+          },
+          {
+            "text": "書店で本を探したり旅行で道に迷ったりすることが、最も効率的な方法であることを示すため。",
+            "verdict": "SAI",
+            "reason": "Ngược với đoạn 2 câu 3: 偶然の出会いは、効率だけでは測れない価値を持っている — giá trị của gặp gỡ tình cờ nằm ở chỗ KHÔNG đo được chỉ bằng hiệu quả. Tác giả không hề ca ngợi lạc đường hay tìm sách là phương pháp hiệu quả nhất. Bẫy đảo ngược ý tác giả."
+          },
+          {
+            "text": "人生を変える本は、必ず書店で偶然見つかるものであることを示すため。",
+            "verdict": "SAI",
+            "reason": "Từ 必ず là tuyệt đối hóa: đoạn 2 câu 1 chỉ nói 偶然目に入った一冊が人生を変えることもあった — CÓ KHI một cuốn sách tình cờ đập vào mắt làm thay đổi cuộc đời. Biến 'có khi' thành 'nhất định' là bẫy tuyệt đối hóa kinh điển của N1."
+          },
+          {
+            "text": "知らない人に声をかけることが、誰にとっても安全で楽しいことを示すため。",
+            "verdict": "SAI",
+            "reason": "Bài không bàn chuyện an toàn hay niềm vui cho mọi người: đoạn 2 câu 2 chỉ nói việc bắt chuyện với người lạ khi lạc đường không ít lần dẫn tới giao lưu bất ngờ (思いがけない交流につながる場合も少なくなかった). Lựa chọn này thêm khẳng định 誰にとっても mà bài không có. Bẫy bịa thêm và tuyệt đối hóa."
+          }
+        ]
+      },
+      {
+        "q": 3,
+        "answer": 3,
+        "locator": "Đ3③",
+        "options": [
+          {
+            "text": "おすすめの仕組みそのものが悪いものであること。",
+            "verdict": "SAI",
+            "reason": "Đúng điều tác giả phủ định ở đoạn 3 câu 1: もちろん、おすすめの仕組みそのものが悪いわけではない — bản thân cơ chế gợi ý KHÔNG phải điều xấu. Bẫy lấy ý bị phủ định làm đáp án."
+          },
+          {
+            "text": "忙しい日々の中で、必要な情報を素早く見つけられること。",
+            "verdict": "SAI",
+            "reason": "Đây là điều tác giả THỪA NHẬN là tốt ở đoạn 3 câu 2: 忙しい日々の中で、必要な情報を素早く見つけられることは大きな助けになる — tìm nhanh thông tin cần thiết là trợ giúp lớn, không phải vấn đề. Bẫy lấy phần thừa nhận làm vấn đề."
+          },
+          {
+            "text": "便利さを求めること自体が、決して許されないこと。",
+            "verdict": "SAI",
+            "reason": "Ngược với đoạn 6 câu 1: 便利さを求めることは決して悪いことではない — tìm kiếm tiện lợi tuyệt đối không phải điều xấu. Lựa chọn này mượn chữ 決して của bài nhưng đảo ngược ý. Bẫy đảo ngược kèm mượn từ khóa."
+          },
+          {
+            "text": "予測された好みの中に閉じこもり、新しいものを「関係ない」と決めつけてしまうこと。",
+            "verdict": "ĐÚNG",
+            "reason": "Trùng khớp đoạn 3 câu 3: 問題なのは、予測された好みの中に閉じこもり、新しいものに触れる前に「自分には関係ない」と決めつけてしまうことである — vấn đề là khép kín trong sở thích được dự đoán và vội kết luận cái mới không liên quan đến mình, khiến sự đa dạng của thế gian khó nhìn thấy (câu 4)."
+          }
+        ]
+      },
+      {
+        "q": 4,
+        "answer": 1,
+        "locator": "Đ6②③",
+        "options": [
+          {
+            "text": "おすすめの仕組みは、偶然の出会いを奪うので、使うべきではない。",
+            "verdict": "SAI",
+            "reason": "Cực đoan hóa chủ trương của tác giả: đoạn 3 câu 1 nói bản thân cơ chế gợi ý không xấu (悪いわけではない), đoạn 5 câu 2 còn khuyên vừa tham khảo gợi ý vừa tự tay tìm chọn (おすすめを参考にしつつも、ときには自分の手で探し、選ぶ余裕を持ちたい). Tác giả chủ trương chung sống, không phải bỏ hẳn. Bẫy cực đoan hóa."
+          },
+          {
+            "text": "選ばれた選択肢だけに頼らず、偶然の出会いを自ら招き入れることが大切だ。",
+            "verdict": "ĐÚNG",
+            "reason": "Trùng khớp đoạn 6 câu 2: 大切なのは、選ばれた選択肢だけに頼らず、偶然の出会いを自ら招き入れることである, và câu 3: 自分の世界を広げるのは、予測された好みではなく、思いがけない出会いなのではないだろうか. Đây là kết luận cuối cùng của tác giả."
+          },
+          {
+            "text": "偶然は待っていれば必ず訪れるので、何もしないで待つべきだ。",
+            "verdict": "SAI",
+            "reason": "Ngược với đoạn 4 câu 1: 偶然は、待っているだけでは訪れにくいものである — tình cờ khó ghé thăm nếu chỉ ngồi chờ; cần hành động nhỏ như đi nghe buổi nói chuyện lạ hay đi con đường khác (câu 2). Thêm 必ず là tuyệt đối hóa. Bẫy đảo ngược kèm tuyệt đối hóa."
+          },
+          {
+            "text": "予測された好みに合うものだけに触れれば、自分の世界は広がっていく。",
+            "verdict": "SAI",
+            "reason": "Ngược với đoạn 6 câu 3: 自分の世界を広げるのは、予測された好みではなく、思いがけない出会いなのではないだろうか — thứ mở rộng thế giới KHÔNG phải sở thích được dự đoán mà là gặp gỡ bất ngờ; và đoạn 3 câu 4 cảnh báo chỉ chạm vào thứ giống nhau thì sự đa dạng của thế gian khó nhìn thấy. Bẫy đảo ngược ý tác giả."
+          }
+        ]
+      }
+    ],
+    "vocab": [
+      {
+        "word": "おすすめ",
+        "reading": "おすすめ",
+        "hanviet": "—",
+        "vi": "gợi ý, đề xuất (「あなたへのおすすめ」: gợi ý dành cho bạn hiện trên màn hình)"
+      },
+      {
+        "word": "{予測|よそく}",
+        "reading": "よそく",
+        "hanviet": "Dự Trắc",
+        "vi": "dự đoán (dự đoán sở thích dựa trên hành vi quá khứ: 好みを予測する)"
+      },
+      {
+        "word": "{手間|てま}",
+        "reading": "てま",
+        "hanviet": "Thủ Gian",
+        "vi": "công sức, thời gian bỏ ra (đỡ công tìm kiếm: 探す手間が省ける)"
+      },
+      {
+        "word": "{偶然|ぐうぜん}",
+        "reading": "ぐうぜん",
+        "hanviet": "Ngẫu Nhiên",
+        "vi": "tình cờ, ngẫu nhiên (cuộc gặp gỡ tình cờ: 偶然の出会い)"
+      },
+      {
+        "word": "{思|おも}いがけない",
+        "reading": "おもいがけない",
+        "hanviet": "—",
+        "vi": "bất ngờ, không ngờ tới (giao lưu bất ngờ: 思いがけない交流; cuộc gặp gỡ bất ngờ: 思いがけない出会い)"
+      },
+      {
+        "word": "{効率|こうりつ}",
+        "reading": "こうりつ",
+        "hanviet": "Hiệu Suất",
+        "vi": "hiệu quả, hiệu suất (giá trị không đo chỉ bằng hiệu quả: 効率だけでは測れない価値)"
+      },
+      {
+        "word": "{閉|と}じこもる",
+        "reading": "とじこもる",
+        "hanviet": "Bế",
+        "vi": "khép kín, tự nhốt mình (khép kín trong sở thích được dự đoán: 予測された好みの中に閉じこもる)"
+      },
+      {
+        "word": "{決|き}めつける",
+        "reading": "きめつける",
+        "hanviet": "Quyết",
+        "vi": "kết luận vội, phán quyết một chiều (vội kết luận 'không liên quan đến mình': 「自分には関係ない」と決めつける)"
+      },
+      {
+        "word": "{多様|たよう}さ",
+        "reading": "たようさ",
+        "hanviet": "Đa Dạng",
+        "vi": "sự đa dạng (sự đa dạng của thế gian khó nhìn thấy: 世の中の多様さが見えにくい)"
+      },
+      {
+        "word": "{遠回|とおまわ}り",
+        "reading": "とおまわり",
+        "hanviet": "Viễn Hồi",
+        "vi": "đường vòng, đi vòng (sợ thất bại và đường vòng quá mức: 失敗や遠回りを恐れすぎる)"
+      },
+      {
+        "word": "{潜|ひそ}む",
+        "reading": "ひそむ",
+        "hanviet": "Tiềm",
+        "vi": "ẩn giấu, tiềm ẩn (hạt giống thay đổi bản thân ẩn giấu: 自分を変える種が潜んでいる)"
+      },
+      {
+        "word": "{視野|しや}",
+        "reading": "しや",
+        "hanviet": "Thị Dã",
+        "vi": "tầm nhìn (mở rộng tầm nhìn: 視野を広げる)"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "〜のではないだろうか",
+        "vi": "chẳng phải là… hay sao / phải chăng… (câu hỏi tu từ đưa ra nghi vấn hoặc kết luận mềm mỏng: cơ hội gặp thế giới chưa biết giảm đi; thứ mở rộng thế giới là gặp gỡ bất ngờ)",
+        "in_text": "しかし、選ばれたものばかりに囲まれていると、自分の知らない世界に出会う機会が減ってしまうのではないだろうか。"
+      },
+      {
+        "pattern": "〜はずだ",
+        "vi": "hẳn là… / chắc chắn theo lẽ thường là… (dự đoán có căn cứ: thứ mình hẳn đã không chọn; hẳn sẽ nhận ra cuộc gặp gỡ ngoài dự đoán)",
+        "in_text": "なぜなら、自分では選ばなかったはずのものこそが、考え方を広げるきっかけになるからである。"
+      },
+      {
+        "pattern": "〜わけではない",
+        "vi": "không phải là… / không hẳn là… (phủ định một phần, đính chính cách hiểu tuyệt đối: bản thân cơ chế gợi ý không phải điều xấu)",
+        "in_text": "もちろん、おすすめの仕組みそのものが悪いわけではない。"
+      },
+      {
+        "pattern": "〜かねない",
+        "vi": "có nguy cơ… / e rằng sẽ… (khả năng xảy ra điều xấu: sự đa dạng của thế gian có nguy cơ trở nên khó nhìn thấy)",
+        "in_text": "同じような意見や作品ばかりに触れていると、世の中の多様さが見えにくくなりかねない。"
+      },
+      {
+        "pattern": "〜つつも",
+        "vi": "vừa… nhưng vẫn… / tuy… mà… (hai việc đối lập diễn ra song song: vừa tham khảo gợi ý, vừa giữ dư dả để tự tay tìm chọn)",
+        "in_text": "まず、おすすめを参考にしつつも、ときには自分の手で探し、選ぶ余裕を持ちたい。"
+      }
+    ],
+    "compare": [
+      {
+        "pattern": "Nhóm 'chính là / không phải là': 〜こそが / 〜のではなく / 〜わけではない",
+        "rows": [
+          {
+            "form": "〜こそが",
+            "join": "N + こそが",
+            "vi": "chính là… (nhấn mạnh duy nhất)",
+            "diff": "NHẤN MẠNH TUYỆT ĐỐI vào một đối tượng, hàm ý 'chính cái này chứ không phải cái khác'. Trong bài dùng 2 lần ở vị trí then chốt: đoạn 2 câu 4 (chính thứ mình hẳn đã không chọn mới mở rộng cách nghĩ) và đoạn 4 câu 4 (chính trong việc không như ý mới ẩn hạt giống thay đổi bản thân). Khác với 〜のではなく (phủ định vế trước để khẳng định vế sau) và 〜わけではない (phủ định một phần), 〜こそが không phủ định gì cả mà chỉ TÔ ĐẬM một điểm.",
+            "example_ja": "{自分|じぶん}では{選|えら}ばなかったはずのものこそが、{考|かんが}え{方|かた}を{広|ひろ}げるきっかけになる。",
+            "example_vi": "Chính thứ mình hẳn đã không tự chọn mới trở thành chất xúc tác mở rộng cách nghĩ."
+          },
+          {
+            "form": "〜のではなく",
+            "join": "N / V普通形 + のではなく、〜",
+            "vi": "không phải là… mà là…",
+            "diff": "ĐỐI LẬP HAI VẾ: phủ định thẳng vế trước để khẳng định vế sau là đáp án đúng. Trong bài ở câu kết luận đoạn 6 câu 3: thứ mở rộng thế giới KHÔNG PHẢI sở thích được dự đoán MÀ LÀ cuộc gặp gỡ bất ngờ. Khác với 〜わけではない (phủ định mềm một phần, không đưa ra vế thay thế) và 〜こそが (chỉ nhấn mạnh), 〜のではなく luôn đi thành cặp hai vế đối lập rõ ràng.",
+            "example_ja": "{自分|じぶん}の{世界|せかい}を{広|ひろ}げるのは、{予測|よそく}された{好|この}みではなく、{思|おも}いがけない{出会|であ}いである。",
+            "example_vi": "Thứ mở rộng thế giới của mình không phải là sở thích được dự đoán, mà là cuộc gặp gỡ bất ngờ."
+          },
+          {
+            "form": "〜わけではない",
+            "join": "V普通形 / Nな + わけではない",
+            "vi": "không phải là… / không hẳn là…",
+            "diff": "PHỦ ĐỊNH MỘT PHẦN để đính chính cách hiểu quá đà: không phải hoàn toàn như vậy, vẫn còn mặt khác. Trong bài ở đoạn 3 câu 1: bản thân cơ chế gợi ý KHÔNG PHẢI là điều xấu (chỉ cách khép kín trong nó mới là vấn đề). Khác với 〜のではなく (phủ định thẳng, có vế thay thế) và 〜こそが (nhấn mạnh khẳng định), 〜わけではない thường đi sau もちろん, giữ lại phần đúng của ý vừa thừa nhận.",
+            "example_ja": "おすすめの{仕組|しく}みそのものが{悪|わる}いわけではなく、{閉|と}じこもることが{問題|もんだい}なのだ。",
+            "example_vi": "Bản thân cơ chế gợi ý không phải là điều xấu, vấn đề là việc khép kín trong nó."
+          }
+        ]
+      },
+      {
+        "pattern": "Nhóm 'dù / vừa… vừa…': 〜つつも / 〜ながらも / 〜ものの",
+        "rows": [
+          {
+            "form": "〜つつも",
+            "join": "Vます (bỏ ます) + つつも",
+            "vi": "vừa… nhưng vẫn… / tuy… mà…",
+            "diff": "Hai hành động đối lập diễn ra SONG SONG, vế sau là điều người nói muốn nhấn mạnh; sắc thái văn viết. Trong bài ở đoạn 5 câu 2: VỪA tham khảo gợi ý, VỪA đôi khi giữ dư dả để tự tay tìm chọn. Khác với 〜ながらも (gần nghĩa nhưng dùng được cả với tính từ, sắc thái nhẹ hơn) và 〜ものの (nhượng bộ: tuy đúng là vậy nhưng kết quả trái ngược), 〜つつも nhấn mạnh sự ĐỒNG THỜI của hai việc.",
+            "example_ja": "おすすめを{参考|さんこう}にしつつも、ときには{自分|じぶん}の{手|て}で{探|さが}したい。",
+            "example_vi": "Vừa tham khảo gợi ý, tôi vẫn muốn đôi khi tự tay tìm kiếm."
+          },
+          {
+            "form": "〜ながらも",
+            "join": "Vます (bỏ ます) / Aい / N + ながらも",
+            "vi": "tuy… nhưng… / vừa… vừa…",
+            "diff": "Nhượng bộ hoặc song song, dùng được với cả động từ, tính từ và danh từ nên LINH HOẠT hơn 〜つつも (chỉ đi với động từ). Ví dụ: 便利でありながらも、偶然の出会いを減らす — tuy tiện lợi nhưng làm giảm gặp gỡ tình cờ. Khác với 〜ものの (kết quả trái ngược hẳn với kỳ vọng từ vế trước), 〜ながらも nhẹ hơn, chỉ đặt hai mặt cạnh nhau.",
+            "example_ja": "{便利|べんり}でありながらも、{知|し}らない{世界|せかい}に{出会|であ}う{機会|きかい}は{減|へ}っていく。",
+            "example_vi": "Tuy tiện lợi, nhưng cơ hội gặp gỡ thế giới chưa biết đang giảm đi."
+          },
+          {
+            "form": "〜ものの",
+            "join": "V普通形 / Aい / Nである + ものの",
+            "vi": "tuy… nhưng (kết quả trái ngược)…",
+            "diff": "NHƯỢNG BỘ MẠNH: vế trước là sự thật đã thừa nhận, vế sau là kết quả TRÁI NGƯỢC với điều người ta kỳ vọng từ vế trước. Ví dụ: おすすめは便利なものの、偶然の出会いは減ってしまう — gợi ý tiện lợi thật đấy, nhưng gặp gỡ tình cờ lại giảm đi. Khác với 〜つつも và 〜ながらも (hai việc song song, không nhất thiết trái kỳ vọng), 〜ものの luôn hàm ý 'đáng lẽ… thế mà…'.",
+            "example_ja": "おすすめは{便利|べんり}なものの、{偶然|ぐうぜん}の{出会|であ}いは{減|へ}ってしまう。",
+            "example_vi": "Gợi ý tiện lợi thật đấy, nhưng những cuộc gặp gỡ tình cờ lại giảm đi."
+          }
+        ]
+      }
+    ]
+  }
+}

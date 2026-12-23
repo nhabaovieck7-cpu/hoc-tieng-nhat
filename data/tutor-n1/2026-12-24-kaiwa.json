@@ -1,0 +1,364 @@
+{
+  "lesson": 65,
+  "topic": "Lần đầu đặt vé tàu Shinkansen về quê cuối năm（初めての帰省の新幹線予約)",
+  "summary": "Bối cảnh: một buổi tối cuối tháng 12, 拓海 và 莉子 ngồi bàn kế hoạch về quê dịp Tết — năm nay hai người quyết định đi Shinkansen thay vì xe buýt cao tốc cho đỡ mệt, nhưng lần đầu tự đặt 指定席 (ghế đặt trước) online nên hơi lúng túng. Cuối năm tàu rất đông, ghế trống vơi dần từng giờ, hai người phải chọn giờ tránh cao điểm, cân nhắc giữa buổi sáng sớm đông nghẹt và buổi chiều thưa hơn, xem ký hiệu ○・△ trên trang đặt vé, chọn ghế cửa sổ phía nhìn thấy núi Phú Sĩ, cuối cùng giữ được hai ghế cửa sổ chuyến chiều tối ngày 29. Đặt vé xong, hai người bàn mua お土産 (quà) mang về quê — chọn bánh kẹo ngọt người nhà thích, không cồng kềnh — nhắn tin LINE báo giờ đến và hỏi người nhà có đón được không, kiểm tra cách lên tàu bằng điện thoại, nhắc nhau mang sạc dự phòng và gói hành lý từ hôm trước cho khỏi cuống. Kỹ năng luyện: văn nói bạn bè khi đặt vé tàu về quê cuối năm ở Nhật — cách bàn kế hoạch về quê, cách nói về ghế đặt trước và ghế tự do, cách chọn giờ tránh cao điểm, cách mua quà và nhắn tin báo người nhà. Thanh điệu suồng sã, câu ngắn, nhiều từ đệm và dạng rút gọn. Điểm khó/điểm mới so với bài trước: từ vựng về đặt vé tàu về quê (帰省, 新幹線, 指定席, 自由席, 予約, 年末, 混む, ピーク, 窓側, お土産, 荷造り, 迎え), cách nói về đặt vé online (スマホで予約する, 席を押さえる, 埋まっちゃう, 残ってる), cách phân biệt 指定席 với 自由席, 帰省 với 帰宅.",
+  "scenes": [
+    {
+      "title": "Hội thoại 1（buổi tối cuối tháng 12 ở nhà: bàn kế hoạch về quê dịp Tết, đặt ghế 指定席 online, chọn giờ tránh cao điểm）",
+      "stage": "（Buổi tối cuối tháng 12, trong phòng khách, điện thoại đặt trên bàn đang mở trang đặt vé tàu. 拓海 lần đầu tự đặt vé Shinkansen về quê cuối năm, hơi hồi hộp vì nghe nói tàu dịp Tết đông nghẹt. 莉子 ngồi cạnh xem cùng, nhắc đặt sớm kẻo hết ghế, hai người cân nhắc giờ đi tránh cao điểm và chọn ghế cửa sổ.）",
+      "lines": [
+        {
+          "speaker": "拓海",
+          "ja": "ねえ、{年末|ねんまつ}の{帰省|きせい}さ、{今年|ことし}は{新|しん}{幹線|かんせん}にしよっか。{高速|こうそく}バス、もう{疲|つか}れちゃうし。",
+          "vi": "Này, về quê cuối năm ấy, năm nay đi Shinkansen nhé. Xe buýt cao tốc ấy, mệt mất rồi mà."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "いいじゃん。でも{指定|してい}{席|せき}、{早|はや}く{取|と}らないと{埋|う}まっちゃうよ。{年末|ねんまつ}、めっちゃ{混|こ}むし。",
+          "vi": "Tốt nhỉ. Nhưng ghế đặt trước ấy, không lấy sớm thì hết mất đấy. Cuối năm ấy, cực kỳ đông mà."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "まじ？じゃあ{今夜|こんや}、スマホで{予約|よやく}しとくわ。えきねっとでいいかな。",
+          "vi": "Thật à? Vậy tối nay ấy, sẽ đặt vé bằng điện thoại đấy. Dùng Ekinet có được không nhỉ."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "うん。{朝|あさ}いちは{混|こ}むからさ、{昼過|ひるす}ぎの{空|あ}いてそうな{時間|じかん}にしよっか。",
+          "vi": "Ừ. Sáng sớm thì đông nên ấy, chọn giờ qua trưa có vẻ trống nhé."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "たしかに。ピーク{外|はず}せば、{自由|じゆう}{席|せき}でも…いや、{荷物|にもつ}{多|おお}いし{指定|してい}{席|せき}がいいな。",
+          "vi": "Đúng thật. Tránh được cao điểm thì, ghế tự do cũng… Không, hành lý nhiều nên ghế đặt trước tốt hơn nhỉ."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "{窓側|まどがわ}{取|と}れたらラッキーだね。{富士|ふじ}{山|やま}{見|み}える{側|がわ}、どっちだっけ。",
+          "vi": "Lấy được ghế cửa sổ thì may mắn nhỉ. Phía nhìn thấy núi Phú Sĩ ấy, bên nào nhỉ."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "{下|くだ}りは{右側|みぎがわ}だよ。あ、{三十|さんじゅう}{日|にち}の{午前|ごぜん}、もう△になってるじゃん。",
+          "vi": "Chiều đi xa Tokyo là bên phải đấy. Á, sáng ngày 30 ấy, đã thành dấu tam giác rồi nhỉ."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "やば、{急|いそ}がなきゃ。{二十|にじゅう}{九|きゅう}{日|にち}の{夕方|ゆうがた}なら、まだ○{残|のこ}ってるよ。",
+          "vi": "Nguy rồi, phải nhanh lên. Chiều tối ngày 29 thì, vẫn còn dấu tròn đấy."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "{仕事|しごと}{終|お}わってからでも{間|ま}に{合|にあ}うかな。{駅|えき}までダッシュしなきゃだけど。",
+          "vi": "Sau khi tan làm cũng kịp không nhỉ. Phải chạy vội đến ga đấy mà."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "{大丈夫|だいじょうぶ}、{余裕|よゆう}{持|も}って{出|で}ればいいじゃん。とりあえず{席|せき}、{押|お}さえとこっか。",
+          "vi": "Không sao, ra khỏi nhà thong thả là được nhỉ. Trước mắt ấy, giữ ghế sẵn nhé."
+        }
+      ]
+    },
+    {
+      "title": "Hội thoại 2（sau khi đặt vé xong: mua quà お土産, nhắn tin báo người nhà, chuẩn bị hành lý）",
+      "stage": "（Khoảng mười phút sau, vẫn trong phòng khách, màn hình điện thoại hiện vé đã đặt xong: chiều tối ngày 29, hai ghế cửa sổ. 拓海 thở phào nhẹ nhõm. Hai người bàn mua quà mang về quê, nhắn tin LINE báo người nhà giờ tàu đến và hỏi chuyện đón ở ga, nhắc nhau về sạc dự phòng và gói hành lý từ hôm trước.）",
+      "lines": [
+        {
+          "speaker": "拓海",
+          "ja": "{予約|よやく}できた！{二十|にじゅう}{九|きゅう}{日|にち}の{夕方|ゆうがた}、{窓側|まどがわ}{二|に}{席|せき}。ほっとしたわ。",
+          "vi": "Đặt vé được rồi! Chiều tối ngày 29, hai ghế cửa sổ. Thở phào nhẹ nhõm đấy."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "やったじゃん。じゃあお{土産|みやげ}、{何|なん}にしよっか。{東京|とうきょう}{駅|えき}で{買|か}う？",
+          "vi": "Làm được rồi nhỉ. Vậy quà ấy, chọn gì nhỉ. Mua ở ga Tokyo à?"
+        },
+        {
+          "speaker": "拓海",
+          "ja": "うちの{人|ひと}、{甘|あま}いもの{好|ず}きだからさ、{定番|ていばん}のお{菓子|かし}にしとくわ。",
+          "vi": "Người nhà ấy, thích đồ ngọt nên ấy, sẽ chọn bánh kẹo quen thuộc đấy."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "いいね。かさばらないやつがいいよ。スーツケース、ぱんぱんになるし。",
+          "vi": "Tốt nhỉ. Loại không cồng kềnh thì tốt đấy. Va-li ấy, đầy ắp mất mà."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "たしかに。{帰|かえ}りの{分|ぶん}も{考|かんが}えなきゃ。あと、{到着|とうちゃく}{時間|じかん}、LINEしとくね。",
+          "vi": "Đúng thật. Phần chiều về cũng phải nghĩ. Thêm nữa, giờ đến ấy, sẽ nhắn LINE sẵn nhé."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "うん、お{願|ねが}い。{迎|むか}えに{来|き}てもらえるかも{聞|き}いといて。",
+          "vi": "Ừ, nhờ nhé. Có được đón không cũng hỏi sẵn đi."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "{了解|りょうかい}。あ、チケットはスマホでそのまま{乗|の}れるんだって。{便利|べんり}じゃん。",
+          "vi": "Rõ rồi. Á, vé ấy bằng điện thoại lên tàu luôn được đấy. Tiện nhỉ."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "でも{充電|じゅうでん}{切|き}れたら{終|お}わりだよ。モバイルバッテリー、{忘|わす}れちゃだめだよ。",
+          "vi": "Nhưng hết pin thì xong đấy. Sạc dự phòng ấy, đừng quên đấy."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "ほんとそれ。{前日|ぜんじつ}に{荷造|にづく}りしとこっか。{慌|あわ}てたくないし。",
+          "vi": "Đúng thế thật. Hôm trước gói hành lý sẵn nhé. Không muốn cuống mà."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "そうしよっか。{無事|ぶじ}に{帰省|きせい}できたら、ゆっくりお{正月|しょうがつ}{過|す}ごそうね。",
+          "vi": "Làm thế nhé. Về quê được bình an thì, thong thả đón Tết nhé."
+        }
+      ]
+    }
+  ],
+  "textbook_vs_real": [
+    {
+      "textbook": "年末の帰省は、今年は新幹線にしましょう。高速バスは疲れてしまいます。指定席は早く取らないと埋まってしまいますよ。年末はとても混みます。今夜、スマートフォンで予約しておきます。えきねっとでいいでしょうか。",
+      "real": "ねえ、年末の帰省さ、今年は新幹線にしよっか。高速バス、もう疲れちゃうし。いいじゃん。でも指定席、早く取らないと埋まっちゃうよ。年末、めっちゃ混むし。まじ？じゃあ今夜、スマホで予約しとくわ。えきねっとでいいかな。",
+      "why": "Sách giáo khoa dùng 新幹線にしましょう và 埋まってしまいます một cách trang trọng, nghe như đang đọc phần hướng dẫn đi lại cuối năm trong một cuốn sách du lịch. Nói thật thì rủ bằng 新幹線にしよっか, thêm 疲れちゃうし để nói đi xe buýt cao tốc mệt mất rồi mà, kèm 予約しとくわ để nói sẽ đặt vé bằng điện thoại đấy một cách suồng sã, nghe như hai người đang ngồi ở nhà bàn kế hoạch về quê dịp Tết."
+    },
+    {
+      "textbook": "朝一番は混みますから、昼過ぎの空いていそうな時間にしましょう。ピークを外せば自由席でも大丈夫かもしれませんが、荷物が多いので指定席がいいですね。窓側が取れたら幸運ですね。富士山が見える側はどちらでしたか。",
+      "real": "うん。朝いちは混むからさ、昼過ぎの空いてそうな時間にしよっか。たしかに。ピーク外せば、自由席でも…いや、荷物多いし指定席がいいな。窓側取れたらラッキーだね。富士山見える側、どっちだっけ。",
+      "why": "Văn nói bạn bè dùng 朝いちは混むからさ và 空いてそうな時間にしよっか để nói sáng sớm đông nên chọn giờ qua trưa có vẻ trống một cách thân mật, kèm どっちだっけ để hỏi phía nhìn thấy núi Phú Sĩ bên nào nhỉ, còn sách giáo khoa dùng 混みますから và どちらでしたか cứng nhắc, nghe như đang tập đối thoại trong lớp học. Câu nói thật nghe như hai người đang xem trang đặt vé, cân nhắc ghế đặt trước với ghế tự do vì hành lý nhiều."
+    },
+    {
+      "textbook": "下りは右側です。三十日の午前は、もう△になっています。急がなければなりません。二十九日の夕方なら、まだ○が残っています。仕事が終わってからでも間に合うでしょうか。駅まで急いで行かなければなりません。大丈夫です、余裕を持って出ればいいですよ。とりあえず席を押さえておきましょう。",
+      "real": "下りは右側だよ。あ、三十日の午前、もう△になってるじゃん。やば、急がなきゃ。二十九日の夕方なら、まだ○残ってるよ。仕事終わってからでも間に合うかな。駅までダッシュしなきゃだけど。大丈夫、余裕持って出ればいいじゃん。とりあえず席、押さえとこっか。",
+      "why": "Văn nói dùng △になってるじゃん và 急がなきゃ để nói sáng ngày 30 đã gần hết ghế và phải nhanh lên một cách suồng sã, kèm 押さえとこっか để rủ giữ ghế sẵn nhé, còn sách giáo khoa dùng なっています và 押さえておきましょう trang trọng, nghe như đang viết báo cáo nộp cho thầy. Câu nói thật nghe như hai người thấy ghế trống vơi dần từng giờ, vội giữ hai ghế chiều tối ngày 29 trước khi hết mất."
+    },
+    {
+      "textbook": "予約できました。二十九日の夕方、窓側二席です。ほっとしました。お土産は何にしましょうか。東京駅で買いますか。うちの人は甘いものが好きなので、定番のお菓子にしておきます。かさばらないものがいいですよ。スーツケースがいっぱいになります。",
+      "real": "予約できた！二十九日の夕方、窓側二席。ほっとしたわ。やったじゃん。じゃあお土産、何にしよっか。東京駅で買う？うちの人、甘いもの好きだからさ、定番のお菓子にしとくわ。いいね。かさばらないやつがいいよ。スーツケース、ぱんぱんになるし。",
+      "why": "Văn nói dùng 予約できた！ và やったじゃん để nói đặt vé được rồi và làm được rồi nhỉ một cách suồng sã, kèm 定番のお菓子にしとくわ để nói sẽ chọn bánh kẹo quen thuộc người nhà thích, còn sách giáo khoa dùng 予約できました và にしておきます cứng nhắc, nghe như đang đọc danh sách việc cần làm dán trên tủ lạnh. Câu nói thật nghe như hai người vừa giữ được hai ghế cửa sổ, thở phào rồi bàn mua quà không cồng kềnh mang về quê."
+    },
+    {
+      "textbook": "帰りの分も考えなければなりません。到着時間をLINEしておきます。迎えに来てもらえるかも聞いておいてください。チケットはスマートフォンでそのまま乗れるそうです。便利ですね。充電が切れたら終わりですよ。モバイルバッテリーを忘れてはいけません。前日に荷造りをしておきましょう。慌てたくありません。無事に帰省できたら、ゆっくりお正月を過ごしましょうね。",
+      "real": "たしかに。帰りの分も考えなきゃ。あと、到着時間、LINEしとくね。うん、お願い。迎えに来てもらえるかも聞いといて。了解。あ、チケットはスマホでそのまま乗れるんだって。便利じゃん。でも充電切れたら終わりだよ。モバイルバッテリー、忘れちゃだめだよ。ほんとそれ。前日に荷造りしとこっか。慌てたくないし。そうしよっか。無事に帰省できたら、ゆっくりお正月過ごそうね。",
+      "why": "Văn nói dùng LINEしとくね và 聞いといて để nói sẽ nhắn giờ đến cho người nhà và hỏi sẵn chuyện đón ở ga một cách suồng sã, kèm 荷造りしとこっか để rủ gói hành lý từ hôm trước, còn sách giáo khoa dùng LINEしておきます và 聞いておいてください trang trọng, nghe như đang đọc bài giảng về sinh hoạt ở Nhật trong lớp học tiếng Nhật. Câu nói thật nghe như hai người vừa đặt vé xong, đang bàn nhắn tin báo người nhà, mang sạc dự phòng và chuẩn bị về quê đón Tết."
+    }
+  ],
+  "spoken_dict": [
+    {
+      "form": "〜ちゃう / 〜ちゃ",
+      "in_lesson": "でも充電切れたら終わりだよ。モバイルバッテリー、忘れちゃだめだよ。",
+      "original": "〜てしまう / 〜ては",
+      "vi": "…mất / đừng … — dạng rút gọn của 〜てしまう và 〜ては, nói một việc ngoài ý muốn hoặc điều không được làm; 忘れちゃだめ là đừng quên sạc dự phòng đấy, 指定席が埋まっちゃう là ghế đặt trước hết mất, 高速バスは疲れちゃう là đi xe buýt cao tốc mệt mất, スマホの充電が切れちゃった là điện thoại hết pin mất rồi.",
+      "use": "Dùng với bạn bè, người thân khi dặn đừng quên sạc dự phòng, hoặc nói một việc ngoài ý muốn — ghế tàu hết mất, đi xe buýt mệt mất, điện thoại hết pin.",
+      "avoid": "Tránh trong văn bản chính thức và khi nói với cấp trên hay người lạ (khi đó dùng 〜てしまいました・〜てはいけません)."
+    },
+    {
+      "form": "〜とく / 〜とこう",
+      "in_lesson": "まじ？じゃあ今夜、スマホで予約しとくわ。えきねっとでいいかな。",
+      "original": "〜ておく / 〜ておこう",
+      "vi": "…sẵn / …trước — dạng rút gọn của 〜ておく, nói làm một việc chuẩn bị trước cho tiện về sau; スマホで予約しとくわ là sẽ đặt vé bằng điện thoại đấy, 席を押さえとこっか là giữ ghế sẵn nhé, 到着時間をLINEしとくね là sẽ nhắn giờ đến cho người nhà sẵn nhé, 前日に荷造りしとこっか là hôm trước gói hành lý sẵn nhé.",
+      "use": "Dùng với bạn bè, người thân khi nói làm một việc chuẩn bị trước — đặt vé tàu online, giữ ghế trước khi hết, nhắn tin báo người nhà, gói hành lý từ hôm trước.",
+      "avoid": "Tránh trong văn bản chính thức và khi nói với cấp trên hay người lạ (khi đó dùng 〜ておきます・〜ておきましょう)."
+    },
+    {
+      "form": "〜じゃん",
+      "in_lesson": "下りは右側だよ。あ、三十日の午前、もう△になってるじゃん。",
+      "original": "〜じゃないか / 〜ではないか",
+      "vi": "…nhỉ / …mà — cách nói nhận xét một việc vừa mới phát hiện, mang sắc thái ngạc nhiên hoặc khẳng định với bạn; △になってるじゃん là sáng ngày 30 đã gần hết ghế rồi nhỉ, いいじゃん là đi Shinkansen tốt nhỉ, やったじゃん là đặt vé được rồi nhỉ, スマホで乗れるの便利じゃん là lên tàu bằng điện thoại tiện nhỉ.",
+      "use": "Dùng với bạn bè, người thân khi nhận xét một việc vừa mới phát hiện — ghế tàu sắp hết, đặt vé thành công, lên tàu bằng điện thoại tiện lợi.",
+      "avoid": "Tránh trong văn bản chính thức và khi nói với cấp trên hay người lạ (khi đó dùng 〜ですね・〜ではありませんか)."
+    },
+    {
+      "form": "〜なきゃ",
+      "in_lesson": "やば、急がなきゃ。二十九日の夕方なら、まだ○残ってるよ。",
+      "original": "〜なければならない / 〜なくてはならない",
+      "vi": "Phải… — dạng rút gọn của 〜なければならない, nói một việc bắt buộc phải làm; 急がなきゃ là phải nhanh lên kẻo hết ghế, 駅までダッシュしなきゃ là phải chạy vội đến ga sau giờ làm, 帰りの分も考えなきゃ là phần vé chiều về cũng phải nghĩ, 早く予約しなきゃ là phải đặt vé sớm.",
+      "use": "Dùng với bạn bè, người thân khi nói một việc bắt buộc phải làm — nhanh tay giữ ghế trước khi hết, chạy vội đến ga, nghĩ cả vé chiều về.",
+      "avoid": "Tránh trong văn bản chính thức và khi nói với cấp trên hay người lạ (khi đó dùng 〜なければなりません)."
+    },
+    {
+      "form": "めっちゃ",
+      "in_lesson": "いいじゃん。でも指定席、早く取らないと埋まっちゃうよ。年末、めっちゃ混むし。",
+      "original": "とても / すごく",
+      "vi": "Cực kỳ / rất — cách nói nhấn mạnh mức độ một cách suồng sã, thân mật với bạn bè; 年末はめっちゃ混む là cuối năm tàu cực kỳ đông, めっちゃ助かる là cực kỳ cứu tinh, めっちゃ楽しみ là cực kỳ mong chờ về quê đón Tết, めっちゃ荷物が多い là hành lý cực kỳ nhiều.",
+      "use": "Dùng với bạn bè, người thân khi nhấn mạnh mức độ một cách suồng sã — tàu cuối năm cực kỳ đông, cực kỳ mong chờ về quê, hành lý cực kỳ nhiều.",
+      "avoid": "Tránh trong văn bản chính thức và khi nói với cấp trên hay người lạ (khi đó dùng とても・大変・非常に)."
+    },
+    {
+      "form": "〜だっけ",
+      "in_lesson": "窓側取れたらラッキーだね。富士山見える側、どっちだっけ。",
+      "original": "〜だったか（思い出そうとするとき）",
+      "vi": "…nhỉ / …ấy nhỉ — cách nói khi cố nhớ lại một điều đã biết mà quên mất, hỏi bạn hoặc tự hỏi; 富士山見える側、どっちだっけ là phía nhìn thấy núi Phú Sĩ bên nào nhỉ, 何時発だっけ là tàu khởi hành mấy giờ nhỉ, お土産、何がいいんだっけ là quà thì chọn gì nhỉ, 到着は何時だっけ là đến nơi mấy giờ nhỉ.",
+      "use": "Dùng với bạn bè, người thân khi cố nhớ lại một điều đã biết — phía ghế nhìn thấy núi Phú Sĩ, giờ tàu khởi hành, giờ đến ga quê.",
+      "avoid": "Tránh trong văn bản chính thức và khi nói với cấp trên hay người lạ (khi đó dùng 〜でしたか・〜でしょうか)."
+    }
+  ],
+  "common_phrases": [
+    {
+      "expr": "{帰省|きせい}",
+      "reading": "きせい",
+      "vi": "Về quê — về nhà bố mẹ, quê nhà vào dịp nghỉ dài như Tết, lễ Obon, Tuần lễ Vàng; 帰省する là về quê, 年末の帰省 là về quê cuối năm, 帰省ラッシュ là đợt cao điểm về quê; ở Nhật, cuối năm rất nhiều người rời thành phố lớn về quê đón Tết nên Shinkansen, máy bay, đường cao tốc đều đông nghẹt, vé tàu ghế đặt trước thường mở bán trước một tháng và chuyến đẹp hết rất nhanh, muốn về quê dịp Tết thì phải lên kế hoạch và đặt vé sớm; 年末の帰省さ、今年は新幹線にしよっか là về quê cuối năm, năm nay đi Shinkansen nhé.",
+      "example_ja": "ねえ、{年末|ねんまつ}の{帰省|きせい}さ、{今年|ことし}は{新|しん}{幹線|かんせん}にしよっか。{高速|こうそく}バス、もう{疲|つか}れちゃうし。",
+      "example_vi": "Này, về quê cuối năm ấy, năm nay đi Shinkansen nhé. Xe buýt cao tốc ấy, mệt mất rồi mà."
+    },
+    {
+      "expr": "{指定|してい}{席|せき}",
+      "reading": "していせき",
+      "vi": "Ghế đặt trước — ghế có số ghế cố định, phải đặt vé trước, đối lập với 自由席 ghế tự do ai đến trước ngồi trước; 指定席を取る là lấy ghế đặt trước, 指定席が埋まる là ghế đặt trước hết chỗ; ở Nhật, đi Shinkansen về quê cuối năm với nhiều hành lý thì ghế đặt trước yên tâm hơn hẳn: không phải xếp hàng chờ ghế tự do, ngồi cạnh nhau được, chọn được ghế cửa sổ, nhưng phải đặt sớm vì dịp Tết ghế đẹp hết rất nhanh, trên trang đặt vé dấu ○ là còn nhiều, △ là còn ít, × là hết; 指定席、早く取らないと埋まっちゃうよ là ghế đặt trước không lấy sớm thì hết mất đấy.",
+      "example_ja": "いいじゃん。でも{指定|してい}{席|せき}、{早|はや}く{取|と}らないと{埋|う}まっちゃうよ。{年末|ねんまつ}、めっちゃ{混|こ}むし。",
+      "example_vi": "Tốt nhỉ. Nhưng ghế đặt trước ấy, không lấy sớm thì hết mất đấy. Cuối năm ấy, cực kỳ đông mà."
+    },
+    {
+      "expr": "ピークを{外|はず}す",
+      "reading": "ピーク を はずす",
+      "vi": "Tránh cao điểm — chọn giờ, ngày lệch khỏi lúc đông nhất để đi lại thong thả hơn; ピークを外して帰省する là tránh cao điểm mà về quê, 混雑のピーク là đỉnh điểm đông đúc; ở Nhật, về quê cuối năm chuyến sáng sớm ngày 30, 31 thường đông nhất, lệch sang chiều tối ngày 29 hoặc qua trưa thì dễ lấy ghế hơn, giá vé và thời gian chờ cũng nhẹ nhàng hơn, người có lịch làm việc cố định thì cân nhắc tan làm xong ra ga luôn nhưng phải chừa thời gian dự phòng kẻo lỡ tàu; ピーク外せば、自由席でも… là tránh được cao điểm thì ghế tự do cũng…",
+      "example_ja": "たしかに。ピーク{外|はず}せば、{自由|じゆう}{席|せき}でも…いや、{荷物|にもつ}{多|おお}いし{指定|してい}{席|せき}がいいな。",
+      "example_vi": "Đúng thật. Tránh được cao điểm thì, ghế tự do cũng… Không, hành lý nhiều nên ghế đặt trước tốt hơn nhỉ."
+    },
+    {
+      "expr": "{席|せき}を{押|お}さえる",
+      "reading": "せき を おさえる",
+      "vi": "Giữ ghế — đặt trước, giữ chỗ cho mình trước khi người khác lấy mất, dùng cho tàu xe, nhà hàng, hội trường; 席を押さえておく là giữ ghế sẵn, 二席押さえる là giữ hai ghế; ở Nhật, đặt vé tàu online thấy chuyến còn dấu ○ thì nên giữ ghế ngay rồi mới tính tiếp chuyện quà cáp, hành lý, vì dịp cuối năm chỉ chậm vài phút là ghế cửa sổ hay ghế ngồi cạnh nhau đã hết, đặt xong nhớ chụp màn hình hoặc lưu mã vé, kiểm tra ngày giờ và số ghế cẩn thận; とりあえず席、押さえとこっか là trước mắt giữ ghế sẵn nhé.",
+      "example_ja": "{大丈夫|だいじょうぶ}、{余裕|よゆう}{持|も}って{出|で}ればいいじゃん。とりあえず{席|せき}、{押|お}さえとこっか。",
+      "example_vi": "Không sao, ra khỏi nhà thong thả là được nhỉ. Trước mắt ấy, giữ ghế sẵn nhé."
+    },
+    {
+      "expr": "お{土産|みやげ}",
+      "reading": "おみやげ",
+      "vi": "Quà mang về — quà mua ở nơi đi, ga lớn để tặng người nhà, đồng nghiệp; お土産を買う là mua quà, 定番のお土産 là quà quen thuộc ai cũng thích; ở Nhật, về quê cuối năm thường mua bánh kẹo đặc sản ở ga Tokyo hay sân bay làm quà cho người nhà, nên chọn loại người nhà thích, không cồng kềnh, để lâu được, nhớ tính cả phần quà chiều về cho đồng nghiệp và bạn bè, va-li đầy quà thì hành lý cá nhân phải gọn lại; お土産、何にしよっか là quà chọn gì nhỉ.",
+      "example_ja": "やったじゃん。じゃあお{土産|みやげ}、{何|なん}にしよっか。{東京|とうきょう}{駅|えき}で{買|か}う？",
+      "example_vi": "Làm được rồi nhỉ. Vậy quà ấy, chọn gì nhỉ. Mua ở ga Tokyo à?"
+    },
+    {
+      "expr": "{荷造|にづく}り",
+      "reading": "にづくり",
+      "vi": "Gói hành lý — chuẩn bị, xếp đồ vào va-li trước chuyến đi; 荷造りをする là gói hành lý, 前日に荷造りしておく là hôm trước gói hành lý sẵn; ở Nhật, về quê dịp Tết nên gói hành lý từ hôm trước: quần áo ấm, quà, sạc điện thoại và sạc dự phòng, thuốc men cá nhân, chừa chỗ cho đồ mang về, sáng hôm đi chỉ việc kiểm tra vé trên điện thoại và ra ga thong thả, tránh cuống cuồng quên đồ quan trọng; 前日に荷造りしとこっか là hôm trước gói hành lý sẵn nhé.",
+      "example_ja": "ほんとそれ。{前日|ぜんじつ}に{荷造|にづく}りしとこっか。{慌|あわ}てたくないし。",
+      "example_vi": "Đúng thế thật. Hôm trước gói hành lý sẵn nhé. Không muốn cuống mà."
+    }
+  ],
+  "mindset": [
+    "Về quê cuối năm là một trong những chuyến đi quan trọng nhất trong năm của người Nhật: rời thành phố lớn, về nhà người nhà đón Tết, ăn món nhà nấu, gặp lại họ hàng. Trong bài, 拓海 và 莉子 năm nay chọn Shinkansen thay vì xe buýt cao tốc cho đỡ mệt, lần đầu tự đặt ghế online — về quê dịp Tết thì đừng để nước đến chân mới nhảy: vé ghế đặt trước mở bán trước khoảng một tháng, chuyến đẹp hết rất nhanh, lên kế hoạch và giữ ghế sớm là yên tâm nhất.",
+    "Người Nhật đi lại dịp cao điểm rất coi trọng việc tránh giờ đông và chừa thời gian dự phòng: lệch ngày giờ khỏi đỉnh điểm về quê, ra ga sớm thong thả, tính cả vé chiều về. Trong bài, hai người bỏ chuyến sáng ngày 30 đã gần hết ghế, chọn chiều tối ngày 29 còn dấu ○, bàn chuyện tan làm xong ra ga phải thong thả — giữ thói quen như thế thì chuyến về quê nhẹ nhàng, không phải chen chúc xếp hàng chờ ghế tự do với đống hành lý.",
+    "Người Nhật về quê thường báo trước cho người nhà và chuẩn bị quà cáp chu đáo: nhắn giờ tàu đến, hỏi chuyện đón ở ga, mua bánh kẹo người nhà thích làm quà, gói hành lý từ hôm trước. Trong bài, hai người nhắn LINE báo giờ đến, hỏi người nhà có đón được không, chọn quà không cồng kềnh, nhắc nhau mang sạc dự phòng vì vé nằm trong điện thoại — nhớ quy tắc: báo trước giờ đến, quà gọn nhẹ, hành lý gói sẵn, điện thoại đầy pin."
+  ],
+  "mistakes": [
+    "Đừng chờ sát ngày mới đặt vé về quê cuối năm: dịp Tết ghế đặt trước hết rất nhanh, chuyến sáng ngày 30, 31 thường kín chỗ từ sớm, chậm tay là chỉ còn ghế tự do phải xếp hàng chen chúc — trong bài, sáng ngày 30 đã thành dấu △, hai người phải nhanh tay giữ ghế chiều tối ngày 29 còn dấu ○; đặt vé về quê thì nhớ quy tắc: vé mở bán là đặt ngay, thấy còn ghế đẹp thì giữ trước rồi tính tiếp.",
+    "Đừng chọn giờ cao điểm nhất mà không nghĩ đến hành lý và sức khỏe: sáng sớm đông nghẹt, ghế tự do không chắc có chỗ ngồi, hành lý nhiều mà đứng suốt chuyến thì mệt rã rời — trong bài, hai người cân nhắc tránh cao điểm, cuối cùng chọn ghế đặt trước vì hành lý nhiều, lại chọn ghế cửa sổ phía nhìn thấy núi Phú Sĩ; về quê cuối năm thì nhớ quy tắc: tránh đỉnh điểm đông đúc, hành lý nhiều thì lấy ghế đặt trước, ngồi cạnh nhau cho yên tâm.",
+    "Đừng mua quà cồng kềnh và đừng quên phần chiều về: va-li đầy quà thì không còn chỗ cho quần áo và đồ mang về, quà nặng dễ vỡ cũng khổ khi chen tàu đông — trong bài, hai người chọn bánh kẹo quen thuộc người nhà thích, loại không cồng kềnh, và nhắc nhau nghĩ cả phần chiều về; mua quà về quê thì nhớ quy tắc: gọn nhẹ, để lâu được, đúng sở thích người nhà, chừa chỗ trong va-li.",
+    "Đừng quên báo người nhà giờ đến và đừng để điện thoại hết pin: vé tàu nằm trong điện thoại, hết pin là không qua được cổng soát vé, đến ga quê mà người nhà không biết giờ đón thì cả hai cùng chờ đợi mệt mỏi — trong bài, hai người nhắn LINE báo giờ đến, hỏi sẵn chuyện đón, nhắc nhau mang sạc dự phòng và gói hành lý từ hôm trước; về quê thì nhớ quy tắc: báo trước giờ đến, sạc đầy điện thoại, mang sạc dự phòng, hành lý gói sẵn từ hôm trước."
+  ],
+  "speaking_practice": [
+    "Tình huống 1: Bạn bàn kế hoạch về quê cuối năm với bạn đi cùng. Hãy nói: năm nay đi Shinkansen hay xe buýt cao tốc, vì sao phải đặt ghế đặt trước sớm, và đặt vé online bằng điện thoại thế nào.",
+    "Tình huống 2: Bạn đang xem trang đặt vé, chuyến sáng ngày 30 đã gần hết ghế. Hãy bàn với bạn đi cùng: chọn giờ tránh cao điểm ra sao, ghế cửa sổ phía nhìn thấy núi Phú Sĩ là bên nào, và giữ ghế chiều tối ngày 29 thế nào.",
+    "Tình huống 3: Bạn vừa đặt vé xong, đang bàn mua quà mang về quê. Hãy kể cho bạn đi cùng nghe: mua quà gì cho người nhà, vì sao chọn loại không cồng kềnh, và phần quà chiều về tính thế nào.",
+    "Tình huống 4: Bạn chuẩn bị về quê, đang nhắn tin cho người nhà. Hãy nói với bạn đi cùng: báo giờ tàu đến ra sao, hỏi chuyện đón ở ga thế nào, vì sao phải mang sạc dự phòng và gói hành lý từ hôm trước."
+  ],
+  "lines": [
+    {
+      "speaker": "拓海",
+      "ja": "ねえ、{年末|ねんまつ}の{帰省|きせい}さ、{今年|ことし}は{新|しん}{幹線|かんせん}にしよっか。{高速|こうそく}バス、もう{疲|つか}れちゃうし。",
+      "vi": "Này, về quê cuối năm ấy, năm nay đi Shinkansen nhé. Xe buýt cao tốc ấy, mệt mất rồi mà."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "いいじゃん。でも{指定|してい}{席|せき}、{早|はや}く{取|と}らないと{埋|う}まっちゃうよ。{年末|ねんまつ}、めっちゃ{混|こ}むし。",
+      "vi": "Tốt nhỉ. Nhưng ghế đặt trước ấy, không lấy sớm thì hết mất đấy. Cuối năm ấy, cực kỳ đông mà."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "まじ？じゃあ{今夜|こんや}、スマホで{予約|よやく}しとくわ。えきねっとでいいかな。",
+      "vi": "Thật à? Vậy tối nay ấy, sẽ đặt vé bằng điện thoại đấy. Dùng Ekinet có được không nhỉ."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "うん。{朝|あさ}いちは{混|こ}むからさ、{昼過|ひるす}ぎの{空|あ}いてそうな{時間|じかん}にしよっか。",
+      "vi": "Ừ. Sáng sớm thì đông nên ấy, chọn giờ qua trưa có vẻ trống nhé."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "たしかに。ピーク{外|はず}せば、{自由|じゆう}{席|せき}でも…いや、{荷物|にもつ}{多|おお}いし{指定|してい}{席|せき}がいいな。",
+      "vi": "Đúng thật. Tránh được cao điểm thì, ghế tự do cũng… Không, hành lý nhiều nên ghế đặt trước tốt hơn nhỉ."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "{窓側|まどがわ}{取|と}れたらラッキーだね。{富士|ふじ}{山|やま}{見|み}える{側|がわ}、どっちだっけ。",
+      "vi": "Lấy được ghế cửa sổ thì may mắn nhỉ. Phía nhìn thấy núi Phú Sĩ ấy, bên nào nhỉ."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "{下|くだ}りは{右側|みぎがわ}だよ。あ、{三十|さんじゅう}{日|にち}の{午前|ごぜん}、もう△になってるじゃん。",
+      "vi": "Chiều đi xa Tokyo là bên phải đấy. Á, sáng ngày 30 ấy, đã thành dấu tam giác rồi nhỉ."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "やば、{急|いそ}がなきゃ。{二十|にじゅう}{九|きゅう}{日|にち}の{夕方|ゆうがた}なら、まだ○{残|のこ}ってるよ。",
+      "vi": "Nguy rồi, phải nhanh lên. Chiều tối ngày 29 thì, vẫn còn dấu tròn đấy."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "{仕事|しごと}{終|お}わってからでも{間|ま}に{合|にあ}うかな。{駅|えき}までダッシュしなきゃだけど。",
+      "vi": "Sau khi tan làm cũng kịp không nhỉ. Phải chạy vội đến ga đấy mà."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "{大丈夫|だいじょうぶ}、{余裕|よゆう}{持|も}って{出|で}ればいいじゃん。とりあえず{席|せき}、{押|お}さえとこっか。",
+      "vi": "Không sao, ra khỏi nhà thong thả là được nhỉ. Trước mắt ấy, giữ ghế sẵn nhé."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "{予約|よやく}できた！{二十|にじゅう}{九|きゅう}{日|にち}の{夕方|ゆうがた}、{窓側|まどがわ}{二|に}{席|せき}。ほっとしたわ。",
+      "vi": "Đặt vé được rồi! Chiều tối ngày 29, hai ghế cửa sổ. Thở phào nhẹ nhõm đấy."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "やったじゃん。じゃあお{土産|みやげ}、{何|なん}にしよっか。{東京|とうきょう}{駅|えき}で{買|か}う？",
+      "vi": "Làm được rồi nhỉ. Vậy quà ấy, chọn gì nhỉ. Mua ở ga Tokyo à?"
+    },
+    {
+      "speaker": "拓海",
+      "ja": "うちの{人|ひと}、{甘|あま}いもの{好|ず}きだからさ、{定番|ていばん}のお{菓子|かし}にしとくわ。",
+      "vi": "Người nhà ấy, thích đồ ngọt nên ấy, sẽ chọn bánh kẹo quen thuộc đấy."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "いいね。かさばらないやつがいいよ。スーツケース、ぱんぱんになるし。",
+      "vi": "Tốt nhỉ. Loại không cồng kềnh thì tốt đấy. Va-li ấy, đầy ắp mất mà."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "たしかに。{帰|かえ}りの{分|ぶん}も{考|かんが}えなきゃ。あと、{到着|とうちゃく}{時間|じかん}、LINEしとくね。",
+      "vi": "Đúng thật. Phần chiều về cũng phải nghĩ. Thêm nữa, giờ đến ấy, sẽ nhắn LINE sẵn nhé."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "うん、お{願|ねが}い。{迎|むか}えに{来|き}てもらえるかも{聞|き}いといて。",
+      "vi": "Ừ, nhờ nhé. Có được đón không cũng hỏi sẵn đi."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "{了解|りょうかい}。あ、チケットはスマホでそのまま{乗|の}れるんだって。{便利|べんり}じゃん。",
+      "vi": "Rõ rồi. Á, vé ấy bằng điện thoại lên tàu luôn được đấy. Tiện nhỉ."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "でも{充電|じゅうでん}{切|き}れたら{終|お}わりだよ。モバイルバッテリー、{忘|わす}れちゃだめだよ。",
+      "vi": "Nhưng hết pin thì xong đấy. Sạc dự phòng ấy, đừng quên đấy."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "ほんとそれ。{前日|ぜんじつ}に{荷造|にづく}りしとこっか。{慌|あわ}てたくないし。",
+      "vi": "Đúng thế thật. Hôm trước gói hành lý sẵn nhé. Không muốn cuống mà."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "そうしよっか。{無事|ぶじ}に{帰省|きせい}できたら、ゆっくりお{正月|しょうがつ}{過|す}ごそうね。",
+      "vi": "Làm thế nhé. Về quê được bình an thì, thong thả đón Tết nhé."
+    }
+  ],
+  "notes": [
+    "Từ vựng về đặt vé tàu về quê cuối năm lần đầu: 帰省 (về quê), 年末 (cuối năm), 新幹線 (tàu Shinkansen), 高速バス (xe buýt cao tốc), 指定席 (ghế đặt trước), 自由席 (ghế tự do), 予約 (đặt vé), えきねっと (trang đặt vé Ekinet), 朝いち (sáng sớm), ピーク (cao điểm), 窓側 (ghế cửa sổ), 下り (chiều đi xa thành phố lớn), お土産 (quà mang về), 定番 (quen thuộc, kinh điển), かさばる (cồng kềnh), スーツケース (va-li), 到着時間 (giờ đến), 迎え (đón), 充電 (sạc pin), モバイルバッテリー (sạc dự phòng), 荷造り (gói hành lý), お正月 (Tết); cách nói về đặt vé online: スマホで予約する (đặt vé bằng điện thoại), 席を押さえる (giữ ghế), 指定席が埋まる (ghế đặt trước hết chỗ), ○が残ってる (vẫn còn dấu tròn, còn nhiều ghế), △になってる (đã thành dấu tam giác, còn ít ghế), ピークを外す (tránh cao điểm).",
+    "Quy trình lần đầu đặt vé Shinkansen về quê cuối năm: bàn kế hoạch về quê dịp Tết, năm nay đi Shinkansen thay xe buýt cao tốc (年末の帰省さ、今年は新幹線にしよっか) → ghế đặt trước phải lấy sớm kẻo hết, cuối năm tàu cực kỳ đông (指定席、早く取らないと埋まっちゃうよ。年末、めっちゃ混むし) → đặt vé online bằng điện thoại, chọn giờ qua trưa tránh cao điểm sáng sớm (今夜、スマホで予約しとくわ。朝いちは混むからさ) → hành lý nhiều nên chọn ghế đặt trước, ghế cửa sổ phía nhìn thấy núi Phú Sĩ (荷物多いし指定席がいいな。富士山見える側、どっちだっけ) → sáng ngày 30 đã gần hết ghế, nhanh tay giữ ghế chiều tối ngày 29 còn dấu ○ (三十日の午前、もう△になってるじゃん。とりあえず席、押さえとこっか) → đặt vé xong hai ghế cửa sổ, bàn mua quà bánh kẹo người nhà thích, không cồng kềnh (予約できた！お土産、何にしよっか。かさばらないやつがいいよ) → nhắn LINE báo giờ đến, hỏi chuyện đón, mang sạc dự phòng, gói hành lý từ hôm trước (到着時間、LINEしとくね。モバイルバッテリー、忘れちゃだめだよ。前日に荷造りしとこっか).",
+    "Văn hóa về quê cuối năm ở Nhật: 帰省 là về quê, về nhà người nhà vào dịp nghỉ dài như Tết, lễ Obon, Tuần lễ Vàng; cuối năm đợt cao điểm về quê khiến Shinkansen, máy bay, đường cao tốc đông nghẹt, vé ghế đặt trước 指定席 mở bán trước khoảng một tháng, trên trang đặt vé dấu ○ là còn nhiều ghế, △ là còn ít, × là hết; tránh cao điểm ピークを外す bằng cách lệch ngày giờ, hành lý nhiều thì lấy ghế đặt trước thay ghế tự do 自由席; về quê nhớ mua quà お土産 gọn nhẹ đúng sở thích người nhà, nhắn tin báo giờ đến và hỏi chuyện đón 迎え, vé điện tử trong điện thoại thì phải sạc đầy pin và mang sạc dự phòng, hành lý 荷造り gói sẵn từ hôm trước. 〜ちゃう・〜ちゃ là dạng rút gọn của 〜てしまう・〜ては, nói một việc ngoài ý muốn hoặc điều không được làm (đừng quên sạc dự phòng đấy, ghế đặt trước hết mất); 〜とく・〜とこう là dạng rút gọn của 〜ておく, nói làm một việc chuẩn bị trước (đặt vé bằng điện thoại đấy, giữ ghế sẵn nhé); 〜じゃん là cách nói nhận xét một việc vừa mới phát hiện (sáng ngày 30 đã gần hết ghế rồi nhỉ); 〜なきゃ là dạng rút gọn của 〜なければならない, nói một việc bắt buộc phải làm (phải nhanh lên kẻo hết ghế); めっちゃ là cách nói nhấn mạnh mức độ một cách suồng sã (cuối năm tàu cực kỳ đông); 〜だっけ là cách nói khi cố nhớ lại điều đã biết (phía nhìn thấy núi Phú Sĩ bên nào nhỉ)."
+  ]
+}
