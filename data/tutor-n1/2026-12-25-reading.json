@@ -1,0 +1,546 @@
+{
+  "kind": "reading",
+  "intro": "Đây là dạng 統合理解 trong phần đọc hiểu của đề N1 thật: hai bài văn cùng một chủ đề nhưng góc nhìn khác nhau, kèm 4 câu hỏi — 2 câu hỏi về từng bài riêng và 2 câu hỏi chung chỉ trả lời được khi đọc CẢ HAI bài. Thứ tự học: Phần 1 — tự làm bấm giờ, đọc lướt nắm chủ trương của từng tác giả rồi mới trả lời; Phần 2 — đọc mẹo làm nhanh; Phần 3 — đọc nguyên văn kèm dịch từng câu để kiểm tra chỗ mình hiểu lệch; Phần 4 — đối chiếu đáp án và giảng giải từng lựa chọn. Mục tiêu thời gian cho bài này khoảng 13–15 phút (đọc 2 bài + 4 câu hỏi). Trong đề thật, 統合理解 là dạng dễ mất điểm nhất trong đọc hiểu, vì các lựa chọn nhiễu thường lấy ý của bài này gán cho bài kia, hoặc lấy một ý đúng ở đoạn giữa bài làm thành kết luận của tác giả.",
+  "tips": [
+    {
+      "h": "Đọc câu hỏi chung trước, rồi mới đọc hai bài",
+      "body": "Hai câu hỏi chung (câu 3, câu 4) cho biết bạn cần đối chiếu điểm gì: điểm chung trong suy nghĩ hay lập trường của cả hai tác giả. Biết trước điều cần tìm sẽ giúp bạn đọc có định hướng, thay vì đọc xong mới quay lại tìm."
+    },
+    {
+      "h": "Đọc câu đầu và câu cuối mỗi đoạn của CẢ HAI bài trước",
+      "body": "Mỗi bài đều theo cấu trúc dài — ngắn: đoạn đầu nêu lợi điểm, đoạn giữa chỉ ra điểm yếu, đoạn cuối nêu kết luận. Đọc khung này ở cả hai bài trước sẽ giúp bạn nắm chủ trương của từng tác giả và thấy ngay hai bài bổ sung hay đối chiếu nhau ở đâu."
+    },
+    {
+      "h": "Lập bảng đối chiếu trong đầu: 利点・短所 của完璧を目指すこと và ほどほどで切り上げること",
+      "body": "Bài A nói về việc hướng tới sự hoàn hảo: lợi điểm là giữ được chất lượng công việc ở mức cao, ngăn ngừa thất bại do sơ suất hay làm ẩu, giành được lòng tin của xung quanh và nâng cao năng lực của chính mình; điểm yếu là bị đuổi theo những lần sửa chữa không thấy điểm dừng, bận tâm tới khuyết điểm nhỏ nhặt mà không giữ được hạn chót, chỉ nhìn vào khoảng cách giữa lý tưởng và thực tế nên mất cả ý chí, và áp đặt tiêu chuẩn của mình lên xung quanh thì quan hệ con người sinh ra rạn nứt. Bài B nói về việc cắt ngang ở mức vừa phải: lợi điểm là tập trung thời gian và sức lực hạn chế vào chỗ quan trọng nhất, sớm đưa ra hình hài để vừa nhìn phản ứng của xung quanh vừa cải tiến, và còn dư sức để ứng phó bình tĩnh với tình huống bất ngờ; điểm yếu là lấy 'vừa phải' làm cớ thì làm ẩu thành thói quen, lý do cắt ngang mơ hồ thì khả năng phán đoán cũng cùn đi, không đạt mức xung quanh yêu cầu thì mất lòng tin, và quen dừng ở chỗ dễ dàng thì mất cơ hội thử giới hạn của bản thân. Câu hỏi chung thường hỏi đúng điểm chung hoặc điểm khác trong bảng đối chiếu này."
+    },
+    {
+      "h": "Câu hỏi về một bài riêng thì CHỈ dùng bài đó",
+      "body": "Câu 1 chỉ hỏi về bài A, câu 2 chỉ hỏi về bài B. Lựa chọn lấy ý của bài kia (ví dụ: lấy 'còn dư sức để ứng phó' của bài B gán cho việc hướng tới sự hoàn hảo) là bẫy đánh tráo bài văn — loại ngay dù nghe rất hợp lý."
+    },
+    {
+      "h": "Câu hỏi chung không nằm ở một bài riêng: đáp án phải có căn cứ ở CẢ HAI bài",
+      "body": "Muốn chọn đáp án cho câu hỏi chung, bạn phải tìm được bằng chứng ở cả bài A và bài B. Nếu một lựa chọn chỉ đúng với một bài mà không đúng với bài còn lại, đó không phải đáp án — đó là bẫy gán ý kiến của một bên cho cả hai."
+    },
+    {
+      "h": "Cảnh giác với lựa chọn lấy ý bị phủ định làm kết luận",
+      "body": "Bẫy thường gặp ở dạng tích hợp: lấy một ý mà tác giả đã phủ định rõ ràng (ví dụ: bài A đoạn 4 nói hướng tới sự hoàn hảo KHÔNG PHẢI là theo đuổi trạng thái không một khuyết điểm, bài B đoạn 8 nói KHÔNG PHẢI cứ bỏ dở giữa chừng mọi thứ là tốt) rồi nâng nó thành đáp án. Hãy kiểm tra xem lựa chọn có khớp với câu kết luận ở đoạn cuối hay không."
+    },
+    {
+      "h": "Áp dụng ngay vào bài hôm nay",
+      "body": "Bài A khen việc hướng tới sự hoàn hảo — giữ chất lượng ở mức cao, giành lòng tin, nâng cao năng lực — nhưng cảnh báo bị đuổi theo sửa chữa không điểm dừng và không giữ được hạn chót; bài B khen việc cắt ngang ở mức vừa phải — tập trung vào chỗ quan trọng nhất, sớm đưa ra hình hài để cải tiến — nhưng cảnh báo làm ẩu thành thói quen và mất lòng tin nếu không đạt mức yêu cầu. Điểm chung quan trọng: cả hai tác giả đều kết luận rằng điều quan trọng là sự cân bằng giữa thời gian và chất lượng mà không đánh mất mục đích: bài A đoạn 4 câu 3 (何のために質を高めるのかを見失わず、期限との釣り合いの中で最善を尽くすこと), bài B đoạn 8 câu 1 và câu 3 (時間と質の釣り合いの中で、最も価値のある配分を選ぶ / どこで切り上げるのかを意識的に決め、その判断の理由を自分で説明できること). Khi làm câu 3 và câu 4, hãy bám vào điểm chung này và vào lập trường chung của cả hai: khen ưu điểm nhưng đồng thời chỉ ra giới hạn."
+    }
+  ],
+  "questions": [
+    {
+      "level": "N1",
+      "section": "読解（統合理解）",
+      "question": "文章A「完璧を目指すこと」\n完璧を目指すことの最大の利点は、仕事の質を高い水準に保つことができる点にある。細部まで目を配れば、見落としや手抜きによる失敗を防ぐことができる。完成度の高い成果は、周囲の信頼を得るうえでも大きな力になる。さらに、高い目標を掲げることで、自分の能力そのものを引き上げることもできる。\nしかし、完璧を目指し続けると、終わりの見えない修正に追われてしまう危険がある。ささいな欠点が気になって先へ進めなければ、締め切りそのものを守れなくなる。また、理想と現実の差ばかりに目が向くと、できた部分への評価が下がり、意欲まで失われかねない。さらに、自分の基準を周囲にも押しつければ、人間関係にひずみが生じることもある。\nそれでも完璧を目指すことの価値は、妥協しない姿勢が、長期的な成長につながる点にある。一度基準を下げてしまえば、次も同じところで手を抜くのが当たり前になってしまう。どこまで仕上げるかを自分で決め、最後まで責任を持つという態度は、決して無駄ではないと言える。\nつまり、完璧を目指すこととは、欠点が一つもない状態を追うことではなく、自分の仕事に誇りを持てる水準まで仕上げる生き方である。ただし、完璧そのものが目的になってはいけない。大切なのは、何のために質を高めるのかを見失わず、期限との釣り合いの中で最善を尽くすことではないだろうか。\n文章B「ほどほどで切り上げること」\n一方、ほどほどで切り上げることの最大の価値は、限られた時間と力を、最も重要なところに集中できる点にある。すべてを同じ重さで扱えば、本当に必要な部分に手が回らなくなる。早く形にして世に出せば、周囲の反応を見ながら改善を重ねることができる。さらに、余力を残しておくことで、予期せぬ事態にも落ち着いて対応できる。\nしかし、ほどほどを言い訳にすれば、手抜きが習慣になってしまう危険がある。切り上げる理由が曖昧なままでは、どこで止めるべきかの判断そのものが鈍ってしまう。また、周囲が求める水準を下回れば、信頼を失うことにもなりかねない。さらに、楽なところで止まることに慣れてしまえば、自分の限界を試す機会そのものが失われてしまう。\nそれでもほどほどで切り上げることの価値は、完成を一点の到達点ではなく、改善の出発点と捉える点にある。完璧な形を待っていては、機会そのものが過ぎ去ってしまうこともある。まず区切りをつけ、結果を受け止めて次に生かすという態度は、決して怠けではないと言える。\nつまり、ほどほどで切り上げることとは、質を諦めることではなく、時間と質の釣り合いの中で、最も価値のある配分を選ぶ生き方である。ただし、何でもかんでも途中で投げ出せばいいというわけではない。大切なのは、どこで切り上げるのかを意識的に決め、その判断の理由を自分で説明できることではないだろうか。\n筆者Aによれば、完璧を目指すことの最大の利点は何か。",
+      "choices": [
+        "欠点が一つもない状態に到達し、修正の必要がなくなること。",
+        "自分の仕事に誇りを持てる水準まで質を保ち、信頼や成長につながること。",
+        "締め切りを守りながら、余力を残して予期せぬ事態に対応できること。",
+        "自分の基準を周囲にも求め、全体の水準を引き上げること。"
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án ở bài A đoạn 1 câu 1: 完璧を目指すことの最大の利点は、仕事の質を高い水準に保つことができる点にある, đoạn 1 câu 3-4 (周囲の信頼を得る / 自分の能力そのものを引き上げる) và đoạn 4 câu 1 (自分の仕事に誇りを持てる水準まで仕上げる). Lựa chọn 1 đi ngược đoạn 4 câu 1 (欠点が一つもない状態を追うことではなく), lựa chọn 3 là ý của bài B (余力を残しておく), lựa chọn 4 đi ngược đoạn 2 câu 4 (自分の基準を周囲にも押しつければ、人間関係にひずみが生じる)."
+    },
+    {
+      "level": "N1",
+      "section": "読解（統合理解）",
+      "question": "文章A「完璧を目指すこと」\n完璧を目指すことの最大の利点は、仕事の質を高い水準に保つことができる点にある。細部まで目を配れば、見落としや手抜きによる失敗を防ぐことができる。完成度の高い成果は、周囲の信頼を得るうえでも大きな力になる。さらに、高い目標を掲げることで、自分の能力そのものを引き上げることもできる。\nしかし、完璧を目指し続けると、終わりの見えない修正に追われてしまう危険がある。ささいな欠点が気になって先へ進めなければ、締め切りそのものを守れなくなる。また、理想と現実の差ばかりに目が向くと、できた部分への評価が下がり、意欲まで失われかねない。さらに、自分の基準を周囲にも押しつければ、人間関係にひずみが生じることもある。\nそれでも完璧を目指すことの価値は、妥協しない姿勢が、長期的な成長につながる点にある。一度基準を下げてしまえば、次も同じところで手を抜くのが当たり前になってしまう。どこまで仕上げるかを自分で決め、最後まで責任を持つという態度は、決して無駄ではないと言える。\nつまり、完璧を目指すこととは、欠点が一つもない状態を追うことではなく、自分の仕事に誇りを持てる水準まで仕上げる生き方である。ただし、完璧そのものが目的になってはいけない。大切なのは、何のために質を高めるのかを見失わず、期限との釣り合いの中で最善を尽くすことではないだろうか。\n文章B「ほどほどで切り上げること」\n一方、ほどほどで切り上げることの最大の価値は、限られた時間と力を、最も重要なところに集中できる点にある。すべてを同じ重さで扱えば、本当に必要な部分に手が回らなくなる。早く形にして世に出せば、周囲の反応を見ながら改善を重ねることができる。さらに、余力を残しておくことで、予期せぬ事態にも落ち着いて対応できる。\nしかし、ほどほどを言い訳にすれば、手抜きが習慣になってしまう危険がある。切り上げる理由が曖昧なままでは、どこで止めるべきかの判断そのものが鈍ってしまう。また、周囲が求める水準を下回れば、信頼を失うことにもなりかねない。さらに、楽なところで止まることに慣れてしまえば、自分の限界を試す機会そのものが失われてしまう。\nそれでもほどほどで切り上げることの価値は、完成を一点の到達点ではなく、改善の出発点と捉える点にある。完璧な形を待っていては、機会そのものが過ぎ去ってしまうこともある。まず区切りをつけ、結果を受け止めて次に生かすという態度は、決して怠けではないと言える。\nつまり、ほどほどで切り上げることとは、質を諦めることではなく、時間と質の釣り合いの中で、最も価値のある配分を選ぶ生き方である。ただし、何でもかんでも途中で投げ出せばいいというわけではない。大切なのは、どこで切り上げるのかを意識的に決め、その判断の理由を自分で説明できることではないだろうか。\n筆者Bによれば、ほどほどで切り上げることで最も大切なのは何か。",
+      "choices": [
+        "何でもかんでも途中で投げ出し、早く形にして世に出すこと。",
+        "周囲の反応を待たずに、完璧な形を仕上げてから世に出すこと。",
+        "切り上げる理由を曖昧にしたまま、楽なところで止まること。",
+        "どこで切り上げるのかを意識的に決め、その判断の理由を自分で説明できること。"
+      ],
+      "answer": 3,
+      "explain_vi": "Đáp án ở bài B đoạn 8 câu 3: 大切なのは、どこで切り上げるのかを意識的に決め、その判断の理由を自分で説明できることではないだろうか. Lựa chọn 1 đi ngược đoạn 8 câu 2 (何でもかんでも途中で投げ出せばいいというわけではない), lựa chọn 2 đi ngược đoạn 7 câu 2 (完璧な形を待っていては、機会そのものが過ぎ去ってしまう), lựa chọn 3 đi ngược đoạn 6 câu 2 và câu 4 (切り上げる理由が曖昧なままでは判断が鈍る / 楽なところで止まることに慣れてしまえば機会が失われる)."
+    },
+    {
+      "level": "N1",
+      "section": "読解（統合理解）",
+      "question": "文章A「完璧を目指すこと」\n完璧を目指すことの最大の利点は、仕事の質を高い水準に保つことができる点にある。細部まで目を配れば、見落としや手抜きによる失敗を防ぐことができる。完成度の高い成果は、周囲の信頼を得るうえでも大きな力になる。さらに、高い目標を掲げることで、自分の能力そのものを引き上げることもできる。\nしかし、完璧を目指し続けると、終わりの見えない修正に追われてしまう危険がある。ささいな欠点が気になって先へ進めなければ、締め切りそのものを守れなくなる。また、理想と現実の差ばかりに目が向くと、できた部分への評価が下がり、意欲まで失われかねない。さらに、自分の基準を周囲にも押しつければ、人間関係にひずみが生じることもある。\nそれでも完璧を目指すことの価値は、妥協しない姿勢が、長期的な成長につながる点にある。一度基準を下げてしまえば、次も同じところで手を抜くのが当たり前になってしまう。どこまで仕上げるかを自分で決め、最後まで責任を持つという態度は、決して無駄ではないと言える。\nつまり、完璧を目指すこととは、欠点が一つもない状態を追うことではなく、自分の仕事に誇りを持てる水準まで仕上げる生き方である。ただし、完璧そのものが目的になってはいけない。大切なのは、何のために質を高めるのかを見失わず、期限との釣り合いの中で最善を尽くすことではないだろうか。\n文章B「ほどほどで切り上げること」\n一方、ほどほどで切り上げることの最大の価値は、限られた時間と力を、最も重要なところに集中できる点にある。すべてを同じ重さで扱えば、本当に必要な部分に手が回らなくなる。早く形にして世に出せば、周囲の反応を見ながら改善を重ねることができる。さらに、余力を残しておくことで、予期せぬ事態にも落ち着いて対応できる。\nしかし、ほどほどを言い訳にすれば、手抜きが習慣になってしまう危険がある。切り上げる理由が曖昧なままでは、どこで止めるべきかの判断そのものが鈍ってしまう。また、周囲が求める水準を下回れば、信頼を失うことにもなりかねない。さらに、楽なところで止まることに慣れてしまえば、自分の限界を試す機会そのものが失われてしまう。\nそれでもほどほどで切り上げることの価値は、完成を一点の到達点ではなく、改善の出発点と捉える点にある。完璧な形を待っていては、機会そのものが過ぎ去ってしまうこともある。まず区切りをつけ、結果を受け止めて次に生かすという態度は、決して怠けではないと言える。\nつまり、ほどほどで切り上げることとは、質を諦めることではなく、時間と質の釣り合いの中で、最も価値のある配分を選ぶ生き方である。ただし、何でもかんでも途中で投げ出せばいいというわけではない。大切なのは、どこで切り上げるのかを意識的に決め、その判断の理由を自分で説明できることではないだろうか。\n両方の文章に共通する考えとして最も適切なものはどれか。",
+      "choices": [
+        "時間と質の釣り合いを考えながら、目的を見失わないことが大切だということ。",
+        "完璧を目指すことは、ほどほどで切り上げることより常に優れているということ。",
+        "ほどほどで切り上げることは、完璧を目指すことより常に優れているということ。",
+        "質を高めることは、時間の無駄でしかないということ。"
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án có căn cứ ở CẢ HAI bài: bài A đoạn 4 câu 3 — 何のために質を高めるのかを見失わず、期限との釣り合いの中で最善を尽くすこと; bài B đoạn 8 câu 1 — 時間と質の釣り合いの中で、最も価値のある配分を選ぶ生き方, và câu 3 — どこで切り上げるのかを意識的に決めること. Cả hai tác giả đều kết luận bằng sự cân bằng giữa thời gian và chất lượng mà không đánh mất mục đích, không phải bằng việc chọn hoàn hảo hay vừa phải."
+    },
+    {
+      "level": "N1",
+      "section": "読解（統合理解）",
+      "question": "文章A「完璧を目指すこと」\n完璧を目指すことの最大の利点は、仕事の質を高い水準に保つことができる点にある。細部まで目を配れば、見落としや手抜きによる失敗を防ぐことができる。完成度の高い成果は、周囲の信頼を得るうえでも大きな力になる。さらに、高い目標を掲げることで、自分の能力そのものを引き上げることもできる。\nしかし、完璧を目指し続けると、終わりの見えない修正に追われてしまう危険がある。ささいな欠点が気になって先へ進めなければ、締め切りそのものを守れなくなる。また、理想と現実の差ばかりに目が向くと、できた部分への評価が下がり、意欲まで失われかねない。さらに、自分の基準を周囲にも押しつければ、人間関係にひずみが生じることもある。\nそれでも完璧を目指すことの価値は、妥協しない姿勢が、長期的な成長につながる点にある。一度基準を下げてしまえば、次も同じところで手を抜くのが当たり前になってしまう。どこまで仕上げるかを自分で決め、最後まで責任を持つという態度は、決して無駄ではないと言える。\nつまり、完璧を目指すこととは、欠点が一つもない状態を追うことではなく、自分の仕事に誇りを持てる水準まで仕上げる生き方である。ただし、完璧そのものが目的になってはいけない。大切なのは、何のために質を高めるのかを見失わず、期限との釣り合いの中で最善を尽くすことではないだろうか。\n文章B「ほどほどで切り上げること」\n一方、ほどほどで切り上げることの最大の価値は、限られた時間と力を、最も重要なところに集中できる点にある。すべてを同じ重さで扱えば、本当に必要な部分に手が回らなくなる。早く形にして世に出せば、周囲の反応を見ながら改善を重ねることができる。さらに、余力を残しておくことで、予期せぬ事態にも落ち着いて対応できる。\nしかし、ほどほどを言い訳にすれば、手抜きが習慣になってしまう危険がある。切り上げる理由が曖昧なままでは、どこで止めるべきかの判断そのものが鈍ってしまう。また、周囲が求める水準を下回れば、信頼を失うことにもなりかねない。さらに、楽なところで止まることに慣れてしまえば、自分の限界を試す機会そのものが失われてしまう。\nそれでもほどほどで切り上げることの価値は、完成を一点の到達点ではなく、改善の出発点と捉える点にある。完璧な形を待っていては、機会そのものが過ぎ去ってしまうこともある。まず区切りをつけ、結果を受け止めて次に生かすという態度は、決して怠けではないと言える。\nつまり、ほどほどで切り上げることとは、質を諦めることではなく、時間と質の釣り合いの中で、最も価値のある配分を選ぶ生き方である。ただし、何でもかんでも途中で投げ出せばいいというわけではない。大切なのは、どこで切り上げるのかを意識的に決め、その判断の理由を自分で説明できることではないだろうか。\n両方の筆者について言えることはどれか。",
+      "choices": [
+        "両者とも、自分の取り上げた生き方だけが正しいと主張している。",
+        "両者とも、完璧を目指すことを勧めている。",
+        "両者とも、長所を認めつつ、短所や限界も指摘している。",
+        "両者とも、ほどほどで切り上げることを勧めている。"
+      ],
+      "answer": 2,
+      "explain_vi": "Đáp án đúng cho cả hai tác giả: A khen lợi điểm của việc hướng tới sự hoàn hảo (đoạn 1, 3) nhưng chỉ ra điểm yếu sửa chữa không điểm dừng và không giữ được hạn chót (đoạn 2); B khen giá trị của việc cắt ngang ở mức vừa phải (đoạn 5, 7) nhưng chỉ ra điểm yếu làm ẩu thành thói quen và mất lòng tin (đoạn 6). Không tác giả nào khẳng định cách của mình là duy nhất đúng."
+    }
+  ],
+  "study": {
+    "passage_title": "「完璧を目指すこと」と「ほどほどで切り上げること」— Hoàn hảo hay vừa phải cũng chỉ là cách phân bổ thời gian và chất lượng, quan trọng là không đánh mất mục đích và tự giải thích được phán đoán của mình",
+    "structure": "Hai bài luận thuyết cùng chủ đề 'mức độ hoàn thiện của công việc', mỗi bài 4 đoạn, cùng đi theo mạch 利点 → 短所 → 核心 → 結論, nhưng kết luận khác nhau và bổ sung cho nhau. Bài A (đoạn 1–4): đoạn 1 nêu lợi điểm của việc hướng tới sự hoàn hảo — giữ chất lượng công việc ở mức cao, để mắt tới từng chi tiết thì ngăn được thất bại do sơ suất hay làm ẩu, thành quả có độ hoàn thiện cao là sức mạnh lớn để giành lòng tin của xung quanh, và nhờ đặt mục tiêu cao mà nâng được chính năng lực của bản thân; đoạn 2 chỉ ra điểm yếu — cứ tiếp tục hướng tới sự hoàn hảo thì có nguy cơ bị đuổi theo những lần sửa chữa không thấy điểm dừng, bận tâm tới khuyết điểm nhỏ nhặt mà không tiến lên được thì không giữ nổi chính hạn chót, chỉ nhìn vào khoảng cách giữa lý tưởng và thực tế thì đánh giá về phần đã làm được hạ xuống và có thể mất cả ý chí, và áp đặt tiêu chuẩn của mình lên xung quanh thì quan hệ con người có khi sinh ra rạn nứt; đoạn 3 nêu giá trị cốt lõi — thái độ không thỏa hiệp dẫn tới sự trưởng thành dài hạn, một khi hạ tiêu chuẩn xuống thì lần sau làm ẩu ở cùng một chỗ sẽ thành chuyện đương nhiên, và thái độ tự quyết định làm tới đâu rồi chịu trách nhiệm đến cùng quyết không phải là vô ích; đoạn 4 kết luận — hướng tới sự hoàn hảo không phải là theo đuổi trạng thái không một khuyết điểm, mà là cách sống làm tới mức mình có thể tự hào về công việc của mình, nhưng chính sự hoàn hảo không được trở thành mục đích, điều quan trọng là không đánh mất việc nâng chất lượng để làm gì, và dốc hết sức tốt nhất trong sự cân bằng với thời hạn. Bài B (đoạn 5–8): đoạn 5 nêu giá trị của việc cắt ngang ở mức vừa phải — tập trung thời gian và sức lực hạn chế vào chỗ quan trọng nhất, đối xử mọi thứ cùng một trọng lượng thì phần thật sự cần thiết sẽ không lo xuể, sớm đưa ra hình hài ra ngoài thì vừa nhìn phản ứng của xung quanh vừa chồng thêm cải tiến được, và nhờ còn dư sức mà ứng phó bình tĩnh được với tình huống bất ngờ; đoạn 6 chỉ ra điểm yếu — lấy 'vừa phải' làm cớ thì làm ẩu thành thói quen, lý do cắt ngang cứ mơ hồ thì chính khả năng phán đoán nên dừng ở đâu cũng cùn đi, không đạt mức xung quanh yêu cầu thì có thể mất lòng tin, và quen dừng ở chỗ dễ dàng thì chính cơ hội thử giới hạn của bản thân bị mất đi; đoạn 7 nêu giá trị cốt lõi — coi sự hoàn thành không phải là một điểm đến duy nhất mà là điểm xuất phát của cải tiến, cứ chờ hình hài hoàn hảo thì có khi chính cơ hội trôi qua mất, và thái độ trước hết đặt một dấu ngắt, đón nhận kết quả rồi áp dụng vào lần sau quyết không phải là lười biếng; đoạn 8 kết luận — cắt ngang ở mức vừa phải không phải là từ bỏ chất lượng, mà là cách sống chọn sự phân bổ có giá trị nhất trong cân bằng giữa thời gian và chất lượng, nhưng không phải cứ bỏ dở giữa chừng mọi thứ là tốt, điều quan trọng là ý thức quyết định cắt ngang ở đâu và tự giải thích được lý do của phán đoán đó. Chủ trương của tác giả A nằm ở đoạn 4 câu 3 (何のために質を高めるのかを見失わず、期限との釣り合いの中で最善を尽くすこと), của tác giả B nằm ở đoạn 8 câu 3 (どこで切り上げるのかを意識的に決め、その判断の理由を自分で説明できること). Điểm chung của cả hai: không cách nào là vạn năng, và điều quyết định không phải là hoàn hảo hay vừa phải, mà là sự cân bằng giữa thời gian và chất lượng mà không đánh mất mục đích.",
+    "sentence_pairs": [
+      {
+        "para": 1,
+        "no": 1,
+        "ja": "{完璧|かんぺき}を{目指|めざ}すことの{最大|さいだい}の{利点|りてん}は、{仕事|しごと}の{質|しつ}を{高|たか}い{水準|すいじゅん}に{保|たも}つことができる{点|てん}にある。",
+        "vi": "Lợi ích lớn nhất của việc hướng tới sự hoàn hảo nằm ở chỗ có thể giữ chất lượng công việc ở mức cao."
+      },
+      {
+        "para": 1,
+        "no": 2,
+        "ja": "{細部|さいぶ}まで{目|め}を{配|くば}れば、{見落|みお}としや{手抜|てぬ}きによる{失敗|しっぱい}を{防|ふせ}ぐことができる。",
+        "vi": "Nếu để mắt tới từng chi tiết, ta có thể ngăn ngừa thất bại do sơ suất hay làm ẩu."
+      },
+      {
+        "para": 1,
+        "no": 3,
+        "ja": "{完成|かんせい}{度|ど}の{高|たか}い{成果|せいか}は、{周囲|しゅうい}の{信頼|しんらい}を{得|え}るうえでも{大|おお}きな{力|ちから}になる。",
+        "vi": "Thành quả có độ hoàn thiện cao cũng là sức mạnh lớn trong việc giành được lòng tin của những người xung quanh."
+      },
+      {
+        "para": 1,
+        "no": 4,
+        "ja": "さらに、{高|たか}い{目標|もくひょう}を{掲|かか}げることで、{自分|じぶん}の{能力|のうりょく}そのものを{引|ひ}き{上|きあ}げることもできる。",
+        "vi": "Hơn nữa, nhờ đặt ra mục tiêu cao, ta còn có thể nâng cao chính năng lực của bản thân mình."
+      },
+      {
+        "para": 2,
+        "no": 1,
+        "ja": "しかし、{完璧|かんぺき}を{目指|めざ}し{続|つづ}けると、{終|お}わりの{見|み}えない{修正|しゅうせい}に{追|お}われてしまう{危険|きけん}がある。",
+        "vi": "Tuy nhiên, nếu cứ tiếp tục hướng tới sự hoàn hảo, sẽ có nguy cơ bị đuổi theo những lần sửa chữa không thấy điểm dừng."
+      },
+      {
+        "para": 2,
+        "no": 2,
+        "ja": "ささいな{欠点|けってん}が{気|き}になって{先|さき}へ{進|すす}めなければ、{締|し}め{切|めき}りそのものを{守|まも}れなくなる。",
+        "vi": "Nếu bận tâm tới khuyết điểm nhỏ nhặt mà không tiến lên được, ta sẽ không giữ nổi chính hạn chót."
+      },
+      {
+        "para": 2,
+        "no": 3,
+        "ja": "また、{理想|りそう}と{現実|げんじつ}の{差|さ}ばかりに{目|め}が{向|む}くと、できた{部分|ぶぶん}への{評価|ひょうか}が{下|さ}がり、{意欲|いよく}まで{失|うしな}われかねない。",
+        "vi": "Ngoài ra, nếu chỉ nhìn vào khoảng cách giữa lý tưởng và thực tế, đánh giá về phần đã làm được sẽ hạ xuống, và có thể mất cả ý chí."
+      },
+      {
+        "para": 2,
+        "no": 4,
+        "ja": "さらに、{自分|じぶん}の{基準|きじゅん}を{周囲|しゅうい}にも{押|お}しつければ、{人間|にんげん}{関係|かんけい}にひずみが{生|しょう}じることもある。",
+        "vi": "Hơn nữa, nếu áp đặt tiêu chuẩn của mình lên cả những người xung quanh, có khi quan hệ con người sẽ sinh ra rạn nứt."
+      },
+      {
+        "para": 3,
+        "no": 1,
+        "ja": "それでも{完璧|かんぺき}を{目指|めざ}すことの{価値|かち}は、{妥協|だきょう}しない{姿勢|しせい}が、{長期|ちょうき}{的|てき}な{成長|せいちょう}につながる{点|てん}にある。",
+        "vi": "Dù vậy, giá trị của việc hướng tới sự hoàn hảo nằm ở chỗ thái độ không thỏa hiệp dẫn tới sự trưởng thành dài hạn."
+      },
+      {
+        "para": 3,
+        "no": 2,
+        "ja": "{一|いち}{度|ど}{基準|きじゅん}を{下|さ}げてしまえば、{次|つぎ}も{同|おな}じところで{手|て}を{抜|ぬ}くのが{当|あ}たり{前|たりまえ}になってしまう。",
+        "vi": "Một khi đã hạ tiêu chuẩn xuống, lần sau làm ẩu ở cùng một chỗ sẽ trở thành chuyện đương nhiên."
+      },
+      {
+        "para": 3,
+        "no": 3,
+        "ja": "どこまで{仕上|しあ}げるかを{自分|じぶん}で{決|き}め、{最後|さいご}まで{責任|せきにん}を{持|も}つという{態度|たいど}は、{決|けっ}して{無駄|むだ}ではないと{言|い}える。",
+        "vi": "Có thể nói thái độ tự quyết định làm tới đâu rồi chịu trách nhiệm đến cùng quyết không phải là vô ích."
+      },
+      {
+        "para": 4,
+        "no": 1,
+        "ja": "つまり、{完璧|かんぺき}を{目指|めざ}すこととは、{欠点|けってん}が{一|ひと}つもない{状態|じょうたい}を{追|お}うことではなく、{自分|じぶん}の{仕事|しごと}に{誇|ほこ}りを{持|も}てる{水準|すいじゅん}まで{仕上|しあ}げる{生|い}き{方|かた}である。",
+        "vi": "Nói cách khác, hướng tới sự hoàn hảo không phải là theo đuổi trạng thái không một khuyết điểm, mà là cách sống làm tới mức mình có thể tự hào về công việc của mình."
+      },
+      {
+        "para": 4,
+        "no": 2,
+        "ja": "ただし、{完璧|かんぺき}そのものが{目的|もくてき}になってはいけない。",
+        "vi": "Tuy nhiên, chính sự hoàn hảo không được trở thành mục đích."
+      },
+      {
+        "para": 4,
+        "no": 3,
+        "ja": "{大切|たいせつ}なのは、{何|なん}のために{質|しつ}を{高|たか}めるのかを{見失|みうしな}わず、{期限|きげん}との{釣|つ}り{合|りあ}いの{中|なか}で{最善|さいぜん}を{尽|つ}くすことではないだろうか。",
+        "vi": "Điều quan trọng chẳng phải là không đánh mất việc nâng chất lượng để làm gì, và dốc hết sức tốt nhất trong sự cân bằng với thời hạn hay sao?"
+      },
+      {
+        "para": 5,
+        "no": 1,
+        "ja": "{一方|いっぽう}、ほどほどで{切|き}り{上|りあ}げることの{最大|さいだい}の{価値|かち}は、{限|かぎ}られた{時間|じかん}と{力|ちから}を、{最|もっと}も{重要|じゅうよう}なところに{集中|しゅうちゅう}できる{点|てん}にある。",
+        "vi": "Mặt khác, giá trị lớn nhất của việc cắt ngang ở mức vừa phải nằm ở chỗ có thể tập trung thời gian và sức lực hạn chế vào chỗ quan trọng nhất."
+      },
+      {
+        "para": 5,
+        "no": 2,
+        "ja": "すべてを{同|おな}じ{重|おも}さで{扱|あつか}えば、{本当|ほんと}に{必要|ひつよう}な{部分|ぶぶん}に{手|て}が{回|まわ}らなくなる。",
+        "vi": "Nếu đối xử mọi thứ với cùng một trọng lượng, phần thật sự cần thiết sẽ không lo xuể."
+      },
+      {
+        "para": 5,
+        "no": 3,
+        "ja": "{早|はや}く{形|かたち}にして{世|よ}に{出|だ}せば、{周囲|しゅうい}の{反応|はんのう}を{見|み}ながら{改善|かいぜん}を{重|かさ}ねることができる。",
+        "vi": "Nếu sớm đưa ra hình hài ra ngoài, ta có thể vừa nhìn phản ứng của những người xung quanh vừa chồng thêm những cải tiến."
+      },
+      {
+        "para": 5,
+        "no": 4,
+        "ja": "さらに、{余力|よりょく}を{残|のこ}しておくことで、{予期|よき}せぬ{事態|じたい}にも{落|お}ち{着|ちつ}いて{対応|たいおう}できる。",
+        "vi": "Hơn nữa, nhờ còn để lại sức dư, ta có thể ứng phó một cách bình tĩnh ngay cả với tình huống bất ngờ."
+      },
+      {
+        "para": 6,
+        "no": 1,
+        "ja": "しかし、ほどほどを{言|い}い{訳|いわけ}にすれば、{手抜|てぬ}きが{習慣|しゅうかん}になってしまう{危険|きけん}がある。",
+        "vi": "Tuy nhiên, nếu lấy 'vừa phải' làm lời bào chữa, sẽ có nguy cơ làm ẩu trở thành thói quen."
+      },
+      {
+        "para": 6,
+        "no": 2,
+        "ja": "{切|き}り{上|りあ}げる{理由|りゆう}が{曖昧|あいまい}なままでは、どこで{止|と}めるべきかの{判断|はんだん}そのものが{鈍|にぶ}ってしまう。",
+        "vi": "Nếu lý do cắt ngang cứ mơ hồ mãi, chính khả năng phán đoán nên dừng ở đâu cũng sẽ cùn đi."
+      },
+      {
+        "para": 6,
+        "no": 3,
+        "ja": "また、{周囲|しゅうい}が{求|もと}める{水準|すいじゅん}を{下回|したまわ}れば、{信頼|しんらい}を{失|うしな}うことにもなりかねない。",
+        "vi": "Ngoài ra, nếu không đạt mức mà những người xung quanh yêu cầu, có thể ta sẽ mất lòng tin."
+      },
+      {
+        "para": 6,
+        "no": 4,
+        "ja": "さらに、{楽|らく}なところで{止|と}まることに{慣|な}れてしまえば、{自分|じぶん}の{限界|げんかい}を{試|ため}す{機会|きかい}そのものが{失|うしな}われてしまう。",
+        "vi": "Hơn nữa, nếu quen với việc dừng ở chỗ dễ dàng, chính cơ hội thử giới hạn của bản thân sẽ bị mất đi."
+      },
+      {
+        "para": 7,
+        "no": 1,
+        "ja": "それでもほどほどで{切|き}り{上|りあ}げることの{価値|かち}は、{完成|かんせい}を{一|いち}{点|てん}の{到達|とうたつ}{点|てん}ではなく、{改善|かいぜん}の{出発|しゅっぱつ}{点|てん}と{捉|とら}える{点|てん}にある。",
+        "vi": "Dù vậy, giá trị của việc cắt ngang ở mức vừa phải nằm ở chỗ coi sự hoàn thành không phải là một điểm đến duy nhất, mà là điểm xuất phát của cải tiến."
+      },
+      {
+        "para": 7,
+        "no": 2,
+        "ja": "{完璧|かんぺき}な{形|かたち}を{待|ま}っていては、{機会|きかい}そのものが{過|す}ぎ{去|ぎさ}ってしまうこともある。",
+        "vi": "Nếu cứ chờ đợi hình hài hoàn hảo, có khi chính cơ hội sẽ trôi qua mất."
+      },
+      {
+        "para": 7,
+        "no": 3,
+        "ja": "まず{区切|くぎ}りをつけ、{結果|けっか}を{受|う}け{止|けと}めて{次|つぎ}に{生|い}かすという{態度|たいど}は、{決|けっ}して{怠|なま}けではないと{言|い}える。",
+        "vi": "Có thể nói thái độ trước hết đặt một dấu ngắt, đón nhận kết quả rồi áp dụng vào lần sau quyết không phải là lười biếng."
+      },
+      {
+        "para": 8,
+        "no": 1,
+        "ja": "つまり、ほどほどで{切|き}り{上|りあ}げることとは、{質|しつ}を{諦|あきら}めることではなく、{時間|じかん}と{質|しつ}の{釣|つ}り{合|りあ}いの{中|なか}で、{最|もっと}も{価値|かち}のある{配分|はいぶん}を{選|えら}ぶ{生|い}き{方|かた}である。",
+        "vi": "Nói cách khác, cắt ngang ở mức vừa phải không phải là từ bỏ chất lượng, mà là cách sống chọn sự phân bổ có giá trị nhất trong sự cân bằng giữa thời gian và chất lượng."
+      },
+      {
+        "para": 8,
+        "no": 2,
+        "ja": "ただし、{何|なん}でもかんでも{途中|とちゅう}で{投|な}げ{出|げだ}せばいいというわけではない。",
+        "vi": "Tuy nhiên, không phải cứ bỏ dở giữa chừng mọi thứ là tốt."
+      },
+      {
+        "para": 8,
+        "no": 3,
+        "ja": "{大切|たいせつ}なのは、どこで{切|き}り{上|りあ}げるのかを{意識|いしき}{的|てき}に{決|き}め、その{判断|はんだん}の{理由|りゆう}を{自分|じぶん}で{説明|せつめい}できることではないだろうか。",
+        "vi": "Điều quan trọng chẳng phải là ý thức quyết định cắt ngang ở đâu, và tự mình giải thích được lý do của phán đoán đó hay sao?"
+      }
+    ],
+    "answer_key": "②④①③",
+    "per_question": [
+      {
+        "q": 1,
+        "answer": 1,
+        "locator": "文章A Đ1①・Đ4①",
+        "options": [
+          {
+            "text": "欠点が一つもない状態に到達し、修正の必要がなくなること。",
+            "verdict": "SAI",
+            "reason": "Đi ngược bài A đoạn 4 câu 1: 完璧を目指すこととは、欠点が一つもない状態を追うことではなく — tác giả A nói rõ hướng tới sự hoàn hảo KHÔNG PHẢI là theo đuổi trạng thái không một khuyết điểm. Hơn nữa đoạn 2 câu 1 còn cảnh báo bị đuổi theo sửa chữa không điểm dừng (終わりの見えない修正に追われてしまう危険がある), chứ không phải hết nhu cầu sửa chữa. Bẫy đọc vế phủ định thành khẳng định."
+          },
+          {
+            "text": "自分の仕事に誇りを持てる水準まで質を保ち、信頼や成長につながること。",
+            "verdict": "ĐÚNG",
+            "reason": "Trùng khớp bài A đoạn 1 câu 1: 仕事の質を高い水準に保つことができる点にある, câu 3: 周囲の信頼を得るうえでも大きな力になる, đoạn 3 câu 1: 妥協しない姿勢が、長期的な成長につながる, và đoạn 4 câu 1: 自分の仕事に誇りを持てる水準まで仕上げる生き方である. Đây chính là lợi điểm lớn nhất mà tác giả A nêu."
+          },
+          {
+            "text": "締め切りを守りながら、余力を残して予期せぬ事態に対応できること。",
+            "verdict": "SAI",
+            "reason": "Đây là ý của bài B, không phải bài A: 'còn dư sức để ứng phó tình huống bất ngờ' là lợi điểm của việc cắt ngang ở mức vừa phải (bài B đoạn 5 câu 4: 余力を残しておくことで、予期せぬ事態にも落ち着いて対応できる). Hơn nữa bài A còn cảnh báo ngược lại: bận tâm khuyết điểm nhỏ nhặt thì KHÔNG giữ nổi hạn chót (đoạn 2 câu 2). Bẫy đánh tráo bài văn."
+          },
+          {
+            "text": "自分の基準を周囲にも求め、全体の水準を引き上げること。",
+            "verdict": "SAI",
+            "reason": "Đi ngược bài A đoạn 2 câu 4: 自分の基準を周囲にも押しつければ、人間関係にひずみが生じることもある — áp đặt tiêu chuẩn của mình lên xung quanh là ĐIỂM YẾU mà tác giả A cảnh báo, không phải lợi điểm. Lựa chọn này biến điểm yếu thành lợi điểm. Bẫy đảo ngược ý tác giả."
+          }
+        ]
+      },
+      {
+        "q": 2,
+        "answer": 3,
+        "locator": "文章B Đ8③",
+        "options": [
+          {
+            "text": "何でもかんでも途中で投げ出し、早く形にして世に出すこと。",
+            "verdict": "SAI",
+            "reason": "Ngược với bài B đoạn 8 câu 2: 何でもかんでも途中で投げ出せばいいというわけではない — tác giả B nói rõ KHÔNG PHẢI cứ bỏ dở giữa chừng mọi thứ là tốt. Việc sớm đưa ra hình hài (đoạn 5 câu 3) chỉ đúng khi có phán đoán ý thức về chỗ cắt ngang. Bẫy lấy ý bị phủ định làm đáp án."
+          },
+          {
+            "text": "周囲の反応を待たずに、完璧な形を仕上げてから世に出すこと。",
+            "verdict": "SAI",
+            "reason": "Đi ngược bài B đoạn 7 câu 2: 完璧な形を待っていては、機会そのものが過ぎ去ってしまうこともある — tác giả B cảnh báo chờ hình hài hoàn hảo thì chính cơ hội trôi qua mất; và đoạn 5 câu 3 nhấn mạnh sớm đưa ra hình hài để nhìn phản ứng của xung quanh mà cải tiến. Đây là lập trường của phía hoàn hảo, không phải của tác giả B. Bẫy đánh tráo bài văn / đảo ngược ý tác giả."
+          },
+          {
+            "text": "切り上げる理由を曖昧にしたまま、楽なところで止まること。",
+            "verdict": "SAI",
+            "reason": "Ngược với bài B đoạn 6 câu 2: 切り上げる理由が曖昧なままでは、どこで止めるべきかの判断そのものが鈍ってしまう, và câu 4: 楽なところで止まることに慣れてしまえば、自分の限界を試す機会そのものが失われてしまう — cả hai đều là ĐIỂM YẾU tác giả B cảnh báo, không phải điều đáng quý. Bẫy đảo ngược ý tác giả."
+          },
+          {
+            "text": "どこで切り上げるのかを意識的に決め、その判断の理由を自分で説明できること。",
+            "verdict": "ĐÚNG",
+            "reason": "Trùng khớp bài B đoạn 8 câu 3: 大切なのは、どこで切り上げるのかを意識的に決め、その判断の理由を自分で説明できることではないだろうか. Đây chính là điều quan trọng nhất mà tác giả B nêu ở câu kết luận."
+          }
+        ]
+      },
+      {
+        "q": 3,
+        "answer": 0,
+        "locator": "文章A Đ4③・文章B Đ8①③",
+        "options": [
+          {
+            "text": "時間と質の釣り合いを考えながら、目的を見失わないことが大切だということ。",
+            "verdict": "ĐÚNG",
+            "reason": "Có căn cứ ở CẢ HAI bài: bài A đoạn 4 câu 3 — 何のために質を高めるのかを見失わず、期限との釣り合いの中で最善を尽くすこと; bài B đoạn 8 câu 1 — 時間と質の釣り合いの中で、最も価値のある配分を選ぶ生き方である, và câu 3 — どこで切り上げるのかを意識的に決めること. Cả hai tác giả đều kết luận bằng sự cân bằng giữa thời gian và chất lượng mà không đánh mất mục đích."
+          },
+          {
+            "text": "完璧を目指すことは、ほどほどで切り上げることより常に優れているということ。",
+            "verdict": "SAI",
+            "reason": "Không tác giả nào nói hướng tới sự hoàn hảo 'luôn ưu việt hơn' cắt ngang ở mức vừa phải: tác giả B khen việc cắt ngang ở mức vừa phải có giá trị lớn (đoạn 5, 7), tác giả A chỉ bàn về hướng tới sự hoàn hảo mà không xếp hạng hai cách làm. Từ 常に là tuyệt đối hóa, không có trong bài. Bẫy tuyệt đối hóa."
+          },
+          {
+            "text": "ほどほどで切り上げることは、完璧を目指すことより常に優れているということ。",
+            "verdict": "SAI",
+            "reason": "Không tác giả nào nói cắt ngang ở mức vừa phải 'luôn ưu việt hơn' hướng tới sự hoàn hảo: tác giả A khen việc hướng tới sự hoàn hảo có lợi điểm lớn (đoạn 1, 3), tác giả B chỉ bàn về cắt ngang ở mức vừa phải mà không xếp hạng hai cách làm. Từ 常に là tuyệt đối hóa, không có trong bài. Bẫy tuyệt đối hóa."
+          },
+          {
+            "text": "質を高めることは、時間の無駄でしかないということ。",
+            "verdict": "SAI",
+            "reason": "Không bài nào nói nâng chất lượng là lãng phí thời gian: tác giả A coi giữ chất lượng ở mức cao là lợi điểm lớn nhất (đoạn 1 câu 1), tác giả B cũng nói rõ cắt ngang ở mức vừa phải KHÔNG PHẢI là từ bỏ chất lượng (đoạn 8 câu 1: 質を諦めることではなく). Bẫy đảo ngược ý cả hai tác giả."
+          }
+        ]
+      },
+      {
+        "q": 4,
+        "answer": 2,
+        "locator": "文章A Đ1・Đ2・文章B Đ5・Đ6",
+        "options": [
+          {
+            "text": "両者とも、自分の取り上げた生き方だけが正しいと主張している。",
+            "verdict": "SAI",
+            "reason": "Cả hai tác giả đều chỉ ra giới hạn của cách làm mình bàn: A thừa nhận cứ hướng tới sự hoàn hảo thì bị đuổi theo sửa chữa không điểm dừng và không giữ được hạn chót (đoạn 2), B thừa nhận lấy 'vừa phải' làm cớ thì làm ẩu thành thói quen và mất lòng tin (đoạn 6). Không ai khẳng định cách của mình là duy nhất đúng. Bẫy tuyệt đối hóa / đảo ngược lập trường."
+          },
+          {
+            "text": "両者とも、完璧を目指すことを勧めている。",
+            "verdict": "SAI",
+            "reason": "'Hướng tới sự hoàn hảo' chỉ là chủ đề của bài A; tác giả B không hề khuyên hướng tới sự hoàn hảo, mà cảnh báo chờ hình hài hoàn hảo thì cơ hội trôi qua mất (đoạn 7 câu 2) và hướng dẫn cách cắt ngang có ý thức (đoạn 8 câu 3). Gán ý kiến của một bên cho cả hai. Bẫy đánh tráo bài văn."
+          },
+          {
+            "text": "両者とも、長所を認めつつ、短所や限界も指摘している。",
+            "verdict": "ĐÚNG",
+            "reason": "Đúng với CẢ HAI tác giả: A nêu lợi điểm của việc hướng tới sự hoàn hảo (đoạn 1, 3) rồi chỉ ra điểm yếu (đoạn 2); B nêu giá trị của việc cắt ngang ở mức vừa phải (đoạn 5, 7) rồi chỉ ra điểm yếu (đoạn 6). Cả hai bài đều theo cùng cấu trúc khen — chê — kết luận."
+          },
+          {
+            "text": "両者とも、ほどほどで切り上げることを勧めている。",
+            "verdict": "SAI",
+            "reason": "'Cắt ngang ở mức vừa phải' chỉ là chủ đề của bài B; tác giả A không hề khuyên cắt ngang ở mức vừa phải, mà cảnh báo một khi hạ tiêu chuẩn thì làm ẩu thành chuyện đương nhiên (đoạn 3 câu 2) và hướng dẫn dốc hết sức tốt nhất trong cân bằng với thời hạn (đoạn 4 câu 3). Gán ý kiến của một bên cho cả hai. Bẫy đánh tráo bài văn."
+          }
+        ]
+      }
+    ],
+    "vocab": [
+      {
+        "word": "{完璧|かんぺき}",
+        "reading": "かんぺき",
+        "hanviet": "Hoàn Bích",
+        "vi": "hoàn hảo, không tì vết (hướng tới sự hoàn hảo: 完璧を目指す)"
+      },
+      {
+        "word": "{細部|さいぶ}",
+        "reading": "さいぶ",
+        "hanviet": "Tế Bộ",
+        "vi": "chi tiết nhỏ (để mắt tới từng chi tiết: 細部まで目を配る)"
+      },
+      {
+        "word": "{見落|みお}とし",
+        "reading": "みおとし",
+        "hanviet": "Kiến Lạc",
+        "vi": "sự sơ suất, bỏ sót khi kiểm tra (thất bại do sơ suất: 見落としによる失敗)"
+      },
+      {
+        "word": "{手抜|てぬ}き",
+        "reading": "てぬき",
+        "hanviet": "Thủ Bạt",
+        "vi": "làm ẩu, cắt xén công đoạn (làm ẩu trở thành thói quen: 手抜きが習慣になる)"
+      },
+      {
+        "word": "{完成|かんせい}{度|ど}",
+        "reading": "かんせいど",
+        "hanviet": "Hoàn Thành Độ",
+        "vi": "độ hoàn thiện (thành quả có độ hoàn thiện cao: 完成度の高い成果)"
+      },
+      {
+        "word": "{掲|かか}げる",
+        "reading": "かかげる",
+        "hanviet": "Yết",
+        "vi": "đặt ra, nêu cao (đặt mục tiêu cao: 高い目標を掲げる)"
+      },
+      {
+        "word": "ささい",
+        "reading": "ささい",
+        "hanviet": "—",
+        "vi": "nhỏ nhặt, vụn vặt (khuyết điểm nhỏ nhặt: ささいな欠点)"
+      },
+      {
+        "word": "{締|し}め{切|めき}り",
+        "reading": "しめきり",
+        "hanviet": "Đệ Thiết",
+        "vi": "hạn chót, deadline (không giữ nổi hạn chót: 締め切りを守れない)"
+      },
+      {
+        "word": "{押|お}しつける",
+        "reading": "おしつける",
+        "hanviet": "Áp Phó",
+        "vi": "áp đặt (áp đặt tiêu chuẩn của mình lên xung quanh: 基準を押しつける)"
+      },
+      {
+        "word": "{妥協|だきょう}",
+        "reading": "だきょう",
+        "hanviet": "Thỏa Hiệp",
+        "vi": "thỏa hiệp, nhượng bộ (thái độ không thỏa hiệp: 妥協しない姿勢)"
+      },
+      {
+        "word": "{釣|つ}り{合|りあ}い",
+        "reading": "つりあい",
+        "hanviet": "Điếu Hợp",
+        "vi": "sự cân bằng (cân bằng giữa thời gian và chất lượng: 時間と質の釣り合い)"
+      },
+      {
+        "word": "{余力|よりょく}",
+        "reading": "よりょく",
+        "hanviet": "Dư Lực",
+        "vi": "sức dư, phần sức còn lại (để lại sức dư: 余力を残しておく)"
+      },
+      {
+        "word": "{曖昧|あいまい}",
+        "reading": "あいまい",
+        "hanviet": "Ái Muội",
+        "vi": "mơ hồ, không rõ ràng (lý do mơ hồ: 理由が曖昧)"
+      },
+      {
+        "word": "{配分|はいぶん}",
+        "reading": "はいぶん",
+        "hanviet": "Phối Phân",
+        "vi": "sự phân bổ (phân bổ có giá trị nhất: 最も価値のある配分)"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "〜うえで",
+        "vi": "trong việc…, khi… (nêu phương diện: cũng là sức mạnh lớn trong việc giành lòng tin)",
+        "in_text": "完成度の高い成果は、周囲の信頼を得るうえでも大きな力になる。"
+      },
+      {
+        "pattern": "〜かねない",
+        "vi": "có thể… (kết quả xấu có khả năng xảy ra: có thể mất cả ý chí / mất lòng tin)",
+        "in_text": "また、理想と現実の差ばかりに目が向くと、できた部分への評価が下がり、意欲まで失われかねない。"
+      },
+      {
+        "pattern": "〜てはいけない",
+        "vi": "không được… (cấm đoán, khuyên không nên làm: chính sự hoàn hảo không được trở thành mục đích)",
+        "in_text": "ただし、完璧そのものが目的になってはいけない。"
+      },
+      {
+        "pattern": "〜わけではない",
+        "vi": "không phải cứ… là… (phủ định suy luận quá đà: không phải cứ bỏ dở giữa chừng mọi thứ là tốt)",
+        "in_text": "ただし、何でもかんでも途中で投げ出せばいいというわけではない。"
+      },
+      {
+        "pattern": "〜のではないだろうか",
+        "vi": "chẳng phải là… hay sao? (kêu gọi đồng tình, kết luận mềm ở cuối bài)",
+        "in_text": "大切なのは、どこで切り上げるのかを意識的に決め、その判断の理由を自分で説明できることではないだろうか。"
+      }
+    ],
+    "compare": [
+      {
+        "pattern": "Nhóm kết quả xấu / mức độ: 〜かねない / 〜てしまう / 〜ばかりに",
+        "rows": [
+          {
+            "form": "〜かねない",
+            "join": "Vます + かねない",
+            "vi": "có thể… (kết quả xấu)",
+            "diff": "Chỉ KHẢ NĂNG xảy ra một kết quả XẤU trong tương lai, mang sắc thái cảnh báo: việc chưa xảy ra nhưng rất có thể xảy ra nếu cứ tiếp tục. Trong bài này: 意欲まで失われかねない — có thể mất cả ý chí; 信頼を失うことにもなりかねない — có thể mất lòng tin. Khác với 〜てしまう (kết quả đáng tiếc ĐÃ/CHẮC CHẮN xảy ra), 〜かねない chỉ dừng ở mức 'có nguy cơ'.",
+            "example_ja": "また、{周囲|しゅうい}が{求|もと}める{水準|すいじゅん}を{下回|したまわ}れば、{信頼|しんらい}を{失|うしな}うことにもなりかねない。",
+            "example_vi": "Ngoài ra, nếu không đạt mức mà những người xung quanh yêu cầu, có thể ta sẽ mất lòng tin."
+          },
+          {
+            "form": "〜てしまう",
+            "join": "Vて + しまう",
+            "vi": "…mất / (đáng tiếc) xảy ra…",
+            "diff": "Diễn tả kết quả KHÔNG MONG MUỐN, ngoài ý muốn, thường mang sắc thái tiếc nuối: việc xảy ra rồi không lấy lại được. Khác với 〜かねない (chỉ khả năng), 〜てしまう khẳng định hậu quả đáng tiếc sẽ/đã thành hiện thực.",
+            "example_ja": "しかし、ほどほどを{言|い}い{訳|いわけ}にすれば、{手抜|てぬ}きが{習慣|しゅうかん}になってしまう{危険|きけん}がある。",
+            "example_vi": "Tuy nhiên, nếu lấy 'vừa phải' làm lời bào chữa, sẽ có nguy cơ làm ẩu trở thành thói quen."
+          },
+          {
+            "form": "〜ばかりに",
+            "join": "Vる・Aい・Nだ + ばかりに",
+            "vi": "chỉ vì… mà…",
+            "diff": "Chỉ NGUYÊN NHÂN duy nhất dẫn tới kết quả xấu, mang sắc thái tiếc nuối 'chỉ vì một điều đó thôi mà ra nông nỗi này'. Trong bài này: 理想と現実の差ばかりに目が向くと — CHỈ nhìn vào khoảng cách giữa lý tưởng và thực tế nên đánh giá phần đã làm được hạ xuống. Khác với 〜かねない (khả năng kết quả xấu) và 〜てしまう (hậu quả đáng tiếc), 〜ばかりに nhấn mạnh NGUYÊN NHÂN một phía.",
+            "example_ja": "また、{理想|りそう}と{現実|げんじつ}の{差|さ}ばかりに{目|め}が{向|む}くと、できた{部分|ぶぶん}への{評価|ひょうか}が{下|さ}がり、{意欲|いよく}まで{失|うしな}われかねない。",
+            "example_vi": "Ngoài ra, nếu chỉ nhìn vào khoảng cách giữa lý tưởng và thực tế, đánh giá về phần đã làm được sẽ hạ xuống, và có thể mất cả ý chí."
+          }
+        ]
+      },
+      {
+        "pattern": "Nhóm phủ định / kết luận mềm: 〜てはいけない / 〜わけではない / 〜のではないだろうか",
+        "rows": [
+          {
+            "form": "〜てはいけない",
+            "join": "Vて + はいけない",
+            "vi": "không được…",
+            "diff": "CẤM ĐOÁN / khuyên mạnh là không nên làm: việc gì đó KHÔNG ĐƯỢC trở thành mục đích hay xảy ra. Sắc thái khẳng định mạnh nhất trong nhóm phủ định: tác giả A dùng để chặn ngay một cách hiểu sai — chính sự hoàn hảo không được trở thành mục đích.",
+            "example_ja": "ただし、{完璧|かんぺき}そのものが{目的|もくてき}になってはいけない。",
+            "example_vi": "Tuy nhiên, chính sự hoàn hảo không được trở thành mục đích."
+          },
+          {
+            "form": "〜わけではない",
+            "join": "Vる・Aい・Nだ + というわけではない",
+            "vi": "không phải cứ… là…",
+            "diff": "PHỦ ĐỊNH một suy luận quá đà: 'không phải cứ làm A là sẽ được B'. Mềm hơn 〜てはいけない (không cấm đoán, chỉ sửa lại cách hiểu): tác giả B dùng để chặn suy nghĩ 'cắt ngang ở mức vừa phải là tốt, vậy cứ bỏ dở giữa chừng mọi thứ' — KHÔNG PHẢI cứ bỏ dở giữa chừng mọi thứ là tốt.",
+            "example_ja": "ただし、{何|なん}でもかんでも{途中|とちゅう}で{投|な}げ{出|げだ}せばいいというわけではない。",
+            "example_vi": "Tuy nhiên, không phải cứ bỏ dở giữa chừng mọi thứ là tốt."
+          },
+          {
+            "form": "〜のではないだろうか",
+            "join": "Vる・Aい・Nだ + のではないだろうか",
+            "vi": "chẳng phải là… hay sao?",
+            "diff": "KẾT LUẬN MỀM, kêu gọi đồng tình: người viết đưa ra điều quan trọng nhất của mình nhưng giữ khoảng lùi, mời người đọc cùng suy ngẫm thay vì áp đặt. Khác với 〜てはいけない (cấm đoán) và 〜わけではない (phủ định suy luận), 〜のではないだろうか dùng để KẾT BÀI: cả hai tác giả đều dùng mẫu này ở câu cuối cùng của bài mình.",
+            "example_ja": "{大切|たいせつ}なのは、{何|なん}のために{質|しつ}を{高|たか}めるのかを{見失|みうしな}わず、{期限|きげん}との{釣|つ}り{合|りあ}いの{中|なか}で{最善|さいぜん}を{尽|つ}くすことではないだろうか。",
+            "example_vi": "Điều quan trọng chẳng phải là không đánh mất việc nâng chất lượng để làm gì, và dốc hết sức tốt nhất trong sự cân bằng với thời hạn hay sao?"
+          }
+        ]
+      }
+    ]
+  }
+}
