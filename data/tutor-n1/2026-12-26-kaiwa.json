@@ -1,0 +1,543 @@
+{
+  "lesson": 67,
+  "topic": "Ứng phó khi cụ có dấu hiệu sốt/cảm mùa đông ở day service — đón cụ buổi sáng thấy ho, mặt đỏ, đo thân nhiệt 37.8 độ, cho nghỉ phòng riêng đeo khẩu trang, báo 主任, liên lạc người nhà khuyên đi khám, không tự cho uống thuốc, vệ sinh tay/khử trùng, ghi chép khách quan và bàn giao",
+  "summary": "Bối cảnh: một buổi sáng mùa đông ở day service, không khí khô và lạnh, trong cơ sở đang chú ý phòng chống cảm cúm và các bệnh truyền nhiễm qua đường hô hấp. 高橋さん vừa đến nơi đã ho mấy tiếng, mặt hơi đỏ và nói cổ họng hơi đau. 拓海 không vội đưa cụ vào phòng sinh hoạt chung cùng mọi người, mà chào hỏi bình tĩnh, hỏi triệu chứng bằng câu ngắn, nhờ 莉子 mang khẩu trang và nhiệt kế, rồi đo thân nhiệt: 37.8 độ. Sau đó cụ được mời sang phòng riêng yên tĩnh để nghỉ, đeo khẩu trang vừa sức, uống nước từng ngụm nhỏ; nhân viên rửa tay, khử trùng nhiệt kế và những chỗ cụ đã chạm vào. 拓海 báo cáo 山田主任 bằng số liệu khách quan — mấy giờ đón cụ, ho và mặt đỏ ra sao, mấy giờ đo được bao nhiêu độ, cụ nói nguyên văn điều gì — rồi theo chỉ thị gọi điện cho người nhà: báo đúng tình trạng, hỏi buổi sáng ở nhà cụ thế nào, đã uống thuốc hạ sốt hay chưa, và khuyên đưa cụ đi khám, đồng thời nói rõ cơ sở không tự cho cụ uống thuốc. Cuối cùng, khi người nhà đến đón, 拓海 bàn giao ngắn gọn diễn biến, ghi chép khách quan vào hồ sơ và申し送り cho ca sau, đồng thời tiếp tục để ý các cụ khác trong phòng chung. Thanh điệu chuyển rõ theo đối tượng: kính ngữ mềm, câu ngắn, không làm cụ hoảng với 高橋さん; suồng sã, rút gọn với đồng nghiệp 莉子 khi chia nhau chuẩn bị phòng riêng và khử trùng; lịch sự, ngắn gọn, đầy đủ số liệu với 山田主任; cẩn trọng, khiêm nhường với ご家族 vì mình đang báo một tình trạng sức khỏe bất thường và nhờ phối hợp đưa cụ đi khám. Điểm khó của bài: vừa phòng lây nhiễm cho cả phòng chung, vừa không làm cụ cảm thấy mình bị cách ly hay bị kỳ thị vì bị sốt; vừa hành động nhanh, vừa không tự chẩn đoán bệnh và không tự cho uống thuốc ngoài phạm vi của nhân viên kaigo.",
+  "scenes": [
+    {
+      "title": "Hội thoại 1（buổi sáng đón cụ: ho, mặt đỏ — đo thân nhiệt 37.8 độ, mời sang phòng riêng nghỉ）",
+      "stage": "（Khoảng chín giờ sáng mùa đông ở day service. 高橋さん vừa bước vào đã ho mấy tiếng, mặt hơi đỏ. 拓海 chào cụ, hỏi triệu chứng, nhờ 莉子 mang khẩu trang và nhiệt kế, đo thân nhiệt rồi mời cụ sang phòng riêng yên tĩnh để nghỉ, tránh vào phòng sinh hoạt chung.）",
+      "lines": [
+        {
+          "speaker": "拓海",
+          "ja": "{高橋|たかはし}さん、おはようございます。{今日|きょう}は{寒|さむ}いですね。……あれ、{咳|せき}が{出|で}ていますね。{大丈夫|だいじょうぶ}ですか。",
+          "vi": "Bác Takahashi, cháu chào bác buổi sáng ạ. Hôm nay lạnh bác nhỉ. ……Ơ, bác đang ho kìa ạ. Bác có sao không ạ?"
+        },
+        {
+          "speaker": "高橋さん",
+          "ja": "おはよう。うん、{朝|あさ}から、のどが{少|すこ}し{痛|いた}くてね。",
+          "vi": "Chào cháu. Ừ, từ sáng cổ họng bác hơi đau."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "そうですか。お{顔|かお}も、{少|すこ}し{赤|あか}いですね。{寒気|かんき}や、だるさはありますか。",
+          "vi": "Vậy ạ. Mặt bác cũng hơi đỏ ạ. Bác có thấy ớn lạnh hay mệt mỏi không ạ?"
+        },
+        {
+          "speaker": "高橋さん",
+          "ja": "{少|すこ}し、だるいかな。{熱|ねつ}は、{測|はか}ってないんだよ。",
+          "vi": "Hơi mệt một chút thì phải. Nhiệt độ thì bác chưa đo."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "{拓海|たくみ}くん、マスクと{体温|たいおん}{計|けい}、{持|も}ってきたよ。{高橋|たかはし}さん、{熱|ねつ}っぽいかもね。",
+          "vi": "Takumi này, tớ mang khẩu trang và nhiệt kế đến rồi. Bác Takahashi có vẻ hơi sốt thì phải nhỉ."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "ありがとう。{高橋|たかはし}さん、{体温|たいおん}を{測|はか}らせてくださいね。……{三十|さんじゅう}{七|なな}{度|ど}{八|はち}{分|ぷん}ですね。{少|すこ}し、{熱|ねつ}がありますね。",
+          "vi": "Cảm ơn cậu. Bác Takahashi, bác cho cháu đo thân nhiệt nhé. ……Ba mươi bảy độ tám ạ. Bác hơi sốt rồi ạ."
+        },
+        {
+          "speaker": "高橋さん",
+          "ja": "あら、そんなにあるの。{家|いえ}では、{平気|へいき}だったんだけどね。",
+          "vi": "Ôi, sốt đến vậy cơ à. Ở nhà bác vẫn bình thường mà."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "ご{心配|しんぱい}ですよね。{今日|きょう}は、{別|べつ}のお{部屋|へや}で、ゆっくり{休|やす}みましょうか。マスクも、つけていただけますか。",
+          "vi": "Bác lo lắng cũng phải ạ. Hôm nay mình sang phòng riêng nghỉ ngơi thong thả nhé bác. Bác đeo khẩu trang giúp cháu được không ạ?"
+        },
+        {
+          "speaker": "高橋さん",
+          "ja": "うん、つけるよ。……でも、マスク、{少|すこ}し{苦|くる}しいなあ。",
+          "vi": "Ừ, bác đeo. ……Nhưng khẩu trang hơi khó thở một chút."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "{無理|むり}しないでくださいね。{鼻|はな}のところを、{少|すこ}しゆるめましょうか。お{水|みず}も、{少|すこ}しずつ{飲|の}んでくださいね。",
+          "vi": "Bác đừng cố quá nhé. Mình nới lỏng chỗ mũi một chút nhé bác. Nước bác cũng uống từng ngụm nhỏ nhé ạ."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "{別室|べっしつ}、{準備|じゅんび}できたよ。{換気|かんき}もしてあるし、{毛布|もうふ}も{置|お}いといた。",
+          "vi": "Phòng riêng chuẩn bị xong rồi. Tớ thông gió rồi, chăn cũng để sẵn rồi."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "ありがとう。{高橋|たかはし}さん、ゆっくり{歩|ある}きましょう。{手|て}すりにつかまってくださいね。{主任|しゅにん}とご{家族|かぞく}にも、すぐ{連絡|れんらく}しますね。",
+          "vi": "Cảm ơn cậu. Bác Takahashi, mình đi chậm rãi nhé bác. Bác vịn tay vịn nhé ạ. Cháu cũng sẽ liên lạc ngay với sếp và người nhà của bác ạ."
+        }
+      ]
+    },
+    {
+      "title": "Hội thoại 2（báo cáo 主任, liên lạc người nhà, khuyên đi khám, không tự cho uống thuốc）",
+      "stage": "（高橋さん đã nghỉ ở phòng riêng, đeo khẩu trang và uống nước. 拓海 báo cáo ngắn gọn cho 山田主任 bằng số liệu khách quan, nhận chỉ thị gọi điện cho người nhà, rồi liên lạc: báo đúng giờ đo và số đo, hỏi tình trạng buổi sáng ở nhà, xác nhận cụ chưa uống thuốc hạ sốt và khuyên đưa cụ đi khám.）",
+      "lines": [
+        {
+          "speaker": "拓海",
+          "ja": "{山田|やまだ}{主任|しゅにん}、すみません。{高橋|たかはし}さん、{九|く}{時|じ}{五|ご}{分|ぷん}の{来所|らいしょ}{時|じ}から{咳|せき}があって、お{顔|かお}も{赤|あか}く、{九|く}{時|じ}{十|じゅう}{二|に}{分|ぷん}に{測|はか}ったら{三十|さんじゅう}{七|なな}{度|ど}{八|はち}{分|ぷん}でした。",
+          "vi": "Sếp Yamada, em xin lỗi ạ. Bác Takahashi từ lúc đến nơi chín giờ năm phút đã ho, mặt cũng đỏ, chín giờ mười hai phút đo thì ba mươi bảy độ tám ạ."
+        },
+        {
+          "speaker": "山田主任",
+          "ja": "{分|わ}かりました。{今|いま}はどこで{休|やす}んでいますか。ほかの{症状|しょうじょう}はどうですか。",
+          "vi": "Tôi hiểu rồi. Bây giờ bác nghỉ ở đâu? Các triệu chứng khác thế nào?"
+        },
+        {
+          "speaker": "拓海",
+          "ja": "{別室|べっしつ}でマスクをつけて{休|やす}んでいます。「のどが{少|すこ}し{痛|いた}い」「{少|すこ}しだるい」とおっしゃっていて、{水分|すいぶん}は{少|すこ}し{飲|の}めました。",
+          "vi": "Bác đang đeo khẩu trang nghỉ ở phòng riêng ạ. Bác nói “cổ họng hơi đau”, “hơi mệt một chút”, nước thì bác uống được một ít ạ."
+        },
+        {
+          "speaker": "山田主任",
+          "ja": "では、ご{家族|かぞく}に{連絡|れんらく}して、{受診|じゅしん}をおすすめしてください。こちらでは、お{薬|くすり}は{出|だ}せませんので、そのことも{伝|つた}えてくださいね。",
+          "vi": "Vậy cậu liên lạc với người nhà và khuyên đưa bác đi khám nhé. Ở đây mình không cho thuốc được, cậu truyền đạt cả việc đó nhé."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "{承知|しょうち}しました。すぐ{連絡|れんらく}します。",
+          "vi": "Em rõ rồi ạ. Em liên lạc ngay ạ."
+        },
+        {
+          "speaker": "ご家族",
+          "ja": "はい、{高橋|たかはし}です。いつもお{世話|せわ}になっております。どうしましたか。",
+          "vi": "Vâng, tôi là Takahashi đây ạ. Cảm ơn anh luôn chăm sóc bác ạ. Có chuyện gì vậy ạ?"
+        },
+        {
+          "speaker": "拓海",
+          "ja": "こちらこそ、お{世話|せわ}になっております。デイサービスの{拓海|たくみ}です。{高橋|たかはし}さん、{今朝|けさ}{九|く}{時|じ}{十二分|じゅうにぶん}に{体温|たいおん}を{測|はか}ったところ、{三十|さんじゅう}{七|なな}{度|ど}{八|はち}{分|ぷん}ありました。{咳|せき}も{出|で}ていて、「のどが{少|すこ}し{痛|いた}い」とおっしゃっています。",
+          "vi": "Cháu mới là người được anh/chị giúp đỡ ạ. Cháu là Takumi ở day service ạ. Bác Takahashi sáng nay chín giờ mười hai phút đo thân nhiệt thì ba mươi bảy độ tám ạ. Bác cũng đang ho và nói “cổ họng hơi đau” ạ."
+        },
+        {
+          "speaker": "ご家族",
+          "ja": "あら、そうですか。{朝|あさ}、{少|すこ}し{咳|せき}をしていましたが、{熱|ねつ}は{測|はか}っていなかったんです。",
+          "vi": "Ôi, vậy ạ. Buổi sáng bác hơi ho nhưng tôi chưa đo nhiệt độ ạ."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "そうでしたか。{今|いま}は{別|べつ}のお{部屋|へや}で、マスクをつけて{休|やす}んでいただいています。{念|ねん}のため、{今日|きょう}は{受診|じゅしん}をおすすめします。お{迎|むか}えは、{可能|かのう}でしょうか。",
+          "vi": "Vậy ạ. Bây giờ bác đang đeo khẩu trang nghỉ ở phòng riêng ạ. Để cho chắc chắn, cháu khuyên hôm nay nên đưa bác đi khám ạ. Anh/chị đến đón bác được không ạ?"
+        },
+        {
+          "speaker": "ご家族",
+          "ja": "{分|わ}かりました。{三十|さんじゅう}{分|ぷん}ほどで{迎|むか}えに{行|い}きます。かかりつけの{病院|びょういん}にも、{電話|でんわ}しておきますね。",
+          "vi": "Tôi hiểu rồi ạ. Khoảng ba mươi phút nữa tôi đến đón ạ. Tôi cũng sẽ gọi điện cho bệnh viện quen của bác ạ."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "ありがとうございます。あと、{今朝|けさ}、{解熱|げねつ}{剤|ざい}などのお{薬|くすり}は{飲|の}まれましたか。こちらでは、お{薬|くすり}をお{出|だ}しできないので、{受診|じゅしん}のときに{先生|せんせい}へお{伝|つた}えいただけると{助|たす}かります。",
+          "vi": "Cháu cảm ơn anh/chị ạ. Với lại, sáng nay bác có uống thuốc hạ sốt hay thuốc gì không ạ? Ở đây cháu không cho thuốc được, nên khi đi khám anh/chị truyền đạt lại với bác sĩ giúp cháu thì tốt ạ."
+        },
+        {
+          "speaker": "ご家族",
+          "ja": "{今朝|けさ}は、{薬|くすり}は{飲|の}んでいません。{病院|びょういん}で、そのことも{伝|つた}えますね。{迎|むか}えに{行|い}くまで、よろしくお{願|ねが}いします。",
+          "vi": "Sáng nay bác chưa uống thuốc ạ. Ở bệnh viện tôi sẽ truyền đạt cả việc đó ạ. Đến lúc tôi đến đón, mong anh trông nom bác giúp ạ."
+        }
+      ]
+    },
+    {
+      "title": "Hội thoại 3（vệ sinh tay, khử trùng, ghi chép khách quan và bàn giao khi người nhà đến đón）",
+      "stage": "（Trong lúc chờ người nhà đến đón, 拓海 và 莉子 rửa tay, khử trùng nhiệt kế, tay nắm cửa và chỗ cụ đã chạm vào, đo lại thân nhiệt, ghi chép khách quan diễn biến buổi sáng. Khi người nhà đến, 拓海 bàn giao ngắn gọn và tiễn cụ, rồi 山田主任 xác nhận hồ sơ và nhắc để ý các cụ khác.）",
+      "lines": [
+        {
+          "speaker": "莉子",
+          "ja": "{拓海|たくみ}くん、{体温|たいおん}{計|けい}、{消毒|しょうどく}しといたよ。ドアノブと{手|て}すりも、{拭|ふ}いとくね。",
+          "vi": "Takumi này, nhiệt kế tớ khử trùng rồi. Tay nắm cửa và tay vịn tớ cũng lau luôn nhé."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "ありがとう。{俺|おれ}も、{手洗|てあら}いと{消毒|しょうどく}、もう{一|いち}{回|かい}しとくね。{高橋|たかはし}さんの{様子|ようす}、{九|く}{時|じ}{四十|よんじっ}{分|ぷん}にもう{一|いち}{回|かい}{測|はか}ろうか。",
+          "vi": "Cảm ơn cậu. Tớ cũng rửa tay và khử trùng lại một lần nữa nhé. Tình trạng bác Takahashi, chín giờ bốn mươi mình đo lại một lần nữa nhé?"
+        },
+        {
+          "speaker": "莉子",
+          "ja": "うん。{記録|きろく}、どう{書|か}く？{来所|らいしょ}{九|く}{時|じ}{五|ご}{分|ぷん}、{咳|せき}と{顔|かお}の{赤|あか}み、{九|く}{時|じ}{十二分|じゅうにぶん}に{三十|さんじゅう}{七|なな}{度|ど}{八|はち}{分|ぷん}、でいい？",
+          "vi": "Ừ. Ghi hồ sơ thế nào đây? Đến nơi chín giờ năm phút, ho và mặt đỏ, chín giờ mười hai phút ba mươi bảy độ tám, vậy được không?"
+        },
+        {
+          "speaker": "拓海",
+          "ja": "うん。それと、「のどが{少|すこ}し{痛|いた}い」「{少|すこ}しだるい」って、{本人|ほんにん}の{言葉|ことば}もそのまま{書|か}いとくね。{別室|べっしつ}で{休|やす}んだことと、ご{家族|かぞく}に{連絡|れんらく}した{時間|じかん}も。",
+          "vi": "Ừ. Với cả ghi nguyên văn lời bác nói “cổ họng hơi đau”, “hơi mệt một chút” nữa nhé. Cả việc bác nghỉ ở phòng riêng và giờ đã liên lạc với người nhà nữa."
+        },
+        {
+          "speaker": "高橋さん",
+          "ja": "{拓海|たくみ}さん、{少|すこ}し{楽|らく}になったよ。お{水|みず}、ありがとうね。",
+          "vi": "Takumi này, bác đỡ hơn một chút rồi. Cảm ơn cháu về nước nhé."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "よかったです。{高橋|たかはし}さん、もう{一|いち}{度|ど}、{体温|たいおん}を{測|はか}らせてくださいね。……{三十|さんじゅう}{七|なな}{度|ど}{七|しち}{分|ぷん}ですね。ご{家族|かぞく}が、もうすぐ{来|き}ますよ。",
+          "vi": "Tốt quá ạ. Bác Takahashi, bác cho cháu đo thân nhiệt một lần nữa nhé. ……Ba mươi bảy độ bảy ạ. Người nhà của bác sắp đến rồi ạ."
+        },
+        {
+          "speaker": "ご家族",
+          "ja": "お{待|ま}たせしました。{病院|びょういん}は{十|じゅう}{時|じ}{半|はん}に{予約|よやく}できました。{今日|きょう}は、ありがとうございました。",
+          "vi": "Xin lỗi đã để anh chờ ạ. Bệnh viện tôi đã đặt hẹn được lúc mười giờ rưỡi ạ. Hôm nay cảm ơn anh nhiều ạ."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "とんでもございません。{九|く}{時|じ}{十二分|じゅうにぶん}に{三十|さんじゅう}{七|なな}{度|ど}{八|はち}{分|ぷん}、{九|く}{時|じ}{四十|よんじっ}{分|ぷん}に{三十|さんじゅう}{七|なな}{度|ど}{七|しち}{分|ぷん}でした。{咳|せき}とのどの{痛|いた}みがあって、{別室|べっしつ}で{休|やす}んでいただきました。こちらでは、お{薬|くすり}はお{出|だ}ししていません。",
+          "vi": "Không có gì đâu ạ. Chín giờ mười hai phút ba mươi bảy độ tám, chín giờ bốn mươi ba mươi bảy độ bảy ạ. Bác ho và đau họng, cháu đã để bác nghỉ ở phòng riêng ạ. Ở đây cháu không cho bác uống thuốc ạ."
+        },
+        {
+          "speaker": "ご家族",
+          "ja": "{分|わ}かりました。{病院|びょういん}で、そのまま{伝|つた}えます。{受診|じゅしん}の{結果|けっか}も、また{連絡|れんらく}しますね。",
+          "vi": "Tôi hiểu rồi ạ. Ở bệnh viện tôi sẽ truyền đạt nguyên như vậy ạ. Kết quả khám tôi cũng sẽ liên lạc lại ạ."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "ありがとうございます。{高橋|たかはし}さん、お{大事|だいじ}にしてくださいね。ゆっくり{歩|ある}きましょう。",
+          "vi": "Cháu cảm ơn anh/chị ạ. Bác Takahashi, bác giữ gìn sức khỏe nhé ạ. Mình đi chậm rãi nhé bác."
+        },
+        {
+          "speaker": "高橋さん",
+          "ja": "うん、ありがとう。{迷惑|めいわく}かけちゃったね。",
+          "vi": "Ừ, cảm ơn cháu. Bác làm phiền mọi người rồi."
+        },
+        {
+          "speaker": "山田主任",
+          "ja": "{拓海|たくみ}くん、{記録|きろく}、{確認|かくにん}しておきますね。{別室|べっしつ}の{消毒|しょうどく}と、ほかの{方々|かたがた}の{様子|ようす}も、{今日|きょう}はよく{見|み}ておいてください。",
+          "vi": "Takumi này, hồ sơ sếp sẽ kiểm tra lại nhé. Khử trùng phòng riêng và tình trạng của các bác khác, hôm nay cậu cũng để ý kỹ giúp nhé."
+        }
+      ]
+    }
+  ],
+  "textbook_vs_real": [
+    {
+      "textbook": "熱がありますね。帰ってください。",
+      "real": "三十七度八分ですね。少し、熱がありますね。今日は、別のお部屋で、ゆっくり休みましょうか。",
+      "why": "Sách giáo khoa nói thẳng “bác sốt rồi, về đi” — cụ nghe như bị đuổi về và bị kỳ thị vì bệnh, dễ hoảng hoặc giấu triệu chứng lần sau. Nói thật trong kaigo thì báo số đo cụ thể, nói nhẹ “少し熱がありますね”, rồi mời cụ sang phòng riêng nghỉ trong lúc liên lạc người nhà. Phòng lây nhiễm được mà cụ vẫn thấy mình được chăm sóc, không bị cách ly như người có lỗi."
+    },
+    {
+      "textbook": "風邪ですね。薬を飲んでください。",
+      "real": "念のため、今日は受診をおすすめします。こちらでは、お薬をお出しできないので、受診のときに先生へお伝えいただけると助かります。",
+      "why": "Sách giáo khoa tự chẩn đoán “cảm rồi” và bảo uống thuốc — nhân viên kaigo không có quyền chẩn đoán bệnh, cũng không tự cho cụ uống thuốc hạ sốt hay thuốc cảm khi chưa có chỉ định của bác sĩ và sự đồng ý, hướng dẫn của người nhà. Nói thật thì chỉ mô tả triệu chứng và số đo, khuyên đi khám, và nói rõ cơ sở không cho thuốc được để người nhà truyền đạt với bác sĩ khi khám."
+    },
+    {
+      "textbook": "家族に電話します。",
+      "real": "今朝九時十二分に体温を測ったところ、三十七度八分ありました。咳も出ていて、「のどが少し痛い」とおっしゃっています。",
+      "why": "Sách giáo khoa nói chung chung là gọi điện cho gia đình. Gọi thật thì phải báo giờ đo, số đo, triệu chứng quan sát được và lời cụ nói nguyên văn, hỏi buổi sáng ở nhà cụ thế nào, đã uống thuốc chưa, và đề nghị cụ thể việc đến đón, đi khám. Người nhà nghe xong mới quyết định được ngay và truyền đạt lại đúng cho bác sĩ."
+    },
+    {
+      "textbook": "マスクをつけてください。",
+      "real": "マスクも、つけていただけますか。……無理しないでくださいね。鼻のところを、少しゆるめましょうか。",
+      "why": "Sách giáo khoa ra lệnh đeo khẩu trang. Với cụ đang sốt, ho và khó thở, khẩu trang chặt làm cụ càng mệt và muốn tháo ra. Nói thật thì nhờ cụ đeo bằng kính ngữ mềm, hỏi cảm giác của cụ, nới lỏng chỗ mũi và cho cụ nghỉ ở phòng riêng thông gió. Phòng lây nhiễm phải đi cùng sự dễ chịu và an toàn hô hấp của cụ; nếu cụ khó thở rõ, báo ngay 主任 và nhân viên y tế thay vì ép đeo."
+    },
+    {
+      "textbook": "今日は熱がありました。",
+      "real": "来所九時五分、咳と顔の赤み。九時十二分に三十七度八分、「のどが少し痛い」「少しだるい」。別室で休み、ご家族に連絡。",
+      "why": "Sách giáo khoa ghi chép chung chung “hôm nay cụ sốt”. Ghi chép thật trong kaigo cần khách quan và có mốc thời gian: mấy giờ đến, quan sát thấy gì, mấy giờ đo được bao nhiêu độ, cụ nói nguyên văn điều gì, đã cho nghỉ ở đâu, liên lạc người nhà lúc nào, đo lại ra sao, có cho thuốc hay không. Không có số liệu và mốc thời gian thì bác sĩ, người nhà và ca sau không theo dõi được diễn biến, và cơ sở cũng không truy được nguy cơ lây nhiễm trong phòng chung."
+    }
+  ],
+  "spoken_dict": [
+    {
+      "form": "〜かも / 〜かもね",
+      "in_lesson": "高橋さん、熱っぽいかもね",
+      "original": "〜かもしれません",
+      "vi": "Có vẻ… / chắc là… thì phải — suy đoán nhẹ nhàng, chưa khẳng định, thường dùng giữa đồng nghiệp.",
+      "use": "Dùng khi đồng nghiệp nhận xét ban đầu trước khi đo (熱っぽいかもね) — đây mới là cảm nhận, phải đo thân nhiệt và quan sát triệu chứng rồi mới báo cáo bằng số liệu khách quan cho 主任 và người nhà.",
+      "avoid": "Tránh báo cáo với 主任 và người nhà bằng suy đoán “熱っぽいかも” — khi đó phải nói giờ đo và số đo cụ thể: 九時十二分に三十七度八分でした."
+    },
+    {
+      "form": "〜とく / 〜ておく",
+      "in_lesson": "消毒しといたよ / 拭いとくね / 書いとくね",
+      "original": "〜ておく",
+      "vi": "Làm sẵn, làm trước — rút gọn của ておく thành とく trong văn nói thân mật.",
+      "use": "Dùng giữa đồng nghiệp khi chia việc khử trùng nhiệt kế, lau tay nắm cửa, ghi hồ sơ (消毒しといたよ、書いとくね) — nhanh, gọn và đảm bảo không bỏ sót bước vệ sinh sau khi tiếp xúc với cụ đang sốt.",
+      "avoid": "Tránh dùng với 高橋さん, 主任 và người nhà — với họ phải dùng dạng đầy đủ 〜ておきます."
+    },
+    {
+      "form": "〜ちゃった / 〜ちゃう",
+      "in_lesson": "迷惑かけちゃったね",
+      "original": "〜てしまった",
+      "vi": "Lỡ… mất rồi — rút gọn của てしまった, thể hiện sự ngại ngùng, áy náy nhẹ nhàng.",
+      "use": "Nghe cụ nói 迷惑かけちゃったね thì hiểu cụ đang ngại vì làm phiền mọi người khi bị sốt. Nhân viên đáp lại mềm mại, trấn an cụ rằng nghỉ ngơi và đi khám là việc cần thiết, không phải lỗi của cụ.",
+      "avoid": "Tránh dùng trong hồ sơ và báo cáo — khi đó ghi khách quan giờ giấc, số đo và triệu chứng, không ghi cảm xúc áy náy của cụ như một sự kiện y tế."
+    },
+    {
+      "form": "〜んですけど / 〜んだけど",
+      "in_lesson": "家では、平気だったんだけどね",
+      "original": "〜のですが / 〜のだけれど",
+      "vi": "…mà / …thế mà — nêu tình trạng trái với mong đợi, kèm chút ngạc nhiên hoặc lo lắng.",
+      "use": "Cụ nói ở nhà vẫn bình thường mà đến nơi lại sốt — thông tin này giúp nhân viên hỏi tiếp buổi sáng ở nhà cụ có ho, có đo nhiệt độ, có uống thuốc hay không, thay vì chỉ dựa vào số đo tại cơ sở.",
+      "avoid": "Tránh đáp lại kiểu trách móc “家で測らなかったんですか” — hỏi nhẹ nhàng để lấy thông tin, không làm cụ và người nhà thấy bị phê bình."
+    },
+    {
+      "form": "〜ていただけますか / 〜てくださいね",
+      "in_lesson": "マスクも、つけていただけますか / 体温を測らせてくださいね",
+      "original": "〜ていただけますか (nhờ vả lịch sự)",
+      "vi": "Bác… giúp cháu được không ạ / bác cho cháu… nhé — nhờ vả và xin phép bằng kính ngữ mềm, câu ngắn.",
+      "use": "Dùng khi đo thân nhiệt, mời cụ đeo khẩu trang, sang phòng riêng nghỉ — những việc dễ làm cụ thấy bị ép buộc nếu nói như mệnh lệnh. Kính ngữ mềm kèm lý do ngắn giúp cụ hợp tác mà không hoảng.",
+      "avoid": "Tránh ra lệnh cộc lốc “マスクつけて” với cụ — nhân viên giữ kính ngữ lịch sự với cụ trong mọi tình huống, kể cả khi cần phòng lây nhiễm gấp."
+    },
+    {
+      "form": "〜っぽい",
+      "in_lesson": "熱っぽいかもね",
+      "original": "〜の感じがする",
+      "vi": "Có vẻ sốt, người hâm hấp — cảm giác cơ thể hơi sốt, chưa phải số đo chính thức.",
+      "use": "Nghe đồng nghiệp hoặc cụ nói 熱っぽい thì hiểu đây là cảm nhận ban đầu, cần đo thân nhiệt ngay và hỏi thêm triệu chứng như ho, đau họng, ớn lạnh, mệt mỏi trước khi báo cáo.",
+      "avoid": "Tránh kết luận bệnh từ cảm giác 熱っぽい — không tự nói cụ bị cảm, cúm hay bệnh truyền nhiễm cụ thể nào; chỉ báo số đo và triệu chứng, việc chẩn đoán là của bác sĩ."
+    },
+    {
+      "form": "〜ないように / 〜ないでくださいね",
+      "in_lesson": "無理しないでくださいね",
+      "original": "〜ないでください",
+      "vi": "Bác đừng cố quá nhé — khuyên cụ tránh gắng sức, giọng mềm mại kèm ね ở cuối câu.",
+      "use": "Dùng khi cụ đeo khẩu trang thấy khó thở, khi cụ đứng dậy đi sang phòng riêng, hoặc khi cụ ngại làm phiền mà cố tham gia sinh hoạt chung dù đang sốt. Câu ngắn, mềm, kèm hành động hỗ trợ cụ thể như nới khẩu trang, vịn tay vịn, uống nước.",
+      "avoid": "Tránh cấm đoán cứng nhắc “動かないでください” — cụ đang sốt vẫn cần đi vệ sinh, uống nước và thay đổi tư thế, nhân viên hỗ trợ cụ làm những việc ấy an toàn thay vì cấm hẳn."
+    }
+  ],
+  "common_phrases": [
+    {
+      "expr": "{体温|たいおん}を{測|はか}らせてください",
+      "reading": "たいおんをはからせてください",
+      "vi": "Bác cho cháu đo thân nhiệt nhé — xin phép đo bằng kính ngữ mềm trước khi chạm vào cụ.",
+      "example_ja": "{高橋|たかはし}さん、{体温|たいおん}を{測|はか}らせてくださいね。……{三十|さんじゅう}{七|なな}{度|ど}{八|はち}{分|ぷん}ですね。",
+      "example_vi": "Bác Takahashi, bác cho cháu đo thân nhiệt nhé. ……Ba mươi bảy độ tám ạ."
+    },
+    {
+      "expr": "{別|べつ}のお{部屋|へや}でゆっくり{休|やす}みましょう",
+      "reading": "べつのおへやでゆっくりやすみましょう",
+      "vi": "Mình sang phòng riêng nghỉ ngơi thong thả nhé — mời cụ tách khỏi phòng chung mà không làm cụ thấy bị cách ly.",
+      "example_ja": "{今日|きょう}は、{別|べつ}のお{部屋|へや}で、ゆっくり{休|やす}みましょうか。",
+      "example_vi": "Hôm nay mình sang phòng riêng nghỉ ngơi thong thả nhé bác?"
+    },
+    {
+      "expr": "マスクをつけていただけますか",
+      "reading": "マスクをつけていただけますか",
+      "vi": "Bác đeo khẩu trang giúp cháu được không ạ — nhờ cụ đeo khẩu trang phòng lây nhiễm bằng kính ngữ mềm.",
+      "example_ja": "マスクも、つけていただけますか。{無理|むり}しないでくださいね。",
+      "example_vi": "Bác đeo khẩu trang giúp cháu được không ạ? Bác đừng cố quá nhé."
+    },
+    {
+      "expr": "{三十|さんじゅう}{七|なな}{度|ど}{八|はち}{分|ぷん}あります",
+      "reading": "さんじゅうななどはちぶあります",
+      "vi": "Ba mươi bảy độ tám ạ — báo số đo thân nhiệt cụ thể, khách quan cho 主任 và người nhà.",
+      "example_ja": "{今朝|けさ}{九|く}{時|じ}{十二分|じゅうにぶん}に{体温|たいおん}を{測|はか}ったところ、{三十|さんじゅう}{七|なな}{度|ど}{八|はち}{分|ぷん}ありました。",
+      "example_vi": "Sáng nay chín giờ mười hai phút đo thân nhiệt thì ba mươi bảy độ tám ạ."
+    },
+    {
+      "expr": "{受診|じゅしん}をおすすめします",
+      "reading": "じゅしんをおすすめします",
+      "vi": "Cháu khuyên nên đưa bác đi khám ạ — khuyên đi khám mà không tự chẩn đoán bệnh hay tự cho thuốc.",
+      "example_ja": "{念|ねん}のため、{今日|きょう}は{受診|じゅしん}をおすすめします。お{迎|むか}えは、{可能|かのう}でしょうか。",
+      "example_vi": "Để cho chắc chắn, cháu khuyên hôm nay nên đưa bác đi khám ạ. Anh/chị đến đón bác được không ạ?"
+    },
+    {
+      "expr": "{様子|ようす}を{記録|きろく}して、{申|もう}し{送|しおく}る",
+      "reading": "ようすをきろくして、もうしおくる",
+      "vi": "Ghi lại tình hình và bàn giao — giờ đo, số đo, triệu chứng nguyên văn và cách đã ứng phó.",
+      "example_ja": "{九|きゅう}{時|じ}{十二分|じゅうにぶん}に{三十|さんじゅう}{七|なな}{度|ど}{八|はち}{分|ぷん}だったことを{記録|きろく}して、{申|もう}し{送|しおく}っておきますね。",
+      "example_vi": "Cháu ghi lại việc chín giờ mười hai phút bác ba mươi bảy độ tám và bàn giao lại nhé."
+    }
+  ],
+  "mindset": [
+    "Người Nhật coi phòng chống lây nhiễm trong day service là trách nhiệm với cả tập thể: một cụ sốt, ho trong phòng sinh hoạt chung có thể lây cho nhiều cụ khác vốn sức đề kháng yếu, nhất là mùa đông. Vì vậy nhân viên không đưa cụ vừa đến mà có dấu hiệu sốt vào phòng chung ngay, mà đo thân nhiệt, mời cụ nghỉ ở phòng riêng thông gió, đeo khẩu trang, rửa tay và khử trùng những chỗ cụ đã chạm vào. Hành động sớm và bình tĩnh bảo vệ được cả phòng mà không gây hoảng loạn.",
+    "Tách riêng để phòng lây nhiễm không đồng nghĩa với kỳ thị người bệnh: cụ bị sốt dễ ngại ngùng, sợ làm phiền, sợ bị coi là nguồn lây. Nhân viên nói bằng kính ngữ mềm, câu ngắn — mời cụ sang phòng riêng “nghỉ ngơi thong thả”, hỏi khẩu trang có khó thở không, mang nước và chăn cho cụ — để cụ thấy mình đang được chăm sóc kỹ hơn, không phải bị cách ly như người có lỗi. Khi cụ nói 迷惑かけちゃったね, lời trấn an chân thành quan trọng không kém biện pháp vệ sinh.",
+    "Nhân viên kaigo quan sát và báo cáo, không chẩn đoán và không cho thuốc: đo được 37.8 độ, thấy ho, mặt đỏ, nghe cụ nói đau họng và mệt — đó là dữ kiện khách quan để báo 主任 và người nhà, khuyên đi khám. Tự kết luận cụ bị cảm hay cúm, tự cho uống thuốc hạ sốt, đều vượt phạm vi công việc và có thể che mất triệu chứng, gây tương tác thuốc hoặc làm chậm việc khám đúng. Nói rõ “こちらではお薬をお出しできません” là cách bảo vệ cả cụ lẫn nhân viên.",
+    "Ghi chép khách quan và bàn giao là sợi dây nối cơ sở, người nhà và bác sĩ: giờ đến, giờ đo, số đo từng lần, triệu chứng quan sát được, lời cụ nói nguyên văn, đã nghỉ ở đâu, liên lạc người nhà lúc nào, có uống thuốc hay không. Người nhà mang những số liệu ấy đến bệnh viện thì bác sĩ nắm được diễn biến; ca sau đọc hồ sơ thì biết cần để ý cụ nào, khử trùng chỗ nào; cơ sở nhìn lại nhiều ngày thì phát hiện được nguy cơ lây lan trong phòng chung. Báo cáo bằng cảm tưởng “hôm nay cụ sốt” không làm được những việc ấy."
+  ],
+  "mistakes": [
+    "Đừng tự chẩn đoán bệnh cho cụ: những câu như “風邪ですね”, “インフルエンザかもしれません” khi chưa khám làm người nhà chủ quan hoặc hoảng loạn không cần thiết, và vượt phạm vi của nhân viên kaigo. Chỉ mô tả số đo và triệu chứng quan sát được, rồi khuyên đi khám để bác sĩ chẩn đoán.",
+    "Đừng tự cho cụ uống thuốc hạ sốt, thuốc cảm hay thuốc của cụ khác: cơ sở không cho thuốc khi chưa có chỉ định của bác sĩ, hướng dẫn rõ ràng của người nhà và quy định của cơ sở. Thuốc tự ý có thể che mất sốt, tương tác với thuốc cụ đang dùng và làm sai lệch đánh giá của bác sĩ khi khám. Hãy hỏi người nhà sáng nay cụ đã uống thuốc gì chưa và ghi lại để truyền đạt khi đi khám.",
+    "Đừng đưa cụ đang sốt, ho vào phòng sinh hoạt chung rồi mới tính: mùa đông, một buổi sáng ngồi chung, ăn chung, hát chung có thể làm lây lan cho nhiều cụ yếu. Đo thân nhiệt và quan sát ngay khi đón cụ, mời cụ nghỉ phòng riêng, đeo khẩu trang, và để ý cả các cụ đã tiếp xúc gần trong lúc chờ người nhà đến đón.",
+    "Đừng ép cụ đeo khẩu trang chặt khi cụ khó thở, và đừng bỏ qua vệ sinh tay, khử trùng: khẩu trang làm cụ mệt thì nới lỏng, cho cụ nghỉ phòng riêng thông gió, báo 主任 nếu khó thở rõ; đồng thời nhân viên rửa tay trước và sau khi tiếp xúc, khử trùng nhiệt kế, tay nắm cửa, tay vịn và phòng riêng sau khi cụ về. Phòng lây nhiễm mà thiếu một trong hai phía — cụ dễ chịu, môi trường sạch — đều chưa đủ.",
+    "Đừng ghi chép chung chung “今日は熱がありました”: hồ sơ cần khách quan — giờ đến, giờ đo, số đo từng lần, triệu chứng quan sát được, lời cụ nói nguyên văn, đã cho nghỉ ở đâu, liên lạc người nhà lúc nào, người nhà đón lúc nào, có cho thuốc hay không. Ghi thiếu mốc thời gian và số đo thì bác sĩ, người nhà và ca sau không theo dõi được diễn biến, và cơ sở không truy được nguy cơ lây nhiễm."
+  ],
+  "speaking_practice": [
+    "Tình huống 1: Buổi sáng đón cụ, cụ ho mấy tiếng, mặt hơi đỏ và nói cổ họng đau. Hãy chào hỏi bình tĩnh, hỏi thêm triệu chứng bằng câu ngắn, xin phép đo thân nhiệt và báo số đo 37.8 độ mà không làm cụ hoảng.",
+    "Tình huống 2: Cụ sốt 37.8 độ và ngại đeo khẩu trang vì khó thở. Hãy mời cụ sang phòng riêng nghỉ, nhờ cụ đeo khẩu trang bằng kính ngữ mềm, hỏi cảm giác của cụ và hỗ trợ nới lỏng, uống nước từng ngụm nhỏ.",
+    "Tình huống 3: Báo cáo cho 主任. Hãy báo ngắn gọn giờ đến, triệu chứng quan sát được, giờ đo và số đo, lời cụ nói nguyên văn, nơi cụ đang nghỉ, và xin chỉ thị liên lạc người nhà.",
+    "Tình huống 4: Gọi điện cho người nhà. Hãy báo đúng giờ đo, số đo và triệu chứng, hỏi tình trạng buổi sáng ở nhà và việc uống thuốc, khuyên đưa cụ đi khám, nói rõ cơ sở không tự cho thuốc được, và đề nghị việc đến đón.",
+    "Tình huống 5: Người nhà đến đón cụ đi khám. Hãy bàn giao ngắn gọn diễn biến buổi sáng cùng đồng nghiệp: hai lần đo thân nhiệt, triệu chứng, việc nghỉ phòng riêng, không cho thuốc, đồng thời ghi chép khách quan và khử trùng phòng riêng, nhiệt kế, tay nắm cửa."
+  ],
+  "lines": [
+    {
+      "speaker": "拓海",
+      "ja": "{高橋|たかはし}さん、おはようございます。{今日|きょう}は{寒|さむ}いですね。……あれ、{咳|せき}が{出|で}ていますね。{大丈夫|だいじょうぶ}ですか。",
+      "vi": "Bác Takahashi, cháu chào bác buổi sáng ạ. Hôm nay lạnh bác nhỉ. ……Ơ, bác đang ho kìa ạ. Bác có sao không ạ?"
+    },
+    {
+      "speaker": "高橋さん",
+      "ja": "おはよう。うん、{朝|あさ}から、のどが{少|すこ}し{痛|いた}くてね。",
+      "vi": "Chào cháu. Ừ, từ sáng cổ họng bác hơi đau."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "そうですか。お{顔|かお}も、{少|すこ}し{赤|あか}いですね。{寒気|かんき}や、だるさはありますか。",
+      "vi": "Vậy ạ. Mặt bác cũng hơi đỏ ạ. Bác có thấy ớn lạnh hay mệt mỏi không ạ?"
+    },
+    {
+      "speaker": "高橋さん",
+      "ja": "{少|すこ}し、だるいかな。{熱|ねつ}は、{測|はか}ってないんだよ。",
+      "vi": "Hơi mệt một chút thì phải. Nhiệt độ thì bác chưa đo."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "{拓海|たくみ}くん、マスクと{体温|たいおん}{計|けい}、{持|も}ってきたよ。{高橋|たかはし}さん、{熱|ねつ}っぽいかもね。",
+      "vi": "Takumi này, tớ mang khẩu trang và nhiệt kế đến rồi. Bác Takahashi có vẻ hơi sốt thì phải nhỉ."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "ありがとう。{高橋|たかはし}さん、{体温|たいおん}を{測|はか}らせてくださいね。……{三十|さんじゅう}{七|なな}{度|ど}{八|はち}{分|ぷん}ですね。{少|すこ}し、{熱|ねつ}がありますね。",
+      "vi": "Cảm ơn cậu. Bác Takahashi, bác cho cháu đo thân nhiệt nhé. ……Ba mươi bảy độ tám ạ. Bác hơi sốt rồi ạ."
+    },
+    {
+      "speaker": "高橋さん",
+      "ja": "あら、そんなにあるの。{家|いえ}では、{平気|へいき}だったんだけどね。",
+      "vi": "Ôi, sốt đến vậy cơ à. Ở nhà bác vẫn bình thường mà."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "ご{心配|しんぱい}ですよね。{今日|きょう}は、{別|べつ}のお{部屋|へや}で、ゆっくり{休|やす}みましょうか。マスクも、つけていただけますか。",
+      "vi": "Bác lo lắng cũng phải ạ. Hôm nay mình sang phòng riêng nghỉ ngơi thong thả nhé bác. Bác đeo khẩu trang giúp cháu được không ạ?"
+    },
+    {
+      "speaker": "高橋さん",
+      "ja": "うん、つけるよ。……でも、マスク、{少|すこ}し{苦|くる}しいなあ。",
+      "vi": "Ừ, bác đeo. ……Nhưng khẩu trang hơi khó thở một chút."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "{無理|むり}しないでくださいね。{鼻|はな}のところを、{少|すこ}しゆるめましょうか。お{水|みず}も、{少|すこ}しずつ{飲|の}んでくださいね。",
+      "vi": "Bác đừng cố quá nhé. Mình nới lỏng chỗ mũi một chút nhé bác. Nước bác cũng uống từng ngụm nhỏ nhé ạ."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "{別室|べっしつ}、{準備|じゅんび}できたよ。{換気|かんき}もしてあるし、{毛布|もうふ}も{置|お}いといた。",
+      "vi": "Phòng riêng chuẩn bị xong rồi. Tớ thông gió rồi, chăn cũng để sẵn rồi."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "ありがとう。{高橋|たかはし}さん、ゆっくり{歩|ある}きましょう。{手|て}すりにつかまってくださいね。{主任|しゅにん}とご{家族|かぞく}にも、すぐ{連絡|れんらく}しますね。",
+      "vi": "Cảm ơn cậu. Bác Takahashi, mình đi chậm rãi nhé bác. Bác vịn tay vịn nhé ạ. Cháu cũng sẽ liên lạc ngay với sếp và người nhà của bác ạ."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "{山田|やまだ}{主任|しゅにん}、すみません。{高橋|たかはし}さん、{九|く}{時|じ}{五|ご}{分|ぷん}の{来所|らいしょ}{時|じ}から{咳|せき}があって、お{顔|かお}も{赤|あか}く、{九|く}{時|じ}{十|じゅう}{二|に}{分|ぷん}に{測|はか}ったら{三十|さんじゅう}{七|なな}{度|ど}{八|はち}{分|ぷん}でした。",
+      "vi": "Sếp Yamada, em xin lỗi ạ. Bác Takahashi từ lúc đến nơi chín giờ năm phút đã ho, mặt cũng đỏ, chín giờ mười hai phút đo thì ba mươi bảy độ tám ạ."
+    },
+    {
+      "speaker": "山田主任",
+      "ja": "{分|わ}かりました。{今|いま}はどこで{休|やす}んでいますか。ほかの{症状|しょうじょう}はどうですか。",
+      "vi": "Tôi hiểu rồi. Bây giờ bác nghỉ ở đâu? Các triệu chứng khác thế nào?"
+    },
+    {
+      "speaker": "拓海",
+      "ja": "{別室|べっしつ}でマスクをつけて{休|やす}んでいます。「のどが{少|すこ}し{痛|いた}い」「{少|すこ}しだるい」とおっしゃっていて、{水分|すいぶん}は{少|すこ}し{飲|の}めました。",
+      "vi": "Bác đang đeo khẩu trang nghỉ ở phòng riêng ạ. Bác nói “cổ họng hơi đau”, “hơi mệt một chút”, nước thì bác uống được một ít ạ."
+    },
+    {
+      "speaker": "山田主任",
+      "ja": "では、ご{家族|かぞく}に{連絡|れんらく}して、{受診|じゅしん}をおすすめしてください。こちらでは、お{薬|くすり}は{出|だ}せませんので、そのことも{伝|つた}えてくださいね。",
+      "vi": "Vậy cậu liên lạc với người nhà và khuyên đưa bác đi khám nhé. Ở đây mình không cho thuốc được, cậu truyền đạt cả việc đó nhé."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "{承知|しょうち}しました。すぐ{連絡|れんらく}します。",
+      "vi": "Em rõ rồi ạ. Em liên lạc ngay ạ."
+    },
+    {
+      "speaker": "ご家族",
+      "ja": "はい、{高橋|たかはし}です。いつもお{世話|せわ}になっております。どうしましたか。",
+      "vi": "Vâng, tôi là Takahashi đây ạ. Cảm ơn anh luôn chăm sóc bác ạ. Có chuyện gì vậy ạ?"
+    },
+    {
+      "speaker": "拓海",
+      "ja": "こちらこそ、お{世話|せわ}になっております。デイサービスの{拓海|たくみ}です。{高橋|たかはし}さん、{今朝|けさ}{九|く}{時|じ}{十二分|じゅうにぶん}に{体温|たいおん}を{測|はか}ったところ、{三十|さんじゅう}{七|なな}{度|ど}{八|はち}{分|ぷん}ありました。{咳|せき}も{出|で}ていて、「のどが{少|すこ}し{痛|いた}い」とおっしゃっています。",
+      "vi": "Cháu mới là người được anh/chị giúp đỡ ạ. Cháu là Takumi ở day service ạ. Bác Takahashi sáng nay chín giờ mười hai phút đo thân nhiệt thì ba mươi bảy độ tám ạ. Bác cũng đang ho và nói “cổ họng hơi đau” ạ."
+    },
+    {
+      "speaker": "ご家族",
+      "ja": "あら、そうですか。{朝|あさ}、{少|すこ}し{咳|せき}をしていましたが、{熱|ねつ}は{測|はか}っていなかったんです。",
+      "vi": "Ôi, vậy ạ. Buổi sáng bác hơi ho nhưng tôi chưa đo nhiệt độ ạ."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "そうでしたか。{今|いま}は{別|べつ}のお{部屋|へや}で、マスクをつけて{休|やす}んでいただいています。{念|ねん}のため、{今日|きょう}は{受診|じゅしん}をおすすめします。お{迎|むか}えは、{可能|かのう}でしょうか。",
+      "vi": "Vậy ạ. Bây giờ bác đang đeo khẩu trang nghỉ ở phòng riêng ạ. Để cho chắc chắn, cháu khuyên hôm nay nên đưa bác đi khám ạ. Anh/chị đến đón bác được không ạ?"
+    },
+    {
+      "speaker": "ご家族",
+      "ja": "{分|わ}かりました。{三十|さんじゅう}{分|ぷん}ほどで{迎|むか}えに{行|い}きます。かかりつけの{病院|びょういん}にも、{電話|でんわ}しておきますね。",
+      "vi": "Tôi hiểu rồi ạ. Khoảng ba mươi phút nữa tôi đến đón ạ. Tôi cũng sẽ gọi điện cho bệnh viện quen của bác ạ."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "ありがとうございます。あと、{今朝|けさ}、{解熱|げねつ}{剤|ざい}などのお{薬|くすり}は{飲|の}まれましたか。こちらでは、お{薬|くすり}をお{出|だ}しできないので、{受診|じゅしん}のときに{先生|せんせい}へお{伝|つた}えいただけると{助|たす}かります。",
+      "vi": "Cháu cảm ơn anh/chị ạ. Với lại, sáng nay bác có uống thuốc hạ sốt hay thuốc gì không ạ? Ở đây cháu không cho thuốc được, nên khi đi khám anh/chị truyền đạt lại với bác sĩ giúp cháu thì tốt ạ."
+    },
+    {
+      "speaker": "ご家族",
+      "ja": "{今朝|けさ}は、{薬|くすり}は{飲|の}んでいません。{病院|びょういん}で、そのことも{伝|つた}えますね。{迎|むか}えに{行|い}くまで、よろしくお{願|ねが}いします。",
+      "vi": "Sáng nay bác chưa uống thuốc ạ. Ở bệnh viện tôi sẽ truyền đạt cả việc đó ạ. Đến lúc tôi đến đón, mong anh trông nom bác giúp ạ."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "{拓海|たくみ}くん、{体温|たいおん}{計|けい}、{消毒|しょうどく}しといたよ。ドアノブと{手|て}すりも、{拭|ふ}いとくね。",
+      "vi": "Takumi này, nhiệt kế tớ khử trùng rồi. Tay nắm cửa và tay vịn tớ cũng lau luôn nhé."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "ありがとう。{俺|おれ}も、{手洗|てあら}いと{消毒|しょうどく}、もう{一|いち}{回|かい}しとくね。{高橋|たかはし}さんの{様子|ようす}、{九|く}{時|じ}{四十|よんじっ}{分|ぷん}にもう{一|いち}{回|かい}{測|はか}ろうか。",
+      "vi": "Cảm ơn cậu. Tớ cũng rửa tay và khử trùng lại một lần nữa nhé. Tình trạng bác Takahashi, chín giờ bốn mươi mình đo lại một lần nữa nhé?"
+    },
+    {
+      "speaker": "莉子",
+      "ja": "うん。{記録|きろく}、どう{書|か}く？{来所|らいしょ}{九|く}{時|じ}{五|ご}{分|ぷん}、{咳|せき}と{顔|かお}の{赤|あか}み、{九|く}{時|じ}{十二分|じゅうにぶん}に{三十|さんじゅう}{七|なな}{度|ど}{八|はち}{分|ぷん}、でいい？",
+      "vi": "Ừ. Ghi hồ sơ thế nào đây? Đến nơi chín giờ năm phút, ho và mặt đỏ, chín giờ mười hai phút ba mươi bảy độ tám, vậy được không?"
+    },
+    {
+      "speaker": "拓海",
+      "ja": "うん。それと、「のどが{少|すこ}し{痛|いた}い」「{少|すこ}しだるい」って、{本人|ほんにん}の{言葉|ことば}もそのまま{書|か}いとくね。{別室|べっしつ}で{休|やす}んだことと、ご{家族|かぞく}に{連絡|れんらく}した{時間|じかん}も。",
+      "vi": "Ừ. Với cả ghi nguyên văn lời bác nói “cổ họng hơi đau”, “hơi mệt một chút” nữa nhé. Cả việc bác nghỉ ở phòng riêng và giờ đã liên lạc với người nhà nữa."
+    },
+    {
+      "speaker": "高橋さん",
+      "ja": "{拓海|たくみ}さん、{少|すこ}し{楽|らく}になったよ。お{水|みず}、ありがとうね。",
+      "vi": "Takumi này, bác đỡ hơn một chút rồi. Cảm ơn cháu về nước nhé."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "よかったです。{高橋|たかはし}さん、もう{一|いち}{度|ど}、{体温|たいおん}を{測|はか}らせてくださいね。……{三十|さんじゅう}{七|なな}{度|ど}{七|しち}{分|ぷん}ですね。ご{家族|かぞく}が、もうすぐ{来|き}ますよ。",
+      "vi": "Tốt quá ạ. Bác Takahashi, bác cho cháu đo thân nhiệt một lần nữa nhé. ……Ba mươi bảy độ bảy ạ. Người nhà của bác sắp đến rồi ạ."
+    },
+    {
+      "speaker": "ご家族",
+      "ja": "お{待|ま}たせしました。{病院|びょういん}は{十|じゅう}{時|じ}{半|はん}に{予約|よやく}できました。{今日|きょう}は、ありがとうございました。",
+      "vi": "Xin lỗi đã để anh chờ ạ. Bệnh viện tôi đã đặt hẹn được lúc mười giờ rưỡi ạ. Hôm nay cảm ơn anh nhiều ạ."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "とんでもございません。{九|く}{時|じ}{十二分|じゅうにぶん}に{三十|さんじゅう}{七|なな}{度|ど}{八|はち}{分|ぷん}、{九|く}{時|じ}{四十|よんじっ}{分|ぷん}に{三十|さんじゅう}{七|なな}{度|ど}{七|しち}{分|ぷん}でした。{咳|せき}とのどの{痛|いた}みがあって、{別室|べっしつ}で{休|やす}んでいただきました。こちらでは、お{薬|くすり}はお{出|だ}ししていません。",
+      "vi": "Không có gì đâu ạ. Chín giờ mười hai phút ba mươi bảy độ tám, chín giờ bốn mươi ba mươi bảy độ bảy ạ. Bác ho và đau họng, cháu đã để bác nghỉ ở phòng riêng ạ. Ở đây cháu không cho bác uống thuốc ạ."
+    },
+    {
+      "speaker": "ご家族",
+      "ja": "{分|わ}かりました。{病院|びょういん}で、そのまま{伝|つた}えます。{受診|じゅしん}の{結果|けっか}も、また{連絡|れんらく}しますね。",
+      "vi": "Tôi hiểu rồi ạ. Ở bệnh viện tôi sẽ truyền đạt nguyên như vậy ạ. Kết quả khám tôi cũng sẽ liên lạc lại ạ."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "ありがとうございます。{高橋|たかはし}さん、お{大事|だいじ}にしてくださいね。ゆっくり{歩|ある}きましょう。",
+      "vi": "Cháu cảm ơn anh/chị ạ. Bác Takahashi, bác giữ gìn sức khỏe nhé ạ. Mình đi chậm rãi nhé bác."
+    },
+    {
+      "speaker": "高橋さん",
+      "ja": "うん、ありがとう。{迷惑|めいわく}かけちゃったね。",
+      "vi": "Ừ, cảm ơn cháu. Bác làm phiền mọi người rồi."
+    },
+    {
+      "speaker": "山田主任",
+      "ja": "{拓海|たくみ}くん、{記録|きろく}、{確認|かくにん}しておきますね。{別室|べっしつ}の{消毒|しょうどく}と、ほかの{方々|かたがた}の{様子|ようす}も、{今日|きょう}はよく{見|み}ておいてください。",
+      "vi": "Takumi này, hồ sơ sếp sẽ kiểm tra lại nhé. Khử trùng phòng riêng và tình trạng của các bác khác, hôm nay cậu cũng để ý kỹ giúp nhé."
+    }
+  ],
+  "notes": [
+    "体温 (たいおん): thân nhiệt — 体温を測る là đo thân nhiệt, 体温計 là nhiệt kế. Báo số đo kèm giờ đo cụ thể, ví dụ 九時十二分に三十七度八分, thay vì nói chung chung là cụ sốt.",
+    "別室 (べっしつ): phòng riêng — nơi cho cụ có dấu hiệu sốt, ho nghỉ tách khỏi phòng sinh hoạt chung để phòng lây nhiễm, có thông gió, chăn và nước uống, nhân viên ra vào kiểm tra thường xuyên.",
+    "受診 (じゅしん): đi khám bệnh — 受診をおすすめします là khuyên nên đi khám. Nhân viên kaigo không chẩn đoán bệnh và không tự cho thuốc; việc chẩn đoán, kê thuốc là của bác sĩ.",
+    "解熱剤 (げねつざい): thuốc hạ sốt — khi liên lạc người nhà cần hỏi sáng nay cụ đã uống thuốc hạ sốt hay thuốc gì chưa, ghi lại và truyền đạt cho bác sĩ khi đi khám, vì thuốc có thể làm số đo thân nhiệt thấp hơn thực tế.",
+    "申し送り (もうしおくり): bàn giao giữa các ca hoặc cho người phụ trách tiếp theo — ghi khách quan giờ giấc, số đo, triệu chứng nguyên văn, cách ứng phó và việc khử trùng, không ghi cảm tưởng chung chung."
+  ]
+}
