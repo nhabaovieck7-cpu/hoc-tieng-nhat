@@ -1,38 +1,30 @@
 /* =====================================================================
-   HNSKIN — Hệ thống 4 giao diện (Manga / Hộp cơm / Fuji / Neon)
-   - Mặc định: TỰ ĐỔI THEO NGÀY (giờ JST): thứ tự [manga, bento, fuji, neon]
-     theo (ngày-trong-năm % 4).
-   - Người dùng chọn tay: nút 🎨 trên thanh trên cùng, hoặc mục "Giao diện"
-     trong Hồ sơ cá nhân (panel HOSO của common.js).
-   - Lưu lựa chọn ở localStorage 'hn_skin_v1' = {c:'auto'|skin, t:ms}.
-     auth.js đã mở rộng HNSYNC.isKey để khóa này đồng bộ theo tài khoản qua
-     /progress (gộp theo mốc thời gian — bản mới hơn thắng, mergeVal mặc định).
-   - Áp dụng: <html data-skin="..."> + data-skinchoice. Đoạn init sớm trong
-     <head> từng trang đặt data-skin trước khi vẽ (chống chớp); file này
-     đồng bộ lại + gắn giao diện chọn.
-   - Trang chủ: themes.css (chỉ index.html nạp). Trang con: style.css có
-     khối biến tông màu theo [data-skin] (chỉ đổi màu nhấn, giữ sáng/tối cũ).
+   HNSKIN — Đổi giao diện
+   - Mặc định: 'phong' (Căn phòng 6 chiếu, phong.css + phong.js). Bốn mẫu cũ
+     manga / bento / fuji / neon vẫn chọn được.
+   - Người dùng chọn tay: "Đổi giao diện" trong menu tài khoản, hoặc mục
+     "Giao diện" trong Hồ sơ cá nhân (panel HOSO của common.js).
+   - Lưu ở localStorage 'hn_skin_v1' = {c:skin, t:ms}. auth.js đồng bộ khóa này
+     theo tài khoản qua /progress (bản mới hơn thắng).
+   - Đoạn init sớm trong <head> từng trang đặt data-skin / data-pg trước khi vẽ
+     (chống chớp); file này đồng bộ lại và gắn menu chọn.
    ===================================================================== */
 (function () {
   'use strict';
-  var SKINS = ['manga', 'bento', 'fuji', 'neon'];
-  var NAMES = { manga: 'Manga', bento: 'Hộp cơm', fuji: 'Fuji', neon: 'Neon' };
-  var ICONS = { manga: '🥷', bento: '🍱', fuji: '🗻', neon: '🌃' };
+  var SKINS = ['phong', 'manga', 'bento', 'fuji', 'neon'];
+  var NEWSKIN_AT = 1798297200000; /* lựa chọn lưu trước mốc này là của bộ giao diện cũ: coi như chưa chọn */
+  var NAMES = { phong: 'Căn phòng 6 chiếu', manga: 'Manga', bento: 'Hộp cơm', fuji: 'Fuji', neon: 'Neon' };
+  var ICONS = { phong: '🏠', manga: '🥷', bento: '🍱', fuji: '🗻', neon: '🌃' };
   var KEY = 'hn_skin_v1';
 
   function readChoice() {
     try {
       var o = JSON.parse(localStorage.getItem(KEY) || 'null');
-      if (o && typeof o.c === 'string' && (o.c === 'auto' || SKINS.indexOf(o.c) >= 0)) return o.c;
+      if (o && typeof o.c === 'string' && (o.c === 'auto' || SKINS.indexOf(o.c) >= 0) && (+o.t || 0) > NEWSKIN_AT) return o.c === 'auto' ? 'phong' : o.c;
     } catch (e) {}
-    return 'auto';
+    return 'phong';
   }
-  function autoSkin() {
-    var n = new Date(Date.now() + 9 * 36e5), y = n.getUTCFullYear();
-    var doy = Math.floor((Date.UTC(y, n.getUTCMonth(), n.getUTCDate()) - Date.UTC(y, 0, 0)) / 864e5);
-    return SKINS[doy % 4];
-  }
-  function eff() { var c = readChoice(); return c === 'auto' ? autoSkin() : c; }
+  function eff() { var c = readChoice(); return c; }
   function apply() {
     var e = eff();
     document.documentElement.dataset.skin = e;
@@ -40,12 +32,12 @@
     return e;
   }
   function set(c) {
-    if (c !== 'auto' && SKINS.indexOf(c) < 0) c = 'auto';
+    if (SKINS.indexOf(c) < 0) c = 'phong';
     try { localStorage.setItem(KEY, JSON.stringify({ c: c, t: Date.now() })); } catch (e) {}
     apply(); paint();
     try { document.dispatchEvent(new CustomEvent('hn-skin', { detail: { choice: c, skin: eff() } })); } catch (e) {}
   }
-  window.HNSKIN = { list: SKINS, names: NAMES, icons: ICONS, KEY: KEY, read: readChoice, auto: autoSkin, eff: eff, apply: apply, set: set };
+  window.HNSKIN = { list: SKINS, names: NAMES, icons: ICONS, KEY: KEY, read: readChoice, eff: eff, apply: apply, set: set };
   apply();
   // Đồng bộ từ tài khoản về (hn-synced / hn-hoso) -> áp lại giao diện mới nhất
   document.addEventListener('hn-synced', function () { apply(); paint(); });
@@ -68,16 +60,14 @@
 
   /* ---------- Menu chọn giao diện ---------- */
   var menu = null;
-  function todayLine() { return 'Hôm nay theo lịch: ' + NAMES[autoSkin()]; }
   function buildMenu() {
     var d = document.createElement('div');
     d.className = 'hn-skin-menu'; d.id = 'hnSkinMenu'; d.setAttribute('role', 'menu');
-    var h = '<h3>🎨 Giao diện trang chủ</h3>';
-    h += '<button type="button" class="hn-skin-it" data-skin-set="auto"><span class="ic">🔄</span><span class="tx"><b>Tự đổi theo ngày</b><small>' + todayLine() + ' · mỗi ngày một mẫu trong 4 mẫu</small></span><span class="ck">✓</span></button>';
+    var h = '<h3>🎨 Đổi giao diện</h3>';
     SKINS.forEach(function (s) {
-      h += '<button type="button" class="hn-skin-it" data-skin-set="' + s + '"><span class="ic">' + ICONS[s] + '</span><span class="tx"><b>' + NAMES[s] + '</b><small>' + ({ manga: 'Truyện tranh đen–trắng–hồng, viền đậm', bento: 'Hộp cơm pastel dễ thương', fuji: 'Áp-phích Fuji retro kem–đỏ–vàng', neon: 'Phố đêm Tokyo phát sáng' })[s] + '</small></span><span class="ck">✓</span></button>';
+      h += '<button type="button" class="hn-skin-it" data-skin-set="' + s + '"><span class="ic">' + ICONS[s] + '</span><span class="tx"><b>' + NAMES[s] + '</b><small>' + ({ phong: 'Giao diện chính của trang', manga: 'Truyện tranh đen–trắng–hồng, viền đậm', bento: 'Hộp cơm pastel dễ thương', fuji: 'Áp-phích Fuji retro kem–đỏ–vàng', neon: 'Phố đêm Tokyo phát sáng' })[s] + '</small></span><span class="ck">✓</span></button>';
     });
-    h += '<p class="hn-skin-note">Chọn một mẫu cố định thì web giữ mẫu đó; chọn “Tự đổi theo ngày” thì mỗi ngày một giao diện mới. Lựa chọn lưu trên máy này và đồng bộ theo tài khoản.</p>';
+    h += '<p class="hn-skin-note">Lựa chọn lưu trên máy này và đồng bộ theo tài khoản.</p>';
     d.innerHTML = h;
     d.addEventListener('click', function (ev) {
       var b = ev.target.closest && ev.target.closest('[data-skin-set]');
@@ -89,8 +79,6 @@
     if (!menu) return;
     var c = readChoice();
     menu.querySelectorAll('[data-skin-set]').forEach(function (b) { b.classList.toggle('on', b.getAttribute('data-skin-set') === c); });
-    var auto = menu.querySelector('[data-skin-set="auto"] small');
-    if (auto) auto.textContent = todayLine() + ' · mỗi ngày một mẫu trong 4 mẫu';
   }
   function openMenu() {
     if (!menu) { menu = buildMenu(); document.body.appendChild(menu); }
@@ -124,8 +112,8 @@
       return '<label class="hs-rad"><input type="radio" name="hsSkin" value="' + v + '"> <span>' + t + '</span></label>';
     }
     fs.innerHTML = '<legend class="hs-lab">Giao diện trang chủ</legend><div class="hs-rads">'
-      + rad('auto', '🔄 Tự đổi theo ngày') + rad('manga', '🥷 Manga') + rad('bento', '🍱 Hộp cơm') + rad('fuji', '🗻 Fuji') + rad('neon', '🌃 Neon')
-      + '</div><p class="hs-hint hs-skin-hint">' + todayLine() + '. Chọn cố định một mẫu thì web luôn dùng mẫu đó trên mọi máy của bạn.</p>';
+      + rad('phong', '🏠 Căn phòng 6 chiếu') + rad('manga', '🥷 Manga') + rad('bento', '🍱 Hộp cơm') + rad('fuji', '🗻 Fuji') + rad('neon', '🌃 Neon')
+      + '</div><p class="hs-hint hs-skin-hint">' + 'Chọn cố định một mẫu thì web luôn dùng mẫu đó trên mọi máy của bạn.</p>';
     fs.addEventListener('change', function (ev) {
       var r = ev.target.closest && ev.target.closest('input[name="hsSkin"]');
       if (r) set(r.value);
@@ -137,7 +125,7 @@
     var c = readChoice();
     fs.querySelectorAll('input[name="hsSkin"]').forEach(function (r) { r.checked = (r.value === c); });
     var hint = fs.querySelector('.hs-skin-hint');
-    if (hint) hint.textContent = todayLine() + '. Chọn cố định một mẫu thì web luôn dùng mẫu đó trên mọi máy của bạn.';
+    if (hint) hint.textContent = 'Chọn cố định một mẫu thì web luôn dùng mẫu đó trên mọi máy của bạn.';
   }
   new MutationObserver(function () {
     var f = document.getElementById('hsF');

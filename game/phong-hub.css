@@ -1,0 +1,41 @@
+/* Sảnh game theo kiểu "Căn phòng 6 chiếu": nền tím, mỗi chế độ là một băng
+   game. Chỉ gắn vào game/index.html; các màn chơi giữ nguyên giao diện riêng. */
+body{background:#5b3fa8;--bg:#5b3fa8;--card:#4a3190;--card2:#3f2880;--line:rgba(255,255,255,.18);--m:#e3dbf7;color:#fff}
+#gtop,.gtop{background:#5b3fa8;border-bottom:0;backdrop-filter:none;-webkit-backdrop-filter:none}
+#hub{display:flex;flex-direction:column}
+#hub.hid{display:none}
+#hub>*{order:5}
+#hub>.hub-hero{order:1}
+#hub>.mascot-row{order:2}
+#hub>h2:has(+.mode-grid){order:3}
+#hub>.mode-grid{order:4}
+#hub>#guestModeNote{order:4}
+#hub h1{font-family:"Bricolage Grotesque","Be Vietnam Pro",sans-serif;font-weight:800;font-size:clamp(30px,7vw,46px);line-height:1.1;margin-bottom:8px}
+#hub h2{font-family:"Bricolage Grotesque","Be Vietnam Pro",sans-serif;font-weight:800;font-size:24px}
+.hub-hero{border:0;border-radius:22px}
+#hub .btn{background:#1b1420;color:#fff;border:0;border-radius:26px;box-shadow:none}
+#hub .btn.alt{background:#fff;color:#1b1420}
+#hub .mode-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:12px}
+#hub .mode-card{display:flex;flex-direction:column;align-items:stretch;gap:10px;padding:12px;background:#dad5e4;color:#1b1420;border:0;border-bottom:10px solid #a39bb8;border-radius:12px 12px 8px 8px;box-shadow:none}
+#hub .mode-card::before{content:"";height:24px;margin:2px 14%;background:repeating-linear-gradient(#a39bb8 0 4px,transparent 4px 10px)}
+#hub .mode-card .mi{flex:none;align-self:stretch;width:auto;height:104px;font-size:0;display:grid;place-items:center;border:0;border-radius:8px;background:var(--kb,#ffc72e);box-shadow:none}
+#hub .mode-card .mi::after{content:var(--kj,"遊");font:900 46px/1 "Noto Sans JP",sans-serif;color:#1b1420}
+#hub .mode-card b{font-size:18px}
+#hub .mode-card small{color:#41384c;font-size:14px;line-height:1.45}
+#hub .mode-card .arr{display:none}
+#hub .mode-card>span:nth-child(2){flex:1}
+#hub .mode-card:focus-visible,#hub .btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+@media(min-width:760px){#hub .mode-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}}
+@media(min-width:1000px){#hub .mode-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+#hub .mode-card[href*="game-truyen"]{--kj:"青春";--kb:#f7a8bb}
+#hub .mode-card[href*="chien-dich"]{--kj:"旅";--kb:#ffc72e}
+#hub .mode-card[href*="dau-kanji"]{--kj:"漢字";--kb:#ff6a3c}
+#hub .mode-card[href*="leo-thap"]{--kj:"塔";--kb:#5bc3e8}
+#hub .mode-card[href*="chay-vo-tan"]{--kj:"走";--kb:#a9c46c}
+#hub .mode-card[href*="le-hoi"]{--kj:"祭";--kb:#ffd75e}
+#hub .mode-card[href*="phong-nhom"]{--kj:"仲間";--kb:#b9a5f0}
+#hub .mode-card[href*="trum-sai-lam"]{--kj:"鬼";--kb:#e0322b}
+#hub .mode-card[href*="lang-edo"]{--kj:"村";--kb:#8fd0c8}
+#hub .mode-card[href*="raid"]{--kj:"竜";--kb:#ff9d45}
+#hub .mode-card[href*="thach-dau"]{--kj:"戦";--kb:#8fd8ef}
+#hub .mode-card[href*="nhan-vat"]{--kj:"私";--kb:#ff9fd0}
