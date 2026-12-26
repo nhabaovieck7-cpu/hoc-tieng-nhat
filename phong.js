@@ -277,7 +277,7 @@
   function shelf() {
     var kh = $('#khoahoc'); if (!kh) return;
     var b = $('#phShelf'); if (!b) { b = el('div', 'ph-shelfv'); b.id = 'phShelf'; kh.insertBefore(b, kh.firstChild); }
-    if (!S) { b.innerHTML = '<h1>Giá sách</h1><p class="ph-sub">Đang lấy sách xuống…</p>'; return; }
+    if (!S) { b.innerHTML = '<h1>Giá sách</h1><p class="ph-sub">' + (noKey() ? 'Chưa lấy được danh sách bài. Kiểm tra mạng rồi <a href="index.html">tải lại trang</a>, hoặc xem vài <a href="hoc-thu.html">bài học thử</a>.' : 'Đang lấy sách xuống…') + '</p>'; return; }
     var lv = sh.lv || curLv(), D = S.D[lv], ks = Object.keys(D).filter(function (k) { return D[k].length; });
     if (ks.indexOf(sh.k) < 0) sh.k = ks[0];
     var a = D[sh.k] || [], nx = a.findIndex(function (u) { return !u.d; }), dn = a.filter(function (u) { return u.d; }).length;
@@ -325,11 +325,16 @@
     if (mc) mc.setAttribute('content', bg);
     header(); pageHead(); tools(); footer();
     if (pg === 'luyen-nghe') radio();
-    if (pg === 'index') { homeShell(); view(); addEventListener('hashchange', view); refresh(); } else tabbar();
+    if (pg === 'index') { homeShell(); view(); addEventListener('hashchange', view); if (noKey()) keepRoom(); else refresh(); } else tabbar();
   }
+  /* Máy chủ không cấp được khoá khách (mất mạng, máy chủ nghỉ): index.html ẩn
+     mọi khối trong <main> để hiện màn khách cũ. Căn phòng vẫn phải còn đó. */
+  function noKey() { return root.classList.contains('guest'); }
+  function keepRoom() { ['phHome', 'khoahoc'].forEach(function (id) { for (var e = document.getElementById(id); e && e.tagName !== 'MAIN'; e = e.parentElement) e.hidden = false; }); refresh(); }
   function refresh() { if (pg !== 'index') return; S = data(); paintHome(); if (root.dataset.view === 'shelf') shelf(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot); else boot();
   addEventListener('unlocked', refresh);
+  if (pg === 'index') addEventListener('guest', keepRoom);
   document.addEventListener('hn-synced', refresh);
   addEventListener('pageshow', function (e) { if (e.persisted) refresh(); });
   /* Đổi sang giao diện khác ngay trên trang: nạp lại cho sạch */

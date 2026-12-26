@@ -105,4 +105,4 @@ Promise.all([1,2,3,4,5,6,7].map(i=>fetch('data/doi-song/part'+i+'.json').then(r=
  .then(parts=>{const map={};parts.forEach(p=>{(p.situations||[]).forEach(o=>{map[o.code]=o})});
   SITS=ORDER.map(c=>map[c]).filter(Boolean);route()})
  .catch(e=>{cntEl.textContent='Không tải được dữ liệu đời sống. Anh/chị thử tải lại trang.'});
-</script><script src="phong-room.js?v=1"></script><script src="phong.js?v=1"></script></body></html>
+</script><script src="phong-room.js?v=1"></script><script src="phong.js?v=2"></script></body></html>

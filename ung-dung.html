@@ -11,4 +11,4 @@
 async function st(){const s=await F.offlineStatus().catch(()=>null);document.getElementById('st').textContent=s?'Đã lưu ngoại tuyến: '+s.n+'/'+s.total+' gói nội dung · '+s.mb.toFixed(1)+' MB':'Trình duyệt này không hỗ trợ lưu ngoại tuyến.'}
 st();document.getElementById('dl').onclick=async()=>{document.getElementById('st').textContent='Đang tải…';await F.precache();st()};
 let ev=null;addEventListener('beforeinstallprompt',e=>{e.preventDefault();ev=e;document.getElementById('inst').hidden=false});document.getElementById('inst').onclick=()=>ev&&ev.prompt();
-</script><script src="theme.js"></script><script src="phong-room.js?v=1"></script><script src="phong.js?v=1"></script></body></html>
+</script><script src="theme.js"></script><script src="phong-room.js?v=1"></script><script src="phong.js?v=2"></script></body></html>

@@ -44,4 +44,4 @@ document.addEventListener('keydown',e=>{if(e.key==' '){e.preventDefault();flip()
 async function openDeck(d){deck=d;F.ls.set('hn_srs_deck',d);document.querySelectorAll('#decks button').forEach(b=>b.classList.toggle('on',b.dataset.d==d));document.getElementById('card').innerHTML='<p class="mut">Đang tải bộ thẻ…</p>';
  if(!LESSONS.some(l=>l.id.startsWith('khoa-'+d.replace('_','-')+'-')))await LOCK.load('course_'+d);all=cards(d);done=0;show()}
 document.getElementById('decks').innerHTML=DECKS.map(([d,t])=>'<button data-d="'+d+'">'+t+'</button>').join('');document.querySelectorAll('#decks button').forEach(b=>b.onclick=()=>openDeck(b.dataset.d));openDeck(deck);
-</script><script src="theme.js"></script><script src="phong-room.js?v=1"></script><script src="phong.js?v=1"></script></body></html>
+</script><script src="theme.js"></script><script src="phong-room.js?v=1"></script><script src="phong.js?v=2"></script></body></html>

@@ -113,4 +113,4 @@ Promise.all([1,2,3,4,5,6,7,8,9].map(i=>fetch('data/nganh-nghe/part'+i+'.json').t
  .then(parts=>{const map={};parts.forEach(p=>{if(p.common)COM=p.common;(p.industries||[]).forEach(o=>{map[o.code]=o})});
   INDS=ORDER.map(c=>map[c]).filter(Boolean);route()})
  .catch(e=>{cntEl.textContent='Không tải được dữ liệu ngành nghề. Anh/chị thử tải lại trang.'});
-</script><script src="phong-room.js?v=1"></script><script src="phong.js?v=1"></script></body></html>
+</script><script src="phong-room.js?v=1"></script><script src="phong.js?v=2"></script></body></html>

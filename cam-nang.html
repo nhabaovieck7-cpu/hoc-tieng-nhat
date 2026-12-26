@@ -149,4 +149,4 @@ Promise.all([1,2,3,4,5].map(i=>fetch('data/cam-nang/part'+i+'.json').then(r=>r.j
  .then(parts=>{GUIDES=[];parts.forEach(p=>{(p.guides||[]).forEach(g=>GUIDES.push(g))});route()})
  .catch(e=>{cntEl.textContent='Không tải được dữ liệu cẩm nang. Anh/chị thử tải lại trang.'});
 
-</script><script src="phong-room.js?v=1"></script><script src="phong.js?v=1"></script></body></html>
+</script><script src="phong-room.js?v=1"></script><script src="phong.js?v=2"></script></body></html>

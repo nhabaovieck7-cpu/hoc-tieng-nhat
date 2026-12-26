@@ -21,4 +21,4 @@ async function send(){const t=q.value.trim();if(!t)return;q.value='';add('me',F.
  try{const a=await F.AI.ask(mode,t,mau?('Mẫu ngữ pháp đang học: '+mau+(bai?' (bài: '+bai+')':'')):'');w.innerHTML=(mode=='chua'?'<b class="mut">AI chữa câu</b><br>':'')+F.AI.fmt(a);hist.push({q:t,a,m:mode});F.ls.set('hn_ai_hist',hist.slice(-30));F.P.touch()}
  catch(e){w.className='msg ai err';w.textContent='⚠️ '+e.message}go.disabled=false;lim();w.scrollIntoView({block:'nearest'})}
 go.onclick=send;q.addEventListener('keydown',e=>{if(e.key=='Enter'&&!e.shiftKey){e.preventDefault();send()}})}
-</script><script src="theme.js"></script><script src="phong-room.js?v=1"></script><script src="phong.js?v=1"></script></body></html>
+</script><script src="theme.js"></script><script src="phong-room.js?v=1"></script><script src="phong.js?v=2"></script></body></html>

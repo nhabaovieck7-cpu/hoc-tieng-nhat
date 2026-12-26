@@ -442,4 +442,4 @@ root.addEventListener('pointerdown',e=>{const b=e.target.closest&&e.target.close
 ['pointerup','pointerleave','pointercancel'].forEach(ev=>root.addEventListener(ev,()=>clearTimeout(rxTimer)));
 root.addEventListener('contextmenu',e=>{const b=e.target.closest&&e.target.closest('[data-react-post],[data-react-cmt]');if(!b)return;e.preventDefault();const wrap=b.closest('.cd-rwrap');if(!wrap)return;root.querySelectorAll('.cd-reacts').forEach(x=>x.hidden=true);const pop=wrap.querySelector('.cd-reacts');if(pop)pop.hidden=false});
 boot();
-</script><script src="theme.js"></script><script src="phong-room.js?v=1"></script><script src="phong.js?v=1"></script></body></html>
+</script><script src="theme.js"></script><script src="phong-room.js?v=1"></script><script src="phong.js?v=2"></script></body></html>
