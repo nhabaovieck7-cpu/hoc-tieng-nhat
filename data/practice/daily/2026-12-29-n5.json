@@ -1,0 +1,268 @@
+{
+  "date": "2026-12-29",
+  "duration_minutes": 25,
+  "feature": "daily-test",
+  "level": "N5",
+  "questions": [
+    {
+      "answer": 2,
+      "choices": [
+        "あさがた",
+        "ゆうべ",
+        "ゆうがた",
+        "よる"
+      ],
+      "explain_vi": "「夕方」 đọc là 「ゆうがた」, nghĩa là buổi chiều tối, lúc chạng vạng.",
+      "level": "N5",
+      "question": "「夕方」は 何と 読みますか。",
+      "section": "文字・語彙"
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "下手",
+        "便利",
+        "元気",
+        "有名"
+      ],
+      "explain_vi": "「上手」 nghĩa là giỏi, từ trái nghĩa là 「下手」 nghĩa là kém, vụng.",
+      "level": "N5",
+      "question": "「上手」の 反対の 意味の 言葉は どれですか。",
+      "section": "文字・語彙"
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "切手",
+        "手紙",
+        "新聞",
+        "切符"
+      ],
+      "explain_vi": "「きっぷ」 viết bằng kanji là 「切符」, nghĩa là vé tàu, vé xe.",
+      "level": "N5",
+      "question": "「きっぷ」の 漢字は どれですか。",
+      "section": "文字・語彙"
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "trường học",
+        "bệnh viện",
+        "thư viện",
+        "bưu điện"
+      ],
+      "explain_vi": "「病院」 đọc là 「びょういん」, nghĩa là bệnh viện.",
+      "level": "N5",
+      "question": "「病院」の 意味は どれですか。",
+      "section": "文字・語彙"
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "いりぐち",
+        "でぐち",
+        "でくち",
+        "いちぐち"
+      ],
+      "explain_vi": "「出口」 đọc là 「でぐち」, nghĩa là lối ra.",
+      "level": "N5",
+      "question": "「出口」は 何と 読みますか。",
+      "section": "文字・語彙"
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "大きい",
+        "小さい",
+        "低い",
+        "高い"
+      ],
+      "explain_vi": "「安い」 ở đây nghĩa là rẻ, từ trái nghĩa về giá là 「高い」 đắt.",
+      "level": "N5",
+      "question": "「この 店の 品物は 安いです。」の 「安い」の 反対の 意味の 言葉は どれですか。",
+      "section": "文字・語彙"
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "まいしゅう",
+        "まいしゅ",
+        "まいじゅう",
+        "まいあさ"
+      ],
+      "explain_vi": "「毎週」 đọc là 「まいしゅう」, nghĩa là mỗi tuần.",
+      "level": "N5",
+      "question": "「毎週」は 何と 読みますか。",
+      "section": "文字・語彙"
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "thịt",
+        "cá",
+        "rau",
+        "bánh"
+      ],
+      "explain_vi": "「野菜」 đọc là 「やさい」, nghĩa là rau.",
+      "level": "N5",
+      "question": "「野菜」の 意味は どれですか。",
+      "section": "文字・語彙"
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "を",
+        "へ",
+        "で",
+        "に"
+      ],
+      "explain_vi": "Trợ từ 「に」 chỉ nơi tồn tại của vật, nên nói 「公園に 花が あります」.",
+      "level": "N5",
+      "question": "公園 ___ 花が たくさん あります。",
+      "section": "文法"
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "を",
+        "に",
+        "が",
+        "は"
+      ],
+      "explain_vi": "Người nhận dùng trợ từ 「に」 với động từ 「あげる」, nên là 「友だちに あげました」.",
+      "level": "N5",
+      "question": "わたしは 友だち ___ プレゼントを あげました。",
+      "section": "文法"
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "なければ",
+        "ないで",
+        "なくても",
+        "なくては"
+      ],
+      "explain_vi": "Mẫu 「～なくても いいです」 nghĩa là không cần làm cũng được, ở đây là không cần đi làm.",
+      "level": "N5",
+      "question": "あしたは 日曜日ですから、会社へ 行か ___ いいです。",
+      "section": "文法"
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "で",
+        "に",
+        "を",
+        "が"
+      ],
+      "explain_vi": "Tính từ đuôi な nối câu bằng 「で」, nên nói 「静かで、きれいです」.",
+      "level": "N5",
+      "question": "この 部屋は 静か ___ 、きれいです。",
+      "section": "文法"
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "います",
+        "あります",
+        "なります",
+        "します"
+      ],
+      "explain_vi": "Mẫu 「～て います」 diễn tả thói quen đang tiếp diễn, ở đây là vẫn học tiếng Nhật mỗi ngày.",
+      "level": "N5",
+      "question": "わたしは 日本へ 来てから、毎日 日本語を 勉強して ___ 。",
+      "section": "文法"
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "こと",
+        "もの",
+        "つもり",
+        "ところ"
+      ],
+      "explain_vi": "Mẫu 「動詞辞書形＋つもりです」 diễn tả dự định, ở đây là dự định gặp bạn ngày mai.",
+      "level": "N5",
+      "question": "わたしは 明日 友だちに 会う ___ です。",
+      "section": "文法"
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "なくて",
+        "ないで",
+        "なければ",
+        "ないと"
+      ],
+      "explain_vi": "Mẫu 「～ないで ください」 nghĩa là xin đừng làm việc đó, ở đây là xin đừng hút thuốc.",
+      "level": "N5",
+      "question": "ここで たばこを 吸わ ___ ください。",
+      "section": "文法"
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "五時",
+        "七時",
+        "八時",
+        "六時"
+      ],
+      "explain_vi": "Bài đọc viết 「毎朝 六時に 起きて」, nên Ren dậy lúc sáu giờ mỗi sáng.",
+      "level": "N5",
+      "question": "れんさんは ほしぞら町に 住んで います。れんさんは 毎朝 六時に 起きて、公園を 歩きます。公園は 家から 歩いて 五分です。歩いた あとで、家で 朝ごはんを 食べます。れんさんは たまごと パンが 好きです。土曜日は 友だちと 公園で テニスを します。\n\nれんさんは 毎朝 何時に 起きますか。",
+      "section": "読解"
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "十分",
+        "十五分",
+        "五分",
+        "二十分"
+      ],
+      "explain_vi": "Bài đọc viết 「公園は 家から 歩いて 五分です」, nên công viên cách nhà năm phút đi bộ.",
+      "level": "N5",
+      "question": "れんさんは ほしぞら町に 住んで います。れんさんは 毎朝 六時に 起きて、公園を 歩きます。公園は 家から 歩いて 五分です。歩いた あとで、家で 朝ごはんを 食べます。れんさんは たまごと パンが 好きです。土曜日は 友だちと 公園で テニスを します。\n\n公園は れんさんの 家から 歩いて 何分ですか。",
+      "section": "読解"
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "家で 朝ごはんを 食べます",
+        "公園を 歩きます",
+        "六時に 起きます",
+        "友だちと テニスを します"
+      ],
+      "explain_vi": "Câu cuối viết thứ Bảy Ren chơi tennis với bạn ở công viên.",
+      "level": "N5",
+      "question": "れんさんは ほしぞら町に 住んで います。れんさんは 毎朝 六時に 起きて、公園を 歩きます。公園は 家から 歩いて 五分です。歩いた あとで、家で 朝ごはんを 食べます。れんさんは たまごと パンが 好きです。土曜日は 友だちと 公園で テニスを します。\n\nれんさんは 土曜日に 何を しますか。",
+      "section": "読解"
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "来週の 日曜日",
+        "来週の 土曜日",
+        "今週の 日曜日",
+        "金曜日"
+      ],
+      "explain_vi": "Thông báo viết ngày vận động là 「来週の 日曜日」, tức Chủ nhật tuần sau.",
+      "level": "N5",
+      "question": "あおぞら町の 体育館では、来週の 日曜日に 子どもと 大人の ための 運動の 日が あります。午前 九時から 十一時までです。参加したい 人は、金曜日までに 体育館へ 電話を して ください。参加は 無料です。当日は 水と タオルを 持って 来て ください。\n\n運動の 日は いつですか。",
+      "section": "読解"
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "お金と 本",
+        "水と タオル",
+        "傘と かばん",
+        "パンと たまご"
+      ],
+      "explain_vi": "Thông báo dặn hôm đó mang theo 「水と タオル」, tức nước và khăn.",
+      "level": "N5",
+      "question": "あおぞら町の 体育館では、来週の 日曜日に 子どもと 大人の ための 運動の 日が あります。午前 九時から 十一時までです。参加したい 人は、金曜日までに 体育館へ 電話を して ください。参加は 無料です。当日は 水と タオルを 持って 来て ください。\n\n当日は 何を 持って 行きますか。",
+      "section": "読解"
+    }
+  ]
+}
