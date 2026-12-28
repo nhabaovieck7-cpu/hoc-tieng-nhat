@@ -1,0 +1,364 @@
+{
+  "lesson": 69,
+  "topic": "Lần đầu đặt trước 福袋 đầu năm（初めての福袋予約)",
+  "summary": "Bối cảnh: những ngày cuối tháng 12, 拓海 và 莉子 bàn nhau chuyện mua 福袋 (túi may mắn đầu năm) — thay vì sáng mùng 1 ra tiệm xếp hàng trong cái rét để giành nhau, năm nay hai người thử đặt trước qua ứng dụng. Cảnh 1, ở nhà, hai người xem thông tin 福袋 của tiệm tạp hóa trước ga: đây là loại 中身公開タイプ (công khai sẵn bên trong có gì) gồm cà phê, bánh kẹo và cốc sứ, giá 5.000 yên mà trị giá khoảng 8.000 yên, hạn đặt trước đến 31/12, nhận hàng được chọn từ 2/1 đến 4/1, kèm phiếu giảm giá; hai người cũng bàn vì sao không chọn 福袋 quần áo (size không vừa thì không đổi được) mà chọn đồ ăn và tạp hóa cho chắc ăn, đồ không dùng đến thì tặng người nhà. Cảnh 2, ngày 2/1, hai người ra tiệm nhận hàng: dù đã đặt trước vẫn phải xếp hàng ở quầy 受け取りカウンター, mở ứng dụng cho nhân viên xem số đặt trước, nhận túi nặng hơn tưởng tượng rồi về nhà mở ra — cà phê nhiều, bánh kẹo đúng loại thích, cốc sứ màu đẹp, coi như trúng lớn (当たり), phiếu giảm giá hạn đến cuối tháng 2 nên cất vào ví kẻo quên, và hẹn năm sau đặt thêm một phần cho người nhà. Kỹ năng luyện: văn nói bạn bè khi bàn chuyện mua sắm đầu năm, khi đặt hàng qua ứng dụng, khi so sánh thiệt hơn (元が取れる), khi nhận hàng ở quầy và mở túi may mắn ở nhà. Thanh điệu suồng sã, câu ngắn, nhiều từ đệm (ねえ, ほら, なんか, えっと) và dạng rút gọn (〜じゃん, 〜ちゃう, 〜とく, 〜なきゃ, 〜かも). Điểm khó/điểm mới so với bài trước: từ vựng về 福袋 và mua sắm đầu năm (福袋, 中身公開, 元が取れる, 予約締切, 受け取り, 売り切れる, 当たり, 外れる, 無難, クーポン), cách nói về đặt hàng qua ứng dụng (アプリで予約する, 予約番号, 画面を見せる), cách nói khi nhận và mở hàng (受け取りカウンター, 並ぶ, 開ける, 期限, 財布に入れる).",
+  "scenes": [
+    {
+      "title": "Hội thoại 1（cuối tháng 12 ở nhà: bàn chuyện đặt trước 福袋中身公開タイプ qua ứng dụng, so sánh giá, chọn ngày nhận hàng）",
+      "stage": "（Một buổi tối cuối tháng 12, trong phòng khách nhỏ, lò sưởi kêu rè rè, trên bàn là điện thoại đang mở trang thông tin 福袋 của tiệm tạp hóa trước ga với hình chiếc túi giấy đỏ in chữ 福, bên cạnh là hai cốc trà nóng bốc khói. 拓海 vừa lướt điện thoại vừa rủ 莉子 năm nay thử đặt trước 福袋 thay vì sáng mùng 1 ra tiệm xếp hàng trong cái rét, hai người chụm đầu xem giá, hạn đặt trước và ngày nhận hàng.）",
+      "lines": [
+        {
+          "speaker": "拓海",
+          "ja": "ねえ、{来年|らいねん}の{福袋|ふくぶくろ}さ、{今年|ことし}は{予約|よやく}してみない？{元日|がんじつ}に{並|なら}ぶの、{寒|さむ}くて{無理|むり}じゃん。",
+          "vi": "Này, túi may mắn năm tới ấy, năm nay thử đặt trước không? Mùng 1 xếp hàng ấy, rét thế chịu không nổi mà."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "{福袋|ふくぶくろ}？{中身|なかみ}わかんないのに{買|か}うの、ちょっと{怖|こわ}くない？{外|はず}れたらどうすんの。",
+          "vi": "Túi may mắn á? Không biết bên trong có gì mà mua, hơi sợ đúng không? Trúng phải đồ dở thì làm sao."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "ほら、{駅前|えきまえ}の{雑貨|ざっか}{屋|や}のやつ、{中身|なかみ}{公開|こうかい}タイプなんだって。コーヒーとお{菓子|かし}とマグカップ{入|い}り。",
+          "vi": "Này, loại của tiệm tạp hóa trước ga ấy, nghe nói là loại công khai sẵn bên trong đấy. Có cà phê, bánh kẹo và cốc sứ."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "へえ、それなら{安心|あんしん}かも。いくらなの？{元|もと}、{取|と}れそう？",
+          "vi": "Chà, vậy thì yên tâm đấy. Bao nhiêu tiền thế? Có lời không?"
+        },
+        {
+          "speaker": "拓海",
+          "ja": "5,000{円|えん}でさ、{普通|ふつう}に{買|か}うと8,000{円|えん}{分|ぶん}ぐらいらしいよ。{予約|よやく}は31{日|か}までだって。",
+          "vi": "5.000 yên ấy, mua lẻ bình thường thì khoảng 8.000 yên đấy. Đặt trước đến ngày 31 thôi đấy."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "じゃあ{急|いそ}がなきゃ。{受|う}け{取|けと}りはいつ？{元日|がんじつ}は{混|こ}みそうだし、2{日|か}とか{選|えら}べる？",
+          "vi": "Vậy phải nhanh lên. Nhận hàng khi nào thế? Mùng 1 chắc đông lắm, chọn ngày 2 được không?"
+        },
+        {
+          "speaker": "拓海",
+          "ja": "うん、2{日|か}から4{日|か}まで{選|えら}べるみたい。アプリで{予約|よやく}しとくね。サイズとかないから{楽|らく}だし。",
+          "vi": "Ừ, hình như chọn được từ ngày 2 đến ngày 4. Đặt trước bằng ứng dụng sẵn nhé. Không có size gì nên tiện mà."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "{洋服|ようふく}の{福袋|ふくぶくろ}はさ、サイズ{合|あ}わなかったら{交換|こうかん}できないんでしょ。{食品|しょくひん}とか{雑貨|ざっか}のほうが{無難|ぶなん}だよね。",
+          "vi": "Túi may mắn quần áo ấy, size không vừa thì không đổi được đúng không. Đồ ăn với tạp hóa thì chắc ăn hơn nhỉ."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "そうそう。あと、クーポンも{付|つ}いてくるらしい。{使|つか}わない{物|もの}あったら、おうちの{人|ひと}にあげればいいじゃん。",
+          "vi": "Đúng đúng. Thêm nữa, nghe nói còn kèm phiếu giảm giá. Có đồ không dùng đến thì tặng người nhà là được mà."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "よし、{予約|よやく}しちゃおう。でもさ、{人気|にんき}のやつはすぐ{売|う}り{切|りき}れちゃうかも。{早|はや}く{押|お}して。",
+          "vi": "Rồi, đặt luôn đi. Nhưng mà ấy, loại được ưa chuộng thì hết hàng ngay đấy. Bấm nhanh lên."
+        }
+      ]
+    },
+    {
+      "title": "Hội thoại 2（ngày 2/1 ra tiệm nhận 福袋 ở quầy 受け取り, về nhà mở túi, trúng lớn, cất phiếu giảm giá）",
+      "stage": "（Chiều 2/1, trong tiệm tạp hóa trước ga đông nghẹt khách đầu năm, quầy 受け取りカウンター xếp một hàng dài người cầm điện thoại chờ nhận 福袋 đã đặt trước, loa tiệm phát nhạc năm mới rộn ràng. 拓海 và 莉子 xếp hàng, mở ứng dụng cho nhân viên xem số đặt trước, nhận chiếc túi giấy đỏ nặng hơn tưởng tượng rồi mang về nhà, đặt lên bàn phòng khách và hồi hộp mở ra xem bên trong có gì.）",
+      "lines": [
+        {
+          "speaker": "拓海",
+          "ja": "うわ、2{日|か}でもけっこう{並|なら}んでるじゃん。{受|う}け{取|けと}りカウンター、あっちかな。",
+          "vi": "Ôi, ngày 2 mà cũng xếp hàng khá đông nhỉ. Quầy nhận hàng ở đằng kia nhỉ."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "{予約|よやく}{番号|ばんごう}、アプリに{出|で}てるよ。{画面|がめん}、{明|あか}るくしとくね。{店員|てんいん}さんに{見|み}せればいいんだよね。",
+          "vi": "Số đặt trước hiện trên ứng dụng rồi đấy. Tăng sáng màn hình sẵn nhé. Cho nhân viên xem là được đúng không."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "うん。あ、{順番|じゅんばん}{来|き}た。すみません、{福袋|ふくぶくろ}の{受|う}け{取|けと}りなんですけど。",
+          "vi": "Ừ. À, đến lượt rồi. Xin lỗi, tôi đến nhận túi may mắn đã đặt trước ạ."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "わ、{思|おも}ったより{重|おも}い。マグカップ{入|はい}ってるからかな。{落|お}とさないようにしなきゃ。",
+          "vi": "Ôi, nặng hơn tưởng tượng. Chắc vì có cốc sứ bên trong. Phải cẩn thận đừng làm rơi."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "{家|いえ}{帰|かえ}って{開|あ}けよっか。なんか、{開|あ}ける{瞬間|しゅんかん}が{一番|いちばん}{楽|たの}しいよね。",
+          "vi": "Về nhà mở ra nhé. Kiểu như, khoảnh khắc mở túi là vui nhất nhỉ."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "ほんと。…じゃーん。コーヒー、こんなに{入|はい}ってる。お{菓子|かし}も{好|す}きなやつじゃん。",
+          "vi": "Đúng thật. …Ta-da. Cà phê nhiều thế này cơ à. Bánh kẹo cũng đúng loại mình thích mà."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "マグカップ、{色|いろ}もいい{感|かん}じ。{当|あ}たりだね、これ。クーポン、{期限|きげん}いつまで？",
+          "vi": "Cốc sứ màu cũng đẹp đấy. Trúng lớn rồi nhỉ, cái này. Phiếu giảm giá hạn đến khi nào thế?"
+        },
+        {
+          "speaker": "莉子",
+          "ja": "えっと、2{月|がつ}{末|まつ}までだって。{忘|わす}れないように{財布|さいふ}に{入|い}れとく。{元|もと}、{十分|じゅうぶん}{取|と}れてるね。",
+          "vi": "Ừm, đến cuối tháng 2 đấy. Cất vào ví sẵn kẻo quên. Lời chán rồi nhỉ."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "ね、{来年|らいねん}も{中身|なかみ}{公開|こうかい}タイプにしよっか。{並|なら}ばなくていいし、{予約|よやく}、{楽|らく}だったじゃん。",
+          "vi": "Này, năm sau cũng chọn loại công khai sẵn bên trong nhé. Không phải xếp hàng giành nhau, đặt trước tiện mà."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "うん。{次|つぎ}はさ、おうちの{人|ひと}の{分|ぶん}も{一緒|いっしょ}に{予約|よやく}しちゃおう。{喜|よろこ}ぶと{思|おも}うよ。",
+          "vi": "Ừ. Lần sau ấy, đặt luôn cả phần cho người nhà nữa nhé. Chắc sẽ vui lắm đấy."
+        }
+      ]
+    }
+  ],
+  "textbook_vs_real": [
+    {
+      "textbook": "来年の福袋は、今年は予約してみませんか。元日に並ぶのは寒くて大変です。中身が分からないのに買うのは少し怖くありませんか。外れたらどうしますか。駅前の雑貨屋のものは中身公開タイプだそうです。",
+      "real": "来年の福袋さ、今年は予約してみない？元日に並ぶの、寒くて無理じゃん。中身わかんないのに買うの、ちょっと怖くない？外れたらどうすんの。駅前の雑貨屋のやつ、中身公開タイプなんだって。",
+      "why": "Sách giáo khoa dùng 予約してみませんか và 大変です một cách trang trọng, nghe như đang đọc bài giới thiệu mua sắm đầu năm trong sách hướng dẫn sinh hoạt. Nói thật thì rủ bằng 予約してみない？, thêm じゃん để nhấn mạnh mùng 1 xếp hàng rét thế chịu không nổi, rút gọn 分からない thành わかんない, どうするの thành どうすんの, và dùng 〜なんだって để truyền lại thông tin nghe được về loại công khai sẵn bên trong — nghe như hai người đang ngồi trong phòng khách lướt điện thoại xem 福袋 cuối tháng 12."
+    },
+    {
+      "textbook": "それなら安心かもしれません。いくらですか。元は取れそうですか。5,000円で、普通に買うと8,000円分ぐらいだそうです。予約は31日までだそうです。急がなければなりません。受け取りはいつですか。",
+      "real": "それなら安心かも。いくらなの？元、取れそう？5,000円でさ、普通に買うと8,000円分ぐらいらしいよ。予約は31日までだって。じゃあ急がなきゃ。受け取りはいつ？",
+      "why": "Văn nói bạn bè rút gọn 〜かもしれません thành 〜かも, 〜なければなりません thành 〜なきゃ, hỏi giá bằng いくらなの？ thân mật thay cho いくらですか của sách giáo khoa, và dùng らしいよ・だって để nói nghe nói là vậy khi truyền lại giá cả và hạn đặt trước xem trên điện thoại. Câu nói thật nghe như hai người đang chụm đầu tính xem 5.000 yên mua được khoảng 8.000 yên tiền hàng có lời không, chứ không phải đang đọc bảng giá trong tờ quảng cáo đầu năm."
+    },
+    {
+      "textbook": "元日は混みそうです。2日を選べますか。2日から4日まで選べるようです。アプリで予約しておきます。洋服の福袋はサイズが合わなかったら交換できません。食品や雑貨のほうが無難です。使わない物があったら、おうちの人にあげればいいです。",
+      "real": "元日は混みそうだし、2日とか選べる？2日から4日まで選べるみたい。アプリで予約しとくね。洋服の福袋はさ、サイズ合わなかったら交換できないんでしょ。食品とか雑貨のほうが無難だよね。使わない物あったら、おうちの人にあげればいいじゃん。",
+      "why": "Văn nói dùng 選べるみたい (hình như chọn được) thay cho 選べるようです cứng nhắc, rút gọn 予約しておく thành 予約しとく, thêm 〜んでしょ để xác nhận điều mình đoán là đúng về chuyện 福袋 quần áo không đổi được size, và kết câu bằng あげればいいじゃん nhẹ nhàng. Câu nói thật nghe như hai người đang bàn nhau chọn ngày nhận hàng tránh mùng 1 đông đúc và cân nhắc loại 福袋 nào chắc ăn, chứ không phải đang giảng bài về quy định đổi trả hàng."
+    },
+    {
+      "textbook": "人気のものはすぐ売り切れてしまうかもしれません。早く押してください。2日でもかなり並んでいます。受け取りカウンターはあちらですか。予約番号がアプリに出ています。画面を明るくしておきます。",
+      "real": "人気のやつはすぐ売り切れちゃうかも。早く押して。うわ、2日でもけっこう並んでるじゃん。受け取りカウンター、あっちかな。予約番号、アプリに出てるよ。画面、明るくしとくね。",
+      "why": "Văn nói dùng 売り切れちゃうかも (rút gọn của 売り切れてしまうかもしれません), cảm thán うわ khi thấy hàng người xếp hàng ngày 2/1, 並んでる・出てる (rút gọn 〜ている) và 明るくしとく (rút gọn 明るくしておく), còn sách giáo khoa viết đầy đủ mọi dạng khiến câu dài và cứng. Câu nói thật nghe như hai người vừa giục nhau bấm đặt trước kẻo hết hàng, vừa đứng trong tiệm đông nghẹt khách đầu năm chờ đến lượt ở quầy nhận hàng."
+    },
+    {
+      "textbook": "思ったより重いです。マグカップが入っているからでしょうか。落とさないようにしなければなりません。家に帰って開けましょう。コーヒーがこんなに入っています。当たりですね。クーポンの期限はいつまでですか。忘れないように財布に入れておきます。",
+      "real": "わ、思ったより重い。マグカップ入ってるからかな。落とさないようにしなきゃ。家帰って開けよっか。コーヒー、こんなに入ってる。当たりだね、これ。クーポン、期限いつまで？忘れないように財布に入れとく。",
+      "why": "Văn nói mở đầu bằng cảm thán わ khi cầm túi nặng hơn tưởng tượng, rút gọn 入っている thành 入ってる, 〜しなければなりません thành 〜しなきゃ, rủ mở túi bằng 開けよっか, và hỏi hạn phiếu giảm giá ngắn gọn 期限いつまで？ bỏ hết trợ từ, thay cho văn sách giáo khoa đầy đủ です・ます. Câu nói thật nghe như chiếc túi giấy đỏ vừa đặt lên bàn phòng khách, hai người hồi hộp mở ra và reo lên khi thấy cà phê nhiều, bánh kẹo đúng loại thích — trúng lớn thật rồi."
+    }
+  ],
+  "spoken_dict": [
+    {
+      "form": "〜じゃん",
+      "in_lesson": "元日に並ぶの、寒くて無理じゃん。",
+      "original": "〜ではないか / 〜じゃないか（chẳng phải là… sao）",
+      "vi": "…mà / …còn gì / …đúng không — dạng rút gọn của 〜じゃないか, dùng để nhấn mạnh một điều hiển nhiên cả hai đều biết; 寒くて無理じゃん là rét thế chịu không nổi mà, あげればいいじゃん là tặng người nhà là được mà, けっこう並んでるじゃん là cũng xếp hàng khá đông nhỉ, 好きなやつじゃん là đúng loại mình thích mà, 予約、楽だったじゃん là đặt trước tiện mà.",
+      "use": "Dùng với bạn bè, người thân khi nhấn mạnh điều hiển nhiên hoặc khen/chê nhẹ nhàng — ngại xếp hàng mùng 1, khen bánh kẹo trong túi đúng loại thích, nhận xét đặt trước tiện hơn hẳn.",
+      "avoid": "Tránh trong văn bản chính thức và khi nói với cấp trên hay người lạ (khi đó dùng 〜ですね・〜ではありませんか)."
+    },
+    {
+      "form": "〜ちゃう / 〜ちゃおう",
+      "in_lesson": "よし、予約しちゃおう。",
+      "original": "〜てしまう / 〜てしまおう",
+      "vi": "…luôn đi / …mất / …xong luôn — dạng rút gọn của 〜てしまう, nói làm luôn một việc cho xong hoặc một việc lỡ xảy ra; 予約しちゃおう là đặt luôn đi, 一緒に予約しちゃおう là đặt luôn cả phần cho người nhà nữa nhé, 売り切れちゃうかも là hết hàng ngay đấy.",
+      "use": "Dùng với bạn bè, người thân khi quyết định làm luôn một việc (đặt trước 福袋, đặt thêm phần cho người nhà) hoặc lo một việc không mong muốn xảy ra (loại được ưa chuộng hết hàng).",
+      "avoid": "Tránh trong văn bản chính thức và khi nói với cấp trên hay người lạ (khi đó dùng 〜てしまいましょう・〜てしまうかもしれません)."
+    },
+    {
+      "form": "〜とく",
+      "in_lesson": "アプリで予約しとくね。",
+      "original": "〜ておく",
+      "vi": "…sẵn / …trước nhé — dạng rút gọn của 〜ておく, nói làm trước một việc để chuẩn bị; 予約しとくね là đặt trước sẵn nhé, 画面、明るくしとくね là tăng sáng màn hình sẵn nhé, 財布に入れとく là cất vào ví sẵn kẻo quên.",
+      "use": "Dùng với bạn bè, người thân khi chuẩn bị trước một việc — đặt trước qua ứng dụng, tăng sáng màn hình cho nhân viên xem số đặt trước, cất phiếu giảm giá vào ví.",
+      "avoid": "Tránh trong văn bản chính thức và khi nói với cấp trên hay người lạ (khi đó dùng 〜ておきます・〜ておきましょう)."
+    },
+    {
+      "form": "〜なきゃ",
+      "in_lesson": "じゃあ急がなきゃ。",
+      "original": "〜なければ（ならない）",
+      "vi": "Phải… / Cần phải… — dạng rút gọn của 〜なければなりません, nói một việc bắt buộc phải làm; 急がなきゃ là phải nhanh lên (hạn đặt trước đến 31/12), 落とさないようにしなきゃ là phải cẩn thận đừng làm rơi túi có cốc sứ bên trong.",
+      "use": "Dùng với bạn bè, người thân khi nói một việc phải làm ngay — nhanh tay đặt trước trước hạn chót, cẩn thận cầm túi nặng có đồ dễ vỡ.",
+      "avoid": "Tránh trong văn bản chính thức và khi nói với cấp trên hay người lạ (khi đó dùng 〜なければなりません・〜ないといけません)."
+    },
+    {
+      "form": "〜かも",
+      "in_lesson": "それなら安心かも。",
+      "original": "〜かもしれない",
+      "vi": "Có lẽ… / Chắc là… — dạng rút gọn của 〜かもしれません, nói một khả năng chưa chắc chắn; 安心かも là vậy thì yên tâm đấy, 売り切れちゃうかも là hết hàng ngay đấy, マグカップ入ってるからかな là chắc vì có cốc sứ bên trong (dạng 〜かな là tự hỏi chắc là vì…).",
+      "use": "Dùng với bạn bè, người thân khi đoán một khả năng — loại công khai sẵn bên trong thì yên tâm, loại được ưa chuộng sắp hết hàng, túi nặng vì có cốc sứ.",
+      "avoid": "Tránh trong văn bản chính thức và khi nói với cấp trên hay người lạ (khi đó dùng 〜かもしれません)."
+    },
+    {
+      "form": "〜てる",
+      "in_lesson": "予約番号、アプリに出てるよ。",
+      "original": "〜ている",
+      "vi": "Đang… / Đã… rồi — dạng rút gọn của 〜ている, nói trạng thái đang diễn ra hoặc kết quả còn nguyên; 出てるよ là hiện trên ứng dụng rồi đấy, 並んでるじゃん là đang xếp hàng khá đông nhỉ, 入ってるからかな là chắc vì có cốc sứ bên trong, こんなに入ってる là nhiều thế này cơ à, 元、十分取れてるね là lời chán rồi nhỉ.",
+      "use": "Dùng với bạn bè, người thân khi báo trạng thái ở tiệm và khi mở túi ở nhà — số đặt trước đã hiện, khách đang xếp hàng, cà phê trong túi nhiều, đã lời chán.",
+      "avoid": "Tránh trong văn bản chính thức và khi nói với cấp trên hay người lạ (khi đó dùng 〜ています)."
+    }
+  ],
+  "common_phrases": [
+    {
+      "expr": "{福袋|ふくぶくろ}",
+      "reading": "ふくぶくろ",
+      "vi": "Túi may mắn đầu năm — túi hàng bán dịp năm mới với giá rẻ hơn tổng trị giá bên trong, truyền thống là không biết trước bên trong có gì, mở ra mới biết trúng hay xịt; 福袋を買う là mua túi may mắn, 福袋を予約する là đặt trước túi may mắn, 福袋を開ける là mở túi may mắn; ở Nhật, 福袋 bán từ mùng 1 hoặc những ngày đầu tháng 1 ở trung tâm thương mại, tiệm quần áo, tiệm tạp hóa, tiệm cà phê, siêu thị, ngày xưa người mua phải xếp hàng từ sáng sớm mùng 1 để giành loại được ưa chuộng, gần đây nhiều tiệm chuyển sang đặt trước qua ứng dụng hoặc bán online từ cuối tháng 12, nhận hàng sau năm mới, đỡ rét và đỡ chen lấn; 来年の福袋さ、今年は予約してみない？ là túi may mắn năm tới ấy, năm nay thử đặt trước không.",
+      "example_ja": "ねえ、{来年|らいねん}の{福袋|ふくぶくろ}さ、{今年|ことし}は{予約|よやく}してみない？{元日|がんじつ}に{並|なら}ぶの、{寒|さむ}くて{無理|むり}じゃん。{福袋|ふくぶくろ}？{中身|なかみ}わかんないのに{買|か}うの、ちょっと{怖|こわ}くない？",
+      "example_vi": "Này, túi may mắn năm tới ấy, năm nay thử đặt trước không? Mùng 1 xếp hàng ấy, rét thế chịu không nổi mà. Túi may mắn á? Không biết bên trong có gì mà mua, hơi sợ đúng không?"
+    },
+    {
+      "expr": "{中身|なかみ}{公開|こうかい}",
+      "reading": "なかみこうかい",
+      "vi": "Công khai sẵn bên trong có gì — loại 福袋 cho biết trước bên trong gồm những món gì, khác với loại truyền thống giấu kín mở ra mới biết; 中身公開タイプ là loại công khai sẵn bên trong, 中身が分かる là biết trước bên trong có gì; ở Nhật, gần đây nhiều tiệm bán 福袋 theo kiểu 中身公開 để khách yên tâm, nhất là đồ ăn, cà phê, tạp hóa, mỹ phẩm, vì khách sợ mua phải đồ không dùng được, còn loại giấu kín thì giữ cảm giác hồi hộp như mở quà, hợp với người thích bất ngờ; lần đầu mua 福袋 thì chọn 中身公開タイプ là chắc ăn nhất, biết chắc mình nhận được gì và tính được có lời không; 駅前の雑貨屋のやつ、中身公開タイプなんだって là loại của tiệm tạp hóa trước ga ấy, nghe nói là loại công khai sẵn bên trong đấy.",
+      "example_ja": "ほら、{駅前|えきまえ}の{雑貨|ざっか}{屋|や}のやつ、{中身|なかみ}{公開|こうかい}タイプなんだって。コーヒーとお{菓子|かし}とマグカップ{入|い}り。へえ、それなら{安心|あんしん}かも。",
+      "example_vi": "Này, loại của tiệm tạp hóa trước ga ấy, nghe nói là loại công khai sẵn bên trong đấy. Có cà phê, bánh kẹo và cốc sứ. Chà, vậy thì yên tâm đấy."
+    },
+    {
+      "expr": "{元|もと}が{取|と}れる",
+      "reading": "もとがとれる",
+      "vi": "Lời / Đáng tiền / Thu hồi được vốn — cách nói khi tổng trị giá hàng nhận được cao hơn số tiền đã bỏ ra, mua hời; 元が取れる là lời, đáng tiền, 元が取れない là lỗ, không đáng tiền, 元を取る là gỡ lại vốn; ở Nhật, khi mua 福袋 người ta hay tính 元が取れるかどうか: túi 5.000 yên mà bên trong trị giá khoảng 8.000 yên thì coi như lời, nhưng chỉ thật sự lời khi dùng hết được đồ bên trong, nếu toàn đồ không dùng đến thì dù trị giá cao cũng thành lãng phí, nên chọn loại đồ mình dùng thường xuyên như cà phê, bánh kẹo, tạp hóa là khôn ngoan nhất; 元、取れそう？ là có lời không, 元、十分取れてるね là lời chán rồi nhỉ.",
+      "example_ja": "へえ、それなら{安心|あんしん}かも。いくらなの？{元|もと}、{取|と}れそう？5,000{円|えん}でさ、{普通|ふつう}に{買|か}うと8,000{円|えん}{分|ぶん}ぐらいらしいよ。",
+      "example_vi": "Chà, vậy thì yên tâm đấy. Bao nhiêu tiền thế? Có lời không? 5.000 yên ấy, mua lẻ bình thường thì khoảng 8.000 yên đấy."
+    },
+    {
+      "expr": "{予約|よやく}{締切|しめきり}",
+      "reading": "よやくしめきり",
+      "vi": "Hạn chót đặt trước — thời điểm cuối cùng còn đặt trước được, qua mốc này là không đặt được nữa; 予約締切は31日まで là hạn đặt trước đến ngày 31, 締切に間に合う là kịp hạn chót, 締切を過ぎる là quá hạn chót; ở Nhật, 福袋 đặt trước thường mở bán từ giữa đến cuối tháng 12 và đóng đặt trước vào khoảng 31/12, loại được ưa chuộng thường hết suất đặt trước sớm hơn hạn chót nhiều, nên thấy loại mình thích thì đặt ngay, đừng chờ đến ngày cuối, khi đặt qua ứng dụng nhớ kiểm tra kỹ ngày nhận hàng, địa điểm nhận và điều kiện hủy trước khi bấm xác nhận; 予約は31日までだって là đặt trước đến ngày 31 thôi đấy, じゃあ急がなきゃ là vậy phải nhanh lên.",
+      "example_ja": "5,000{円|えん}でさ、{普通|ふつう}に{買|か}うと8,000{円|えん}{分|ぶん}ぐらいらしいよ。{予約|よやく}は31{日|か}までだって。じゃあ{急|いそ}がなきゃ。{受|う}け{取|けと}りはいつ？",
+      "example_vi": "5.000 yên ấy, mua lẻ bình thường thì khoảng 8.000 yên đấy. Đặt trước đến ngày 31 thôi đấy. Vậy phải nhanh lên. Nhận hàng khi nào thế?"
+    },
+    {
+      "expr": "{受|う}け{取|けと}り",
+      "reading": "うけとり",
+      "vi": "Nhận hàng — việc đến tiệm nhận món hàng đã đặt trước, cũng chỉ quầy nhận hàng; 受け取りカウンター là quầy nhận hàng, 福袋の受け取り là nhận túi may mắn đã đặt trước, 受け取り日 là ngày nhận hàng; ở Nhật, 福袋 đặt trước thường nhận tại tiệm vào những ngày đầu tháng 1, khách mở ứng dụng cho nhân viên xem số đặt trước (予約番号) hoặc mã vạch rồi nhận túi, ngày mùng 1 và mùng 2 quầy nhận hàng rất đông nên chọn ngày nhận muộn hơn một chút, như 3/1 hay 4/1, sẽ đỡ phải xếp hàng, nhớ kiểm tra hạn nhận hàng vì quá hạn tiệm có thể hủy đơn; 受け取りカウンター、あっちかな là quầy nhận hàng ở đằng kia nhỉ, すみません、福袋の受け取りなんですけど là xin lỗi, tôi đến nhận túi may mắn đã đặt trước ạ.",
+      "example_ja": "うわ、2{日|か}でもけっこう{並|なら}んでるじゃん。{受|う}け{取|けと}りカウンター、あっちかな。{予約|よやく}{番号|ばんごう}、アプリに{出|で}てるよ。",
+      "example_vi": "Ôi, ngày 2 mà cũng xếp hàng khá đông nhỉ. Quầy nhận hàng ở đằng kia nhỉ. Số đặt trước hiện trên ứng dụng rồi đấy."
+    },
+    {
+      "expr": "{当|あ}たり",
+      "reading": "あたり",
+      "vi": "Trúng lớn / Túi hời — cách nói khi 福袋 mở ra toàn đồ mình thích, trị giá cao, coi như trúng thưởng, trái nghĩa là 外れ (xịt, trúng đồ dở); 当たりだね là trúng lớn rồi nhỉ, 大当たり là trúng đậm, 外れたらどうする là trúng phải đồ dở thì làm sao; ở Nhật, cảm giác hồi hộp khi mở 福袋 chính là chờ xem 当たり hay 外れ, có tiệm còn giấu sẵn một vài túi đặc biệt có món quà giá trị cao để khách nào may mắn thì trúng đậm, nhưng phần lớn 福袋 đều được tính sao cho khách thấy lời, chọn loại 中身公開 thì gần như chắc chắn 当たり vì biết trước bên trong có gì; 当たりだね、これ là trúng lớn rồi nhỉ, cái này.",
+      "example_ja": "ほんと。…じゃーん。コーヒー、こんなに{入|はい}ってる。お{菓子|かし}も{好|す}きなやつじゃん。マグカップ、{色|いろ}もいい{感|かん}じ。{当|あ}たりだね、これ。",
+      "example_vi": "Đúng thật. …Ta-da. Cà phê nhiều thế này cơ à. Bánh kẹo cũng đúng loại mình thích mà. Cốc sứ màu cũng đẹp đấy. Trúng lớn rồi nhỉ, cái này."
+    }
+  ],
+  "mindset": [
+    "福袋 là nét mua sắm đầu năm rất đặc trưng của Nhật: những ngày đầu tháng 1, các tiệm bán túi hàng với giá rẻ hơn tổng trị giá bên trong, người mua hồi hộp mở ra xem trúng đồ gì, coi như lấy may đầu năm. Trong bài, hai người lần đầu đặt trước 福袋 thay vì sáng mùng 1 xếp hàng trong cái rét — đây cũng là xu hướng mới ở Nhật: nhiều tiệm mở đặt trước qua ứng dụng từ cuối tháng 12, khách chọn ngày nhận hàng sau năm mới, vừa đỡ chen lấn vừa chắc chắn có hàng; lần đầu mua 福袋 thì cứ chọn loại 中身公開 của đồ ăn, cà phê hay tạp hóa, biết trước bên trong có gì, tính được có lời không, tránh cảm giác mua phải đồ không dùng được.",
+    "Người Nhật mua 福袋 không chỉ vì rẻ mà vì cảm giác may mắn và hồi hộp đầu năm: mở túi ra thấy toàn đồ mình thích thì reo lên 当たり, coi như năm mới khởi đầu tốt lành, còn trúng đồ không hợp thì cười xòa coi như chuyện vui đầu năm, tặng lại cho người nhà hay bạn bè. Trong bài, hai người mở túi thấy cà phê nhiều, bánh kẹo đúng loại thích, cốc sứ màu đẹp nên kết luận trúng lớn và hẹn năm sau đặt thêm phần cho người nhà — chia sẻ niềm vui 福袋 với người nhà là thói quen rất đẹp, nhưng nhớ chọn loại đồ người nhận thật sự dùng được, đừng tặng đồ mình không dùng đến chỉ để đẩy đi.",
+    "Người Nhật tính toán rất kỹ khi mua 福袋: so giá túi với tổng trị giá bên trong để xem 元が取れる không, kiểm tra hạn đặt trước (予約締切), ngày nhận hàng, điều kiện đổi trả, hạn dùng của phiếu giảm giá kèm theo. Trong bài, hai người hỏi giá, tính lời, giục nhau đặt trước kẻo hết hàng, chọn ngày nhận 2/1 tránh mùng 1 đông đúc, mở túi xong cất phiếu giảm giá vào ví kẻo quên hạn cuối tháng 2 — mua sắm đầu năm ở Nhật thì nhớ quy tắc này: rẻ chưa chắc đã hời, chỉ hời khi dùng hết được đồ bên trong và dùng kịp phiếu giảm giá trước hạn, đừng vì ham rẻ mà mua túi quần áo size không vừa rồi không đổi được."
+  ],
+  "mistakes": [
+    "Đừng mua 福袋 quần áo khi chưa chắc về size và kiểu dáng: phần lớn 福袋 không cho đổi trả, size không vừa hay màu không hợp cũng phải chịu — trong bài, hai người tránh 福袋 quần áo vì サイズ合わなかったら交換できない (size không vừa thì không đổi được), chọn đồ ăn và tạp hóa cho chắc ăn (無難); lần đầu mua 福袋 thì nhớ quy tắc: chọn loại 中身公開 của đồ dùng hằng ngày như cà phê, bánh kẹo, tạp hóa, mỹ phẩm mình hay dùng, đọc kỹ điều kiện đổi trả và hủy đơn trên ứng dụng trước khi bấm đặt, đừng vì ham rẻ mà mua túi giấu kín toàn đồ không chắc dùng được.",
+    "Đừng chờ đến hạn chót mới đặt trước 福袋: loại được ưa chuộng thường hết suất đặt trước sớm hơn 予約締切 nhiều, chờ đến 31/12 mới đặt thì chỉ còn loại ít người mua — trong bài, hai người giục nhau 早く押して (bấm nhanh lên) vì 人気のやつはすぐ売り切れちゃうかも (loại được ưa chuộng hết hàng ngay đấy); đặt trước 福袋 thì nhớ quy tắc: thấy loại mình thích, giá hợp lý, ngày nhận hàng phù hợp thì đặt ngay, kiểm tra kỹ ngày nhận, địa điểm nhận và số đặt trước trên ứng dụng, chụp màn hình lưu lại phòng khi ứng dụng lỗi lúc ra tiệm.",
+    "Đừng chọn ngày nhận hàng vào mùng 1 nếu không cần gấp: quầy 受け取りカウンター những ngày đầu năm rất đông, đã đặt trước vẫn phải xếp hàng chờ đến lượt — trong bài, hai người chọn nhận ngày 2/1 mà vẫn thấy けっこう並んでる (xếp hàng khá đông), phải mở ứng dụng, tăng sáng màn hình cho nhân viên xem số đặt trước; nhận 福袋 thì nhớ quy tắc: chọn ngày nhận muộn hơn một chút trong khoảng tiệm cho phép, như 3/1 hay 4/1, đi vào giờ vắng, chuẩn bị sẵn màn hình số đặt trước, và kiểm tra hạn nhận hàng vì quá hạn tiệm có thể hủy đơn mà không hoàn tiền.",
+    "Đừng quên hạn dùng của phiếu giảm giá kèm theo 福袋: nhiều túi kèm クーポン trị giá khá cao nhưng hạn chỉ đến cuối tháng 1 hoặc tháng 2, quên dùng là mất một phần cái lời của túi — trong bài, hai người hỏi ngay クーポン、期限いつまで？ (phiếu giảm giá hạn đến khi nào) rồi cất vào ví (財布に入れとく) kẻo quên; mở 福袋 xong thì nhớ quy tắc: kiểm tra toàn bộ đồ bên trong, hạn dùng của đồ ăn và phiếu giảm giá, cất phiếu vào ví hoặc chụp lại lưu vào điện thoại, lên kế hoạch dùng đồ trong túi dần dần, đồ không dùng đến thì tặng người nhà sớm khi còn mới, đừng để chất đống trong tủ rồi hết hạn."
+  ],
+  "speaking_practice": [
+    "Tình huống 1: Cuối tháng 12, bạn thấy tiệm tạp hóa trước ga mở đặt trước 福袋 đầu năm. Hãy rủ bạn ở cùng nhà: giải thích đây là loại 中身公開タイプ gồm cà phê, bánh kẹo và cốc sứ, giá 5.000 yên mà trị giá khoảng 8.000 yên, và thuyết phục bạn đặt trước thay vì sáng mùng 1 xếp hàng trong cái rét.",
+    "Tình huống 2: Bạn của bạn lo mua 福袋 không biết bên trong có gì thì sợ trúng đồ dở. Hãy trấn an bạn: loại này công khai sẵn bên trong, đồ ăn và tạp hóa thì chắc ăn hơn quần áo vì không lo size, đồ không dùng đến thì tặng người nhà, rồi bàn nhau chọn ngày nhận hàng từ 2/1 đến 4/1 tránh mùng 1 đông đúc.",
+    "Tình huống 3: Ngày 2/1, bạn ra tiệm nhận 福袋 đã đặt trước, quầy 受け取りカウンター xếp hàng dài. Hãy nói với bạn đi cùng cách chuẩn bị số đặt trước trên ứng dụng, tăng sáng màn hình, rồi lịch sự nói với nhân viên là mình đến nhận túi may mắn đã đặt trước.",
+    "Tình huống 4: Bạn vừa mang 福袋 về nhà và mở ra: cà phê nhiều, bánh kẹo đúng loại thích, cốc sứ màu đẹp, kèm phiếu giảm giá hạn đến cuối tháng 2. Hãy nói với bạn cảm nhận trúng lớn, tính xem có lời không, cất phiếu giảm giá vào ví kẻo quên, và hẹn năm sau đặt thêm một phần cho người nhà."
+  ],
+  "lines": [
+    {
+      "speaker": "拓海",
+      "ja": "ねえ、{来年|らいねん}の{福袋|ふくぶくろ}さ、{今年|ことし}は{予約|よやく}してみない？{元日|がんじつ}に{並|なら}ぶの、{寒|さむ}くて{無理|むり}じゃん。",
+      "vi": "Này, túi may mắn năm tới ấy, năm nay thử đặt trước không? Mùng 1 xếp hàng ấy, rét thế chịu không nổi mà."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "{福袋|ふくぶくろ}？{中身|なかみ}わかんないのに{買|か}うの、ちょっと{怖|こわ}くない？{外|はず}れたらどうすんの。",
+      "vi": "Túi may mắn á? Không biết bên trong có gì mà mua, hơi sợ đúng không? Trúng phải đồ dở thì làm sao."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "ほら、{駅前|えきまえ}の{雑貨|ざっか}{屋|や}のやつ、{中身|なかみ}{公開|こうかい}タイプなんだって。コーヒーとお{菓子|かし}とマグカップ{入|い}り。",
+      "vi": "Này, loại của tiệm tạp hóa trước ga ấy, nghe nói là loại công khai sẵn bên trong đấy. Có cà phê, bánh kẹo và cốc sứ."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "へえ、それなら{安心|あんしん}かも。いくらなの？{元|もと}、{取|と}れそう？",
+      "vi": "Chà, vậy thì yên tâm đấy. Bao nhiêu tiền thế? Có lời không?"
+    },
+    {
+      "speaker": "拓海",
+      "ja": "5,000{円|えん}でさ、{普通|ふつう}に{買|か}うと8,000{円|えん}{分|ぶん}ぐらいらしいよ。{予約|よやく}は31{日|か}までだって。",
+      "vi": "5.000 yên ấy, mua lẻ bình thường thì khoảng 8.000 yên đấy. Đặt trước đến ngày 31 thôi đấy."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "じゃあ{急|いそ}がなきゃ。{受|う}け{取|けと}りはいつ？{元日|がんじつ}は{混|こ}みそうだし、2{日|か}とか{選|えら}べる？",
+      "vi": "Vậy phải nhanh lên. Nhận hàng khi nào thế? Mùng 1 chắc đông lắm, chọn ngày 2 được không?"
+    },
+    {
+      "speaker": "拓海",
+      "ja": "うん、2{日|か}から4{日|か}まで{選|えら}べるみたい。アプリで{予約|よやく}しとくね。サイズとかないから{楽|らく}だし。",
+      "vi": "Ừ, hình như chọn được từ ngày 2 đến ngày 4. Đặt trước bằng ứng dụng sẵn nhé. Không có size gì nên tiện mà."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "{洋服|ようふく}の{福袋|ふくぶくろ}はさ、サイズ{合|あ}わなかったら{交換|こうかん}できないんでしょ。{食品|しょくひん}とか{雑貨|ざっか}のほうが{無難|ぶなん}だよね。",
+      "vi": "Túi may mắn quần áo ấy, size không vừa thì không đổi được đúng không. Đồ ăn với tạp hóa thì chắc ăn hơn nhỉ."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "そうそう。あと、クーポンも{付|つ}いてくるらしい。{使|つか}わない{物|もの}あったら、おうちの{人|ひと}にあげればいいじゃん。",
+      "vi": "Đúng đúng. Thêm nữa, nghe nói còn kèm phiếu giảm giá. Có đồ không dùng đến thì tặng người nhà là được mà."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "よし、{予約|よやく}しちゃおう。でもさ、{人気|にんき}のやつはすぐ{売|う}り{切|りき}れちゃうかも。{早|はや}く{押|お}して。",
+      "vi": "Rồi, đặt luôn đi. Nhưng mà ấy, loại được ưa chuộng thì hết hàng ngay đấy. Bấm nhanh lên."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "うわ、2{日|か}でもけっこう{並|なら}んでるじゃん。{受|う}け{取|けと}りカウンター、あっちかな。",
+      "vi": "Ôi, ngày 2 mà cũng xếp hàng khá đông nhỉ. Quầy nhận hàng ở đằng kia nhỉ."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "{予約|よやく}{番号|ばんごう}、アプリに{出|で}てるよ。{画面|がめん}、{明|あか}るくしとくね。{店員|てんいん}さんに{見|み}せればいいんだよね。",
+      "vi": "Số đặt trước hiện trên ứng dụng rồi đấy. Tăng sáng màn hình sẵn nhé. Cho nhân viên xem là được đúng không."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "うん。あ、{順番|じゅんばん}{来|き}た。すみません、{福袋|ふくぶくろ}の{受|う}け{取|けと}りなんですけど。",
+      "vi": "Ừ. À, đến lượt rồi. Xin lỗi, tôi đến nhận túi may mắn đã đặt trước ạ."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "わ、{思|おも}ったより{重|おも}い。マグカップ{入|はい}ってるからかな。{落|お}とさないようにしなきゃ。",
+      "vi": "Ôi, nặng hơn tưởng tượng. Chắc vì có cốc sứ bên trong. Phải cẩn thận đừng làm rơi."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "{家|いえ}{帰|かえ}って{開|あ}けよっか。なんか、{開|あ}ける{瞬間|しゅんかん}が{一番|いちばん}{楽|たの}しいよね。",
+      "vi": "Về nhà mở ra nhé. Kiểu như, khoảnh khắc mở túi là vui nhất nhỉ."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "ほんと。…じゃーん。コーヒー、こんなに{入|はい}ってる。お{菓子|かし}も{好|す}きなやつじゃん。",
+      "vi": "Đúng thật. …Ta-da. Cà phê nhiều thế này cơ à. Bánh kẹo cũng đúng loại mình thích mà."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "マグカップ、{色|いろ}もいい{感|かん}じ。{当|あ}たりだね、これ。クーポン、{期限|きげん}いつまで？",
+      "vi": "Cốc sứ màu cũng đẹp đấy. Trúng lớn rồi nhỉ, cái này. Phiếu giảm giá hạn đến khi nào thế?"
+    },
+    {
+      "speaker": "莉子",
+      "ja": "えっと、2{月|がつ}{末|まつ}までだって。{忘|わす}れないように{財布|さいふ}に{入|い}れとく。{元|もと}、{十分|じゅうぶん}{取|と}れてるね。",
+      "vi": "Ừm, đến cuối tháng 2 đấy. Cất vào ví sẵn kẻo quên. Lời chán rồi nhỉ."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "ね、{来年|らいねん}も{中身|なかみ}{公開|こうかい}タイプにしよっか。{並|なら}ばなくていいし、{予約|よやく}、{楽|らく}だったじゃん。",
+      "vi": "Này, năm sau cũng chọn loại công khai sẵn bên trong nhé. Không phải xếp hàng giành nhau, đặt trước tiện mà."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "うん。{次|つぎ}はさ、おうちの{人|ひと}の{分|ぶん}も{一緒|いっしょ}に{予約|よやく}しちゃおう。{喜|よろこ}ぶと{思|おも}うよ。",
+      "vi": "Ừ. Lần sau ấy, đặt luôn cả phần cho người nhà nữa nhé. Chắc sẽ vui lắm đấy."
+    }
+  ],
+  "notes": [
+    "Từ vựng về 福袋 và mua sắm đầu năm: 福袋 (túi may mắn đầu năm), 中身 (bên trong, ruột túi), 中身公開 (công khai sẵn bên trong có gì), 元が取れる (lời, đáng tiền), 予約 (đặt trước), 予約締切 (hạn chót đặt trước), 受け取り (nhận hàng), 受け取りカウンター (quầy nhận hàng), 予約番号 (số đặt trước), 売り切れる (hết hàng), 並ぶ (xếp hàng), 当たり (trúng lớn), 大当たり (trúng đậm), 外れる (xịt, trúng đồ dở), 無難 (chắc ăn, an toàn), 交換できない (không đổi được), クーポン (phiếu giảm giá), 期限 (hạn dùng), 雑貨屋 (tiệm tạp hóa), マグカップ (cốc sứ), アプリ (ứng dụng); cách nói về 福袋: 福袋を予約する (đặt trước túi may mắn), 福袋を開ける (mở túi may mắn), 中身公開タイプ (loại công khai sẵn bên trong), 元、取れそう？ (có lời không), 予約は31日まで (đặt trước đến ngày 31), 受け取りはいつ？ (nhận hàng khi nào).",
+    "Quy trình lần đầu đặt trước 福袋 đầu năm: bàn kế hoạch cuối tháng 12, quyết định đặt trước thay vì mùng 1 xếp hàng (来年の福袋さ、今年は予約してみない？) → kiểm tra loại túi: 中身公開タイプ gồm cà phê, bánh kẹo, cốc sứ, biết trước bên trong có gì (駅前の雑貨屋のやつ、中身公開タイプなんだって) → so giá và tính lời: 5.000 yên, trị giá khoảng 8.000 yên (元、取れそう？) → kiểm tra hạn đặt trước đến 31/12, giục nhau đặt nhanh kẻo hết hàng (予約は31日までだって。じゃあ急がなきゃ) → chọn ngày nhận hàng 2–4/1 tránh mùng 1 đông đúc, đặt qua ứng dụng (アプリで予約しとくね) → tránh 福袋 quần áo vì size không vừa không đổi được, chọn đồ ăn và tạp hóa cho chắc ăn (食品とか雑貨のほうが無難だよね) → ngày 2/1 ra tiệm, xếp hàng ở quầy nhận hàng, cho nhân viên xem số đặt trước trên ứng dụng (予約番号、アプリに出てるよ) → nhận túi, cẩn thận đừng làm rơi vì có cốc sứ bên trong (落とさないようにしなきゃ) → về nhà mở túi, reo lên trúng lớn (当たりだね、これ) → kiểm tra hạn phiếu giảm giá, cất vào ví kẻo quên (忘れないように財布に入れとく) → hẹn năm sau đặt thêm phần cho người nhà (おうちの人の分も一緒に予約しちゃおう).",
+    "Văn hóa 福袋 đầu năm ở Nhật: 福袋 là túi hàng bán dịp năm mới với giá rẻ hơn tổng trị giá bên trong, truyền thống giấu kín bên trong, mở ra mới biết 当たり (trúng lớn) hay 外れ (xịt), người mua coi như lấy may đầu năm; ngày xưa khách xếp hàng từ sáng sớm mùng 1 để giành loại được ưa chuộng, gần đây nhiều tiệm chuyển sang đặt trước qua ứng dụng từ cuối tháng 12, nhận hàng những ngày đầu tháng 1, và bán loại 中身公開 cho biết trước bên trong để khách yên tâm; phần lớn 福袋 không cho đổi trả nên chọn đồ dùng hằng ngày là chắc ăn nhất. 〜じゃん là dạng rút gọn của 〜じゃないか, nhấn mạnh điều hiển nhiên (rét thế chịu không nổi mà); 〜ちゃう・〜ちゃおう là dạng rút gọn của 〜てしまう・〜てしまおう (đặt luôn đi, hết hàng ngay đấy); 〜とく là dạng rút gọn của 〜ておく (đặt trước sẵn nhé, cất vào ví sẵn); 〜なきゃ là dạng rút gọn của 〜なければなりません (phải nhanh lên, phải cẩn thận đừng làm rơi); 〜かも là dạng rút gọn của 〜かもしれません (vậy thì yên tâm đấy); 〜てる là dạng rút gọn của 〜ている (số đặt trước hiện rồi đấy, đang xếp hàng đông nhỉ); từ đệm ねえ・ほら・なんか・えっと làm câu nói tự nhiên như người Nhật thật."
+  ]
+}

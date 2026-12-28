@@ -1,0 +1,544 @@
+{
+  "kind": "reading",
+  "intro": "Đây là dạng 情報検索 trong phần đọc hiểu của đề N1 thật: một văn bản thông báo, quảng cáo hoặc hướng dẫn dài khoảng 900–1.000 chữ, trong đó thông tin cần tìm nằm rải rác ở nhiều đoạn khác nhau và thường phải đối chiếu hai, ba đoạn mới trả lời được. Thứ tự học: Phần 1 — tự làm bấm giờ, ĐỌC CÂU HỎI TRƯỚC rồi mới đọc bài, gạch chân từ khóa (tên khóa học, ngày, giờ, số tiền, điều kiện) rồi đối chiếu với bài; Phần 2 — đọc mẹo làm nhanh; Phần 3 — đọc nguyên văn kèm dịch từng câu để kiểm tra chỗ mình hiểu lệch; Phần 4 — đối chiếu đáp án và giảng giải từng lựa chọn. Mục tiêu thời gian cho bài này khoảng 8–10 phút — nhanh hơn dạng nghị luận vì KHÔNG cần đọc hiểu toàn bài, chỉ cần tìm đúng chỗ. Bài hôm nay đặc biệt nhiều điều kiện chéo: mỗi khóa học có đối tượng khác nhau (một khóa chỉ dành cho người sống hoặc làm việc trong thành phố, một khóa ưu tiên người trong thành phố khi bốc thăm, một khóa người ngoài thành phố cũng tham gia được), có khoản phí đã bao gồm trong học phí nhưng cũng có khoản tính riêng, và giảm giá một nửa chỉ áp dụng cho học phí chứ không áp dụng cho tiền tài liệu, tiền nguyên liệu. Trong đề thật, 情報検索 là dạng dễ mất điểm vì các lựa chọn nhiễu thường lấy thông tin của khóa học A gán cho khóa học B, hoặc đổi một con số nhỏ.",
+  "tips": [
+    {
+      "h": "Đọc câu hỏi trước, gạch chân từ khóa rồi mới đọc bài",
+      "body": "Với dạng 情報検索, đừng đọc bài từ đầu đến cuối rồi mới làm câu hỏi. Hãy đọc 4 câu hỏi trước, gạch chân các từ khóa: tên khóa học (書道入門 / スマホ相談・入門講座 / 冬野菜の家庭料理), ngày giờ, số tiền, điều kiện. Sau đó quét bài để tìm đúng đoạn chứa từ khóa đó. Riêng bài hôm nay, câu 4 phải ghép đoạn 2 (học phí書道 và tiền tài liệu của người học lần đầu) với đoạn 8 (giảm một nửa chỉ cho học phí, tiền tài liệu không thuộc diện giảm) mới tính được."
+    },
+    {
+      "h": "Đối chiếu từng con số với ĐÚNG khóa học của nó",
+      "body": "Bẫy kinh điển của dạng này là hoán đổi thông tin giữa các khóa học: 定員16名 là của書道, 12名 là củaスマホ, 18名 là của料理; 800円 là tiền tài liệu của người học書道 lần đầu, còn 500円 là tiền sách của khóaスマホ. Mỗi khi thấy một con số trong lựa chọn, hãy hỏi: con số này thuộc về khóa học nào, đối tượng nào?"
+    },
+    {
+      "h": "Chú ý các từ giới hạn và phủ định: 含まれている・別に必要・対象にならない・優先して",
+      "body": "筆と半紙の代金が含まれています (tiền bút và giấy ĐÃ BAO GỒM trong học phí書道 — đoạn 2 câu 3) khác hẳn 別に教材費800円が必要です (tiền tài liệu 800 yên tính RIÊNG — đoạn 2 câu 4); 材料費、教材費、テキスト代は割引の対象になりません (tiền nguyên liệu, tài liệu, sách KHÔNG thuộc diện giảm giá — đoạn 8 câu 2); 市内在住者を優先して抽選します (bốc thăm ƯU TIÊN người trong thành phố — đoạn 5 câu 2). Chỉ cần đọc lướt một từ giới hạn là đủ làm sai cả câu."
+    },
+    {
+      "h": "Điều kiện chéo: nơi ở + độ tuổi + học lần đầu + thời hạn",
+      "body": "Bài này xếp chồng nhiều điều kiện: 書道 chỉ dành cho người từ 18 tuổi sống hoặc làm việc trong thành phố (đoạn 2 câu 2), スマホ dành cho người từ 60 tuổi và khi vượt định mức thì ưu tiên người trong thành phố (đoạn 3 câu 2, đoạn 5 câu 2), 料理 thì học sinh trung học trở lên và người ngoài thành phố cũng tham gia được (đoạn 4 câu 2). Khi câu hỏi cho một nhân vật cụ thể, hãy liệt kê mọi điều kiện của nhân vật đó rồi áp dụng từng điều kiện một, đừng suy ra từ khóa học khác."
+    },
+    {
+      "h": "Áp dụng ngay vào bài hôm nay",
+      "body": "Bài thông báo này có 8 đoạn: đoạn 1 nghỉ cuối năm (29/12–3/1 đóng cửa, 4/1 mở lại; trong lúc đóng cửa vẫn đăng ký qua mạng được, quầy và điện thoại mở lại từ 9 giờ sáng 4/1); đoạn 2 書道入門 (thứ Ba 12, 19, 26/1 và 2/2, 4 buổi, người từ 18 tuổi sống/làm việc trong thành phố, 定員16名, học phí 3.200 yên đã gồm bút và giấy, người học lần đầu trả riêng tiền tài liệu 800 yên); đoạn 3 スマホ (thứ Năm 14, 21, 28/1 và 4/2, 4 buổi, từ 60 tuổi, 定員12名, học phí miễn phí nhưng tiền sách 500 yên thu buổi đầu, cho mượn máy miễn phí); đoạn 4 料理 (thứ Bảy 16, 23/1 và 6/2, 3 buổi, 30/1 nghỉ kiểm tra cơ sở, học sinh trung học trở lên, người ngoài thành phố cũng được, 定員18名, 4.500 yên đã gồm tiền nguyên liệu); đoạn 5 đăng ký (từ 9 giờ sáng 5/1, 書道・料理 theo thứ tự đến trước, riêngスマホ nhận đến 9/1 và bốc thăm ưu tiên người trong thành phố, đăng ký qua mạng xác nhận khi nhận email, đăng ký qua điện thoại trả tiền trong 3 ngày); đoạn 6 hủy và hoàn tiền (trước buổi đầu 7 ngày hoàn toàn bộ học phí, 6 ngày đến hôm trước hoàn một nửa, tiền tài liệu và tiền sách không hoàn, không được chuyển quyền học cho người khác); đoạn 7 giờ mở cửa, ngày nghỉ và bãi xe; đoạn 8 giảm giá và liên hệ. Câu 1 hỏi書道, câu 2 hỏiスマホ, câu 3 hỏi đăng ký và hoàn tiền, câu 4 hỏi giảm giá và cơ sở vật chất."
+    }
+  ],
+  "questions": [
+    {
+      "level": "N1",
+      "section": "読解（情報検索）",
+      "question": "ひだまり市民ホールは、12月29日から1月3日まで休館し、1月4日から開館します。休館中もインターネット申し込みは受け付けますが、窓口・電話の受付は1月4日午前9時から再開します。\n「冬の書道入門」は1月12日、19日、26日、2月2日（火）午後1時30分から3時まで、全4回行います。対象は市内在住・在勤で18歳以上の方、定員16名です。受講料は3,200円で、筆と半紙の代金が含まれています。ただし、初めて参加する方は、別に教材費800円が必要です。\n「スマホ相談・入門講座」は1月14日、21日、28日、2月4日（木）午前10時から11時30分まで、全4回行います。対象は60歳以上、定員12名です。受講料は無料ですが、テキスト代として500円を初回に集めます。端末を持っていない方には、貸し出し用を無料で用意します。\n「冬野菜の家庭料理」は1月16日、23日、2月6日（土）午前10時から午後1時まで、全3回行い、1月30日は点検のため休講です。対象は中学生以上で、市外の方も参加できます。定員は18名で、受講料は材料費を含めて4,500円です。エプロンと三角巾を必ず持参し、アレルギーのある方は申し込み時にお知らせください。\n申し込みは1月5日午前9時から、窓口、電話、インターネットで受け付けます。書道と料理は先着順ですが、スマホは1月9日まで受け付け、定員を超えた場合は市内在住者を優先して抽選します。ネットで申し込んだ方は、受付完了メールが届いた時点で確定します。電話申し込みの方は3日以内に窓口で支払い、確認できない場合は取り消します。\nキャンセルは、初回の7日前まで受講料を全額、6日前から前日まで半額を返金します。ただし、教材費とテキスト代は、準備の都合により返金できません。初回当日や途中でやめた場合の返金は行わず、権利をほかの人に譲ることもできません。\n開館は午前9時から午後9時まで、休館日は毎週月曜日と祝日の翌日です。ただし月曜日が祝日なら開館し、翌火曜日が休館日となります。駐車場は24台分で、講座受講者は最初の3時間が無料、その後は30分ごとに100円です。自転車置き場は無料ですが、夜9時以降施錠するため、それまでに移動してください。\n障害者手帳のある方と生活保護受給世帯の方は、受講料が半額になります。ただし、材料費、教材費、テキスト代は割引の対象になりません。ほかの割引とは併用できず、最も安くなる方法を適用します。お問い合わせは事務室（電話044-555-0187）まで。\n「冬の書道入門」について、正しいものはどれか。",
+      "choices": [
+        "市外に住み、市外で働いている20歳の人も参加できる。",
+        "市内に住む30歳の人が初めて参加する場合、支払う金額は合計4,000円である。",
+        "受講料3,200円のほかに、筆と半紙の代金が別にかかる。",
+        "定員は12名で、対象は60歳以上の方である。"
+      ],
+      "answer": 1,
+      "explain_vi": "Đáp án ở đoạn 2: 書道入門 đối tượng là người từ 18 tuổi sống hoặc làm việc trong thành phố (市内在住・在勤の18歳以上の方), 定員16名, học phí 3,200円 đã gồm tiền bút và giấy, người học lần đầu trả riêng tiền tài liệu 800円. Người 30 tuổi sống trong thành phố học lần đầu trả 3,200 + 800 = 4,000円 nên lựa chọn 2 đúng. Lựa chọn 1 sai vì người vừa sống vừa làm việc ngoài thành phố không thuộc đối tượng. Lựa chọn 3 ngược với đoạn 2 câu 3: tiền bút và giấy đã bao gồm (含まれています). Lựa chọn 4 lấy 定員12名 và đối tượng từ 60 tuổi của khóaスマホ (đoạn 3) gán cho書道."
+    },
+    {
+      "level": "N1",
+      "section": "読解（情報検索）",
+      "question": "ひだまり市民ホールは、12月29日から1月3日まで休館し、1月4日から開館します。休館中もインターネット申し込みは受け付けますが、窓口・電話の受付は1月4日午前9時から再開します。\n「冬の書道入門」は1月12日、19日、26日、2月2日（火）午後1時30分から3時まで、全4回行います。対象は市内在住・在勤で18歳以上の方、定員16名です。受講料は3,200円で、筆と半紙の代金が含まれています。ただし、初めて参加する方は、別に教材費800円が必要です。\n「スマホ相談・入門講座」は1月14日、21日、28日、2月4日（木）午前10時から11時30分まで、全4回行います。対象は60歳以上、定員12名です。受講料は無料ですが、テキスト代として500円を初回に集めます。端末を持っていない方には、貸し出し用を無料で用意します。\n「冬野菜の家庭料理」は1月16日、23日、2月6日（土）午前10時から午後1時まで、全3回行い、1月30日は点検のため休講です。対象は中学生以上で、市外の方も参加できます。定員は18名で、受講料は材料費を含めて4,500円です。エプロンと三角巾を必ず持参し、アレルギーのある方は申し込み時にお知らせください。\n申し込みは1月5日午前9時から、窓口、電話、インターネットで受け付けます。書道と料理は先着順ですが、スマホは1月9日まで受け付け、定員を超えた場合は市内在住者を優先して抽選します。ネットで申し込んだ方は、受付完了メールが届いた時点で確定します。電話申し込みの方は3日以内に窓口で支払い、確認できない場合は取り消します。\nキャンセルは、初回の7日前まで受講料を全額、6日前から前日まで半額を返金します。ただし、教材費とテキスト代は、準備の都合により返金できません。初回当日や途中でやめた場合の返金は行わず、権利をほかの人に譲ることもできません。\n開館は午前9時から午後9時まで、休館日は毎週月曜日と祝日の翌日です。ただし月曜日が祝日なら開館し、翌火曜日が休館日となります。駐車場は24台分で、講座受講者は最初の3時間が無料、その後は30分ごとに100円です。自転車置き場は無料ですが、夜9時以降施錠するため、それまでに移動してください。\n障害者手帳のある方と生活保護受給世帯の方は、受講料が半額になります。ただし、材料費、教材費、テキスト代は割引の対象になりません。ほかの割引とは併用できず、最も安くなる方法を適用します。お問い合わせは事務室（電話044-555-0187）まで。\n「スマホ相談・入門講座」について、正しいものはどれか。",
+      "choices": [
+        "申し込みは先着順で、定員に達した時点で受け付けを終了する。",
+        "受講料もテキスト代も無料である。",
+        "市内に住んでいれば、50歳の人も参加できる。",
+        "定員を超えた場合は市内在住者を優先して抽選し、端末を持っていない人には無料で貸し出す。"
+      ],
+      "answer": 3,
+      "explain_vi": "Phải ghép đoạn 3 và đoạn 5: khóaスマホ đối tượng là người từ 60 tuổi (đoạn 3 câu 2), học phí miễn phí nhưng thu 500円 tiền sách buổi đầu (đoạn 3 câu 3), người không có máy được cho mượn máy miễn phí (đoạn 3 câu 4); đăng ký nhận đến 9/1, nếu vượt định mức bốc thăm ưu tiên người sống trong thành phố (đoạn 5 câu 2). Lựa chọn 4 đúng cả hai ý. Lựa chọn 1 sai vì先着順 là của書道 và料理, riêngスマホ là bốc thăm. Lựa chọn 2 sai vì tiền sách 500円 vẫn phải trả. Lựa chọn 3 sai vì đối tượng là từ 60 tuổi, sống trong thành phố không thay được điều kiện tuổi."
+    },
+    {
+      "level": "N1",
+      "section": "読解（情報検索）",
+      "question": "ひだまり市民ホールは、12月29日から1月3日まで休館し、1月4日から開館します。休館中もインターネット申し込みは受け付けますが、窓口・電話の受付は1月4日午前9時から再開します。\n「冬の書道入門」は1月12日、19日、26日、2月2日（火）午後1時30分から3時まで、全4回行います。対象は市内在住・在勤で18歳以上の方、定員16名です。受講料は3,200円で、筆と半紙の代金が含まれています。ただし、初めて参加する方は、別に教材費800円が必要です。\n「スマホ相談・入門講座」は1月14日、21日、28日、2月4日（木）午前10時から11時30分まで、全4回行います。対象は60歳以上、定員12名です。受講料は無料ですが、テキスト代として500円を初回に集めます。端末を持っていない方には、貸し出し用を無料で用意します。\n「冬野菜の家庭料理」は1月16日、23日、2月6日（土）午前10時から午後1時まで、全3回行い、1月30日は点検のため休講です。対象は中学生以上で、市外の方も参加できます。定員は18名で、受講料は材料費を含めて4,500円です。エプロンと三角巾を必ず持参し、アレルギーのある方は申し込み時にお知らせください。\n申し込みは1月5日午前9時から、窓口、電話、インターネットで受け付けます。書道と料理は先着順ですが、スマホは1月9日まで受け付け、定員を超えた場合は市内在住者を優先して抽選します。ネットで申し込んだ方は、受付完了メールが届いた時点で確定します。電話申し込みの方は3日以内に窓口で支払い、確認できない場合は取り消します。\nキャンセルは、初回の7日前まで受講料を全額、6日前から前日まで半額を返金します。ただし、教材費とテキスト代は、準備の都合により返金できません。初回当日や途中でやめた場合の返金は行わず、権利をほかの人に譲ることもできません。\n開館は午前9時から午後9時まで、休館日は毎週月曜日と祝日の翌日です。ただし月曜日が祝日なら開館し、翌火曜日が休館日となります。駐車場は24台分で、講座受講者は最初の3時間が無料、その後は30分ごとに100円です。自転車置き場は無料ですが、夜9時以降施錠するため、それまでに移動してください。\n障害者手帳のある方と生活保護受給世帯の方は、受講料が半額になります。ただし、材料費、教材費、テキスト代は割引の対象になりません。ほかの割引とは併用できず、最も安くなる方法を適用します。お問い合わせは事務室（電話044-555-0187）まで。\n申し込みと返金について、正しいものはどれか。",
+      "choices": [
+        "電話で申し込んだ人は3日以内に窓口で受講料を支払わなければならず、支払いが確認できない場合は申し込みが取り消される。",
+        "インターネットで申し込んだ場合、窓口で受講料を支払った時点で申し込みが確定する。",
+        "初回の3日前にキャンセルすると、教材費を含めて受講料が全額返金される。",
+        "参加できなくなった場合は、受講の権利をほかの人に譲ることができる。"
+      ],
+      "answer": 0,
+      "explain_vi": "Đáp án ở đoạn 5 câu 4: người đăng ký qua điện thoại trả học phí tại quầy trong vòng 3 ngày, nếu không xác nhận được việc trả tiền sẽ bị hủy đăng ký — lựa chọn 1 đúng. Lựa chọn 2 sai vì đăng ký qua internet xác nhận tại thời điểm email hoàn tất tiếp nhận đến nơi (đoạn 5 câu 3), không phải khi trả tiền tại quầy. Lựa chọn 3 sai hai chỗ: hủy trước buổi đầu 3 ngày chỉ hoàn một nửa học phí (đoạn 6 câu 1) và tiền tài liệu không được hoàn (đoạn 6 câu 2). Lựa chọn 4 ngược với đoạn 6 câu 3: không được chuyển quyền học cho người khác."
+    },
+    {
+      "level": "N1",
+      "section": "読解（情報検索）",
+      "question": "ひだまり市民ホールは、12月29日から1月3日まで休館し、1月4日から開館します。休館中もインターネット申し込みは受け付けますが、窓口・電話の受付は1月4日午前9時から再開します。\n「冬の書道入門」は1月12日、19日、26日、2月2日（火）午後1時30分から3時まで、全4回行います。対象は市内在住・在勤で18歳以上の方、定員16名です。受講料は3,200円で、筆と半紙の代金が含まれています。ただし、初めて参加する方は、別に教材費800円が必要です。\n「スマホ相談・入門講座」は1月14日、21日、28日、2月4日（木）午前10時から11時30分まで、全4回行います。対象は60歳以上、定員12名です。受講料は無料ですが、テキスト代として500円を初回に集めます。端末を持っていない方には、貸し出し用を無料で用意します。\n「冬野菜の家庭料理」は1月16日、23日、2月6日（土）午前10時から午後1時まで、全3回行い、1月30日は点検のため休講です。対象は中学生以上で、市外の方も参加できます。定員は18名で、受講料は材料費を含めて4,500円です。エプロンと三角巾を必ず持参し、アレルギーのある方は申し込み時にお知らせください。\n申し込みは1月5日午前9時から、窓口、電話、インターネットで受け付けます。書道と料理は先着順ですが、スマホは1月9日まで受け付け、定員を超えた場合は市内在住者を優先して抽選します。ネットで申し込んだ方は、受付完了メールが届いた時点で確定します。電話申し込みの方は3日以内に窓口で支払い、確認できない場合は取り消します。\nキャンセルは、初回の7日前まで受講料を全額、6日前から前日まで半額を返金します。ただし、教材費とテキスト代は、準備の都合により返金できません。初回当日や途中でやめた場合の返金は行わず、権利をほかの人に譲ることもできません。\n開館は午前9時から午後9時まで、休館日は毎週月曜日と祝日の翌日です。ただし月曜日が祝日なら開館し、翌火曜日が休館日となります。駐車場は24台分で、講座受講者は最初の3時間が無料、その後は30分ごとに100円です。自転車置き場は無料ですが、夜9時以降施錠するため、それまでに移動してください。\n障害者手帳のある方と生活保護受給世帯の方は、受講料が半額になります。ただし、材料費、教材費、テキスト代は割引の対象になりません。ほかの割引とは併用できず、最も安くなる方法を適用します。お問い合わせは事務室（電話044-555-0187）まで。\n割引と施設の利用について、正しいものはどれか。",
+      "choices": [
+        "障害者手帳のある人が料理講座に参加する場合、材料費も半額になる。",
+        "月曜日が祝日の場合は休館し、翌日の火曜日は開館する。",
+        "生活保護受給世帯の人が書道講座に初めて参加する場合、支払う金額は合計2,400円である。",
+        "講座受講者は、駐車場を終日無料で利用できる。"
+      ],
+      "answer": 2,
+      "explain_vi": "Phải ghép đoạn 2 và đoạn 8: học phí書道 3,200円, người học lần đầu trả riêng tiền tài liệu 800円 (đoạn 2 câu 3–4); hộ nhận trợ cấp sinh hoạt được giảm một nửa học phí (đoạn 8 câu 1) nhưng tiền tài liệu không thuộc diện giảm giá (đoạn 8 câu 2). Vậy phải trả 3,200 ÷ 2 + 800 = 2,400円 — lựa chọn 3 đúng. Lựa chọn 1 sai vì tiền nguyên liệu không thuộc diện giảm. Lựa chọn 2 ngược với đoạn 7 câu 2: thứ Hai là ngày lễ thì mở cửa, thứ Ba hôm sau mới nghỉ. Lựa chọn 4 sai vì bãi xe chỉ miễn phí 3 giờ đầu cho học viên, sau đó cứ 30 phút 100円 (đoạn 7 câu 3)."
+    }
+  ],
+  "study": {
+    "passage_title": "「ひだまり市民ホール 年末年始の利用案内と冬の講座」— Nghỉ cuối năm và ba khóa học mùa đông:書道・スマホ・料理, đăng ký, hoàn tiền và giảm giá",
+    "structure": "Thông báo 8 đoạn của một hội trường thị dân hư cấu (ひだまり市民ホール), theo mạch nghỉ cuối năm → từng khóa học (3 đoạn) → cách đăng ký → hủy và hoàn tiền → giờ mở cửa và cơ sở vật chất → giảm giá và liên hệ. Đoạn 1 nghỉ cuối năm: hội trường đóng cửa từ 29 tháng 12 đến 3 tháng 1, từ 4 tháng 1 mở cửa như thường; trong thời gian đóng cửa vẫn tiếp nhận đăng ký khóa học qua internet, nhưng tiếp nhận tại quầy và qua điện thoại mở lại từ 9 giờ sáng ngày 4 tháng 1. Đoạn 2 書道入門: các thứ Ba 12, 19, 26 tháng 1 và 2 tháng 2, tất cả 4 buổi, 1 giờ 30 đến 3 giờ chiều; đối tượng là người từ 18 tuổi sống hoặc làm việc trong thành phố, định mức 16 người; học phí 3.200 yên, đã bao gồm tiền bút và giấy; tuy nhiên người tham gia lần đầu cần trả riêng tiền tài liệu 800 yên. Đoạn 3 スマホ相談・入門講座: các thứ Năm 14, 21, 28 tháng 1 và 4 tháng 2, tất cả 4 buổi, 10 giờ đến 11 giờ 30 sáng; đối tượng là người từ 60 tuổi, định mức 12 người; học phí miễn phí nhưng thu 500 yên tiền sách vào buổi đầu; người không có điện thoại thông minh được chuẩn bị máy cho mượn miễn phí. Đoạn 4 冬野菜の家庭料理: các thứ Bảy 16, 23 tháng 1 và 6 tháng 2, tất cả 3 buổi, 10 giờ sáng đến 1 giờ chiều, ngày 30 tháng 1 nghỉ vì kiểm tra cơ sở; đối tượng là học sinh trung học trở lên, người ngoài thành phố cũng tham gia được; định mức 18 người, học phí 4.500 yên đã bao gồm tiền nguyên liệu; bắt buộc mang tạp dề và khăn tam giác, người bị dị ứng thực phẩm xin báo khi đăng ký. Đoạn 5 cách đăng ký: từ 9 giờ sáng ngày 5 tháng 1, tại quầy, qua điện thoại hoặc internet; 書道 và料理 theo thứ tự đến trước, riêng khóaスマホ nhận đăng ký đến ngày 9 tháng 1 và nếu vượt định mức sẽ bốc thăm ưu tiên người sống trong thành phố; người đăng ký qua internet được xác nhận đăng ký tại thời điểm email hoàn tất tiếp nhận đến nơi; người đăng ký qua điện thoại trả học phí tại quầy trong vòng 3 ngày, nếu không xác nhận được việc trả tiền sẽ bị hủy đăng ký. Đoạn 6 hủy và hoàn tiền: hủy đến 7 ngày trước buổi đầu hoàn toàn bộ học phí, từ 6 ngày trước đến hôm trước hoàn một nửa; tuy nhiên tiền tài liệu và tiền sách, do việc chuẩn bị, không thể hoàn lại; hủy ngay hôm buổi đầu hoặc ngừng tham gia giữa chừng thì không hoàn tiền, và cũng không được chuyển quyền học cho người khác. Đoạn 7 giờ mở cửa và cơ sở vật chất: mở cửa 9 giờ sáng đến 9 giờ tối, ngày nghỉ là thứ Hai hàng tuần và ngày hôm sau ngày lễ; tuy nhiên nếu thứ Hai là ngày lễ thì mở cửa và thứ Ba hôm sau là ngày nghỉ; bãi đỗ xe có chỗ cho 24 xe, học viên khóa học được miễn phí 3 giờ đầu, sau đó cứ 30 phút tính 100 yên; chỗ để xe đạp miễn phí nhưng từ 9 giờ tối sẽ khóa cửa nên xin di chuyển xe trước giờ đó. Đoạn 8 giảm giá và liên hệ: người có sổ tay người khuyết tật và hộ nhận trợ cấp sinh hoạt được giảm một nửa học phí; tuy nhiên tiền nguyên liệu, tiền tài liệu và tiền sách không thuộc diện giảm giá; không thể cộng dồn với giảm giá khác, áp dụng cách rẻ nhất; liên hệ văn phòng, điện thoại 044-555-0187.",
+    "sentence_pairs": [
+      {
+        "para": 1,
+        "no": 1,
+        "ja": "ひだまり{市民|しみん}ホールは、12{月|つき}29{日|か}から1{月|つき}3{日|か}まで{休館|きゅうかん}し、1{月|つき}4{日|か}から{開館|かいかん}します。",
+        "vi": "Hội trường thị dân Hidamari đóng cửa từ ngày 29 tháng 12 đến ngày 3 tháng 1, và từ ngày 4 tháng 1 mở cửa như thường."
+      },
+      {
+        "para": 1,
+        "no": 2,
+        "ja": "{休館|きゅうかん}{中|ちゅう}もインターネット{申|もう}し{込|しこ}みは{受|う}け{付|けつ}けますが、{窓口|まどぐち}・{電話|でんわ}の{受付|うけつけ}は1{月|つき}4{日|か}{午前|ごぜん}9{時|じ}から{再開|さいかい}します。",
+        "vi": "Trong thời gian đóng cửa vẫn tiếp nhận đăng ký khóa học qua internet, nhưng việc tiếp nhận tại quầy và qua điện thoại sẽ mở lại từ 9 giờ sáng ngày 4 tháng 1."
+      },
+      {
+        "para": 2,
+        "no": 1,
+        "ja": "「{冬|ふゆ}の{書道|しょどう}{入門|にゅうもん}」は1{月|つき}12{日|か}、19{日|か}、26{日|か}、2{月|つき}2{日|か}（{火|ひ}）{午後|ごご}1{時|じ}30{分|ぷん}から3{時|じ}まで、{全|ぜん}4{回|かい}{行|おこな}います。",
+        "vi": "Khóa 'Nhập môn thư pháp mùa đông' được tổ chức vào các thứ Ba ngày 12, 19, 26 tháng 1 và ngày 2 tháng 2, tất cả 4 buổi, từ 1 giờ 30 đến 3 giờ chiều."
+      },
+      {
+        "para": 2,
+        "no": 2,
+        "ja": "{対象|たいしょう}は{市内|しない}{在住|ざいじゅう}・{在勤|ざいきん}で18{歳|さい}{以上|いじょう}の{方|ほう}、{定員|ていいん}16{名|めい}です。",
+        "vi": "Đối tượng là những người từ 18 tuổi trở lên sống hoặc làm việc trong thành phố, định mức là 16 người."
+      },
+      {
+        "para": 2,
+        "no": 3,
+        "ja": "{受講|じゅこう}{料|りょう}は3,200{円|えん}で、{筆|ふで}と{半紙|ばんし}の{代金|だいきん}が{含|ふく}まれています。",
+        "vi": "Học phí là 3.200 yên, đã bao gồm tiền bút và giấy viết thư pháp."
+      },
+      {
+        "para": 2,
+        "no": 4,
+        "ja": "ただし、{初|はじ}めて{参加|さんか}する{方|ほう}は、{別|べつ}に{教材|きょうざい}{費|ひ}800{円|えん}が{必要|ひつよう}です。",
+        "vi": "Tuy nhiên, người tham gia lần đầu cần trả riêng tiền tài liệu 800 yên."
+      },
+      {
+        "para": 3,
+        "no": 1,
+        "ja": "「スマホ{相談|そうだん}・{入門|にゅうもん}{講座|こうざ}」は1{月|つき}14{日|か}、21{日|か}、28{日|か}、2{月|つき}4{日|か}（{木|き}）{午前|ごぜん}10{時|じ}から11{時|じ}30{分|ぷん}まで、{全|ぜん}4{回|かい}{行|おこな}います。",
+        "vi": "Khóa 'Tư vấn và nhập môn điện thoại thông minh' được tổ chức vào các thứ Năm ngày 14, 21, 28 tháng 1 và ngày 4 tháng 2, tất cả 4 buổi, từ 10 giờ đến 11 giờ 30 sáng."
+      },
+      {
+        "para": 3,
+        "no": 2,
+        "ja": "{対象|たいしょう}は60{歳|さい}{以上|いじょう}、{定員|ていいん}12{名|めい}です。",
+        "vi": "Đối tượng là những người từ 60 tuổi trở lên, định mức là 12 người."
+      },
+      {
+        "para": 3,
+        "no": 3,
+        "ja": "{受講|じゅこう}{料|りょう}は{無料|むりょう}ですが、テキスト{代|だい}として500{円|えん}を{初回|しょかい}に{集|あつ}めます。",
+        "vi": "Học phí miễn phí, nhưng chúng tôi thu 500 yên tiền sách vào buổi đầu."
+      },
+      {
+        "para": 3,
+        "no": 4,
+        "ja": "{端末|たんまつ}を{持|も}っていない{方|かた}には、{貸|か}し{出|しだ}し{用|よう}を{無料|むりょう}で{用意|ようい}します。",
+        "vi": "Đối với người không có điện thoại thông minh, chúng tôi chuẩn bị máy cho mượn miễn phí."
+      },
+      {
+        "para": 4,
+        "no": 1,
+        "ja": "「{冬|ふゆ}{野菜|やさい}の{家庭|かてい}{料理|りょうり}」は1{月|つき}16{日|か}、23{日|か}、2{月|つき}6{日|か}（{土|ど}）{午前|ごぜん}10{時|じ}から{午後|ごご}1{時|じ}まで、{全|ぜん}3{回|かい}{行|おこな}い、1{月|つき}30{日|か}は{点検|てんけん}のため{休講|きゅうこう}です。",
+        "vi": "Khóa 'Món ăn gia đình với rau mùa đông' được tổ chức vào các thứ Bảy ngày 16, 23 tháng 1 và ngày 6 tháng 2, tất cả 3 buổi, từ 10 giờ sáng đến 1 giờ chiều, và ngày 30 tháng 1 nghỉ học vì kiểm tra cơ sở."
+      },
+      {
+        "para": 4,
+        "no": 2,
+        "ja": "{対象|たいしょう}は{中学|ちゅうがく}{生|せい}{以上|いじょう}で、{市外|しがい}の{方|ほう}も{参加|さんか}できます。",
+        "vi": "Đối tượng là học sinh trung học trở lên, và người ngoài thành phố cũng có thể tham gia."
+      },
+      {
+        "para": 4,
+        "no": 3,
+        "ja": "{定員|ていいん}は18{名|めい}で、{受講|じゅこう}{料|りょう}は{材料|ざいりょう}{費|ひ}を{含|ふく}めて4,500{円|えん}です。",
+        "vi": "Định mức là 18 người, học phí là 4.500 yên đã bao gồm tiền nguyên liệu."
+      },
+      {
+        "para": 4,
+        "no": 4,
+        "ja": "エプロンと{三角|さんかく}{巾|きん}を{必|かなら}ず{持参|じさん}し、アレルギーのある{方|かた}は{申|もう}し{込|しこ}み{時|じ}にお{知|し}らせください。",
+        "vi": "Nhất định mang theo tạp dề và khăn tam giác, và người bị dị ứng thực phẩm xin hãy thông báo khi đăng ký."
+      },
+      {
+        "para": 5,
+        "no": 1,
+        "ja": "{申|もう}し{込|しこ}みは1{月|つき}5{日|か}{午前|ごぜん}9{時|じ}から、{窓口|まどぐち}、{電話|でんわ}、インターネットで{受|う}け{付|けつ}けます。",
+        "vi": "Việc đăng ký được tiếp nhận từ 9 giờ sáng ngày 5 tháng 1, tại quầy, qua điện thoại hoặc internet."
+      },
+      {
+        "para": 5,
+        "no": 2,
+        "ja": "{書道|しょどう}と{料理|りょうり}は{先着|せんちゃく}{順|じゅん}ですが、スマホは1{月|つき}9{日|か}まで{受|う}け{付|けつ}け、{定員|ていいん}を{超|こ}えた{場合|ばあい}は{市内|しない}{在住|ざいじゅう}{者|しゃ}を{優先|ゆうせん}して{抽選|ちゅうせん}します。",
+        "vi": "Thư pháp và nấu ăn theo thứ tự đến trước, nhưng khóa điện thoại thông minh nhận đăng ký đến ngày 9 tháng 1 và nếu vượt định mức sẽ bốc thăm ưu tiên người sống trong thành phố."
+      },
+      {
+        "para": 5,
+        "no": 3,
+        "ja": "ネットで{申|もう}し{込|しこ}んだ{方|ほう}は、{受付|うけつけ}{完了|かんりょう}メールが{届|とど}いた{時点|じてん}で{確定|かくてい}します。",
+        "vi": "Người đăng ký qua internet được xác nhận đăng ký tại thời điểm email thông báo hoàn tất tiếp nhận đến nơi."
+      },
+      {
+        "para": 5,
+        "no": 4,
+        "ja": "{電話|でんわ}{申|もう}し{込|しこ}みの{方|ほう}は3{日|か}{以内|いない}に{窓口|まどぐち}で{支払|しはら}い、{確認|かくにん}できない{場合|ばあい}は{取|と}り{消|りけ}します。",
+        "vi": "Người đăng ký qua điện thoại trả học phí tại quầy trong vòng 3 ngày, và trong trường hợp không xác nhận được việc trả tiền, chúng tôi sẽ hủy đăng ký."
+      },
+      {
+        "para": 6,
+        "no": 1,
+        "ja": "キャンセルは、{初回|しょかい}の7{日|か}{前|まえ}まで{受講|じゅこう}{料|りょう}を{全額|ぜんがく}、6{日|か}{前|まえ}から{前日|ぜんじつ}まで{半額|はんがく}を{返金|へんきん}します。",
+        "vi": "Nếu hủy đến 7 ngày trước buổi đầu sẽ hoàn toàn bộ học phí, từ 6 ngày trước đến hôm trước sẽ hoàn một nửa."
+      },
+      {
+        "para": 6,
+        "no": 2,
+        "ja": "ただし、{教材|きょうざい}{費|ひ}とテキスト{代|だい}は、{準備|じゅんび}の{都合|つごう}により{返金|へんきん}できません。",
+        "vi": "Tuy nhiên, tiền tài liệu và tiền sách, do việc chuẩn bị, không thể hoàn lại."
+      },
+      {
+        "para": 6,
+        "no": 3,
+        "ja": "{初回|しょかい}{当日|とうじつ}や{途中|とちゅう}でやめた{場合|ばあい}の{返金|へんきん}は{行|おこな}わず、{権利|けんり}をほかの{人|ひと}に{譲|ゆず}ることもできません。",
+        "vi": "Việc hủy ngay hôm buổi đầu hay ngừng tham gia giữa chừng sẽ không được hoàn tiền, và cũng không được chuyển quyền học cho người khác."
+      },
+      {
+        "para": 7,
+        "no": 1,
+        "ja": "{開館|かいかん}は{午前|ごぜん}9{時|じ}から{午後|ごご}9{時|じ}まで、{休館|きゅうかん}{日|ひ}は{毎週|まいしゅう}{月曜|げつよう}{日|ひ}と{祝日|しゅくじつ}の{翌日|よくじつ}です。",
+        "vi": "Giờ mở cửa là từ 9 giờ sáng đến 9 giờ tối, ngày nghỉ là thứ Hai hàng tuần và ngày hôm sau ngày lễ."
+      },
+      {
+        "para": 7,
+        "no": 2,
+        "ja": "ただし{月曜|げつよう}{日|ひ}が{祝日|しゅくじつ}なら{開館|かいかん}し、{翌|よく}{火曜|かよう}{日|ひ}が{休館|きゅうかん}{日|ひ}となります。",
+        "vi": "Tuy nhiên, trong trường hợp thứ Hai là ngày lễ thì hội trường mở cửa, và thứ Ba hôm sau là ngày nghỉ."
+      },
+      {
+        "para": 7,
+        "no": 3,
+        "ja": "{駐車|ちゅうしゃ}{場|じょう}は24{台|だい}{分|ぶん}で、{講座|こうざ}{受講|じゅこう}{者|しゃ}は{最初|さいしょ}の3{時間|じかん}が{無料|むりょう}、その{後|あと}は30{分|ぷん}ごとに100{円|えん}です。",
+        "vi": "Bãi đỗ xe có chỗ cho 24 xe, học viên khóa học được miễn phí 3 giờ đầu, sau đó cứ mỗi 30 phút tính 100 yên."
+      },
+      {
+        "para": 7,
+        "no": 4,
+        "ja": "{自転|じてん}{車|しゃ}{置|お}き{場|きば}は{無料|むりょう}ですが、{夜|よる}9{時|じ}{以降|いこう}{施錠|せじょう}するため、それまでに{移動|いどう}してください。",
+        "vi": "Chỗ để xe đạp miễn phí, nhưng từ 9 giờ tối sẽ khóa cửa, vì vậy xin hãy di chuyển xe trước giờ đó."
+      },
+      {
+        "para": 8,
+        "no": 1,
+        "ja": "{障害|しょうがい}{者|しゃ}{手帳|てちょう}のある{方|かた}と{生活|せいかつ}{保護|ほご}{受給|じゅきゅう}{世帯|せたい}の{方|ほう}は、{受講|じゅこう}{料|りょう}が{半額|はんがく}になります。",
+        "vi": "Người có sổ tay người khuyết tật và hộ nhận trợ cấp sinh hoạt được giảm một nửa học phí."
+      },
+      {
+        "para": 8,
+        "no": 2,
+        "ja": "ただし、{材料|ざいりょう}{費|ひ}、{教材|きょうざい}{費|ひ}、テキスト{代|だい}は{割引|わりびき}の{対象|たいしょう}になりません。",
+        "vi": "Tuy nhiên, tiền nguyên liệu, tiền tài liệu và tiền sách không thuộc diện giảm giá."
+      },
+      {
+        "para": 8,
+        "no": 3,
+        "ja": "ほかの{割引|わりびき}とは{併用|へいよう}できず、{最|もっと}も{安|やす}くなる{方法|ほうほう}を{適用|てきよう}します。",
+        "vi": "Không thể cộng dồn với giảm giá khác, và cách rẻ nhất sẽ được áp dụng."
+      },
+      {
+        "para": 8,
+        "no": 4,
+        "ja": "お{問|と}い{合|いあ}わせは{事務|じむ}{室|しつ}（{電話|でんわ}044-555-0187）まで。",
+        "vi": "Mọi thắc mắc xin liên hệ văn phòng, điện thoại 044-555-0187."
+      }
+    ],
+    "answer_key": "②④①③",
+    "per_question": [
+      {
+        "q": 1,
+        "answer": 1,
+        "locator": "Đ2②③④・Đ3②",
+        "options": [
+          {
+            "text": "市外に住み、市外で働いている20歳の人も参加できる。",
+            "verdict": "SAI",
+            "reason": "Ngược với đoạn 2 câu 2: 対象は市内在住・在勤で18歳以上の方です — đối tượng phải sống hoặc làm việc trong thành phố và từ 18 tuổi. Người 20 tuổi đủ tuổi nhưng vừa sống vừa làm việc ngoài thành phố nên không thuộc đối tượng. Bẫy chỉ kiểm tra điều kiện tuổi mà bỏ điều kiện nơi ở/nơi làm việc."
+          },
+          {
+            "text": "市内に住む30歳の人が初めて参加する場合、支払う金額は合計4,000円である。",
+            "verdict": "ĐÚNG",
+            "reason": "Trùng khớp đoạn 2 câu 2–4: người 30 tuổi sống trong thành phố thuộc đối tượng (市内在住・在勤の18歳以上の方); học phí 3,200円 (受講料は3,200円で、筆と半紙の代金が含まれています) cộng tiền tài liệu tính riêng cho người học lần đầu 800円 (初めて参加する方は、別に教材費800円が必要です) thành tổng 4,000円."
+          },
+          {
+            "text": "受講料3,200円のほかに、筆と半紙の代金が別にかかる。",
+            "verdict": "SAI",
+            "reason": "Ngược với đoạn 2 câu 3: 受講料は3,200円で、筆と半紙の代金が含まれています — tiền bút và giấy đã bao gồm trong học phí, không tính riêng. 'Tính riêng' (別に) là cách nói của tiền tài liệu 800 yên ở đoạn 2 câu 4, bị gán nhầm cho tiền bút và giấy. Bẫy hoán đổi điều kiện bao gồm/tính riêng trong cùng một khóa học."
+          },
+          {
+            "text": "定員は12名で、対象は60歳以上の方である。",
+            "verdict": "SAI",
+            "reason": "Đây là thông tin của khóaスマホ (đoạn 3 câu 2: 対象は60歳以上、定員12名です), bị gán nhầm cho書道入門. Đoạn 2 câu 2 ghi rõ về書道: 対象は市内在住・在勤で18歳以上の方、定員16名です. Bẫy hoán đổi thông tin giữa hai khóa học."
+          }
+        ]
+      },
+      {
+        "q": 2,
+        "answer": 3,
+        "locator": "Đ3②③④・Đ5②",
+        "options": [
+          {
+            "text": "申し込みは先着順で、定員に達した時点で受け付けを終了する。",
+            "verdict": "SAI",
+            "reason": "Ngược với đoạn 5 câu 2: 書道と料理は先着順ですが、スマホは1月9日まで受け付け、定員を超えた場合は市内在住者を優先して抽選します — chỉ書道 và料理 theo thứ tự đến trước, riêngスマホ nhận đăng ký đến 9/1 rồi bốc thăm ưu tiên người trong thành phố. Bẫy gộp hai cách tiếp nhận khác nhau thành một."
+          },
+          {
+            "text": "受講料もテキスト代も無料である。",
+            "verdict": "SAI",
+            "reason": "Sai một nửa: đoạn 3 câu 3 ghi 受講料は無料ですが、テキスト代として500円を初回に集めます — học phí miễn phí nhưng tiền sách 500 yên vẫn thu vào buổi đầu. Bẫy phóng đại 'học phí miễn phí' thành 'mọi khoản đều miễn phí'."
+          },
+          {
+            "text": "市内に住んでいれば、50歳の人も参加できる。",
+            "verdict": "SAI",
+            "reason": "Ngược với đoạn 3 câu 2: 対象は60歳以上です — đối tượng là người từ 60 tuổi. Sống trong thành phố chỉ là điều kiện ưu tiên khi bốc thăm (市内在住者を優先して抽選します, đoạn 5 câu 2), không thay được điều kiện tuổi. Bẫy lấy điều kiện ưu tiên làm điều kiện tham gia."
+          },
+          {
+            "text": "定員を超えた場合は市内在住者を優先して抽選し、端末を持っていない人には無料で貸し出す。",
+            "verdict": "ĐÚNG",
+            "reason": "Ghép đoạn 5 câu 2 và đoạn 3 câu 4: 定員を超えた場合は市内在住者を優先して抽選します (vượt định mức thì bốc thăm ưu tiên người sống trong thành phố) và 端末を持っていない方には、貸し出し用を無料で用意します (người không có máy được chuẩn bị máy cho mượn miễn phí). Cả hai ý đều đúng."
+          }
+        ]
+      },
+      {
+        "q": 3,
+        "answer": 0,
+        "locator": "Đ5③④・Đ6①②③",
+        "options": [
+          {
+            "text": "電話で申し込んだ人は3日以内に窓口で受講料を支払わなければならず、支払いが確認できない場合は申し込みが取り消される。",
+            "verdict": "ĐÚNG",
+            "reason": "Trùng khớp đoạn 5 câu 4: 電話申し込みの方は3日以内に窓口で支払い、確認できない場合は取り消します — người đăng ký qua điện thoại trả học phí tại quầy trong vòng 3 ngày, không xác nhận được việc trả tiền thì đăng ký bị hủy."
+          },
+          {
+            "text": "インターネットで申し込んだ場合、窓口で受講料を支払った時点で申し込みが確定する。",
+            "verdict": "SAI",
+            "reason": "Ngược với đoạn 5 câu 3: ネットで申し込んだ方は、受付完了メールが届いた時点で確定します — đăng ký qua internet xác nhận khi email hoàn tất tiếp nhận đến nơi. 'Trả tiền tại quầy' là điều kiện của đăng ký qua điện thoại (đoạn 5 câu 4), bị gán nhầm sang đăng ký qua mạng. Bẫy hoán đổi điều kiện xác nhận giữa hai cách đăng ký."
+          },
+          {
+            "text": "初回の3日前にキャンセルすると、教材費を含めて受講料が全額返金される。",
+            "verdict": "SAI",
+            "reason": "Sai hai chỗ: đoạn 6 câu 1 ghi 初回の7日前まで受講料を全額、6日前から前日まで半額を返金します — hủy trước buổi đầu 3 ngày chỉ hoàn một nửa học phí; và đoạn 6 câu 2 ghi 教材費とテキスト代は、準備の都合により返金できません — tiền tài liệu không được hoàn. Bẫy lấy mức hoàn toàn bộ của mốc 7 ngày gán cho mốc 3 ngày."
+          },
+          {
+            "text": "参加できなくなった場合は、受講の権利をほかの人に譲ることができる。",
+            "verdict": "SAI",
+            "reason": "Ngược với đoạn 6 câu 3: 権利をほかの人に譲ることもできません — không được chuyển quyền học cho người khác, kể cả khi bản thân không tham gia được nữa. Bẫy đảo ngược một điều cấm thành điều được phép."
+          }
+        ]
+      },
+      {
+        "q": 4,
+        "answer": 2,
+        "locator": "Đ2③④・Đ7②③・Đ8①②",
+        "options": [
+          {
+            "text": "障害者手帳のある人が料理講座に参加する場合、材料費も半額になる。",
+            "verdict": "SAI",
+            "reason": "Ngược với đoạn 8 câu 2: 材料費、教材費、テキスト代は割引の対象になりません — tiền nguyên liệu, tiền tài liệu và tiền sách không thuộc diện giảm giá. Giảm một nửa ở đoạn 8 câu 1 chỉ áp dụng cho học phí (受講料が半額になります). Bẫy mở rộng phạm vi giảm giá sang khoản bị loại trừ."
+          },
+          {
+            "text": "月曜日が祝日の場合は休館し、翌日の火曜日は開館する。",
+            "verdict": "SAI",
+            "reason": "Đảo ngược đoạn 7 câu 2: 月曜日が祝日なら開館し、翌火曜日が休館日となります — thứ Hai là ngày lễ thì hội trường mở cửa, thứ Ba hôm sau mới là ngày nghỉ. Đây là ngoại lệ của quy tắc chung 'nghỉ thứ Hai hàng tuần và ngày hôm sau ngày lễ' (đoạn 7 câu 1). Bẫy đảo ngược ngoại lệ."
+          },
+          {
+            "text": "生活保護受給世帯の人が書道講座に初めて参加する場合、支払う金額は合計2,400円である。",
+            "verdict": "ĐÚNG",
+            "reason": "Ghép đoạn 2 câu 3–4 và đoạn 8 câu 1–2: học phí書道 3,200円 được giảm một nửa thành 1,600円 cho hộ nhận trợ cấp sinh hoạt (生活保護受給世帯の方は、受講料が半額になります), nhưng tiền tài liệu 800円 của người học lần đầu không thuộc diện giảm (教材費は割引の対象になりません) nên tổng phải trả là 1,600 + 800 = 2,400円."
+          },
+          {
+            "text": "講座受講者は、駐車場を終日無料で利用できる。",
+            "verdict": "SAI",
+            "reason": "Sai vì bãi xe chỉ miễn phí có giới hạn: đoạn 7 câu 3 ghi 講座受講者は最初の3時間が無料、その後は30分ごとに100円です — học viên được miễn phí 3 giờ đầu, sau đó cứ 30 phút tính 100 yên. Bẫy phóng đại 'miễn phí 3 giờ đầu' thành 'miễn phí cả ngày'."
+          }
+        ]
+      }
+    ],
+    "vocab": [
+      {
+        "word": "{休館|きゅうかん}",
+        "reading": "きゅうかん",
+        "hanviet": "Hưu Quán",
+        "vi": "đóng cửa (hội trường đóng cửa 29/12–3/1 và thứ Hai hàng tuần)"
+      },
+      {
+        "word": "{在住|ざいじゅう}",
+        "reading": "ざいじゅう",
+        "hanviet": "Tại Trú",
+        "vi": "cư trú, sống tại (市内在住 = sống trong thành phố)"
+      },
+      {
+        "word": "{在勤|ざいきん}",
+        "reading": "ざいきん",
+        "hanviet": "Tại Cần",
+        "vi": "làm việc tại (市内在勤 = làm việc trong thành phố; 書道 nhận cả người sống hoặc làm việc trong thành phố)"
+      },
+      {
+        "word": "{定員|ていいん}",
+        "reading": "ていいん",
+        "hanviet": "Định Viên",
+        "vi": "định mức, số người tối đa được nhận (書道16名, スマホ12名, 料理18名)"
+      },
+      {
+        "word": "{受講|じゅこう}{料|りょう}",
+        "reading": "じゅこうりょう",
+        "hanviet": "Thụ Giảng Liệu",
+        "vi": "học phí (khoản duy nhất được giảm một nửa và được hoàn khi hủy đúng hạn)"
+      },
+      {
+        "word": "{教材|きょうざい}{費|ひ}",
+        "reading": "きょうざいひ",
+        "hanviet": "Giáo Tài Phí",
+        "vi": "tiền tài liệu (người học書道 lần đầu trả riêng 800 yên, không giảm, không hoàn)"
+      },
+      {
+        "word": "{先着|せんちゃく}{順|じゅん}",
+        "reading": "せんちゃくじゅん",
+        "hanviet": "Tiên Trứ Thuận",
+        "vi": "theo thứ tự đến trước (書道・料理 áp dụng cách này)"
+      },
+      {
+        "word": "{抽選|ちゅうせん}",
+        "reading": "ちゅうせん",
+        "hanviet": "Trừu Tuyển",
+        "vi": "bốc thăm (riêngスマホ nếu vượt định mức sẽ抽選, ưu tiên người trong thành phố)"
+      },
+      {
+        "word": "{返金|へんきん}",
+        "reading": "へんきん",
+        "hanviet": "Phản Kim",
+        "vi": "hoàn tiền (trước buổi đầu 7 ngày hoàn toàn bộ học phí, 6 ngày đến hôm trước hoàn một nửa)"
+      },
+      {
+        "word": "{施錠|せじょう}",
+        "reading": "せじょう",
+        "hanviet": "Thi Đính",
+        "vi": "khóa cửa (chỗ để xe đạp từ 9 giờ tối sẽ施錠, phải di chuyển xe trước giờ đó)"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "〜場合は",
+        "vi": "trong trường hợp… (nếu vượt định mức thì bốc thăm ưu tiên người trong thành phố)",
+        "in_text": "スマホは1月9日まで受け付け、定員を超えた場合は市内在住者を優先して抽選します。"
+      },
+      {
+        "pattern": "〜以内に",
+        "vi": "trong vòng… (thời hạn tối đa: trả học phí trong vòng 3 ngày kể từ khi đăng ký qua điện thoại)",
+        "in_text": "電話申し込みの方は3日以内に窓口で支払い、確認できない場合は取り消します。"
+      },
+      {
+        "pattern": "〜により",
+        "vi": "do… (trang trọng, chỉ nguyên nhân: do việc chuẩn bị nên không hoàn tiền tài liệu)",
+        "in_text": "ただし、教材費とテキスト代は、準備の都合により返金できません。"
+      },
+      {
+        "pattern": "〜ため",
+        "vi": "vì… nên… (chỉ nguyên nhân: vì kiểm tra cơ sở nên ngày 30/1 nghỉ học)",
+        "in_text": "「冬野菜の家庭料理」は1月16日、23日、2月6日（土）午前10時から午後1時まで、全3回行い、1月30日は点検のため休講です。"
+      }
+    ],
+    "compare": [
+      {
+        "pattern": "Nhóm 'bao gồm / tính riêng / thuộc diện': 〜が含まれている / 〜が別にかかる / 〜の対象になる",
+        "rows": [
+          {
+            "form": "〜が含まれている",
+            "join": "N + が含まれている",
+            "vi": "đã bao gồm…",
+            "diff": "Khoản tiền hay nội dung ĐÃ nằm trong giá đã nêu, không phải trả thêm: tiền bút và giấy đã gồm trong học phí書道 3.200 yên, tiền nguyên liệu đã gồm trong học phí料理 4.500 yên. Khác với 〜が別にかかる (phải trả riêng thêm) và 〜の対象になる (thuộc diện áp dụng một quy định), 〜が含まれている trả lời câu hỏi 'giá này đã gồm những gì'.",
+            "example_ja": "{受講|じゅこう}{料|りょう}には、{筆|ふで}と{半紙|ばんし}の{代金|だいきん}が{含|ふく}まれています。",
+            "example_vi": "Trong học phí đã bao gồm tiền bút và giấy viết thư pháp."
+          },
+          {
+            "form": "〜が別にかかる",
+            "join": "N + が別にかかる",
+            "vi": "tính riêng… / phải trả thêm…",
+            "diff": "Khoản tiền KHÔNG nằm trong giá đã nêu, phải trả thêm ngoài học phí: tiền tài liệu 800 yên của người học書道 lần đầu, tiền sách 500 yên của khóaスマホ. Khác với 〜が含まれている (đã gồm trong giá) và 〜の対象になる (thuộc diện áp dụng quy định), 〜が別にかかる nhấn mạnh người học phải chuẩn bị thêm một khoản ngoài con số chính.",
+            "example_ja": "{初|はじ}めて{参加|さんか}する{方|ほう}は、{教材|きょうざい}{費|ひ}が{別|べつ}にかかります。",
+            "example_vi": "Người tham gia lần đầu phải trả riêng tiền tài liệu."
+          },
+          {
+            "form": "〜の対象になる",
+            "join": "N + の対象になる／対象にならない",
+            "vi": "thuộc diện… / không thuộc diện…",
+            "diff": "Chỉ một đối tượng hay khoản tiền có nằm trong PHẠM VI áp dụng của một quy định hay không: tiền nguyên liệu, tài liệu, sách không thuộc diện giảm giá. Khác với 〜が含まれている (đã gồm trong giá) và 〜が別にかかる (trả riêng thêm), 〜の対象になる không nói về giá mà nói về phạm vi của quy định — bị loại khỏi phạm vi thì quy định không áp dụng, dù khoản tiền đó vẫn phải trả đủ.",
+            "example_ja": "テキスト{代|だい}は、{割引|わりびき}の{対象|たいしょう}になりません。",
+            "example_vi": "Tiền sách không thuộc diện giảm giá."
+          }
+        ]
+      },
+      {
+        "pattern": "Nhóm 'cách chọn người tham gia': 先着順 / 抽選 / 優先する",
+        "rows": [
+          {
+            "form": "先着順",
+            "join": "N + は先着順です",
+            "vi": "theo thứ tự đến trước",
+            "diff": "Ai đăng ký TRƯỚC thì được nhận trước, đủ định mức là dừng: 書道 và料理 áp dụng cách này. Khác với 抽選 (bốc thăm ngẫu nhiên sau khi hết hạn đăng ký) và 優先する (ưu tiên một nhóm đối tượng), 先着順 quyết định hoàn toàn bằng thời điểm đăng ký, không xét điều kiện nào khác.",
+            "example_ja": "{書道|しょどう}と{料理|りょうり}の{申|もう}し{込|しこ}みは、{先着|せんちゃく}{順|じゅん}です。",
+            "example_vi": "Đăng ký thư pháp và nấu ăn theo thứ tự đến trước."
+          },
+          {
+            "form": "抽選",
+            "join": "抽選します／抽選で決めます",
+            "vi": "bốc thăm",
+            "diff": "Nhận đăng ký đến một hạn chót rồi BỐC THĂM chọn người: khóaスマホ nhận đến 9/1, vượt định mức thì bốc thăm. Khác với 先着順 (đến trước được trước, không chờ hạn chót) và 優先する (xếp một nhóm lên trước nhóm khác), 抽選 để yếu tố may rủi quyết định trong cùng một nhóm ngang nhau.",
+            "example_ja": "{定員|ていいん}を{超|こ}えた{場合|ばあい}は、{抽選|ちゅうせん}で{参加|さんか}{者|しゃ}を{決|き}めます。",
+            "example_vi": "Trong trường hợp vượt định mức, người tham gia sẽ được quyết định bằng bốc thăm."
+          },
+          {
+            "form": "優先する",
+            "join": "N + を優先して + V",
+            "vi": "ưu tiên…",
+            "diff": "Xếp một nhóm đối tượng LÊN TRƯỚC nhóm khác khi xét chọn: bốc thăm khóaスマホ ưu tiên người sống trong thành phố. Khác với 先着順 (chỉ xét thời điểm đăng ký) và 抽選 thuần túy (ngang nhau hoàn toàn), 優先する tạo ra hai tầng — nhóm được ưu tiên xét trước, nhóm còn lại chỉ được xét khi còn chỗ.",
+            "example_ja": "{市内|しない}{在住|ざいじゅう}{者|しゃ}を{優先|ゆうせん}して、{抽選|ちゅうせん}を{行|おこな}います。",
+            "example_vi": "Chúng tôi tiến hành bốc thăm với ưu tiên dành cho người sống trong thành phố."
+          }
+        ]
+      },
+      {
+        "pattern": "Nhóm 'điều kiện giả định': 〜場合は / 〜とき / 〜際",
+        "rows": [
+          {
+            "form": "〜場合は",
+            "join": "Vた／Vない + 場合は、N + の場合は",
+            "vi": "trong trường hợp…",
+            "diff": "Giả định một TÌNH HUỐNG có thể xảy ra và nêu cách xử lý: nếu vượt định mức thì bốc thăm, nếu không xác nhận được việc trả tiền thì hủy đăng ký. Khác với 〜とき (thời điểm một việc xảy ra) và 〜際 (trang trọng, khi làm một việc), 〜場合は thiên về 'nếu rơi vào trường hợp này thì quy định là…', rất hay gặp trong thông báo và quy định.",
+            "example_ja": "{支払|しはら}いが{確認|かくにん}できない{場合|ばあい}は、{申|もう}し{込|しこ}みを{取|と}り{消|りけ}します。",
+            "example_vi": "Trong trường hợp không xác nhận được việc trả tiền, chúng tôi sẽ hủy đăng ký."
+          },
+          {
+            "form": "〜とき",
+            "join": "Vる／Vた + とき、N + のとき",
+            "vi": "khi… / lúc…",
+            "diff": "Chỉ THỜI ĐIỂM một việc xảy ra: khi đăng ký xin báo dị ứng thực phẩm, khi đến hội trường xin mang theo tạp dề. Khác với 〜場合は (giả định tình huống kèm quy định xử lý) và 〜際 (trang trọng hơn, dùng trong văn viết), 〜とき trung tính và dùng được cả trong văn nói lẫn văn viết.",
+            "example_ja": "{申|もう}し{込|しこ}むとき、{食物|しょくもつ}アレルギーの{有無|うむ}をお{知|し}らせください。",
+            "example_vi": "Khi đăng ký, xin hãy cho biết có bị dị ứng thực phẩm hay không."
+          },
+          {
+            "form": "〜際",
+            "join": "Vる + 際（に）、N + の際（に）",
+            "vi": "khi… (trang trọng)",
+            "diff": "Trang trọng hơn 〜とき, thường dùng trong thông báo, hướng dẫn chính thức: khi sử dụng bãi đỗ xe, khi hủy đăng ký. Khác với 〜とき (trung tính, văn nói cũng dùng) và 〜場合は (giả định tình huống), 〜際 không giả định mà chỉ nêu thời điểm của một hành động trong văn phong lịch sự, trang trọng.",
+            "example_ja": "キャンセルする{際|さい}は、{事務|じむ}{室|しつ}までご{連絡|れんらく}ください。",
+            "example_vi": "Khi hủy đăng ký, xin hãy liên hệ văn phòng."
+          }
+        ]
+      }
+    ]
+  }
+}
