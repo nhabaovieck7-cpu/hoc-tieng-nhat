@@ -1,0 +1,268 @@
+{
+  "date": "2026-12-30",
+  "duration_minutes": 25,
+  "feature": "daily-test",
+  "level": "N4",
+  "questions": [
+    {
+      "answer": 2,
+      "choices": [
+        "しんこう",
+        "じんごう",
+        "しんごう",
+        "しんこ"
+      ],
+      "explain_vi": "「信号」 đọc là しんごう, nghĩa là đèn tín hiệu giao thông.",
+      "level": "N4",
+      "question": "「信号が青になったら、渡りましょう。」「信号」の読み方として正しいものはどれですか。",
+      "section": "文字・語彙"
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "落ちている物を手に取ること",
+        "物をなくすこと",
+        "物を捨てること",
+        "物を買うこと"
+      ],
+      "explain_vi": "「拾う」 nghĩa là nhặt vật đang rơi hoặc nằm trên mặt đất lên.",
+      "level": "N4",
+      "question": "「道で財布を拾いました。」「拾う」の意味はどれですか。",
+      "section": "文字・語彙"
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "広い",
+        "静か",
+        "新しい",
+        "暗い"
+      ],
+      "explain_vi": "「明るい」 là sáng sủa, trái nghĩa là 「暗い」 tối.",
+      "level": "N4",
+      "question": "「この部屋は明るいです。」「明るい」の反対の言葉はどれですか。",
+      "section": "文字・語彙"
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "じむじょ",
+        "じむしょ",
+        "しむしょ",
+        "じぶしょ"
+      ],
+      "explain_vi": "「事務所」 đọc là じむしょ, nghĩa là văn phòng.",
+      "level": "N4",
+      "question": "「事務所は二階にあります。」「事務所」の読み方として正しいものはどれですか。",
+      "section": "文字・語彙"
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "疲れて休むこと",
+        "忘れてしまうこと",
+        "急いで終わらせること",
+        "何度もして平気になること"
+      ],
+      "explain_vi": "「慣れる」 nghĩa là quen dần sau khi làm nhiều lần, không còn bỡ ngỡ.",
+      "level": "N4",
+      "question": "「新しい仕事に慣れてきました。」「慣れる」の意味はどれですか。",
+      "section": "文字・語彙"
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "ひつよ",
+        "びつよう",
+        "ひつよう",
+        "ひっよう"
+      ],
+      "explain_vi": "「必要」 đọc là ひつよう, nghĩa là cần thiết.",
+      "level": "N4",
+      "question": "「パスポートが必要です。」「必要」の読み方として正しいものはどれですか。",
+      "section": "文字・語彙"
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "目的地へ向けて出かけること",
+        "目的地に着くこと",
+        "家へ帰ること",
+        "途中で休むこと"
+      ],
+      "explain_vi": "「出発する」 nghĩa là khởi hành, bắt đầu đi tới nơi nào đó.",
+      "level": "N4",
+      "question": "「彼は外国へ出発しました。」「出発する」の意味はどれですか。",
+      "section": "文字・語彙"
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "厚い",
+        "軽い",
+        "固い",
+        "丸い"
+      ],
+      "explain_vi": "「重い」 là nặng, trái nghĩa là 「軽い」 nhẹ.",
+      "level": "N4",
+      "question": "「この箱は重いです。」「重い」の反対の言葉はどれですか。",
+      "section": "文字・語彙"
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "しまって",
+        "あって",
+        "みて",
+        "おいて"
+      ],
+      "explain_vi": "「～ておく」 diễn tả làm trước để chuẩn bị; đặt khách sạn trước chuyến đi nên dùng 「予約しておいて」.",
+      "level": "N4",
+      "question": "旅行の前に、ホテルを予約して＿＿ください。",
+      "section": "文法"
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "ところ",
+        "はず",
+        "つもり",
+        "ばかり"
+      ],
+      "explain_vi": "「～たばかり」 nghĩa là vừa mới làm xong việc gì đó, ở đây là vừa mới về nhà.",
+      "level": "N4",
+      "question": "彼は今、家に帰った＿＿です。まだ疲れているでしょう。",
+      "section": "文法"
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "ても",
+        "たら",
+        "たり",
+        "てから"
+      ],
+      "explain_vi": "「～ても」 nghĩa là dù có... vẫn..., diễn tả kết quả không thay đổi dù trời mưa.",
+      "level": "N4",
+      "question": "雨が降っ＿＿、明日の運動会は行います。",
+      "section": "文法"
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "ように",
+        "ことに",
+        "ために",
+        "そうに"
+      ],
+      "explain_vi": "「～ことにする」 nghĩa là quyết định làm gì; câu này nói đã quyết định dậy lúc sáu giờ.",
+      "level": "N4",
+      "question": "来年から、毎朝六時に起きる＿＿しました。",
+      "section": "文法"
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "はずです",
+        "つもりです",
+        "かもしれません",
+        "わけです"
+      ],
+      "explain_vi": "「～かもしれない」 diễn tả khả năng có thể xảy ra, ở đây là có thể đã có tai nạn.",
+      "level": "N4",
+      "question": "電車が止まっています。事故があった＿＿。",
+      "section": "文法"
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "ように",
+        "ために",
+        "そうに",
+        "らしく"
+      ],
+      "explain_vi": "「～ないように」 nghĩa là để không xảy ra việc gì; kiểm tra túi để không quên đồ.",
+      "level": "N4",
+      "question": "忘れ物をしない＿＿、出かける前にかばんを確かめます。",
+      "section": "文法"
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "だけ",
+        "しか",
+        "でも",
+        "ばかり"
+      ],
+      "explain_vi": "「～でも」 ở đây nghĩa là ngay cả...; bộ phim được cả trẻ em lẫn người lớn yêu thích.",
+      "level": "N4",
+      "question": "この映画は、子ども＿＿大人にも人気があります。",
+      "section": "文法"
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "朝八時",
+        "朝九時",
+        "朝十時",
+        "昼十二時"
+      ],
+      "explain_vi": "Đoạn văn nói cửa hàng mở lúc chín giờ sáng mỗi ngày.",
+      "level": "N4",
+      "question": "中村さくらさんは、かぜの町で小さな花屋をしています。店は毎朝九時に開きます。さくらさんは、近くの農家から花を買って、店で売っています。金曜日は、学校の先生がよく花を買いに来ます。さくらさんは、花の名前や育て方を書いたカードを付けることにしました。お客さんに喜ばれて、店は前より忙しくなりました。\n\nさくらさんの店は、何時に開きますか。",
+      "section": "読解"
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "学校の先生から",
+        "遠くの市場から",
+        "近くの農家から",
+        "隣の花屋から"
+      ],
+      "explain_vi": "Đoạn văn nói Sakura mua hoa từ các hộ nông dân gần đó rồi bán ở cửa hàng.",
+      "level": "N4",
+      "question": "中村さくらさんは、かぜの町で小さな花屋をしています。店は毎朝九時に開きます。さくらさんは、近くの農家から花を買って、店で売っています。金曜日は、学校の先生がよく花を買いに来ます。さくらさんは、花の名前や育て方を書いたカードを付けることにしました。お客さんに喜ばれて、店は前より忙しくなりました。\n\nさくらさんは、花をどこから買っていますか。",
+      "section": "読解"
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "花のカードがお客さんに喜ばれたから",
+        "店の場所を変えたから",
+        "花の値段を安くしたから",
+        "金曜日も休むようになったから"
+      ],
+      "explain_vi": "Khách hàng thích thẻ ghi tên hoa và cách chăm sóc nên cửa hàng bận rộn hơn trước.",
+      "level": "N4",
+      "question": "中村さくらさんは、かぜの町で小さな花屋をしています。店は毎朝九時に開きます。さくらさんは、近くの農家から花を買って、店で売っています。金曜日は、学校の先生がよく花を買いに来ます。さくらさんは、花の名前や育て方を書いたカードを付けることにしました。お客さんに喜ばれて、店は前より忙しくなりました。\n\n店が前より忙しくなったのは、なぜですか。",
+      "section": "読解"
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "公園の真ん中",
+        "町の役所",
+        "学校の入口",
+        "公園の入口"
+      ],
+      "explain_vi": "Thông báo yêu cầu tập trung ở lối vào công viên lúc chín giờ sáng.",
+      "level": "N4",
+      "question": "【お知らせ】ほしぞら公園で、来週の土曜日に掃除の会があります。午前九時に公園の入口に集まってください。ごみ袋は、こちらで用意します。手袋を持っている人は、持ってきてください。雨の場合は、次の日に行います。\n\n掃除の会に参加する人は、どこに集まりますか。",
+      "section": "読解"
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "中止になります",
+        "次の日に行います",
+        "午後から行います",
+        "場所を変えて行います"
+      ],
+      "explain_vi": "Thông báo nói nếu trời mưa thì buổi dọn dẹp sẽ chuyển sang ngày hôm sau.",
+      "level": "N4",
+      "question": "【お知らせ】ほしぞら公園で、来週の土曜日に掃除の会があります。午前九時に公園の入口に集まってください。ごみ袋は、こちらで用意します。手袋を持っている人は、持ってきてください。雨の場合は、次の日に行います。\n\n雨が降ったら、掃除の会はどうなりますか。",
+      "section": "読解"
+    }
+  ]
+}
