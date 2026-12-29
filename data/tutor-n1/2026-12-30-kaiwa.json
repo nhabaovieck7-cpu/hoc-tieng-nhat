@@ -1,0 +1,364 @@
+{
+  "lesson": 70,
+  "topic": "Lần đầu lên kế hoạch đi 初詣 đầu năm（初めての初詣の計画)",
+  "summary": "Bối cảnh: cuối tháng 12, 拓海 và 莉子 lần đầu bàn kế hoạch đi 初詣 (viếng đền đầu năm) — thay vì 二年参り lúc nửa đêm giao thừa đông nghẹt, hai người chọn sáng mùng 2 đi sớm cho đỡ chen lấn. Cảnh 1, tối 30/12 ở nhà, hai người tra thông tin đền gần nhà: mùng 1 từ sáng đến chiều đều đông, sáng mùng 2 đi sớm thì đỡ hơn, đi tàu chuyến sớm cũng vắng và về dễ; hai người chuẩn bị tiền xu 5 yên làm お賽銭 vì 5 yên đọc gần giống ご縁 (duyên lành), học cách 参拝 theo 二礼二拍手一礼 (hai lần cúi chào, hai lần vỗ tay, một lần cúi chào), bàn rút おみくじ, mua お守り cho người nhà, uống 甘酒, mặc ấm với găng tay và khăn quàng, và nhắn tin báo người nhà trước khi đi. Cảnh 2, sáng mùng 2 ở đền, hai người xếp hàng nhưng hàng vẫn nhúc nhích, học cách đi men theo mép 鳥居 vì lối giữa là đường của thần, rửa tay ở 手水舎, bỏ xu 5 yên và 参拝 đúng 二礼二拍手一礼, cầu sức khỏe và thi đỗ, rút おみくじ được 大吉 và 吉, mua 健康守り cho người nhà, uống 甘酒 ở quầy hàng cho ấm người, gửi ảnh cho người nhà và hẹn năm sau cũng đi sáng mùng 2, đến sớm hơn nữa. Kỹ năng luyện: văn nói bạn bè khi bàn kế hoạch đầu năm, khi tra giờ đền đông và chọn giờ đi, khi chuẩn bị tiền xu và trang phục ấm, khi xếp hàng và 参拝 ở đền, khi rút おみくじ, mua お守り và uống 甘酒. Thanh điệu suồng sã, câu ngắn, nhiều từ đệm (ねえ, ほら, なんか, えっと) và dạng rút gọn (〜じゃん, 〜ちゃう, 〜とく, 〜なきゃ, わかんない, 〜かも). Điểm khó/điểm mới so với bài trước: từ vựng về 初詣 và đền thần (初詣, 二年参り, 神社, 鳥居, 手水舎, 参拝, 二礼二拍手一礼, お賽銭, 5円玉, ご縁, おみくじ, 大吉, 吉, お守り, 健康守り, 甘酒, 屋台), cách nói về kế hoạch và chuẩn bị (計画を立てる, 用意しとく, 暖かい格好, 早い電車, LINEしとく), cách nói ở đền (並ぶ, 順番が来る, お願い事をする, おみくじを引く, 写真を送っとく).",
+  "scenes": [
+    {
+      "title": "Hội thoại 1（tối 30/12 ở nhà: bàn kế hoạch 初詣 lần đầu, tránh 二年参り nửa đêm, chọn sáng mùng 2, chuẩn bị xu 5 yên và học cách 参拝）",
+      "stage": "（Tối 30/12, trong phòng khách nhỏ, lò sưởi kêu rè rè, trên bàn là điện thoại đang mở trang thông tin của ngôi đền gần nhà với hình cổng 鳥居 đỏ và dòng người xếp hàng đầu năm, bên cạnh là hai cốc trà nóng bốc khói. 拓海 và 莉子 chụm đầu bàn kế hoạch đi 初詣 lần đầu: tra xem đền đông vào giờ nào, chọn sáng mùng 2 đi sớm thay vì 二年参り nửa đêm, chuẩn bị tiền xu 5 yên, học cách 参拝 và nhắc nhau mặc ấm, nhắn tin báo người nhà.）",
+      "lines": [
+        {
+          "speaker": "拓海",
+          "ja": "ねえ、{今年|ことし}の{初詣|はつもうで}さ、{初|はじ}めてだし、ちゃんと{計画|けいかく}{立|た}てとこうよ。{二|に}{年|ねん}{参|まい}りは{混|こ}みすぎじゃん。",
+          "vi": "Này, đi viếng đền đầu năm lần này ấy, lần đầu mà, lên kế hoạch cho đàng hoàng sẵn đi. Đi viếng lúc nửa đêm giao thừa thì đông quá mà."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "{二|に}{年|ねん}{参|まい}りって、{除夜|じょや}の{鐘|かね}のあとそのまま{神社|じんじゃ}{行|い}くやつ？あれ、めちゃくちゃ{並|なら}ぶんでしょ。",
+          "vi": "Đi viếng hai năm ấy, là nghe chuông giao thừa xong đi thẳng ra đền đúng không? Cái đó xếp hàng kinh khủng đúng không."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "そうそう。{近所|きんじょ}の{神社|じんじゃ}、{元日|がんじつ}は{朝|あさ}から{夕方|ゆうがた}までずっと{混|こ}んでるらしいよ。2{日|か}の{朝|あさ}{早|はや}くなら、まだましかも。",
+          "vi": "Đúng đúng. Đền gần nhà ấy, mùng 1 từ sáng đến chiều đông suốt đấy. Sáng mùng 2 đi sớm thì còn đỡ đấy."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "じゃあ2{日|か}の7{時|じ}ごろ{出|で}ようか。{電車|でんしゃ}も{早|はや}い{時間|じかん}なら{空|あ}いてるし、{帰|かえ}りも{楽|らく}じゃん。",
+          "vi": "Vậy khoảng 7 giờ mùng 2 xuất phát nhé. Tàu chuyến sớm cũng vắng, lúc về cũng dễ mà."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "うん。あと、お{賽銭|さいせん}の5{円|えん}{玉|たま}、{用意|ようい}しとかなきゃ。ご{縁|えん}がありますように、って{意味|いみ}なんだって。",
+          "vi": "Ừ. Thêm nữa, phải chuẩn bị sẵn xu 5 yên để bỏ tiền lễ. Nghe nói mang ý nghĩa cầu có duyên lành đấy."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "へえ、5{円|えん}{玉|たま}ね。うち、{財布|さいふ}{見|み}てみる。なかったらコンビニで{崩|くず}しとくよ。",
+          "vi": "Chà, xu 5 yên nhỉ. Mình xem ví thử. Không có thì đổi tiền lẻ sẵn ở cửa hàng tiện lợi nhé."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "{参拝|さんぱい}のやり{方|かた}も{調|しら}べたよ。{二|に}{礼|れい}{二|に}{拍手|はくしゅ}{一礼|いちれい}。まず{二|に}{回|かい}お{辞儀|じぎ}して、{二|に}{回|かい}{手|て}を{打|う}って、{最後|さいご}にもう{一|いち}{回|かい}お{辞儀|じぎ}。",
+          "vi": "Cách lễ bái mình cũng tra rồi đấy. Hai cúi chào, hai vỗ tay, một cúi chào. Trước hết cúi chào hai lần, vỗ tay hai lần, cuối cùng cúi chào thêm một lần nữa."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "なんか{緊張|きんちょう}するね。{間違|まちが}えたらどうしよ。あと、おみくじとお{守|まも}りも{買|か}いたい。おうちの{人|ひと}の{分|ぶん}も。",
+          "vi": "Kiểu như hồi hộp nhỉ. Làm sai thì sao đây. Thêm nữa, mình cũng muốn rút quẻ và mua bùa hộ mệnh. Cả phần cho người nhà nữa."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "いいじゃん。あと{甘酒|あまざけ}も{飲|の}みたい。{寒|さむ}いから、{暖|あたた}かい{格好|かっこう}しなきゃね。{手袋|てぶくろ}とマフラー、{忘|わす}れないように。",
+          "vi": "Hay mà. Thêm nữa mình cũng muốn uống rượu ngọt. Trời rét nên phải mặc ấm nhé. Găng tay và khăn quàng, đừng quên đấy."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "わかった。{行|い}く{前|まえ}に、おうちの{人|ひと}にLINEしとくね。2{日|か}の{朝|あさ}、{初詣|はつもうで}{行|い}ってきますって。",
+          "vi": "Hiểu rồi. Trước khi đi, mình nhắn tin sẵn cho người nhà nhé. Rằng sáng mùng 2 con đi viếng đền đầu năm đây."
+        }
+      ]
+    },
+    {
+      "title": "Hội thoại 2（sáng mùng 2 ở đền: xếp hàng, đi men mép 鳥居, rửa tay, 参拝 二礼二拍手一礼, rút おみくじ 大吉/吉, mua お守り, uống 甘酒）",
+      "stage": "（Sáng mùng 2, trong sân đền gần nhà, trời rét căm căm, dòng người xếp hàng từ cổng 鳥居 đỏ vào tận chính điện, khói từ quầy 甘酒 bay nghi ngút, tiếng chuông và tiếng vỗ tay lễ bái vang lên đều đều. 拓海 và 莉子 mặc áo ấm, đeo găng tay và khăn quàng, xếp hàng chờ đến lượt, đi men theo mép 鳥居, rửa tay ở 手水舎, bỏ xu 5 yên, 参拝 đúng 二礼二拍手一礼, rút おみくじ, mua お守り cho người nhà rồi uống 甘酒 cho ấm người.）",
+      "lines": [
+        {
+          "speaker": "拓海",
+          "ja": "うわ、2{日|か}でもけっこう{並|なら}んでるじゃん。でも{進|すす}んでるから、そんなに{待|ま}たなさそう。",
+          "vi": "Ôi, mùng 2 mà cũng xếp hàng khá đông nhỉ. Nhưng hàng vẫn nhúc nhích nên chắc không phải chờ lâu lắm."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "よかった。ほら、{鳥居|とりい}の{真|ま}ん{中|んなか}は{神|かみ}{様|さま}の{通|とお}り{道|りみち}だから、{端|はし}っこ{歩|ある}くんだって。",
+          "vi": "May quá. Này, lối giữa cổng đền là đường đi của thần nên đi men theo mép đấy."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "へえ、{知|し}らなかった。あ、{手水|ちょうず}{舎|しゃ}で{手洗|てあらい}うんだよね。{作法|さほう}、わかんないけど{真似|まね}しとこ。",
+          "vi": "Chà, mình không biết đấy. À, rửa tay ở chỗ nước rửa tay đúng không. Cách làm mình không rõ nhưng bắt chước theo sẵn vậy."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "うん。{順番|じゅんばん}{来|き}たよ。5{円|えん}{玉|たま}、{入|い}れちゃおう。…{二|に}{礼|れい}、{二|に}{拍手|はくしゅ}、{一礼|いちれい}。できた。",
+          "vi": "Ừ. Đến lượt rồi đấy. Bỏ xu 5 yên luôn nhé. …Hai cúi chào, hai vỗ tay, một cúi chào. Xong rồi."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "お{願|ねが}い{事|いごと}、ちゃんとした？{僕|ぼく}は{健康|けんこう}と、{試験|しけん}に{受|う}かりますようにって。",
+          "vi": "Cầu nguyện đàng hoàng chưa? Mình cầu sức khỏe và thi đỗ đấy."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "{私|わたくし}も{似|に}たような{感|かん}じ。じゃあおみくじ{引|ひ}こっか。…やった、{大吉|だいきち}じゃん。",
+          "vi": "Mình cũng kiểu tương tự. Vậy rút quẻ nhé. …Hay quá, đại cát mà."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "すごい。{僕|ぼく}は{吉|きち}だった。お{守|まも}りも{買|か}おう。おうちの{人|ひと}には{健康|けんこう}{守|まも}りがいいかも。",
+          "vi": "Giỏi thật. Mình được cát. Mua bùa hộ mệnh nữa nhé. Cho người nhà thì bùa sức khỏe là hợp đấy."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "うん、それにしよ。あと、{甘酒|あまざけ}の{屋台|やたい}、あっちにあるよ。{飲|の}んで{温|あたた}まろう。",
+          "vi": "Ừ, chọn cái đó đi. Thêm nữa, quầy rượu ngọt ở đằng kia đấy. Uống cho ấm người nhé."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "{甘酒|あまざけ}、{甘|あま}くておいしい。なんか、お{正月|しょうがつ}って{感|かん}じするね。{来年|らいねん}も2{日|か}の{朝|あさ}に{来|こ}ようか。",
+          "vi": "Rượu ngọt ngọt và ngon thật. Kiểu như có cảm giác Tết thật nhỉ. Năm sau cũng đến sáng mùng 2 nhé."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "いいね。{次|つぎ}はもっと{早|はや}く{来|き}て、{混|こ}む{前|まえ}に{済|す}ませちゃおう。おうちの{人|ひと}にも{写真|しゃしん}{送|おく}っとくね。",
+          "vi": "Hay đấy. Lần sau đến sớm hơn nữa, làm xong luôn trước khi đông nhé. Mình gửi ảnh sẵn cho người nhà nữa nhé."
+        }
+      ]
+    }
+  ],
+  "textbook_vs_real": [
+    {
+      "textbook": "今年の初詣は初めてですから、きちんと計画を立てておきましょう。二年参りは混みすぎます。除夜の鐘のあと、そのまま神社へ行くものですか。あれはとても並ぶのでしょう。",
+      "real": "今年の初詣さ、初めてだし、ちゃんと計画立てとこうよ。二年参りは混みすぎじゃん。二年参りって、除夜の鐘のあとそのまま神社行くやつ？あれ、めちゃくちゃ並ぶんでしょ。",
+      "why": "Sách giáo khoa dùng 計画を立てておきましょう và 混みすぎます một cách trang trọng, nghe như đang đọc bài giới thiệu phong tục đầu năm trong sách hướng dẫn sinh hoạt. Nói thật thì rủ bằng 計画立てとこうよ (rút gọn 計画を立てておこう), thêm じゃん để nhấn mạnh 二年参り nửa đêm đông quá, hỏi lại bằng 〜って…やつ？ thân mật và xác nhận bằng 〜んでしょ — nghe như hai người đang ngồi trong phòng khách tối 30/12 bàn kế hoạch đi đền lần đầu, chứ không phải đang giảng bài văn hóa Nhật."
+    },
+    {
+      "textbook": "近所の神社は元日は朝から夕方までずっと混んでいるそうです。2日の朝早くなら、まだましかもしれません。2日の7時ごろ出ましょう。電車も早い時間なら空いていますし、帰りも楽です。",
+      "real": "近所の神社、元日は朝から夕方までずっと混んでるらしいよ。2日の朝早くなら、まだましかも。じゃあ2日の7時ごろ出ようか。電車も早い時間なら空いてるし、帰りも楽じゃん。",
+      "why": "Văn nói bạn bè rút gọn 混んでいる thành 混んでる, 〜かもしれません thành 〜かも, rủ xuất phát bằng 出ようか thay cho 出ましょう của sách giáo khoa, và dùng らしいよ để truyền lại thông tin tra được về giờ đền đông. Câu nói thật nghe như hai người đang chụm đầu xem điện thoại, cân nhắc tránh mùng 1 đông suốt ngày và chọn sáng mùng 2 đi tàu chuyến sớm cho vắng, chứ không phải đang đọc bảng thông báo của đền."
+    },
+    {
+      "textbook": "お賽銭の5円玉を用意しておかなければなりません。ご縁がありますようにという意味だそうです。財布を見てみます。なかったらコンビニで崩しておきます。参拝のやり方も調べました。",
+      "real": "お賽銭の5円玉、用意しとかなきゃ。ご縁がありますように、って意味なんだって。うち、財布見てみる。なかったらコンビニで崩しとくよ。参拝のやり方も調べたよ。",
+      "why": "Văn nói rút gọn 用意しておかなければなりません thành 用意しとかなきゃ (gộp cả 〜とく và 〜なきゃ), dùng 〜なんだって để truyền lại điều nghe được về ý nghĩa xu 5 yên và ご縁, xưng mình bằng うち thân mật, và nói đổi tiền lẻ sẵn bằng 崩しとくよ. Câu nói thật nghe như hai người đang kiểm tra ví xem có xu 5 yên không, tính ghé cửa hàng tiện lợi đổi tiền lẻ, chứ không phải đang đọc hướng dẫn chuẩn bị lễ vật trong sách."
+    },
+    {
+      "textbook": "二礼二拍手一礼です。まず二回お辞儀をして、二回手を打って、最後にもう一回お辞儀をします。何だか緊張しますね。間違えたらどうしましょうか。おみくじとお守りも買いたいです。おうちの人の分もです。",
+      "real": "二礼二拍手一礼。まず二回お辞儀して、二回手を打って、最後にもう一回お辞儀。なんか緊張するね。間違えたらどうしよ。あと、おみくじとお守りも買いたい。おうちの人の分も。",
+      "why": "Văn nói bỏ trợ từ và đuôi です・ます, nói ngắn gọn 二礼二拍手一礼 như đang tự nhẩm thuộc lòng, dùng từ đệm なんか và rút gọn どうしよう thành どうしよ khi lo làm sai cách 参拝, thêm あと để nối thêm mong muốn rút おみくじ và mua お守り cho người nhà. Câu nói thật nghe như hai người lần đầu đi đền đang tập nhẩm thứ tự cúi chào và vỗ tay trong phòng khách, chứ không phải đang đọc nghi lễ trong sách hướng dẫn."
+    },
+    {
+      "textbook": "2日でもかなり並んでいます。しかし進んでいますから、そんなに待たなさそうです。鳥居の真ん中は神様の通り道ですから、端を歩くそうです。作法は分かりませんが、真似しておきましょう。順番が来ました。5円玉を入れましょう。",
+      "real": "うわ、2日でもけっこう並んでるじゃん。でも進んでるから、そんなに待たなさそう。ほら、鳥居の真ん中は神様の通り道だから、端っこ歩くんだって。作法、わかんないけど真似しとこ。順番来たよ。5円玉、入れちゃおう。",
+      "why": "Văn nói mở đầu bằng cảm thán うわ khi thấy hàng người sáng mùng 2, rút gọn 並んでいる・進んでいる thành 並んでる・進んでる, dùng ほら để chỉ cho bạn biết lối giữa 鳥居 là đường của thần, rút gọn 分からない thành わかんない, 真似しておこう thành 真似しとこ và 入れましょう thành 入れちゃおう. Câu nói thật nghe như hai người đang đứng trong sân đền rét căm căm, vừa xếp hàng vừa học cách đi men mép cổng và rửa tay, chứ không phải đang đọc biển hướng dẫn参拝."
+    }
+  ],
+  "spoken_dict": [
+    {
+      "form": "〜じゃん",
+      "in_lesson": "二年参りは混みすぎじゃん。",
+      "original": "〜ではないか / 〜じゃないか（chẳng phải là… sao）",
+      "vi": "…mà / …còn gì / …đúng không — dạng rút gọn của 〜じゃないか, dùng để nhấn mạnh một điều hiển nhiên cả hai đều biết; 混みすぎじゃん là đông quá mà, 帰りも楽じゃん là lúc về cũng dễ mà, いいじゃん là hay mà, けっこう並んでるじゃん là cũng xếp hàng khá đông nhỉ, 大吉じゃん là đại cát mà.",
+      "use": "Dùng với bạn bè, người thân khi nhấn mạnh điều hiển nhiên hoặc khen/chê nhẹ nhàng — ngại 二年参り nửa đêm đông nghẹt, khen đi tàu sớm lúc về cũng dễ, reo lên khi rút được 大吉.",
+      "avoid": "Tránh trong văn bản chính thức và khi nói với cấp trên hay người lạ (khi đó dùng 〜ですね・〜ではありませんか)."
+    },
+    {
+      "form": "〜ちゃう / 〜ちゃおう",
+      "in_lesson": "5円玉、入れちゃおう。",
+      "original": "〜てしまう / 〜てしまおう",
+      "vi": "…luôn đi / …mất / …xong luôn — dạng rút gọn của 〜てしまう, nói làm luôn một việc cho xong hoặc một việc lỡ xảy ra; 入れちゃおう là bỏ xu luôn nhé, 混む前に済ませちゃおう là làm xong luôn trước khi đông nhé.",
+      "use": "Dùng với bạn bè, người thân khi quyết định làm luôn một việc — bỏ xu 5 yên vào hòm tiền lễ khi đến lượt, hẹn năm sau đến sớm làm xong mọi việc trước khi đền đông.",
+      "avoid": "Tránh trong văn bản chính thức và khi nói với cấp trên hay người lạ (khi đó dùng 〜てしまいましょう・〜てしまうかもしれません)."
+    },
+    {
+      "form": "〜とく",
+      "in_lesson": "ちゃんと計画立てとこうよ。",
+      "original": "〜ておく",
+      "vi": "…sẵn / …trước nhé — dạng rút gọn của 〜ておく, nói làm trước một việc để chuẩn bị; 計画立てとこうよ là lên kế hoạch sẵn đi, 崩しとくよ là đổi tiền lẻ sẵn nhé, LINEしとくね là nhắn tin sẵn nhé, 真似しとこ là bắt chước theo sẵn vậy, 写真送っとくね là gửi ảnh sẵn nhé.",
+      "use": "Dùng với bạn bè, người thân khi chuẩn bị trước một việc — lên kế hoạch đi đền, đổi tiền lẻ lấy xu 5 yên, nhắn tin báo người nhà, gửi ảnh từ đền về cho người nhà.",
+      "avoid": "Tránh trong văn bản chính thức và khi nói với cấp trên hay người lạ (khi đó dùng 〜ておきます・〜ておきましょう)."
+    },
+    {
+      "form": "〜なきゃ",
+      "in_lesson": "お賽銭の5円玉、用意しとかなきゃ。",
+      "original": "〜なければ（ならない）",
+      "vi": "Phải… / Cần phải… — dạng rút gọn của 〜なければなりません, nói một việc bắt buộc phải làm; 用意しとかなきゃ là phải chuẩn bị sẵn xu 5 yên, 暖かい格好しなきゃね là phải mặc ấm nhé.",
+      "use": "Dùng với bạn bè, người thân khi nói một việc phải làm ngay — chuẩn bị sẵn tiền xu 5 yên cho お賽銭, mặc ấm với găng tay và khăn quàng khi đi đền sáng sớm đầu năm.",
+      "avoid": "Tránh trong văn bản chính thức và khi nói với cấp trên hay người lạ (khi đó dùng 〜なければなりません・〜ないといけません)."
+    },
+    {
+      "form": "わかんない",
+      "in_lesson": "作法、わかんないけど真似しとこ。",
+      "original": "分からない",
+      "vi": "Không biết / Không rõ — dạng rút gọn của 分からない trong văn nói; 作法、わかんないけど là cách làm mình không rõ nhưng…, nói khi chưa chắc về cách rửa tay ở 手水舎 hay cách 参拝 nên nhìn người xung quanh làm theo.",
+      "use": "Dùng với bạn bè, người thân khi thú nhận mình không rõ một việc — chưa biết cách rửa tay ở đền, chưa thuộc thứ tự 二礼二拍手一礼, rồi bắt chước người đi trước.",
+      "avoid": "Tránh trong văn bản chính thức và khi nói với cấp trên hay người lạ (khi đó dùng 分かりません・分からないのですが)."
+    },
+    {
+      "form": "〜てる",
+      "in_lesson": "元日は朝から夕方までずっと混んでるらしいよ。",
+      "original": "〜ている",
+      "vi": "Đang… / Đã… rồi — dạng rút gọn của 〜ている, nói trạng thái đang diễn ra hoặc kết quả còn nguyên; 混んでるらしいよ là đông suốt đấy, 空いてるし là tàu cũng vắng, 並んでるじゃん là đang xếp hàng khá đông nhỉ, 進んでるから là hàng vẫn nhúc nhích nên….",
+      "use": "Dùng với bạn bè, người thân khi báo tình hình đông đúc — đền mùng 1 đông suốt ngày, tàu chuyến sớm còn vắng, sáng mùng 2 hàng người vẫn đang nhúc nhích tiến lên.",
+      "avoid": "Tránh trong văn bản chính thức và khi nói với cấp trên hay người lạ (khi đó dùng 〜ています)."
+    }
+  ],
+  "common_phrases": [
+    {
+      "expr": "{初詣|はつもうで}",
+      "reading": "はつもうで",
+      "vi": "Viếng đền (hoặc chùa) đầu năm — lần đầu tiên trong năm mới đến đền thần hoặc chùa để cầu bình an, sức khỏe và may mắn cho cả năm; 初詣に行く là đi viếng đền đầu năm, 初詣の計画を立てる là lên kế hoạch đi viếng đền đầu năm; ở Nhật, 初詣 thường đi từ giao thừa đến khoảng mùng 3, đền nổi tiếng thì đông nghẹt người xếp hàng hàng giờ, nên nhiều người chọn đền gần nhà, đi sáng sớm mùng 2 hoặc mùng 3 cho đỡ chen lấn, mặc ấm vì sân đền đầu năm rất rét; 2日の朝、初詣行ってきますって là rằng sáng mùng 2 con đi viếng đền đầu năm đây, 今年の初詣さ、初めてだし là đi viếng đền đầu năm lần này ấy, lần đầu mà.",
+      "example_ja": "ねえ、{今年|ことし}の{初詣|はつもうで}さ、{初|はじ}めてだし、ちゃんと{計画|けいかく}{立|た}てとこうよ。{二|に}{年|ねん}{参|まい}りは{混|こ}みすぎじゃん。わかった。{行|い}く{前|まえ}に、おうちの{人|ひと}にLINEしとくね。",
+      "example_vi": "Này, đi viếng đền đầu năm lần này ấy, lần đầu mà, lên kế hoạch cho đàng hoàng sẵn đi. Đi viếng lúc nửa đêm giao thừa thì đông quá mà. Hiểu rồi. Trước khi đi, mình nhắn tin sẵn cho người nhà nhé."
+    },
+    {
+      "expr": "{二|に}{年|ねん}{参|まい}り",
+      "reading": "にねんまいり",
+      "vi": "Viếng đền hai năm — cách đi đền lúc nửa đêm giao thừa, lễ bái cả trước và sau thời khắc chuyển năm, coi như viếng cả năm cũ lẫn năm mới; 二年参りは混みすぎ là đi viếng hai năm đông quá, 除夜の鐘 là chuông giao thừa gõ 108 tiếng ở chùa; ở Nhật, 二年参り rất được ưa chuộng ở đền nổi tiếng, người ta xếp hàng từ tối 31/12, chờ qua giao thừa rồi mới vào lễ bái, nhưng cũng vì thế mà cực kỳ đông, tàu đêm chạy suốt đêm giao thừa để phục vụ người đi đền, lần đầu đi 初詣 thì tránh 二年参り, chọn sáng mùng 2 hoặc mùng 3 đi sớm sẽ thong thả hơn nhiều; 二年参りって、除夜の鐘のあとそのまま神社行くやつ？ là đi viếng hai năm ấy, là nghe chuông giao thừa xong đi thẳng ra đền đúng không.",
+      "example_ja": "{二|に}{年|ねん}{参|まい}りって、{除夜|じょや}の{鐘|かね}のあとそのまま{神社|じんじゃ}{行|い}くやつ？あれ、めちゃくちゃ{並|なら}ぶんでしょ。そうそう。2{日|か}の{朝|あさ}{早|はや}くなら、まだましかも。",
+      "example_vi": "Đi viếng hai năm ấy, là nghe chuông giao thừa xong đi thẳng ra đền đúng không? Cái đó xếp hàng kinh khủng đúng không. Đúng đúng. Sáng mùng 2 đi sớm thì còn đỡ đấy."
+    },
+    {
+      "expr": "お{賽銭|さいせん}",
+      "reading": "おさいせん",
+      "vi": "Tiền lễ bỏ vào hòm ở đền — số tiền xu hoặc tiền giấy bỏ vào 賽銭箱 (hòm tiền lễ) trước chính điện khi 参拝, kèm lời cầu nguyện; お賽銭の5円玉 là xu 5 yên để bỏ tiền lễ, 5円玉を入れる là bỏ xu 5 yên vào hòm; ở Nhật, xu 5 yên được ưa chuộng nhất làm お賽銭 vì 5円 (ごえん) đọc gần giống ご縁 (ごえん, duyên lành), mang ý nghĩa cầu có duyên tốt với thần và với người, tránh bỏ xu 10 yên vì 10円 đọc gần giống 遠縁 (duyên xa) nghe không hay, số tiền không quan trọng bằng tấm lòng, chuẩn bị sẵn tiền xu lẻ trước khi đi đền vì ở đền khó đổi tiền; お賽銭の5円玉、用意しとかなきゃ là phải chuẩn bị sẵn xu 5 yên để bỏ tiền lễ, ご縁がありますように、って意味なんだって là nghe nói mang ý nghĩa cầu có duyên lành đấy.",
+      "example_ja": "うん。あと、お{賽銭|さいせん}の5{円|えん}{玉|たま}、{用意|ようい}しとかなきゃ。ご{縁|えん}がありますように、って{意味|いみ}なんだって。へえ、5{円|えん}{玉|たま}ね。うち、{財布|さいふ}{見|み}てみる。",
+      "example_vi": "Ừ. Thêm nữa, phải chuẩn bị sẵn xu 5 yên để bỏ tiền lễ. Nghe nói mang ý nghĩa cầu có duyên lành đấy. Chà, xu 5 yên nhỉ. Mình xem ví thử."
+    },
+    {
+      "expr": "{二|に}{礼|れい}{二|に}{拍手|はくしゅ}{一礼|いちれい}",
+      "reading": "にれいにはくしゅいちれい",
+      "vi": "Hai cúi chào, hai vỗ tay, một cúi chào — thứ tự 参拝 chuẩn ở đền thần: cúi chào sâu hai lần, vỗ tay hai lần trước ngực rồi chắp tay cầu nguyện, cuối cùng cúi chào sâu một lần nữa; 二礼二拍手一礼で参拝する là lễ bái theo hai cúi chào, hai vỗ tay, một cúi chào, お願い事をする là cầu nguyện, nói điều mình mong ước; ở Nhật, trước khi 参拝 người ta rửa tay và súc miệng ở 手水舎, bỏ お賽銭 vào hòm, rung chuông nếu có, rồi mới 二礼二拍手一礼, đi qua 鳥居 thì men theo mép vì lối giữa là đường của thần, lần đầu chưa thuộc thì cứ nhìn người đi trước làm theo, làm chậm rãi, thành tâm là quan trọng nhất; まず二回お辞儀して、二回手を打って、最後にもう一回お辞儀 là trước hết cúi chào hai lần, vỗ tay hai lần, cuối cùng cúi chào thêm một lần nữa.",
+      "example_ja": "{参拝|さんぱい}のやり{方|かた}も{調|しら}べたよ。{二|に}{礼|れい}{二|に}{拍手|はくしゅ}{一礼|いちれい}。まず{二|に}{回|かい}お{辞儀|じぎ}して、{二|に}{回|かい}{手|て}を{打|う}って、{最後|さいご}にもう{一|いち}{回|かい}お{辞儀|じぎ}。なんか{緊張|きんちょう}するね。",
+      "example_vi": "Cách lễ bái mình cũng tra rồi đấy. Hai cúi chào, hai vỗ tay, một cúi chào. Trước hết cúi chào hai lần, vỗ tay hai lần, cuối cùng cúi chào thêm một lần nữa. Kiểu như hồi hộp nhỉ."
+    },
+    {
+      "expr": "おみくじ",
+      "reading": "おみくじ",
+      "vi": "Quẻ đầu năm rút ở đền — tờ giấy ghi vận may trong năm, từ 大吉 (đại cát, tốt nhất) đến 吉 (cát), 中吉, 小吉, 末吉 và 凶 (hung); おみくじを引く là rút quẻ, 大吉が出る là rút được đại cát; ở Nhật, rút おみくじ là phần vui nhất của 初詣, quẻ tốt thì mang về giữ trong ví làm bùa may mắn, quẻ không tốt thì buộc lại vào cành cây hoặc giá buộc quẻ trong đền với ý nghĩa để lại điều xui ở đền, ngoài vận may chung, tờ quẻ còn ghi chi tiết về sức khỏe, công việc, tiền bạc, học tập, đọc kỹ phần lời khuyên mới là phần đáng giá nhất; じゃあおみくじ引こっか。…やった、大吉じゃん là vậy rút quẻ nhé. …Hay quá, đại cát mà, 僕は吉だった là mình được cát.",
+      "example_ja": "{私|わたくし}も{似|に}たような{感|かん}じ。じゃあおみくじ{引|ひ}こっか。…やった、{大吉|だいきち}じゃん。すごい。{僕|ぼく}は{吉|きち}だった。",
+      "example_vi": "Mình cũng kiểu tương tự. Vậy rút quẻ nhé. …Hay quá, đại cát mà. Giỏi thật. Mình được cát."
+    },
+    {
+      "expr": "お{守|まも}り",
+      "reading": "おまもり",
+      "vi": "Bùa hộ mệnh — túi vải nhỏ của đền hoặc chùa, bên trong có lời cầu nguyện, mang theo người để cầu bình an, sức khỏe, thi đỗ, an toàn giao thông; お守りを買う là mua bùa hộ mệnh, 健康守り là bùa sức khỏe, 学業守り là bùa học tập, 交通安全守り là bùa an toàn giao thông; ở Nhật, mua お守り cho người nhà dịp 初詣 là thói quen rất phổ biến, chọn loại bùa hợp với điều người nhận đang cần, bùa cũ của năm trước thì mang trả lại đền vào dịp đầu năm để đền làm lễ hóa, không vứt vào thùng rác, bùa mới treo ở cặp, ví hoặc trong xe, giữ sạch sẽ và trân trọng cả năm; おうちの人には健康守りがいいかも là cho người nhà thì bùa sức khỏe là hợp đấy, おみくじとお守りも買いたい。おうちの人の分も là mình cũng muốn rút quẻ và mua bùa hộ mệnh. Cả phần cho người nhà nữa.",
+      "example_ja": "あと、おみくじとお{守|まも}りも{買|か}いたい。おうちの{人|ひと}の{分|ぶん}も。お{守|まも}りも{買|か}おう。おうちの{人|ひと}には{健康|けんこう}{守|まも}りがいいかも。",
+      "example_vi": "Thêm nữa, mình cũng muốn rút quẻ và mua bùa hộ mệnh. Cả phần cho người nhà nữa. Mua bùa hộ mệnh nữa nhé. Cho người nhà thì bùa sức khỏe là hợp đấy."
+    }
+  ],
+  "mindset": [
+    "初詣 là nghi lễ đầu năm quan trọng nhất của người Nhật: lần đầu tiên trong năm mới đến đền thần hoặc chùa, bỏ お賽銭, 参拝 theo 二礼二拍手一礼, cầu bình an, sức khỏe và may mắn cho cả năm, rút おみくじ xem vận may, mua お守り mới. Trong bài, hai người lần đầu đi 初詣 nên lên kế hoạch từ tối 30/12, tra giờ đền đông, tránh 二年参り nửa đêm và mùng 1 đông suốt ngày, chọn sáng mùng 2 đi tàu chuyến sớm — đây là cách người Nhật vẫn làm: đền nổi tiếng đầu năm đông nghẹt, đi đền gần nhà, đi sớm mùng 2 hoặc mùng 3 thì thong thả, thành tâm quan trọng hơn chen vào đúng giao thừa.",
+    "Người Nhật coi trọng những chi tiết nhỏ mang ý nghĩa may mắn khi đi đền: xu 5 yên làm お賽銭 vì đọc gần giống ご縁 (duyên lành), đi men theo mép 鳥居 vì lối giữa là đường của thần, rửa tay ở 手水舎 trước khi 参拝, rút được 大吉 thì reo lên vui mừng và giữ tờ quẻ trong ví. Trong bài, hai người chuẩn bị sẵn xu 5 yên, học thuộc 二礼二拍手一礼, cầu sức khỏe và thi đỗ, rút được 大吉 và 吉 rồi mua 健康守り cho người nhà, uống 甘酒 cho ấm người — đi đền đầu năm ở Nhật thì nhớ quy tắc này: chuẩn bị tiền xu lẻ từ nhà, mặc thật ấm, làm chậm rãi đúng thứ tự, và chia sẻ niềm vui đầu năm với người nhà bằng một chiếc お守り hợp với điều họ đang cần.",
+    "Người Nhật lên kế hoạch rất kỹ cho những ngày đầu năm vì mọi nơi đều đông: tra giờ đền mở và giờ cao điểm, chọn ngày giờ vắng, đi tàu chuyến sớm tránh tắc đường, nhắn tin báo người nhà, gửi ảnh từ đền về. Trong bài, hai người xuất phát khoảng 7 giờ sáng mùng 2, xếp hàng nhưng hàng vẫn nhúc nhích, hẹn năm sau đến sớm hơn nữa để làm xong trước khi đông — đi 初詣 ở Nhật thì nhớ quy tắc này: tránh nửa đêm giao thừa và mùng 1 nếu không thích chen lấn, đi sáng sớm mùng 2 hoặc mùng 3, chuẩn bị sẵn xu 5 yên, găng tay và khăn quàng, và đừng quên báo cho người nhà biết kế hoạch của mình."
+  ],
+  "mistakes": [
+    "Đừng đi 二年参り lúc nửa đêm giao thừa trong lần đầu đi 初詣 nếu không chịu được chen lấn: đền nổi tiếng đêm giao thừa đông nghẹt, xếp hàng hàng giờ trong cái rét, tàu đêm cũng chật cứng — trong bài, hai người tránh 二年参り vì 混みすぎ (đông quá), chọn sáng mùng 2 đi sớm thay vào đó; lần đầu đi đền đầu năm thì nhớ quy tắc: tra trước giờ đền đông, chọn sáng mùng 2 hoặc mùng 3, đi tàu chuyến sớm, đến nơi thấy hàng dài thì cứ xếp hàng bình tĩnh vì hàng thường nhúc nhích đều, đừng chen ngang hay đi tắt qua lối giữa 鳥居.",
+    "Đừng quên chuẩn bị sẵn tiền xu lẻ, nhất là xu 5 yên, trước khi đi đền: ở đền khó đổi tiền, đến lượt 参拝 mới lục ví tìm xu thì làm chậm cả hàng người phía sau — trong bài, hai người nhắc nhau お賽銭の5円玉、用意しとかなきゃ (phải chuẩn bị sẵn xu 5 yên) và tính ghé cửa hàng tiện lợi đổi tiền lẻ (コンビニで崩しとく); đi 初詣 thì nhớ quy tắc: chuẩn bị sẵn vài xu 5 yên trong túi áo dễ lấy, xu 5 yên mang ý nghĩa ご縁 (duyên lành) nên được ưa chuộng nhất, tránh xu 10 yên vì nghe giống 遠縁 (duyên xa), số tiền không quan trọng bằng tấm lòng.",
+    "Đừng 参拝 sai thứ tự hoặc bỏ qua bước rửa tay: đi qua 鳥居 thì men theo mép vì lối giữa là đường của thần, rửa tay ở 手水舎, bỏ お賽銭, rồi mới 二礼二拍手一礼 (hai cúi chào, hai vỗ tay, một cúi chào) — trong bài, hai người học thuộc thứ tự từ tối hôm trước, đến đền thì 真似しとこ (bắt chước theo) người đi trước khi chưa rõ cách rửa tay; lần đầu đi đền thì nhớ quy tắc: nhìn người xung quanh làm theo, làm chậm rãi, cúi chào sâu, vỗ tay trước ngực, chắp tay cầu nguyện ngắn gọn, đừng chụp ảnh hay nói chuyện ồn ào trước chính điện.",
+    "Đừng mặc mỏng khi đi đền sáng sớm đầu năm và đừng quên báo cho người nhà: sân đền đầu tháng 1 rét căm căm, xếp hàng ngoài trời lâu rất dễ cảm lạnh — trong bài, hai người nhắc nhau 暖かい格好しなきゃ (phải mặc ấm), mang găng tay và khăn quàng, uống 甘酒 ở quầy hàng cho ấm người, nhắn tin báo người nhà trước khi đi và gửi ảnh về sau khi 参拝 xong; đi 初詣 thì nhớ quy tắc: mặc áo ấm nhiều lớp, giày dễ đi bộ, mang theo khăn tay, mua お守り cho người nhà thì chọn loại hợp với điều họ cần như 健康守り, bùa cũ năm trước mang trả lại đền chứ không vứt vào thùng rác."
+  ],
+  "speaking_practice": [
+    "Tình huống 1: Tối 30/12, bạn rủ bạn ở cùng nhà lần đầu đi 初詣 đầu năm. Hãy giải thích vì sao tránh 二年参り lúc nửa đêm giao thừa và mùng 1 đông suốt ngày, đề xuất sáng mùng 2 khoảng 7 giờ xuất phát đi tàu chuyến sớm, và bàn nhau chuẩn bị xu 5 yên làm お賽銭.",
+    "Tình huống 2: Bạn của bạn chưa biết cách 参拝 ở đền thần và lo làm sai. Hãy hướng dẫn bạn thứ tự 二礼二拍手一礼, cách đi men theo mép 鳥居, rửa tay ở 手水舎, rồi bàn nhau rút おみくじ, mua お守り cho người nhà, mặc ấm và nhắn tin báo người nhà trước khi đi.",
+    "Tình huống 3: Sáng mùng 2 ở đền, hai người đang xếp hàng chờ đến lượt 参拝. Hãy nói với bạn cảm nhận về hàng người, nhắc bạn bỏ xu 5 yên, cầu nguyện sức khỏe và thi đỗ, rồi rủ bạn rút おみくじ xem vận may đầu năm.",
+    "Tình huống 4: Bạn vừa rút được 大吉, bạn đi cùng được 吉, hai người mua 健康守り cho người nhà và uống 甘酒 cho ấm người. Hãy nói với bạn cảm nhận về lần đầu đi 初詣, gửi ảnh cho người nhà, và hẹn năm sau cũng đi sáng mùng 2, đến sớm hơn nữa trước khi đền đông."
+  ],
+  "lines": [
+    {
+      "speaker": "拓海",
+      "ja": "ねえ、{今年|ことし}の{初詣|はつもうで}さ、{初|はじ}めてだし、ちゃんと{計画|けいかく}{立|た}てとこうよ。{二|に}{年|ねん}{参|まい}りは{混|こ}みすぎじゃん。",
+      "vi": "Này, đi viếng đền đầu năm lần này ấy, lần đầu mà, lên kế hoạch cho đàng hoàng sẵn đi. Đi viếng lúc nửa đêm giao thừa thì đông quá mà."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "{二|に}{年|ねん}{参|まい}りって、{除夜|じょや}の{鐘|かね}のあとそのまま{神社|じんじゃ}{行|い}くやつ？あれ、めちゃくちゃ{並|なら}ぶんでしょ。",
+      "vi": "Đi viếng hai năm ấy, là nghe chuông giao thừa xong đi thẳng ra đền đúng không? Cái đó xếp hàng kinh khủng đúng không."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "そうそう。{近所|きんじょ}の{神社|じんじゃ}、{元日|がんじつ}は{朝|あさ}から{夕方|ゆうがた}までずっと{混|こ}んでるらしいよ。2{日|か}の{朝|あさ}{早|はや}くなら、まだましかも。",
+      "vi": "Đúng đúng. Đền gần nhà ấy, mùng 1 từ sáng đến chiều đông suốt đấy. Sáng mùng 2 đi sớm thì còn đỡ đấy."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "じゃあ2{日|か}の7{時|じ}ごろ{出|で}ようか。{電車|でんしゃ}も{早|はや}い{時間|じかん}なら{空|あ}いてるし、{帰|かえ}りも{楽|らく}じゃん。",
+      "vi": "Vậy khoảng 7 giờ mùng 2 xuất phát nhé. Tàu chuyến sớm cũng vắng, lúc về cũng dễ mà."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "うん。あと、お{賽銭|さいせん}の5{円|えん}{玉|たま}、{用意|ようい}しとかなきゃ。ご{縁|えん}がありますように、って{意味|いみ}なんだって。",
+      "vi": "Ừ. Thêm nữa, phải chuẩn bị sẵn xu 5 yên để bỏ tiền lễ. Nghe nói mang ý nghĩa cầu có duyên lành đấy."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "へえ、5{円|えん}{玉|たま}ね。うち、{財布|さいふ}{見|み}てみる。なかったらコンビニで{崩|くず}しとくよ。",
+      "vi": "Chà, xu 5 yên nhỉ. Mình xem ví thử. Không có thì đổi tiền lẻ sẵn ở cửa hàng tiện lợi nhé."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "{参拝|さんぱい}のやり{方|かた}も{調|しら}べたよ。{二|に}{礼|れい}{二|に}{拍手|はくしゅ}{一礼|いちれい}。まず{二|に}{回|かい}お{辞儀|じぎ}して、{二|に}{回|かい}{手|て}を{打|う}って、{最後|さいご}にもう{一|いち}{回|かい}お{辞儀|じぎ}。",
+      "vi": "Cách lễ bái mình cũng tra rồi đấy. Hai cúi chào, hai vỗ tay, một cúi chào. Trước hết cúi chào hai lần, vỗ tay hai lần, cuối cùng cúi chào thêm một lần nữa."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "なんか{緊張|きんちょう}するね。{間違|まちが}えたらどうしよ。あと、おみくじとお{守|まも}りも{買|か}いたい。おうちの{人|ひと}の{分|ぶん}も。",
+      "vi": "Kiểu như hồi hộp nhỉ. Làm sai thì sao đây. Thêm nữa, mình cũng muốn rút quẻ và mua bùa hộ mệnh. Cả phần cho người nhà nữa."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "いいじゃん。あと{甘酒|あまざけ}も{飲|の}みたい。{寒|さむ}いから、{暖|あたた}かい{格好|かっこう}しなきゃね。{手袋|てぶくろ}とマフラー、{忘|わす}れないように。",
+      "vi": "Hay mà. Thêm nữa mình cũng muốn uống rượu ngọt. Trời rét nên phải mặc ấm nhé. Găng tay và khăn quàng, đừng quên đấy."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "わかった。{行|い}く{前|まえ}に、おうちの{人|ひと}にLINEしとくね。2{日|か}の{朝|あさ}、{初詣|はつもうで}{行|い}ってきますって。",
+      "vi": "Hiểu rồi. Trước khi đi, mình nhắn tin sẵn cho người nhà nhé. Rằng sáng mùng 2 con đi viếng đền đầu năm đây."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "うわ、2{日|か}でもけっこう{並|なら}んでるじゃん。でも{進|すす}んでるから、そんなに{待|ま}たなさそう。",
+      "vi": "Ôi, mùng 2 mà cũng xếp hàng khá đông nhỉ. Nhưng hàng vẫn nhúc nhích nên chắc không phải chờ lâu lắm."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "よかった。ほら、{鳥居|とりい}の{真|ま}ん{中|んなか}は{神|かみ}{様|さま}の{通|とお}り{道|りみち}だから、{端|はし}っこ{歩|ある}くんだって。",
+      "vi": "May quá. Này, lối giữa cổng đền là đường đi của thần nên đi men theo mép đấy."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "へえ、{知|し}らなかった。あ、{手水|ちょうず}{舎|しゃ}で{手洗|てあらい}うんだよね。{作法|さほう}、わかんないけど{真似|まね}しとこ。",
+      "vi": "Chà, mình không biết đấy. À, rửa tay ở chỗ nước rửa tay đúng không. Cách làm mình không rõ nhưng bắt chước theo sẵn vậy."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "うん。{順番|じゅんばん}{来|き}たよ。5{円|えん}{玉|たま}、{入|い}れちゃおう。…{二|に}{礼|れい}、{二|に}{拍手|はくしゅ}、{一礼|いちれい}。できた。",
+      "vi": "Ừ. Đến lượt rồi đấy. Bỏ xu 5 yên luôn nhé. …Hai cúi chào, hai vỗ tay, một cúi chào. Xong rồi."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "お{願|ねが}い{事|いごと}、ちゃんとした？{僕|ぼく}は{健康|けんこう}と、{試験|しけん}に{受|う}かりますようにって。",
+      "vi": "Cầu nguyện đàng hoàng chưa? Mình cầu sức khỏe và thi đỗ đấy."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "{私|わたくし}も{似|に}たような{感|かん}じ。じゃあおみくじ{引|ひ}こっか。…やった、{大吉|だいきち}じゃん。",
+      "vi": "Mình cũng kiểu tương tự. Vậy rút quẻ nhé. …Hay quá, đại cát mà."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "すごい。{僕|ぼく}は{吉|きち}だった。お{守|まも}りも{買|か}おう。おうちの{人|ひと}には{健康|けんこう}{守|まも}りがいいかも。",
+      "vi": "Giỏi thật. Mình được cát. Mua bùa hộ mệnh nữa nhé. Cho người nhà thì bùa sức khỏe là hợp đấy."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "うん、それにしよ。あと、{甘酒|あまざけ}の{屋台|やたい}、あっちにあるよ。{飲|の}んで{温|あたた}まろう。",
+      "vi": "Ừ, chọn cái đó đi. Thêm nữa, quầy rượu ngọt ở đằng kia đấy. Uống cho ấm người nhé."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "{甘酒|あまざけ}、{甘|あま}くておいしい。なんか、お{正月|しょうがつ}って{感|かん}じするね。{来年|らいねん}も2{日|か}の{朝|あさ}に{来|こ}ようか。",
+      "vi": "Rượu ngọt ngọt và ngon thật. Kiểu như có cảm giác Tết thật nhỉ. Năm sau cũng đến sáng mùng 2 nhé."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "いいね。{次|つぎ}はもっと{早|はや}く{来|き}て、{混|こ}む{前|まえ}に{済|す}ませちゃおう。おうちの{人|ひと}にも{写真|しゃしん}{送|おく}っとくね。",
+      "vi": "Hay đấy. Lần sau đến sớm hơn nữa, làm xong luôn trước khi đông nhé. Mình gửi ảnh sẵn cho người nhà nữa nhé."
+    }
+  ],
+  "notes": [
+    "Từ vựng về 初詣 và đền thần: 初詣 (viếng đền đầu năm), 二年参り (viếng đền hai năm lúc nửa đêm giao thừa), 除夜の鐘 (chuông giao thừa), 神社 (đền thần), 鳥居 (cổng đền), 手水舎 (chỗ nước rửa tay ở đền), 参拝 (lễ bái), 二礼二拍手一礼 (hai cúi chào, hai vỗ tay, một cúi chào), お辞儀 (cúi chào), 手を打つ (vỗ tay), お賽銭 (tiền lễ bỏ vào hòm ở đền), 5円玉 (xu 5 yên), ご縁 (duyên lành), お願い事 (điều cầu nguyện), おみくじ (quẻ đầu năm), 大吉 (đại cát), 吉 (cát), お守り (bùa hộ mệnh), 健康守り (bùa sức khỏe), 甘酒 (rượu ngọt), 屋台 (quầy hàng), 並ぶ (xếp hàng), 順番 (lượt), 作法 (cách làm, lễ nghi), 暖かい格好 (trang phục ấm), 手袋 (găng tay), マフラー (khăn quàng); cách nói về 初詣: 初詣に行く (đi viếng đền đầu năm), 計画を立てる (lên kế hoạch), おみくじを引く (rút quẻ), お守りを買う (mua bùa hộ mệnh), 健康と試験に受かりますように (cầu sức khỏe và thi đỗ).",
+    "Quy trình lần đầu lên kế hoạch đi 初詣 đầu năm: bàn kế hoạch tối 30/12, quyết định tránh 二年参り nửa đêm đông nghẹt (二年参りは混みすぎじゃん) → tra giờ đền đông: mùng 1 đông suốt ngày, sáng mùng 2 đi sớm thì đỡ hơn (2日の朝早くなら、まだましかも) → chọn giờ xuất phát khoảng 7 giờ mùng 2, đi tàu chuyến sớm cho vắng (電車も早い時間なら空いてるし) → chuẩn bị sẵn xu 5 yên làm お賽銭 vì ý nghĩa ご縁, thiếu thì đổi tiền lẻ ở cửa hàng tiện lợi (コンビニで崩しとくよ) → học thuộc cách 参拝 二礼二拍手一礼 (まず二回お辞儀して、二回手を打って、最後にもう一回お辞儀) → bàn rút おみくじ, mua お守り cho người nhà, uống 甘酒, mặc ấm với găng tay và khăn quàng (暖かい格好しなきゃね) → nhắn tin báo người nhà trước khi đi (おうちの人にLINEしとくね) → sáng mùng 2 ở đền xếp hàng, đi men mép 鳥居, rửa tay ở 手水舎, bỏ xu 5 yên, 参拝 và cầu nguyện (お願い事、ちゃんとした？) → rút おみくじ được 大吉 và 吉, mua 健康守り cho người nhà → uống 甘酒 cho ấm người, gửi ảnh cho người nhà, hẹn năm sau đến sớm hơn (来年も2日の朝に来ようか).",
+    "Văn hóa 初詣 đầu năm ở Nhật: 初詣 là lần đầu tiên trong năm mới đến đền thần hoặc chùa cầu bình an, sức khỏe và may mắn, thường đi từ giao thừa đến khoảng mùng 3; 二年参り là đi đền lúc nửa đêm giao thừa, lễ bái cả năm cũ lẫn năm mới nên cực kỳ đông; xu 5 yên làm お賽銭 vì đọc gần giống ご縁 (duyên lành); 参拝 theo 二礼二拍手一礼, đi men mép 鳥居 vì lối giữa là đường của thần, rửa tay ở 手水舎 trước khi lễ bái; おみくじ từ 大吉 đến 凶, quẻ tốt giữ trong ví, quẻ không tốt buộc lại ở đền; お守り mua mới mỗi năm, bùa cũ mang trả lại đền; 甘酒 là rượu ngọt ấm bụng bán ở quầy hàng trong sân đền. 〜じゃん là dạng rút gọn của 〜じゃないか, nhấn mạnh điều hiển nhiên (đông quá mà, đại cát mà); 〜ちゃう・〜ちゃおう là dạng rút gọn của 〜てしまう・〜てしまおう (bỏ xu luôn nhé, làm xong luôn trước khi đông); 〜とく là dạng rút gọn của 〜ておく (lên kế hoạch sẵn đi, nhắn tin sẵn nhé, gửi ảnh sẵn nhé); 〜なきゃ là dạng rút gọn của 〜なければなりません (phải chuẩn bị sẵn xu 5 yên, phải mặc ấm nhé); わかんない là dạng rút gọn của 分からない (cách làm mình không rõ nhưng…); 〜てる là dạng rút gọn của 〜ている (đông suốt đấy, đang xếp hàng đông nhỉ); từ đệm ねえ・ほら・なんか・えっと làm câu nói tự nhiên như người Nhật thật."
+  ]
+}
