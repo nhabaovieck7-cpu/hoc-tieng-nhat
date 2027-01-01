@@ -1,0 +1,662 @@
+{
+  "feature": "full-exam",
+  "date": "2027-01-02",
+  "level": "N5",
+  "duration_minutes": 60,
+  "pass": {
+    "total_pct": 60,
+    "section_min_pct": 40
+  },
+  "questions": [
+    {
+      "level": "N5",
+      "section": "文字・語彙",
+      "question": "友達に「手紙」を 書きました。「手紙」は 何と 読みますか。",
+      "choices": [
+        "てかみ",
+        "しゅし",
+        "てがみ",
+        "てがめ"
+      ],
+      "answer": 2,
+      "explain_vi": "「手紙」đọc là てがみ, nghĩa là bức thư. Chữ 手 đọc là て, chữ 紙 trong từ này đọc là がみ."
+    },
+    {
+      "level": "N5",
+      "section": "文字・語彙",
+      "question": "「飛行機」で 日本へ 行きました。「飛行機」は 何と 読みますか。",
+      "choices": [
+        "ひこうき",
+        "ひこき",
+        "ひょうき",
+        "ひこうぎ"
+      ],
+      "answer": 0,
+      "explain_vi": "「飛行機」đọc là ひこうき, nghĩa là máy bay. Phần こう kéo dài âm nên phải viết こう."
+    },
+    {
+      "level": "N5",
+      "section": "文字・語彙",
+      "question": "授業は「午後」1時から 始まります。「午後」は 何と 読みますか。",
+      "choices": [
+        "ごうご",
+        "こうご",
+        "ごこ",
+        "ごご"
+      ],
+      "answer": 3,
+      "explain_vi": "「午後」đọc là ごご, nghĩa là buổi chiều. Chữ 後 trong từ này đọc là ご."
+    },
+    {
+      "level": "N5",
+      "section": "文字・語彙",
+      "question": "駅の「出口」は あちらです。「出口」は 何と 読みますか。",
+      "choices": [
+        "でくち",
+        "でぐち",
+        "てぐち",
+        "でぐじ"
+      ],
+      "answer": 1,
+      "explain_vi": "「出口」đọc là でぐち, nghĩa là lối ra. Chữ 口 ở đây biến âm thành ぐち."
+    },
+    {
+      "level": "N5",
+      "section": "文字・語彙",
+      "question": "わたしは「音楽」を 聞くのが 好きです。「音楽」は 何と 読みますか。",
+      "choices": [
+        "おんかく",
+        "おんがく",
+        "いんがく",
+        "おんがぐ"
+      ],
+      "answer": 1,
+      "explain_vi": "「音楽」đọc là おんがく, nghĩa là âm nhạc. Chữ 楽 trong từ này đọc là がく."
+    },
+    {
+      "level": "N5",
+      "section": "文字・語彙",
+      "question": "市場で 新鮮な「野菜」を 買いました。「野菜」は 何と 読みますか。",
+      "choices": [
+        "やざい",
+        "のさい",
+        "やさえ",
+        "やさい"
+      ],
+      "answer": 3,
+      "explain_vi": "「野菜」đọc là やさい, nghĩa là rau củ. Chữ 野 đọc là や, chữ 菜 đọc là さい."
+    },
+    {
+      "level": "N5",
+      "section": "文字・語彙",
+      "question": "父は 大きい「会社」で 働いて います。「会社」は 何と 読みますか。",
+      "choices": [
+        "かいしゃ",
+        "かいじゃ",
+        "かしゃ",
+        "がいしゃ"
+      ],
+      "answer": 0,
+      "explain_vi": "「会社」đọc là かいしゃ, nghĩa là công ty. Chữ 社 đọc là しゃ, không phải じゃ."
+    },
+    {
+      "level": "N5",
+      "section": "文字・語彙",
+      "question": "朝ご飯に パンと「牛乳」を 飲みました。「牛乳」は 何と 読みますか。",
+      "choices": [
+        "ぎゅうにう",
+        "きゅうにゅう",
+        "ぎゅうにゅう",
+        "ぎうにゅう"
+      ],
+      "answer": 2,
+      "explain_vi": "「牛乳」đọc là ぎゅうにゅう, nghĩa là sữa bò. Cả hai phần ぎゅう và にゅう đều có âm ゅ."
+    },
+    {
+      "level": "N5",
+      "section": "文字・語彙",
+      "question": "「春」に なると、花が たくさん 咲きます。「春」は 何と 読みますか。",
+      "choices": [
+        "はら",
+        "はり",
+        "はる",
+        "しゅん"
+      ],
+      "answer": 2,
+      "explain_vi": "「春」khi đứng một mình đọc là はる, nghĩa là mùa xuân."
+    },
+    {
+      "level": "N5",
+      "section": "文字・語彙",
+      "question": "駅の「東」に 大きい 公園が あります。「東」は 何と 読みますか。",
+      "choices": [
+        "ひがし",
+        "ひがじ",
+        "とう",
+        "にし"
+      ],
+      "answer": 0,
+      "explain_vi": "「東」khi đứng một mình đọc là ひがし, nghĩa là phía đông."
+    },
+    {
+      "level": "N5",
+      "section": "文字・語彙",
+      "question": "歯が 痛いですから、明日（　）へ 行きます。",
+      "choices": [
+        "映画館",
+        "本屋",
+        "駅",
+        "歯医者"
+      ],
+      "answer": 3,
+      "explain_vi": "Đau răng thì đi nha sĩ, tức là 歯医者. Các nơi còn lại không liên quan đến việc chữa răng."
+    },
+    {
+      "level": "N5",
+      "section": "文字・語彙",
+      "question": "夏は 暑いですから、部屋の（　）を つけます。",
+      "choices": [
+        "ストーブ",
+        "エアコン",
+        "テレビ",
+        "電話"
+      ],
+      "answer": 1,
+      "explain_vi": "Mùa hè nóng nên bật điều hòa エアコン. ストーブ là lò sưởi dùng vào mùa đông."
+    },
+    {
+      "level": "N5",
+      "section": "文字・語彙",
+      "question": "道が 分かりませんから、（　）を 見ます。",
+      "choices": [
+        "地図",
+        "切符",
+        "手紙",
+        "写真"
+      ],
+      "answer": 0,
+      "explain_vi": "Không biết đường thì xem bản đồ 地図 để tìm đường đi."
+    },
+    {
+      "level": "N5",
+      "section": "文字・語彙",
+      "question": "この 靴は 小さいです。足が（　）です。",
+      "choices": [
+        "甘い",
+        "明るい",
+        "痛い",
+        "静か"
+      ],
+      "answer": 2,
+      "explain_vi": "Giày chật, nhỏ hơn chân nên chân bị đau, dùng tính từ 痛い."
+    },
+    {
+      "level": "N5",
+      "section": "文字・語彙",
+      "question": "窓を 開けると、涼しい（　）が 入ります。",
+      "choices": [
+        "音",
+        "風",
+        "雪",
+        "声"
+      ],
+      "answer": 1,
+      "explain_vi": "Mở cửa sổ thì gió mát thổi vào, nên đáp án là 風 (gió)."
+    },
+    {
+      "level": "N5",
+      "section": "文字・語彙",
+      "question": "駅の 前に 新しい 店が（　）ました。",
+      "choices": [
+        "歩き",
+        "泳ぎ",
+        "歌い",
+        "でき"
+      ],
+      "answer": 3,
+      "explain_vi": "Cửa hàng mới xuất hiện, được mở ra thì dùng できました. Các động từ còn lại là đi bộ, bơi và hát."
+    },
+    {
+      "level": "N5",
+      "section": "文字・語彙",
+      "question": "荷物が 多いですから、車まで（　）ください。",
+      "choices": [
+        "開けて",
+        "閉めて",
+        "運んで",
+        "洗って"
+      ],
+      "answer": 2,
+      "explain_vi": "Nhiều hành lý nên nhờ mang, vận chuyển ra xe: 運んでください."
+    },
+    {
+      "level": "N5",
+      "section": "文字・語彙",
+      "question": "プールで 泳いだ あと、シャワーを（　）ました。",
+      "choices": [
+        "浴び",
+        "飲み",
+        "読み",
+        "買い"
+      ],
+      "answer": 0,
+      "explain_vi": "Tắm vòi sen dùng cụm シャワーを浴びる, nên đáp án là 浴びました."
+    },
+    {
+      "level": "N5",
+      "section": "文字・語彙",
+      "question": "明日の 朝、7時に 家を（　）ます。",
+      "choices": [
+        "入り",
+        "出",
+        "帰り",
+        "着き"
+      ],
+      "answer": 1,
+      "explain_vi": "Rời khỏi nhà dùng 家を出る. Các động từ 入る・帰る・着く không đi với trợ từ を theo cách này."
+    },
+    {
+      "level": "N5",
+      "section": "文字・語彙",
+      "question": "「この かばんは 軽いです。」と いちばん 近い 意味の 文は どれですか。",
+      "choices": [
+        "この かばんは 重いです。",
+        "この かばんは 小さいです。",
+        "この かばんは 安いです。",
+        "この かばんは 重くないです。"
+      ],
+      "answer": 3,
+      "explain_vi": "軽い nghĩa là nhẹ, tức là không nặng: 重くないです."
+    },
+    {
+      "level": "N5",
+      "section": "文字・語彙",
+      "question": "「ケンさんは 車を 持って います。」と いちばん 近い 意味の 文は どれですか。",
+      "choices": [
+        "ケンさんの 車が あります。",
+        "ケンさんは 車を 運転します。",
+        "ケンさんは 車で 会社へ 行きます。",
+        "ケンさんは 車を 買いたいです。"
+      ],
+      "answer": 0,
+      "explain_vi": "持っています nghĩa là đang sở hữu, tức là anh ấy có một chiếc xe: 車があります."
+    },
+    {
+      "level": "N5",
+      "section": "文字・語彙",
+      "question": "「明日は 会社が 休みです。」と いちばん 近い 意味の 文は どれですか。",
+      "choices": [
+        "会社は 明日 開きます。",
+        "明日も 仕事が あります。",
+        "明日は 会社へ 行きません。",
+        "今日は 会社が 休みです。"
+      ],
+      "answer": 2,
+      "explain_vi": "Ngày mai công ty nghỉ nên ngày mai không đi làm, tức là không đến công ty."
+    },
+    {
+      "level": "N5",
+      "section": "文字・語彙",
+      "question": "「ミカさんは 歌が 下手です。」と いちばん 近い 意味の 文は どれですか。",
+      "choices": [
+        "ミカさんは 歌が 上手です。",
+        "ミカさんは 歌が あまり 上手じゃ ありません。",
+        "ミカさんは 歌が 好きじゃ ありません。",
+        "ミカさんは 毎日 歌います。"
+      ],
+      "answer": 1,
+      "explain_vi": "下手です nghĩa là không giỏi, gần nghĩa với あまり上手じゃありません. Không giỏi khác với không thích."
+    },
+    {
+      "level": "N5",
+      "section": "文字・語彙",
+      "question": "「この 部屋は 広いです。」と いちばん 近い 意味の 文は どれですか。",
+      "choices": [
+        "この 部屋は 狭いです。",
+        "この 部屋は 明るいです。",
+        "この 部屋は 静かです。",
+        "この 部屋は 大きいです。"
+      ],
+      "answer": 3,
+      "explain_vi": "広い chỉ không gian rộng, gần nghĩa với căn phòng lớn 大きいです."
+    },
+    {
+      "level": "N5",
+      "section": "文法",
+      "question": "わたしは 毎晩 10時（　）寝ます。",
+      "choices": [
+        "を",
+        "で",
+        "に",
+        "が"
+      ],
+      "answer": 2,
+      "explain_vi": "Thời điểm cụ thể đi với trợ từ に: 10時に寝ます."
+    },
+    {
+      "level": "N5",
+      "section": "文法",
+      "question": "弟は 学校（　）歩いて 行きます。",
+      "choices": [
+        "まで",
+        "で",
+        "を",
+        "が"
+      ],
+      "answer": 0,
+      "explain_vi": "まで chỉ điểm đến cuối của quãng đường đi bộ: 学校まで歩いて行きます."
+    },
+    {
+      "level": "N5",
+      "section": "文法",
+      "question": "「たばこは だめです」と 書いて あります。ここで たばこを 吸って（　）。",
+      "choices": [
+        "も いいです",
+        "ください",
+        "います",
+        "はいけません"
+      ],
+      "answer": 3,
+      "explain_vi": "Biển ghi cấm hút thuốc nên dùng mẫu cấm đoán てはいけません."
+    },
+    {
+      "level": "N5",
+      "section": "文法",
+      "question": "頭が 痛いですから、今日は 早く 帰った（　）いいです。",
+      "choices": [
+        "こと",
+        "ほうが",
+        "もの",
+        "ところ"
+      ],
+      "answer": 1,
+      "explain_vi": "Mẫu khuyên bảo là động từ quá khứ + ほうがいいです, nghĩa là nên về sớm thì hơn."
+    },
+    {
+      "level": "N5",
+      "section": "文法",
+      "question": "来年、日本語の 学校に 入る（　）です。",
+      "choices": [
+        "つもり",
+        "こと",
+        "もの",
+        "とき"
+      ],
+      "answer": 0,
+      "explain_vi": "Kế hoạch, dự định của bản thân dùng mẫu động từ nguyên dạng + つもりです."
+    },
+    {
+      "level": "N5",
+      "section": "文法",
+      "question": "音楽を 聞き（　）、宿題を します。",
+      "choices": [
+        "ます",
+        "たい",
+        "ながら",
+        "ました"
+      ],
+      "answer": 2,
+      "explain_vi": "Hai hành động làm cùng lúc dùng thể ます bỏ ます + ながら: 聞きながら."
+    },
+    {
+      "level": "N5",
+      "section": "文法",
+      "question": "休みの 日は、本を 読んだり、映画を 見（　）します。",
+      "choices": [
+        "て",
+        "ます",
+        "たい",
+        "たり"
+      ],
+      "answer": 3,
+      "explain_vi": "Liệt kê hành động dùng mẫu たり〜たりします, nên chỗ trống là たり."
+    },
+    {
+      "level": "N5",
+      "section": "文法",
+      "question": "宿題は もう 終わり（　）か。",
+      "choices": [
+        "ます",
+        "ました",
+        "たい",
+        "ながら"
+      ],
+      "answer": 1,
+      "explain_vi": "もう đi với quá khứ ました để hỏi việc đã xong chưa: もう終わりましたか."
+    },
+    {
+      "level": "N5",
+      "section": "文法",
+      "question": "窓が 開いて いますね。閉め（　）か。",
+      "choices": [
+        "ます",
+        "たい",
+        "ましょう",
+        "ながら"
+      ],
+      "answer": 2,
+      "explain_vi": "Đề nghị làm giúp việc gì dùng mẫu ましょうか: 閉めましょうか (để tôi đóng nhé?)."
+    },
+    {
+      "level": "N5",
+      "section": "文法",
+      "question": "わたしは 来月 旅行に 行き（　）です。",
+      "choices": [
+        "たい",
+        "ます",
+        "ました",
+        "ながら"
+      ],
+      "answer": 0,
+      "explain_vi": "Mong muốn của bản thân dùng thể ます bỏ ます + たいです: 行きたいです."
+    },
+    {
+      "level": "N5",
+      "section": "文法",
+      "question": "次の 文の ★ に 入るものは どれですか。\nわたしは ＿＿ ★ ＿＿ ＿＿ 食べました。\n1 パンと　2 家で　3 朝ご飯に　4 卵を",
+      "choices": [
+        "パンと",
+        "家で",
+        "朝ご飯に",
+        "卵を"
+      ],
+      "answer": 2,
+      "explain_vi": "Thứ tự đúng là 家で 朝ご飯に パンと 卵を 食べました, nên vị trí ★ là 朝ご飯に."
+    },
+    {
+      "level": "N5",
+      "section": "文法",
+      "question": "次の 文の ★ に 入るものは どれですか。\nミカさんは ＿＿ ＿＿ ＿＿ ★ します。\n1 テニスを　2 公園で　3 毎週　4 日曜日に",
+      "choices": [
+        "テニスを",
+        "公園で",
+        "毎週",
+        "日曜日に"
+      ],
+      "answer": 0,
+      "explain_vi": "Thứ tự đúng là 毎週 日曜日に 公園で テニスを します, nên vị trí ★ là テニスを."
+    },
+    {
+      "level": "N5",
+      "section": "文法",
+      "question": "次の 文の ★ に 入るものは どれですか。\nケンさんは ＿＿ ★ ＿＿ ＿＿ 買いました。\n1 昨日　2 新しい　3 傘を　4 駅前の 店で",
+      "choices": [
+        "昨日",
+        "新しい",
+        "傘を",
+        "駅前の 店で"
+      ],
+      "answer": 3,
+      "explain_vi": "Thứ tự đúng là 昨日 駅前の店で 新しい 傘を 買いました, nên vị trí ★ là 駅前の店で."
+    },
+    {
+      "level": "N5",
+      "section": "文法",
+      "question": "次の 文の ★ に 入るものは どれですか。\nわたしは ＿＿ ＿＿ ★ ＿＿ 行きます。\n1 明日　2 映画を　3 見に　4 友達と",
+      "choices": [
+        "明日",
+        "映画を",
+        "見に",
+        "友達と"
+      ],
+      "answer": 1,
+      "explain_vi": "Thứ tự đúng là 明日 友達と 映画を 見に 行きます, nên vị trí ★ là 映画を."
+    },
+    {
+      "level": "N5",
+      "section": "文法",
+      "question": "わたしは 先週、ほし町へ 行きました。ほし町は 海の 近くに あります。町では、魚の 料理を 食べたり、海を（ 1 ）り しました。帰る とき、駅で 家族に お土産を（ 2 ）。とても 楽しい 旅行でした。\n（ 1 ）に 入るものは どれですか。",
+      "choices": [
+        "見た",
+        "見る",
+        "見て",
+        "見ます"
+      ],
+      "answer": 0,
+      "explain_vi": "Mẫu liệt kê たり〜たり cần động từ quá khứ: 見たり, nên chỗ trống là 見た."
+    },
+    {
+      "level": "N5",
+      "section": "文法",
+      "question": "わたしは 先週、ほし町へ 行きました。ほし町は 海の 近くに あります。町では、魚の 料理を 食べたり、海を（ 1 ）り しました。帰る とき、駅で 家族に お土産を（ 2 ）。とても 楽しい 旅行でした。\n（ 2 ）に 入るものは どれですか。",
+      "choices": [
+        "買います",
+        "買いたいです",
+        "買いました",
+        "買って ください"
+      ],
+      "answer": 2,
+      "explain_vi": "Chuyến đi diễn ra tuần trước nên động từ phải ở quá khứ: お土産を買いました."
+    },
+    {
+      "level": "N5",
+      "section": "読解",
+      "question": "ユキさんへ。明日の パーティーは 午後2時から わたしの 家で します。飲み物は ありますから、何も 持って 来ないで ください。— ミカ\nパーティーは どこで しますか。",
+      "choices": [
+        "ユキさんの 家",
+        "ミカさんの 家",
+        "公園",
+        "会社"
+      ],
+      "answer": 1,
+      "explain_vi": "Người viết là Mika và nói tiệc tổ chức ở nhà mình (わたしの家), nên đó là nhà của Mika."
+    },
+    {
+      "level": "N5",
+      "section": "読解",
+      "question": "かぜ町の 本屋は、月曜日から 土曜日まで 朝9時から 夜9時まで 開いて います。日曜日は 午後6時に 閉まります。\n日曜日、本屋は 何時に 閉まりますか。",
+      "choices": [
+        "午前9時",
+        "午後9時",
+        "午前6時",
+        "午後6時"
+      ],
+      "answer": 3,
+      "explain_vi": "Bài viết nói rõ chủ nhật hiệu sách đóng cửa lúc 午後6時, tức 6 giờ chiều."
+    },
+    {
+      "level": "N5",
+      "section": "読解",
+      "question": "今日は 朝から 雪でした。電車は 少し 遅れましたが、授業は いつもの 時間に 始まりました。\n今日、電車は どうでしたか。",
+      "choices": [
+        "少し 遅れました",
+        "止まりました",
+        "早く 来ました",
+        "来ませんでした"
+      ],
+      "answer": 0,
+      "explain_vi": "Bài viết nói tàu bị chậm một chút (少し遅れました), không phải dừng hẳn."
+    },
+    {
+      "level": "N5",
+      "section": "読解",
+      "question": "リンさんは ほし町に 住んで います。毎朝 6時に 起きて、公園を 30分 走ります。走った あとで、家で 朝ご飯を 食べます。リンさんは 会社へ 自転車で 行きます。会社まで 15分ぐらい かかります。雨の 日は バスで 行きます。\nリンさんは 朝、何を しますか。",
+      "choices": [
+        "公園で 泳ぎます",
+        "会社で 走ります",
+        "公園を 走ります",
+        "朝ご飯を 作ります"
+      ],
+      "answer": 2,
+      "explain_vi": "Mỗi sáng Lin chạy 30 phút ở công viên, nên đáp án là 公園を走ります."
+    },
+    {
+      "level": "N5",
+      "section": "読解",
+      "question": "リンさんは ほし町に 住んで います。毎朝 6時に 起きて、公園を 30分 走ります。走った あとで、家で 朝ご飯を 食べます。リンさんは 会社へ 自転車で 行きます。会社まで 15分ぐらい かかります。雨の 日は バスで 行きます。\nリンさんは ふだん、どうやって 会社へ 行きますか。",
+      "choices": [
+        "バスで 行きます",
+        "電車で 行きます",
+        "歩いて 行きます",
+        "自転車で 行きます"
+      ],
+      "answer": 3,
+      "explain_vi": "Ngày thường Lin đi làm bằng xe đạp, chỉ ngày mưa mới đi xe buýt."
+    },
+    {
+      "level": "N5",
+      "section": "読解",
+      "question": "リンさんは ほし町に 住んで います。毎朝 6時に 起きて、公園を 30分 走ります。走った あとで、家で 朝ご飯を 食べます。リンさんは 会社へ 自転車で 行きます。会社まで 15分ぐらい かかります。雨の 日は バスで 行きます。\n雨の 日、リンさんは どうしますか。",
+      "choices": [
+        "家に います",
+        "バスで 会社へ 行きます",
+        "自転車で 会社へ 行きます",
+        "会社を 休みます"
+      ],
+      "answer": 1,
+      "explain_vi": "Bài viết nói ngày mưa Lin đi xe buýt đến công ty thay vì xe đạp."
+    },
+    {
+      "level": "N5",
+      "section": "読解",
+      "question": "ケンさんは 先月から 日本語を 勉強して います。月曜日と 木曜日の 夜、学校で 授業が あります。ケンさんは 漢字が 難しいと 思いますが、毎日 ノートに 10字ずつ 書いて 練習して います。来月、友達と 日本へ 旅行する つもりです。\nケンさんの 授業は いつ ありますか。",
+      "choices": [
+        "月曜日と 木曜日の 夜",
+        "毎日 夜",
+        "月曜日と 木曜日の 朝",
+        "土曜日の 夜"
+      ],
+      "answer": 0,
+      "explain_vi": "Bài viết nói buổi học vào tối thứ hai và tối thứ năm hằng tuần."
+    },
+    {
+      "level": "N5",
+      "section": "読解",
+      "question": "ケンさんは 先月から 日本語を 勉強して います。月曜日と 木曜日の 夜、学校で 授業が あります。ケンさんは 漢字が 難しいと 思いますが、毎日 ノートに 10字ずつ 書いて 練習して います。来月、友達と 日本へ 旅行する つもりです。\nケンさんは 漢字を どうやって 練習して いますか。",
+      "choices": [
+        "友達に 聞きます",
+        "学校で だけ 書きます",
+        "毎日 ノートに 10字ずつ 書きます",
+        "毎日 10ページ 読みます"
+      ],
+      "answer": 2,
+      "explain_vi": "Ken luyện kanji bằng cách mỗi ngày viết 10 chữ vào vở."
+    },
+    {
+      "level": "N5",
+      "section": "読解",
+      "question": "ほし町 スポーツセンターの お知らせ\n・プール：午前9時〜午後8時（火曜日は 休み）\n・テニスコート：午前9時〜午後6時\n・料金：プール 400円、テニスコート 1時間 600円\n・子どもは プールが 200円です。\n火曜日に プールへ 行きたいです。どうですか。",
+      "choices": [
+        "午前9時から 行けます",
+        "子どもは 行けます",
+        "200円で 行けます",
+        "火曜日は 休みですから、行けません"
+      ],
+      "answer": 3,
+      "explain_vi": "Thông báo ghi bể bơi nghỉ thứ ba, nên thứ ba không thể đến bơi."
+    },
+    {
+      "level": "N5",
+      "section": "読解",
+      "question": "ほし町 スポーツセンターの お知らせ\n・プール：午前9時〜午後8時（火曜日は 休み）\n・テニスコート：午前9時〜午後6時\n・料金：プール 400円、テニスコート 1時間 600円\n・子どもは プールが 200円です。\n大人の 人が プールと テニスコートを 1時間 使います。いくらですか。",
+      "choices": [
+        "600円",
+        "1,000円",
+        "800円",
+        "1,200円"
+      ],
+      "answer": 1,
+      "explain_vi": "Người lớn bơi hết 400 yên, sân tennis 1 giờ hết 600 yên, tổng cộng là 1.000 yên."
+    }
+  ]
+}

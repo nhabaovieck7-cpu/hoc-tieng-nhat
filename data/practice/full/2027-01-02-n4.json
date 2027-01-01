@@ -1,0 +1,727 @@
+{
+  "feature": "full-exam",
+  "date": "2027-01-02",
+  "level": "N4",
+  "duration_minutes": 80,
+  "pass": {
+    "total_pct": 60,
+    "section_min_pct": 40
+  },
+  "questions": [
+    {
+      "level": "N4",
+      "section": "文字・語彙",
+      "question": "明日の旅行の準備をしました。「準備」の読み方はどれですか。",
+      "choices": [
+        "じゅんび",
+        "じゅんぴ",
+        "しゅんび",
+        "じゅうび"
+      ],
+      "answer": 0,
+      "explain_vi": "準備 đọc là じゅんび, nghĩa là sự chuẩn bị. Chú ý âm じゅん và び có dấu đục."
+    },
+    {
+      "level": "N4",
+      "section": "文字・語彙",
+      "question": "急いで駅へ行きました。「急いで」の読み方はどれですか。",
+      "choices": [
+        "はやいで",
+        "いそいで",
+        "いそんで",
+        "きゅういで"
+      ],
+      "answer": 1,
+      "explain_vi": "急いで đọc là いそいで, nghĩa là vội vàng đi. Động từ gốc là 急ぐ (いそぐ)."
+    },
+    {
+      "level": "N4",
+      "section": "文字・語彙",
+      "question": "頭が痛いので、病院へ行きました。「病院」の読み方はどれですか。",
+      "choices": [
+        "びょうえん",
+        "へいいん",
+        "びょういん",
+        "びょいん"
+      ],
+      "answer": 2,
+      "explain_vi": "病院 đọc là びょういん, nghĩa là bệnh viện. Cần đọc đủ âm dài びょう."
+    },
+    {
+      "level": "N4",
+      "section": "文字・語彙",
+      "question": "公園で友達と写真を撮りました。「写真」の読み方はどれですか。",
+      "choices": [
+        "しゃじん",
+        "さしん",
+        "しゃしんん",
+        "しゃしん"
+      ],
+      "answer": 3,
+      "explain_vi": "写真 đọc là しゃしん, nghĩa là ảnh chụp. Chữ 写 đọc là しゃ trong từ này."
+    },
+    {
+      "level": "N4",
+      "section": "文字・語彙",
+      "question": "来月、友達と旅行する予定です。「旅行」の読み方はどれですか。",
+      "choices": [
+        "りょこう",
+        "りょこ",
+        "りょうこう",
+        "たびこう"
+      ],
+      "answer": 0,
+      "explain_vi": "旅行 đọc là りょこう, nghĩa là du lịch, chuyến đi. Chữ 旅 đọc là りょ, chữ 行 đọc là こう."
+    },
+    {
+      "level": "N4",
+      "section": "文字・語彙",
+      "question": "来週、試験があります。「試験」の読み方はどれですか。",
+      "choices": [
+        "しかん",
+        "しけん",
+        "しげん",
+        "じけん"
+      ],
+      "answer": 1,
+      "explain_vi": "試験 đọc là しけん, nghĩa là kỳ thi, bài kiểm tra. Chữ 験 đọc là けん trong từ này."
+    },
+    {
+      "level": "N4",
+      "section": "文字・語彙",
+      "question": "レストランを予約しました。「予約」の読み方はどれですか。",
+      "choices": [
+        "よやぐ",
+        "ようやぐ",
+        "よやく",
+        "ようやく"
+      ],
+      "answer": 2,
+      "explain_vi": "予約 đọc là よやく, nghĩa là đặt trước. Không đọc thành ようやく vì đó là một từ khác."
+    },
+    {
+      "level": "N4",
+      "section": "文字・語彙",
+      "question": "この店は駅に近くて便利です。「便利」の読み方はどれですか。",
+      "choices": [
+        "べんに",
+        "へんり",
+        "べんりい",
+        "べんり"
+      ],
+      "answer": 3,
+      "explain_vi": "便利 đọc là べんり, nghĩa là tiện lợi. Chữ 便 đọc là べん trong từ này."
+    },
+    {
+      "level": "N4",
+      "section": "文字・語彙",
+      "question": "毎日運動して、体が強くなりました。「強く」の読み方はどれですか。",
+      "choices": [
+        "つよく",
+        "つおく",
+        "きょうく",
+        "づよく"
+      ],
+      "answer": 0,
+      "explain_vi": "強い đọc là つよい, nên dạng 強く đọc là つよく, nghĩa là khỏe hơn, mạnh hơn."
+    },
+    {
+      "level": "N4",
+      "section": "文字・語彙",
+      "question": "でんしゃで会社へ行きます。「でんしゃ」の書き方はどれですか。",
+      "choices": [
+        "伝車",
+        "電車",
+        "電者",
+        "田車"
+      ],
+      "answer": 1,
+      "explain_vi": "でんしゃ viết là 電車, nghĩa là tàu điện. Chữ 車 chỉ phương tiện chạy trên đường."
+    },
+    {
+      "level": "N4",
+      "section": "文字・語彙",
+      "question": "今日はいい てんきですね。「てんき」の書き方はどれですか。",
+      "choices": [
+        "天帰",
+        "点気",
+        "天気",
+        "転気"
+      ],
+      "answer": 2,
+      "explain_vi": "てんき viết là 天気, nghĩa là thời tiết. Chữ 天 là bầu trời, chữ 気 là khí, không khí."
+    },
+    {
+      "level": "N4",
+      "section": "文字・語彙",
+      "question": "父の しごと は忙しいです。「しごと」の書き方はどれですか。",
+      "choices": [
+        "仕言",
+        "士事",
+        "仕後",
+        "仕事"
+      ],
+      "answer": 3,
+      "explain_vi": "しごと viết là 仕事, nghĩa là công việc. Đây là cách viết kanji cố định của từ này."
+    },
+    {
+      "level": "N4",
+      "section": "文字・語彙",
+      "question": "かぞく と一緒に住んでいます。「かぞく」の書き方はどれですか。",
+      "choices": [
+        "家族",
+        "家属",
+        "家簇",
+        "家俗"
+      ],
+      "answer": 0,
+      "explain_vi": "かぞく viết là 家族, nghĩa là gia đình, người nhà. Chữ 族 dùng cho nhóm người thân thuộc."
+    },
+    {
+      "level": "N4",
+      "section": "文字・語彙",
+      "question": "私の へや は二階にあります。「へや」の書き方はどれですか。",
+      "choices": [
+        "部社",
+        "部屋",
+        "部家",
+        "部室"
+      ],
+      "answer": 1,
+      "explain_vi": "へや viết là 部屋, nghĩa là căn phòng. Chữ 屋 trong từ này đọc là や."
+    },
+    {
+      "level": "N4",
+      "section": "文字・語彙",
+      "question": "雨が降っているので、傘を（　）。",
+      "choices": [
+        "はきます",
+        "かぶります",
+        "さします",
+        "きます"
+      ],
+      "answer": 2,
+      "explain_vi": "Cụm cố định là 傘をさす, nghĩa là che ô. きます dùng cho quần áo, はきます dùng cho giày và quần, かぶります dùng cho mũ."
+    },
+    {
+      "level": "N4",
+      "section": "文字・語彙",
+      "question": "レポートは明日までに先生に（　）ください。",
+      "choices": [
+        "出かけて",
+        "出発して",
+        "出席して",
+        "出して"
+      ],
+      "answer": 3,
+      "explain_vi": "レポートを出す nghĩa là nộp báo cáo. Các lựa chọn còn lại đều là động từ chỉ việc đi ra ngoài hoặc tham dự, không đi với レポート."
+    },
+    {
+      "level": "N4",
+      "section": "文字・語彙",
+      "question": "財布にお金が（　）ので、このかばんは買えません。",
+      "choices": [
+        "足りない",
+        "多い",
+        "安い",
+        "重い"
+      ],
+      "answer": 0,
+      "explain_vi": "お金が足りない nghĩa là tiền không đủ, nên không mua được. Các tính từ còn lại không hợp với lý do không mua được."
+    },
+    {
+      "level": "N4",
+      "section": "文字・語彙",
+      "question": "事故があったので、電車が30分（　）。",
+      "choices": [
+        "働きました",
+        "遅れました",
+        "集まりました",
+        "並びました"
+      ],
+      "answer": 1,
+      "explain_vi": "電車が遅れる nghĩa là tàu bị trễ. Vì có tai nạn nên tàu trễ 30 phút là hợp lý nhất."
+    },
+    {
+      "level": "N4",
+      "section": "文字・語彙",
+      "question": "約束は必ず（　）ましょう。",
+      "choices": [
+        "遅れ",
+        "急ぎ",
+        "守り",
+        "忘れ"
+      ],
+      "answer": 2,
+      "explain_vi": "約束を守る nghĩa là giữ lời hứa. Câu này khuyên mọi người nhất định phải giữ lời hứa."
+    },
+    {
+      "level": "N4",
+      "section": "文字・語彙",
+      "question": "部屋が汚いので、（　）します。",
+      "choices": [
+        "散歩",
+        "買い物",
+        "料理",
+        "掃除"
+      ],
+      "answer": 3,
+      "explain_vi": "Phòng bẩn nên cần 掃除 (dọn dẹp, vệ sinh). Các hoạt động còn lại không giải quyết được phòng bẩn."
+    },
+    {
+      "level": "N4",
+      "section": "文字・語彙",
+      "question": "熱が38度あるので、今日は仕事を（　）。",
+      "choices": [
+        "休みます",
+        "集めます",
+        "並べます",
+        "開けます"
+      ],
+      "answer": 0,
+      "explain_vi": "Sốt 38 độ nên nghỉ làm, dùng 仕事を休む. Các động từ còn lại không đi với 仕事 trong ngữ cảnh này."
+    },
+    {
+      "level": "N4",
+      "section": "文字・語彙",
+      "question": "この町には店がたくさんあります。「たくさん」に近い意味はどれですか。",
+      "choices": [
+        "遠く",
+        "多く",
+        "少なく",
+        "近く"
+      ],
+      "answer": 1,
+      "explain_vi": "たくさん nghĩa là nhiều, gần nghĩa với 多く. 少なく là ít, ngược nghĩa với từ được hỏi."
+    },
+    {
+      "level": "N4",
+      "section": "文字・語彙",
+      "question": "明日はきっと晴れるでしょう。「きっと」に近い意味はどれですか。",
+      "choices": [
+        "あまり",
+        "ぜんぜん",
+        "必ず",
+        "たぶん"
+      ],
+      "answer": 2,
+      "explain_vi": "きっと trong câu này thể hiện sự chắc chắn, gần nghĩa với 必ず (nhất định). たぶん chỉ mức độ phỏng đoán thấp hơn."
+    },
+    {
+      "level": "N4",
+      "section": "文字・語彙",
+      "question": "日本語がだんだん上手になりました。「だんだん」に近い意味はどれですか。",
+      "choices": [
+        "すぐに",
+        "一度に",
+        "もうすぐ",
+        "少しずつ"
+      ],
+      "answer": 3,
+      "explain_vi": "だんだん nghĩa là dần dần, gần nghĩa với 少しずつ (từng chút một). Không phải thay đổi ngay lập tức."
+    },
+    {
+      "level": "N4",
+      "section": "文字・語彙",
+      "question": "たぶん彼は来ないと思います。「たぶん」に近い意味はどれですか。",
+      "choices": [
+        "おそらく",
+        "必ず",
+        "決して",
+        "全く"
+      ],
+      "answer": 0,
+      "explain_vi": "たぶん nghĩa là có lẽ, gần nghĩa với おそらく. 必ず thể hiện chắc chắn nên không đúng ở đây."
+    },
+    {
+      "level": "N4",
+      "section": "文字・語彙",
+      "question": "部屋の電気を全部消しました。「全部」に近い意味はどれですか。",
+      "choices": [
+        "ほとんど",
+        "すべて",
+        "半分",
+        "少し"
+      ],
+      "answer": 1,
+      "explain_vi": "全部 nghĩa là toàn bộ, tất cả, gần nghĩa với すべて. ほとんど chỉ là hầu hết, chưa phải tất cả."
+    },
+    {
+      "level": "N4",
+      "section": "文法",
+      "question": "ご飯を食べ（　）から、散歩します。",
+      "choices": [
+        "る",
+        "ない",
+        "て",
+        "た"
+      ],
+      "answer": 2,
+      "explain_vi": "Mẫu Vてから nghĩa là sau khi làm việc này rồi mới làm việc kia. Vì vậy phải dùng 食べてから."
+    },
+    {
+      "level": "N4",
+      "section": "文法",
+      "question": "明日までに宿題をし（　）なりません。",
+      "choices": [
+        "なくても",
+        "ないで",
+        "なかったら",
+        "なければ"
+      ],
+      "answer": 3,
+      "explain_vi": "Mẫu Vなければなりません nghĩa là phải làm. Ở đây là phải làm bài tập trước ngày mai."
+    },
+    {
+      "level": "N4",
+      "section": "文法",
+      "question": "ここで写真を撮っ（　）いいですか。",
+      "choices": [
+        "ても",
+        "ては",
+        "たら",
+        "たり"
+      ],
+      "answer": 0,
+      "explain_vi": "Mẫu Vてもいいですか dùng để xin phép. Câu này hỏi có được chụp ảnh ở đây không."
+    },
+    {
+      "level": "N4",
+      "section": "文法",
+      "question": "図書館では大きい声で話し（　）いけません。",
+      "choices": [
+        "ておいて",
+        "ては",
+        "ても",
+        "てから"
+      ],
+      "answer": 1,
+      "explain_vi": "Mẫu Vてはいけません nghĩa là không được làm. Trong thư viện không được nói to."
+    },
+    {
+      "level": "N4",
+      "section": "文法",
+      "question": "高い山に登っ（　）ことがあります。",
+      "choices": [
+        "る",
+        "ない",
+        "た",
+        "て"
+      ],
+      "answer": 2,
+      "explain_vi": "Mẫu Vたことがあります diễn tả kinh nghiệm đã từng làm. Vì vậy dùng 登ったことがあります."
+    },
+    {
+      "level": "N4",
+      "section": "文法",
+      "question": "休みの日は本を読ん（　）、音楽を聞いたりします。",
+      "choices": [
+        "たり",
+        "でり",
+        "たって",
+        "だり"
+      ],
+      "answer": 3,
+      "explain_vi": "Mẫu Vたり、Vたりします liệt kê các hoạt động tiêu biểu. 読む chia thành 読んだり vì là động từ nhóm đặc biệt có âm đục."
+    },
+    {
+      "level": "N4",
+      "section": "文法",
+      "question": "音楽を聞き（　）勉強します。",
+      "choices": [
+        "ながら",
+        "なければ",
+        "ても",
+        "たり"
+      ],
+      "answer": 0,
+      "explain_vi": "Mẫu Vながら diễn tả hai hành động xảy ra cùng lúc. Câu này nghĩa là vừa nghe nhạc vừa học."
+    },
+    {
+      "level": "N4",
+      "section": "文法",
+      "question": "明日は雨が降る（　）思います。",
+      "choices": [
+        "で",
+        "と",
+        "を",
+        "に"
+      ],
+      "answer": 1,
+      "explain_vi": "Mẫu câu thường + と思います dùng để nêu ý kiến, suy nghĩ. Vì vậy trợ từ đúng là と."
+    },
+    {
+      "level": "N4",
+      "section": "文法",
+      "question": "夏休みに国へ帰る（　）です。",
+      "choices": [
+        "まま",
+        "うち",
+        "つもり",
+        "ばかり"
+      ],
+      "answer": 2,
+      "explain_vi": "Mẫu Vるつもりです diễn tả dự định của người nói. Câu này nói dự định về nước vào kỳ nghỉ hè."
+    },
+    {
+      "level": "N4",
+      "section": "文法",
+      "question": "夜、寝る（　）に、少し本を読みます。",
+      "choices": [
+        "後",
+        "間",
+        "中",
+        "前"
+      ],
+      "answer": 3,
+      "explain_vi": "Mẫu Vる前に nghĩa là trước khi làm việc gì. Đọc sách một chút trước khi ngủ nên dùng 寝る前に."
+    },
+    {
+      "level": "N4",
+      "section": "文法",
+      "question": "形が簡単で、この漢字は覚え（　）です。",
+      "choices": [
+        "やすい",
+        "にくい",
+        "ながら",
+        "てから"
+      ],
+      "answer": 0,
+      "explain_vi": "Mẫu Vやすい nghĩa là dễ làm việc gì. Chữ kanji có hình đơn giản nên dễ nhớ."
+    },
+    {
+      "level": "N4",
+      "section": "文法",
+      "question": "次の文の ★ に入るものはどれですか。\nミンさんは ＿＿ ★ ＿＿ ＿＿ 勉強しています。\n1 毎日　2 図書館で　3 友達と　4 静かに",
+      "choices": [
+        "友達と",
+        "図書館で",
+        "毎日",
+        "静かに"
+      ],
+      "answer": 1,
+      "explain_vi": "Thứ tự đúng là 毎日 → 図書館で → 友達と → 静かに (mỗi ngày, ở thư viện, cùng bạn, một cách yên lặng). Vị trí ★ thứ hai là 図書館で."
+    },
+    {
+      "level": "N4",
+      "section": "文法",
+      "question": "次の文の ★ に入るものはどれですか。\nハナさんは ＿＿ ★ ＿＿ ＿＿ 買いました。\n1 昨日　2 駅前の店で　3 安い　4 かばんを",
+      "choices": [
+        "かばんを",
+        "安い",
+        "駅前の店で",
+        "昨日"
+      ],
+      "answer": 2,
+      "explain_vi": "Thứ tự đúng là 昨日 → 駅前の店で → 安い → かばんを (hôm qua, ở cửa hàng trước ga, chiếc túi rẻ). Vị trí ★ thứ hai là 駅前の店で."
+    },
+    {
+      "level": "N4",
+      "section": "文法",
+      "question": "次の文の ★ に入るものはどれですか。\nユウキくんは ＿＿ ★ ＿＿ ＿＿ なりました。\n1 毎日　2 練習して　3 ピアノが　4 上手に",
+      "choices": [
+        "毎日",
+        "上手に",
+        "ピアノが",
+        "練習して"
+      ],
+      "answer": 3,
+      "explain_vi": "Thứ tự đúng là 毎日 → 練習して → ピアノが → 上手に (mỗi ngày luyện tập nên chơi piano giỏi hơn). Vị trí ★ thứ hai là 練習して."
+    },
+    {
+      "level": "N4",
+      "section": "文法",
+      "question": "次の文の ★ に入るものはどれですか。\n私は ＿＿ ★ ＿＿ ＿＿ 行きました。\n1 先週　2 友達と一緒に　3 バスに乗って　4 海へ",
+      "choices": [
+        "友達と一緒に",
+        "先週",
+        "海へ",
+        "バスに乗って"
+      ],
+      "answer": 0,
+      "explain_vi": "Thứ tự đúng là 先週 → 友達と一緒に → バスに乗って → 海へ (tuần trước, cùng bạn, đi xe buýt, ra biển). Vị trí ★ thứ hai là 友達と一緒に."
+    },
+    {
+      "level": "N4",
+      "section": "文法",
+      "question": "さくら町の図書館は、来月から開く時間が変わります。今は午前9時から午後6時（ 1 ）開いていますが、来月からは午後8時まで開きます。夜に勉強したい人（ 2 ）、とても便利になります。\n（ 1 ）に入るものはどれですか。",
+      "choices": [
+        "ほど",
+        "まで",
+        "から",
+        "より"
+      ],
+      "answer": 1,
+      "explain_vi": "Cụm 午後6時まで開いています nghĩa là mở cửa đến 6 giờ chiều. Trợ từ chỉ giới hạn thời gian ở đây là まで."
+    },
+    {
+      "level": "N4",
+      "section": "文法",
+      "question": "さくら町の図書館は、来月から開く時間が変わります。今は午前9時から午後6時（ 1 ）開いていますが、来月からは午後8時まで開きます。夜に勉強したい人（ 2 ）、とても便利になります。\n（ 2 ）に入るものはどれですか。",
+      "choices": [
+        "について",
+        "に対して",
+        "にとって",
+        "によって"
+      ],
+      "answer": 2,
+      "explain_vi": "Mẫu 人にとって便利 nghĩa là tiện lợi đối với ai đó. Vì vậy chỗ trống cần にとって."
+    },
+    {
+      "level": "N4",
+      "section": "読解",
+      "question": "さくらプールは、7月から9月まで開きます。毎週月曜日は休みです。ほかの日は午前9時から午後5時まで泳げます。\nプールが休みの日はいつですか。",
+      "choices": [
+        "毎日",
+        "7月だけ",
+        "午後5時から",
+        "月曜日"
+      ],
+      "answer": 3,
+      "explain_vi": "Bài thông báo nói mỗi tuần vào thứ Hai bể bơi nghỉ. Vì vậy đáp án đúng là 月曜日."
+    },
+    {
+      "level": "N4",
+      "section": "読解",
+      "question": "ミンさんへ\n明日の会議は午後2時から3時まで、3階の会議室で行います。資料を持ってきてください。\nハナ\nミンさんは何を持っていきますか。",
+      "choices": [
+        "資料",
+        "飲み物",
+        "写真",
+        "鍵"
+      ],
+      "answer": 0,
+      "explain_vi": "Trong thư, Hana dặn Min mang theo 資料 (tài liệu) đến cuộc họp. Vì vậy đáp án đúng là 資料."
+    },
+    {
+      "level": "N4",
+      "section": "読解",
+      "question": "冷蔵庫に牛乳と卵があります。パンはありません。帰りにパンを買ってください。\n買うものは何ですか。",
+      "choices": [
+        "冷蔵庫",
+        "パン",
+        "牛乳",
+        "卵"
+      ],
+      "answer": 1,
+      "explain_vi": "Tờ ghi chú nói trong tủ lạnh đã có sữa và trứng nhưng không có bánh mì, nên cần mua パン trên đường về."
+    },
+    {
+      "level": "N4",
+      "section": "読解",
+      "question": "ハナさんは毎朝6時に起きて、近くの公園を30分歩きます。歩いた後で朝ご飯を食べます。前は朝ご飯を食べないことが多かったですが、今は毎日食べるので、午前中、仕事に集中できるようになりました。週末は友達と一緒に歩くこともあります。\nハナさんは朝起きてから、まず何をしますか。",
+      "choices": [
+        "仕事に行きます",
+        "友達に会います",
+        "近くの公園を歩きます",
+        "朝ご飯を食べます"
+      ],
+      "answer": 2,
+      "explain_vi": "Bài đọc nói Hana dậy lúc 6 giờ rồi đi bộ 30 phút ở công viên gần nhà, sau đó mới ăn sáng. Vì vậy việc đầu tiên là đi bộ ở công viên."
+    },
+    {
+      "level": "N4",
+      "section": "読解",
+      "question": "ハナさんは毎朝6時に起きて、近くの公園を30分歩きます。歩いた後で朝ご飯を食べます。前は朝ご飯を食べないことが多かったですが、今は毎日食べるので、午前中、仕事に集中できるようになりました。週末は友達と一緒に歩くこともあります。\n前と今で変わったことは何ですか。",
+      "choices": [
+        "朝6時に起きるようになりました",
+        "公園を歩かなくなりました",
+        "仕事をやめました",
+        "朝ご飯を毎日食べるようになりました"
+      ],
+      "answer": 3,
+      "explain_vi": "Trước đây Hana thường không ăn sáng, còn bây giờ ăn mỗi ngày. Đó là điểm thay đổi được nêu trong bài."
+    },
+    {
+      "level": "N4",
+      "section": "読解",
+      "question": "ハナさんは毎朝6時に起きて、近くの公園を30分歩きます。歩いた後で朝ご飯を食べます。前は朝ご飯を食べないことが多かったですが、今は毎日食べるので、午前中、仕事に集中できるようになりました。週末は友達と一緒に歩くこともあります。\n週末、ハナさんは誰と歩くことがありますか。",
+      "choices": [
+        "友達",
+        "家族",
+        "先生",
+        "一人だけ"
+      ],
+      "answer": 0,
+      "explain_vi": "Cuối bài nói vào cuối tuần, Hana có khi đi bộ cùng bạn. Vì vậy đáp án đúng là 友達."
+    },
+    {
+      "level": "N4",
+      "section": "読解",
+      "question": "さくら町では、来月、新しい図書館ができます。1階には子どもの本、2階には勉強する部屋があります。勉強する部屋は、予約すれば夜9時まで使えます。町に住む人は無料で本を借りられますが、借りるにはカードが必要です。カードは受付で作れます。\n2階には何がありますか。",
+      "choices": [
+        "店",
+        "勉強する部屋",
+        "子どもの本",
+        "受付"
+      ],
+      "answer": 1,
+      "explain_vi": "Bài đọc nói tầng 1 có sách trẻ em, tầng 2 có phòng học. Vì vậy đáp án đúng là 勉強する部屋."
+    },
+    {
+      "level": "N4",
+      "section": "読解",
+      "question": "さくら町では、来月、新しい図書館ができます。1階には子どもの本、2階には勉強する部屋があります。勉強する部屋は、予約すれば夜9時まで使えます。町に住む人は無料で本を借りられますが、借りるにはカードが必要です。カードは受付で作れます。\n勉強する部屋はいつまで使えますか。",
+      "choices": [
+        "午前9時まで",
+        "夜12時まで",
+        "夜9時まで",
+        "午後6時まで"
+      ],
+      "answer": 2,
+      "explain_vi": "Bài đọc nói nếu đặt trước thì phòng học dùng được đến 9 giờ tối. Vì vậy đáp án đúng là 夜9時まで."
+    },
+    {
+      "level": "N4",
+      "section": "読解",
+      "question": "さくら町では、来月、新しい図書館ができます。1階には子どもの本、2階には勉強する部屋があります。勉強する部屋は、予約すれば夜9時まで使えます。町に住む人は無料で本を借りられますが、借りるにはカードが必要です。カードは受付で作れます。\n本を借りるために必要なものは何ですか。",
+      "choices": [
+        "お金",
+        "予約",
+        "学生証",
+        "カード"
+      ],
+      "answer": 3,
+      "explain_vi": "Bài đọc nói người sống trong thị trấn mượn sách miễn phí nhưng cần có thẻ. Vì vậy đáp án đúng là カード."
+    },
+    {
+      "level": "N4",
+      "section": "読解",
+      "question": "さくらバス時刻表（さくら駅前発）\n平日：午前7時、8時、9時\n土曜日：午前8時、10時\n日曜日：午前9時、11時\n料金：大人200円、子ども100円\n※学生は学生証を見せると150円になります。\n土曜日にバスが出るのは何時ですか。",
+      "choices": [
+        "午前8時と10時",
+        "午前7時と8時",
+        "午前9時と11時",
+        "午前8時だけ"
+      ],
+      "answer": 0,
+      "explain_vi": "Bảng giờ ghi thứ Bảy xe buýt chạy lúc 8 giờ và 10 giờ sáng. Vì vậy đáp án đúng là 午前8時と10時."
+    },
+    {
+      "level": "N4",
+      "section": "読解",
+      "question": "さくらバス時刻表（さくら駅前発）\n平日：午前7時、8時、9時\n土曜日：午前8時、10時\n日曜日：午前9時、11時\n料金：大人200円、子ども100円\n※学生は学生証を見せると150円になります。\n学生証を見せた学生はいくら払いますか。",
+      "choices": [
+        "無料",
+        "150円",
+        "100円",
+        "200円"
+      ],
+      "answer": 1,
+      "explain_vi": "Ghi chú trong bảng nói học sinh xuất trình thẻ học sinh sẽ trả 150 yên. Vì vậy đáp án đúng là 150円."
+    },
+    {
+      "level": "N4",
+      "section": "読解",
+      "question": "さくらバス時刻表（さくら駅前発）\n平日：午前7時、8時、9時\n土曜日：午前8時、10時\n日曜日：午前9時、11時\n料金：大人200円、子ども100円\n※学生は学生証を見せると150円になります。\n日曜日の最初のバスは何時ですか。",
+      "choices": [
+        "午前8時",
+        "午前11時",
+        "午前9時",
+        "午前7時"
+      ],
+      "answer": 2,
+      "explain_vi": "Chủ Nhật xe buýt chạy lúc 9 giờ và 11 giờ sáng, nên chuyến đầu tiên là 9 giờ sáng."
+    }
+  ]
+}
