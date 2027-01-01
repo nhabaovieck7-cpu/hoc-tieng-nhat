@@ -9,7 +9,7 @@
       "lines": [
         {
           "speaker": "拓海",
-          "ja": "ねえ、{起|お}きてる？もう6{時|じ}だよ。{初日|はつひ}の{出|ので}、{見|み}に{行|い}くって{言|い}ってたじゃん。{遅|おく}れちゃうよ。",
+          "ja": "ねえ、{起|お}きてる？もう6{時|じ}だよ。{初日|はつひ}の{出|で}、{見|み}に{行|い}くって{言|い}ってたじゃん。{遅|おく}れちゃうよ。",
           "vi": "Này, dậy chưa? Đã 6 giờ rồi đấy. Chẳng phải đã nói đi xem mặt trời mọc đầu năm sao. Muộn mất đấy."
         },
         {
@@ -39,12 +39,12 @@
         },
         {
           "speaker": "拓海",
-          "ja": "あ、{出|で}た！{初日|はつひ}の{出|ので}だよ。まぶしっ。{今年|ことし}もいい{年|とし}になりそうじゃん。",
+          "ja": "あ、{出|で}た！{初日|はつひ}の{出|で}だよ。まぶしっ。{今年|ことし}もいい{年|とし}になりそうじゃん。",
           "vi": "A, lên rồi! Mặt trời mọc đầu năm đấy. Chói quá. Năm nay cũng có vẻ là một năm tốt lành nhỉ."
         },
         {
           "speaker": "莉子",
-          "ja": "わあ、きれい…。{写真|しゃしん}{撮|と}っとくね。ねえ、{今年|ことし}の{願|ねが}い{事|いごと}、{何|なん}にしたの？",
+          "ja": "わあ、きれい…。{写真|しゃしん}{撮|と}っとくね。ねえ、{今年|ことし}の{願|ねが}い{事|ごと}、{何|なん}にしたの？",
           "vi": "Chà, đẹp quá… Chụp ảnh sẵn nhé. Này, ước nguyện năm nay ấy, cậu chọn gì vậy?"
         },
         {
@@ -65,7 +65,7 @@
       "lines": [
         {
           "speaker": "拓海",
-          "ja": "ただいまー。はあ、{暖|あたた}かい。お{雑煮|ぞうに}、{温|あたた}め{直|めなお}しちゃおっか。お{餅|もち}、もう{焼|や}いてあるよ。",
+          "ja": "ただいまー。はあ、{暖|あたた}かい。お{雑煮|ぞうに}、{温|あたた}め{直|なお}しちゃおっか。お{餅|もち}、もう{焼|や}いてあるよ。",
           "vi": "Về nhà rồi đây. Haa, ấm quá. Canh bánh mochi ấy, hâm lại luôn nhé. Bánh mochi đã nướng sẵn rồi đấy."
         },
         {
@@ -80,7 +80,7 @@
         },
         {
           "speaker": "莉子",
-          "ja": "ほんと。{初日|はつひ}の{出|ので}{見|み}て、お{雑煮|ぞうに}{食|た}べて、なんか{元日|がんじつ}って{感|かん}じするね。あ、{家族|かぞく}にビデオ{電話|でんわ}しなきゃ。",
+          "ja": "ほんと。{初日|はつひ}の{出|で}{見|み}て、お{雑煮|ぞうに}{食|た}べて、なんか{元日|がんじつ}って{感|かん}じするね。あ、{家族|かぞく}にビデオ{電話|でんわ}しなきゃ。",
           "vi": "Đúng thật. Xem mặt trời mọc đầu năm, ăn canh bánh mochi, cảm giác đúng là ngày mùng 1 Tết nhỉ. À, phải gọi video cho người nhà thôi."
         },
         {
@@ -195,17 +195,17 @@
   ],
   "common_phrases": [
     {
-      "expr": "{初日|はつひ}の{出|ので}",
+      "expr": "{初日|はつひ}の{出|で}",
       "reading": "はつひので",
       "vi": "Mặt trời mọc đầu tiên của năm mới — ánh mặt trời đầu tiên nhô lên vào sáng ngày 1/1 (元日), người Nhật dậy sớm ra bờ biển, bờ sông, đỉnh núi hay công viên để ngắm và cầu chúc một năm tốt lành; 初日の出を見る là xem mặt trời mọc đầu năm, 初日の出を拝む là chắp tay cầu nguyện trước mặt trời mọc đầu năm; ở Nhật, sáng mùng 1 Tết nhiều nơi đông người đứng chờ từ trước lúc mặt trời mọc, trời rất rét nên phải mặc thật ấm, mang khăn quàng, găng tay và đồ uống nóng, xem xong thường về nhà ăn お雑煮 và おせち, hoặc đi 初詣 (đi lễ đầu năm) luôn; 初日の出、見に行くって言ってたじゃん là chẳng phải đã nói đi xem mặt trời mọc đầu năm sao.",
-      "example_ja": "ねえ、{起|お}きてる？もう6{時|じ}だよ。{初日|はつひ}の{出|ので}、{見|み}に{行|い}くって{言|い}ってたじゃん。{遅|おく}れちゃうよ。うーん、{眠|ねむ}い…。{外|そと}、めっちゃ{寒|さむ}いんでしょ。",
+      "example_ja": "ねえ、{起|お}きてる？もう6{時|じ}だよ。{初日|はつひ}の{出|で}、{見|み}に{行|い}くって{言|い}ってたじゃん。{遅|おく}れちゃうよ。うーん、{眠|ねむ}い…。{外|そと}、めっちゃ{寒|さむ}いんでしょ。",
       "example_vi": "Này, dậy chưa? Đã 6 giờ rồi đấy. Chẳng phải đã nói đi xem mặt trời mọc đầu năm sao. Muộn mất đấy. Ừm, buồn ngủ quá… Ngoài trời lạnh lắm đúng không."
     },
     {
       "expr": "お{雑煮|ぞうに}",
       "reading": "おぞうに",
       "vi": "Canh bánh mochi ngày Tết — món canh nóng nấu với bánh mochi (お餅) và rau, thịt gà hoặc hải sản tùy vùng, ăn vào sáng mùng 1 Tết và những ngày đầu năm; お雑煮を食べる là ăn canh bánh mochi, お雑煮を温め直す là hâm lại canh bánh mochi; ở Nhật, お雑煮 mỗi vùng một khác: miền đông thường dùng bánh mochi vuông nướng, nước dùng trong vị nước tương, miền tây thường dùng bánh mochi tròn luộc, nước dùng miso trắng, nhưng điểm chung là ăn nóng vào sáng 元日 để cầu chúc năm mới khỏe mạnh, bánh mochi dẻo kéo sợi tượng trưng cho sự gắn bó dài lâu; 帰ってお雑煮食べよっか là về nhà ăn canh bánh mochi nhé.",
-      "example_ja": "あたしはさ、{家族|かぞく}みんな{元気|げんき}で、{笑|わら}って{過|す}ごせますように。よし、{帰|かえ}ってお{雑煮|ぞうに}{食|た}べよっか。ただいまー。はあ、{暖|あたた}かい。お{雑煮|ぞうに}、{温|あたた}め{直|めなお}しちゃおっか。",
+      "example_ja": "あたしはさ、{家族|かぞく}みんな{元気|げんき}で、{笑|わら}って{過|す}ごせますように。よし、{帰|かえ}ってお{雑煮|ぞうに}{食|た}べよっか。ただいまー。はあ、{暖|あたた}かい。お{雑煮|ぞうに}、{温|あたた}め{直|なお}しちゃおっか。",
       "example_vi": "Tớ ấy, mong người nhà ai cũng khỏe mạnh, sống vui vẻ cười nói. Rồi, về nhà ăn canh bánh mochi nhé. Về nhà rồi đây. Haa, ấm quá. Canh bánh mochi ấy, hâm lại luôn nhé."
     },
     {
@@ -257,7 +257,7 @@
   "lines": [
     {
       "speaker": "拓海",
-      "ja": "ねえ、{起|お}きてる？もう6{時|じ}だよ。{初日|はつひ}の{出|ので}、{見|み}に{行|い}くって{言|い}ってたじゃん。{遅|おく}れちゃうよ。",
+      "ja": "ねえ、{起|お}きてる？もう6{時|じ}だよ。{初日|はつひ}の{出|で}、{見|み}に{行|い}くって{言|い}ってたじゃん。{遅|おく}れちゃうよ。",
       "vi": "Này, dậy chưa? Đã 6 giờ rồi đấy. Chẳng phải đã nói đi xem mặt trời mọc đầu năm sao. Muộn mất đấy."
     },
     {
@@ -287,12 +287,12 @@
     },
     {
       "speaker": "拓海",
-      "ja": "あ、{出|で}た！{初日|はつひ}の{出|ので}だよ。まぶしっ。{今年|ことし}もいい{年|とし}になりそうじゃん。",
+      "ja": "あ、{出|で}た！{初日|はつひ}の{出|で}だよ。まぶしっ。{今年|ことし}もいい{年|とし}になりそうじゃん。",
       "vi": "A, lên rồi! Mặt trời mọc đầu năm đấy. Chói quá. Năm nay cũng có vẻ là một năm tốt lành nhỉ."
     },
     {
       "speaker": "莉子",
-      "ja": "わあ、きれい…。{写真|しゃしん}{撮|と}っとくね。ねえ、{今年|ことし}の{願|ねが}い{事|いごと}、{何|なん}にしたの？",
+      "ja": "わあ、きれい…。{写真|しゃしん}{撮|と}っとくね。ねえ、{今年|ことし}の{願|ねが}い{事|ごと}、{何|なん}にしたの？",
       "vi": "Chà, đẹp quá… Chụp ảnh sẵn nhé. Này, ước nguyện năm nay ấy, cậu chọn gì vậy?"
     },
     {
@@ -307,7 +307,7 @@
     },
     {
       "speaker": "拓海",
-      "ja": "ただいまー。はあ、{暖|あたた}かい。お{雑煮|ぞうに}、{温|あたた}め{直|めなお}しちゃおっか。お{餅|もち}、もう{焼|や}いてあるよ。",
+      "ja": "ただいまー。はあ、{暖|あたた}かい。お{雑煮|ぞうに}、{温|あたた}め{直|なお}しちゃおっか。お{餅|もち}、もう{焼|や}いてあるよ。",
       "vi": "Về nhà rồi đây. Haa, ấm quá. Canh bánh mochi ấy, hâm lại luôn nhé. Bánh mochi đã nướng sẵn rồi đấy."
     },
     {
@@ -322,7 +322,7 @@
     },
     {
       "speaker": "莉子",
-      "ja": "ほんと。{初日|はつひ}の{出|ので}{見|み}て、お{雑煮|ぞうに}{食|た}べて、なんか{元日|がんじつ}って{感|かん}じするね。あ、{家族|かぞく}にビデオ{電話|でんわ}しなきゃ。",
+      "ja": "ほんと。{初日|はつひ}の{出|で}{見|み}て、お{雑煮|ぞうに}{食|た}べて、なんか{元日|がんじつ}って{感|かん}じするね。あ、{家族|かぞく}にビデオ{電話|でんわ}しなきゃ。",
       "vi": "Đúng thật. Xem mặt trời mọc đầu năm, ăn canh bánh mochi, cảm giác đúng là ngày mùng 1 Tết nhỉ. À, phải gọi video cho người nhà thôi."
     },
     {

@@ -24,12 +24,12 @@
         },
         {
           "speaker": "莉子",
-          "ja": "なってるなってる。{力|ちから}{入|い}れすぎじゃん。そっと{真|ま}ん{中|んなか}に{寄|よ}せてみなよ。",
+          "ja": "なってるなってる。{力|ちから}{入|い}れすぎじゃん。そっと{真|ま}ん{中|なか}に{寄|よ}せてみなよ。",
           "vi": "Đang nghiêng đang nghiêng. Dùng lực quá tay rồi nhỉ. Thử nhẹ nhàng đưa vào giữa đi."
         },
         {
           "speaker": "拓海",
-          "ja": "うわ、{崩|くず}れた。{真|ま}ん{中|んなか}、ぺちゃんこじゃん。やっぱ{難|むずか}しいね。",
+          "ja": "うわ、{崩|くず}れた。{真|ま}ん{中|なか}、ぺちゃんこじゃん。やっぱ{難|むずか}しいね。",
           "vi": "Úi, sụp rồi. Phần giữa ấy, bẹp dí rồi nhỉ. Quả nhiên khó nhỉ."
         },
         {
@@ -85,7 +85,7 @@
         },
         {
           "speaker": "拓海",
-          "ja": "{焼|や}き{上|きあ}がりは{一|いち}か{月|げつ}{後|ご}だって。{思|おも}ったより{時間|じかん}かかるじゃん。",
+          "ja": "{焼|や}き{上|あ}がりは{一|いち}か{月|げつ}{後|ご}だって。{思|おも}ったより{時間|じかん}かかるじゃん。",
           "vi": "Nghe nói một tháng sau mới nung xong đấy. Tốn thời gian hơn tưởng tượng nhỉ."
         },
         {
@@ -100,12 +100,12 @@
         },
         {
           "speaker": "莉子",
-          "ja": "いい{考|かんが}えじゃん。{来月|らいげつ}、{焼|や}き{上|きあ}がったとこ{見|み}に{来|こ}よっか。{割|わ}れてないといいね。",
+          "ja": "いい{考|かんが}えじゃん。{来月|らいげつ}、{焼|や}き{上|あ}がったとこ{見|み}に{来|こ}よっか。{割|わ}れてないといいね。",
           "vi": "Ý hay nhỉ. Tháng sau, đến xem lúc nung xong nhé. Mong là không bị nứt nhỉ."
         },
         {
           "speaker": "拓海",
-          "ja": "うちの{人|ひと}に{写真|しゃしん}{送|おく}っとこ。{湯|ゆ}のみ、{青|あお}く{焼|や}き{上|きあ}がるって{伝|つた}えたら{喜|よろこ}ぶと{思|おも}うよ。",
+          "ja": "うちの{人|ひと}に{写真|しゃしん}{送|おく}っとこ。{湯|ゆ}のみ、{青|あお}く{焼|や}き{上|あ}がるって{伝|つた}えたら{喜|よろこ}ぶと{思|おも}うよ。",
           "vi": "Gửi ảnh cho người nhà sẵn nhé. Báo là chén trà sẽ nung thành màu xanh thì nghĩ là sẽ vui đấy."
         },
         {
@@ -240,7 +240,7 @@
       "expr": "{形|かたち}が{崩|くず}れる",
       "reading": "かたちが くずれる",
       "vi": "Hình bị sụp, mất dáng — chén đang nặn bị nghiêng, bẹp hoặc đổ vì dùng lực không đều; 形が崩れる là hình bị sụp, 形を直す là sửa lại hình; ở Nhật, người mới làm gốm hầu như ai cũng làm sụp hình vài lần, thầy thường bảo đừng hoảng, đưa đất về giữa, giảm tốc độ bàn xoay, hoặc nhào lại làm từ đầu, làm gốm là bằng cảm giác tay chứ không phải bằng sức; うわ、崩れた。真ん中、ぺちゃんこじゃん là úi, sụp rồi, phần giữa bẹp dí rồi nhỉ.",
-      "example_ja": "うわ、{崩|くず}れた。{真|ま}ん{中|んなか}、ぺちゃんこじゃん。やっぱ{難|むずか}しいね。",
+      "example_ja": "うわ、{崩|くず}れた。{真|ま}ん{中|なか}、ぺちゃんこじゃん。やっぱ{難|むずか}しいね。",
       "example_vi": "Úi, sụp rồi. Phần giữa ấy, bẹp dí rồi nhỉ. Quả nhiên khó nhỉ."
     },
     {
@@ -251,10 +251,10 @@
       "example_vi": "Màu men ấy, nhiều loại quá nên phân vân đấy mà. Cái xanh và cái trắng ấy, cái nào tốt hơn nhỉ."
     },
     {
-      "expr": "{焼|や}き{上|きあ}がり",
+      "expr": "{焼|や}き{上|あ}がり",
       "reading": "やきあがり",
       "vi": "Thời điểm nung xong, thành phẩm sau khi nung — ngày đồ gốm ra lò nhận được; 焼き上がりは一か月後 là một tháng sau mới nung xong, 焼き上がりを取りに行く là đi lấy thành phẩm đã nung xong; ở Nhật, đồ gốm trải nghiệm phải phơi khô, nung lần một, phủ men, nung lần hai nên thường mất khoảng một tháng, xưởng gửi về nhà thì tốn thêm tiền gửi 送料, tự đến lấy thì không mất tiền và được xem thành phẩm ngay tại xưởng; 焼き上がりは一か月後だって là nghe nói một tháng sau mới nung xong đấy.",
-      "example_ja": "{焼|や}き{上|きあ}がりは{一|いち}か{月|げつ}{後|ご}だって。{思|おも}ったより{時間|じかん}かかるじゃん。",
+      "example_ja": "{焼|や}き{上|あ}がりは{一|いち}か{月|げつ}{後|ご}だって。{思|おも}ったより{時間|じかん}かかるじゃん。",
       "example_vi": "Nghe nói một tháng sau mới nung xong đấy. Tốn thời gian hơn tưởng tượng nhỉ."
     }
   ],
@@ -293,12 +293,12 @@
     },
     {
       "speaker": "莉子",
-      "ja": "なってるなってる。{力|ちから}{入|い}れすぎじゃん。そっと{真|ま}ん{中|んなか}に{寄|よ}せてみなよ。",
+      "ja": "なってるなってる。{力|ちから}{入|い}れすぎじゃん。そっと{真|ま}ん{中|なか}に{寄|よ}せてみなよ。",
       "vi": "Đang nghiêng đang nghiêng. Dùng lực quá tay rồi nhỉ. Thử nhẹ nhàng đưa vào giữa đi."
     },
     {
       "speaker": "拓海",
-      "ja": "うわ、{崩|くず}れた。{真|ま}ん{中|んなか}、ぺちゃんこじゃん。やっぱ{難|むずか}しいね。",
+      "ja": "うわ、{崩|くず}れた。{真|ま}ん{中|なか}、ぺちゃんこじゃん。やっぱ{難|むずか}しいね。",
       "vi": "Úi, sụp rồi. Phần giữa ấy, bẹp dí rồi nhỉ. Quả nhiên khó nhỉ."
     },
     {
@@ -348,7 +348,7 @@
     },
     {
       "speaker": "拓海",
-      "ja": "{焼|や}き{上|きあ}がりは{一|いち}か{月|げつ}{後|ご}だって。{思|おも}ったより{時間|じかん}かかるじゃん。",
+      "ja": "{焼|や}き{上|あ}がりは{一|いち}か{月|げつ}{後|ご}だって。{思|おも}ったより{時間|じかん}かかるじゃん。",
       "vi": "Nghe nói một tháng sau mới nung xong đấy. Tốn thời gian hơn tưởng tượng nhỉ."
     },
     {
@@ -363,12 +363,12 @@
     },
     {
       "speaker": "莉子",
-      "ja": "いい{考|かんが}えじゃん。{来月|らいげつ}、{焼|や}き{上|きあ}がったとこ{見|み}に{来|こ}よっか。{割|わ}れてないといいね。",
+      "ja": "いい{考|かんが}えじゃん。{来月|らいげつ}、{焼|や}き{上|あ}がったとこ{見|み}に{来|こ}よっか。{割|わ}れてないといいね。",
       "vi": "Ý hay nhỉ. Tháng sau, đến xem lúc nung xong nhé. Mong là không bị nứt nhỉ."
     },
     {
       "speaker": "拓海",
-      "ja": "うちの{人|ひと}に{写真|しゃしん}{送|おく}っとこ。{湯|ゆ}のみ、{青|あお}く{焼|や}き{上|きあ}がるって{伝|つた}えたら{喜|よろこ}ぶと{思|おも}うよ。",
+      "ja": "うちの{人|ひと}に{写真|しゃしん}{送|おく}っとこ。{湯|ゆ}のみ、{青|あお}く{焼|や}き{上|あ}がるって{伝|つた}えたら{喜|よろこ}ぶと{思|おも}うよ。",
       "vi": "Gửi ảnh cho người nhà sẵn nhé. Báo là chén trà sẽ nung thành màu xanh thì nghĩ là sẽ vui đấy."
     },
     {

@@ -54,7 +54,7 @@
         },
         {
           "speaker": "莉子",
-          "ja": "そうだね。ほら、{行|い}こう、{行|い}こう。{掘|ほ}り{出|りだ}し{物|もの}、{見|み}つけようよ。",
+          "ja": "そうだね。ほら、{行|い}こう、{行|い}こう。{掘|ほ}り{出|だ}し{物|もの}、{見|み}つけようよ。",
           "vi": "Ừ nhỉ. Này, đi thôi, đi thôi. Tìm đồ ngon giá rẻ nhé."
         }
       ]
@@ -100,7 +100,7 @@
         },
         {
           "speaker": "莉子",
-          "ja": "いいね。ほら、まとめ{買|が}いだからさ、{値引|ねび}きしてくれたよ。お{買|か}い{得|いどく}だね。",
+          "ja": "いいね。ほら、まとめ{買|が}いだからさ、{値引|ねび}きしてくれたよ。お{買|か}い{得|どく}だね。",
           "vi": "Hay đấy. Này, vì mua gộp nhiều món nên này, bác bớt giá cho rồi đấy. Mua hời thật đấy."
         },
         {
@@ -197,10 +197,10 @@
       "example_vi": "Hôm nay ấy, đi chợ trời đúng không? Chợ trời ấy, nhiều chỗ không dùng được thẻ mà."
     },
     {
-      "expr": "{掘|ほ}り{出|りだ}し{物|もの}",
+      "expr": "{掘|ほ}り{出|だ}し{物|もの}",
       "reading": "ほりだしもの",
       "vi": "Món đồ ngon giá rẻ, món hời bất ngờ — món đồ cũ còn rất tốt mà tình cờ tìm được với giá rẻ bất ngờ, giống như đào được báu vật; 掘り出し物を見つける là tìm được món hời, 掘り出し物がある là có món hời, 掘り出し物だね là món hời thật đấy; ở chợ trời, ai cũng mong tìm được 掘り出し物 — một chiếc áo khoác da còn mới với giá 2.500 yên, một cuốn sách quý đã hết bán với giá 500 yên, một món đồ gốm đẹp với giá chỉ vài trăm yên; tìm được 掘り出し物 thì khoe với bạn ngay, 掘り出し物、見つけたよ là tìm được món hời rồi đấy.",
-      "example_ja": "ほら、{行|い}こう、{行|い}こう。{掘|ほ}り{出|りだ}し{物|もの}、{見|み}つけようよ。{掘|ほ}り{出|りだ}し{物|もの}、{見|み}つけたよ。",
+      "example_ja": "ほら、{行|い}こう、{行|い}こう。{掘|ほ}り{出|だ}し{物|もの}、{見|み}つけようよ。{掘|ほ}り{出|だ}し{物|もの}、{見|み}つけたよ。",
       "example_vi": "Này, đi thôi, đi thôi. Tìm đồ ngon giá rẻ nhé. Tìm được món hời rồi đấy."
     },
     {
@@ -211,10 +211,10 @@
       "example_vi": "3.000 yên đấy, nghe bảo thế. Hơi đắt nhỉ. Trả giá thử xem. Xin lỗi, 2.000 yên được không ạ."
     },
     {
-      "expr": "お{買|か}い{得|いどく}",
+      "expr": "お{買|か}い{得|どく}",
       "reading": "おかいどく",
       "vi": "Mua được hời, mua được giá tốt — mua một món đồ với giá rẻ hơn nhiều so với giá trị thật của nó; お買い得だね là mua hời thật đấy, お買い得なもの là món đồ mua hời, お買い得に買う là mua được hời; ở chợ trời, mua được một chiếc áo khoác da còn rất tốt với giá 2.500 yên thay vì 3.000 yên, lại mua thêm đồ gốm được bớt giá nữa thì đúng là お買い得 — mua được hời thì khoe với bạn ngay, お買い得だね là mua hời thật đấy, mua được hời thì về nhà khoe với người nhà ngay.",
-      "example_ja": "ほら、まとめ{買|が}いだからさ、{値引|ねび}きしてくれたよ。お{買|か}い{得|いどく}だね。",
+      "example_ja": "ほら、まとめ{買|が}いだからさ、{値引|ねび}きしてくれたよ。お{買|か}い{得|どく}だね。",
       "example_vi": "Này, vì mua gộp nhiều món nên này, bác bớt giá cho rồi đấy. Mua hời thật đấy."
     },
     {
@@ -297,7 +297,7 @@
     },
     {
       "speaker": "莉子",
-      "ja": "そうだね。ほら、{行|い}こう、{行|い}こう。{掘|ほ}り{出|りだ}し{物|もの}、{見|み}つけようよ。",
+      "ja": "そうだね。ほら、{行|い}こう、{行|い}こう。{掘|ほ}り{出|だ}し{物|もの}、{見|み}つけようよ。",
       "vi": "Ừ nhỉ. Này, đi thôi, đi thôi. Tìm đồ ngon giá rẻ nhé."
     },
     {
@@ -337,7 +337,7 @@
     },
     {
       "speaker": "莉子",
-      "ja": "いいね。ほら、まとめ{買|が}いだからさ、{値引|ねび}きしてくれたよ。お{買|か}い{得|いどく}だね。",
+      "ja": "いいね。ほら、まとめ{買|が}いだからさ、{値引|ねび}きしてくれたよ。お{買|か}い{得|どく}だね。",
       "vi": "Hay đấy. Này, vì mua gộp nhiều món nên này, bác bớt giá cho rồi đấy. Mua hời thật đấy."
     },
     {

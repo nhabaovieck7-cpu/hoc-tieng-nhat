@@ -195,10 +195,10 @@
   ],
   "common_phrases": [
     {
-      "expr": "{魚|さかな}{市場|しじょう}",
+      "expr": "{魚市場|うおいちば}",
       "reading": "うおいちば",
       "vi": "Chợ cá (chợ đầu mối thủy sản) — khu chợ lớn chuyên bán buôn cá và hải sản tươi sống, thường mở từ rất sớm (4–5 giờ sáng) vì cá đánh bắt trong đêm được đưa về chợ ngay trong đêm; 魚市場に行く là đi chợ cá, 魚市場で魚を買う là mua cá ở chợ cá, 魚市場の朝は早い là buổi sáng ở chợ cá bắt đầu rất sớm; chợ cá đầu mối nổi tiếng nhất ở Tokyo là 豊洲市場 (chợ Toyosu), trước đây là 築地市場 (chợ Tsukiji); ở chợ cá thì cá tươi hơn và rẻ hơn siêu thị, nhưng phải dậy rất sớm và phải biết cách chọn cá tươi.",
-      "example_ja": "{朝|あさ}の5{時|じ}なのにさ、もうこんなに{人|ひと}がいるんだ。{魚|さかな}{市場|しじょう}ってさ、{朝|あさ}が{早|はや}いんだね。",
+      "example_ja": "{朝|あさ}の5{時|じ}なのにさ、もうこんなに{人|ひと}がいるんだ。{魚市場|うおいちば}ってさ、{朝|あさ}が{早|はや}いんだね。",
       "example_vi": "Mới 5 giờ sáng mà, đã đông người thế này rồi. Chợ cá ấy, buổi sáng bắt đầu sớm thật nhỉ."
     },
     {
@@ -209,10 +209,10 @@
       "example_vi": "Cá đánh bắt buổi sáng ấy, đúng là khác hẳn nhỉ. Thịt cá ấy, chắc nịch đấy nhỉ."
     },
     {
-      "expr": "{目利|め}き",
+      "expr": "{目利|めき}き",
       "reading": "めきき",
       "vi": "Mắt nhìn (khả năng chọn đồ tốt) — khả năng nhìn một món đồ là biết nó tốt hay xấu, nhất là khi chọn cá tươi; 目利きがいい là mắt nhìn tốt, 目利きする là chọn đồ bằng mắt nhìn, 魚の目利き là cách chọn cá tươi; chọn cá tươi thì xem mắt cá có trong không (目が澄んでる), mang có đỏ không (エラが赤い), thân cá có bóng không (体がつやつやしてる), ấn vào thịt cá xem có đàn hồi không (身に弾力がある); người làm ở chợ cá lâu năm thì 目利きがいい, nhìn một cái là biết cá nào tươi, cá nào để lâu.",
-      "example_ja": "{目|め}がさ、{澄|す}んでるやつがいいんだって。{目利|め}きってさ、{難|むずか}しいね。",
+      "example_ja": "{目|め}がさ、{澄|す}んでるやつがいいんだって。{目利|めき}きってさ、{難|むずか}しいね。",
       "example_vi": "Mắt ấy, trong là tốt đấy. Mắt nhìn chọn cá ấy, khó thật nhỉ."
     },
     {

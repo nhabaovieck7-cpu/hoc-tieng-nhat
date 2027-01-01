@@ -34,7 +34,7 @@
         },
         {
           "speaker": "莉子",
-          "ja": "じゃあ{急|いそ}がなきゃ。{受|う}け{取|けと}りはいつ？{元日|がんじつ}は{混|こ}みそうだし、2{日|か}とか{選|えら}べる？",
+          "ja": "じゃあ{急|いそ}がなきゃ。{受|う}け{取|と}りはいつ？{元日|がんじつ}は{混|こ}みそうだし、2{日|か}とか{選|えら}べる？",
           "vi": "Vậy phải nhanh lên. Nhận hàng khi nào thế? Mùng 1 chắc đông lắm, chọn ngày 2 được không?"
         },
         {
@@ -54,7 +54,7 @@
         },
         {
           "speaker": "莉子",
-          "ja": "よし、{予約|よやく}しちゃおう。でもさ、{人気|にんき}のやつはすぐ{売|う}り{切|りき}れちゃうかも。{早|はや}く{押|お}して。",
+          "ja": "よし、{予約|よやく}しちゃおう。でもさ、{人気|にんき}のやつはすぐ{売|う}り{切|き}れちゃうかも。{早|はや}く{押|お}して。",
           "vi": "Rồi, đặt luôn đi. Nhưng mà ấy, loại được ưa chuộng thì hết hàng ngay đấy. Bấm nhanh lên."
         }
       ]
@@ -65,7 +65,7 @@
       "lines": [
         {
           "speaker": "拓海",
-          "ja": "うわ、2{日|か}でもけっこう{並|なら}んでるじゃん。{受|う}け{取|けと}りカウンター、あっちかな。",
+          "ja": "うわ、2{日|か}でもけっこう{並|なら}んでるじゃん。{受|う}け{取|と}りカウンター、あっちかな。",
           "vi": "Ôi, ngày 2 mà cũng xếp hàng khá đông nhỉ. Quầy nhận hàng ở đằng kia nhỉ."
         },
         {
@@ -75,7 +75,7 @@
         },
         {
           "speaker": "拓海",
-          "ja": "うん。あ、{順番|じゅんばん}{来|き}た。すみません、{福袋|ふくぶくろ}の{受|う}け{取|けと}りなんですけど。",
+          "ja": "うん。あ、{順番|じゅんばん}{来|き}た。すみません、{福袋|ふくぶくろ}の{受|う}け{取|と}りなんですけど。",
           "vi": "Ừ. À, đến lượt rồi. Xin lỗi, tôi đến nhận túi may mắn đã đặt trước ạ."
         },
         {
@@ -219,14 +219,14 @@
       "expr": "{予約|よやく}{締切|しめきり}",
       "reading": "よやくしめきり",
       "vi": "Hạn chót đặt trước — thời điểm cuối cùng còn đặt trước được, qua mốc này là không đặt được nữa; 予約締切は31日まで là hạn đặt trước đến ngày 31, 締切に間に合う là kịp hạn chót, 締切を過ぎる là quá hạn chót; ở Nhật, 福袋 đặt trước thường mở bán từ giữa đến cuối tháng 12 và đóng đặt trước vào khoảng 31/12, loại được ưa chuộng thường hết suất đặt trước sớm hơn hạn chót nhiều, nên thấy loại mình thích thì đặt ngay, đừng chờ đến ngày cuối, khi đặt qua ứng dụng nhớ kiểm tra kỹ ngày nhận hàng, địa điểm nhận và điều kiện hủy trước khi bấm xác nhận; 予約は31日までだって là đặt trước đến ngày 31 thôi đấy, じゃあ急がなきゃ là vậy phải nhanh lên.",
-      "example_ja": "5,000{円|えん}でさ、{普通|ふつう}に{買|か}うと8,000{円|えん}{分|ぶん}ぐらいらしいよ。{予約|よやく}は31{日|か}までだって。じゃあ{急|いそ}がなきゃ。{受|う}け{取|けと}りはいつ？",
+      "example_ja": "5,000{円|えん}でさ、{普通|ふつう}に{買|か}うと8,000{円|えん}{分|ぶん}ぐらいらしいよ。{予約|よやく}は31{日|か}までだって。じゃあ{急|いそ}がなきゃ。{受|う}け{取|と}りはいつ？",
       "example_vi": "5.000 yên ấy, mua lẻ bình thường thì khoảng 8.000 yên đấy. Đặt trước đến ngày 31 thôi đấy. Vậy phải nhanh lên. Nhận hàng khi nào thế?"
     },
     {
-      "expr": "{受|う}け{取|けと}り",
+      "expr": "{受|う}け{取|と}り",
       "reading": "うけとり",
       "vi": "Nhận hàng — việc đến tiệm nhận món hàng đã đặt trước, cũng chỉ quầy nhận hàng; 受け取りカウンター là quầy nhận hàng, 福袋の受け取り là nhận túi may mắn đã đặt trước, 受け取り日 là ngày nhận hàng; ở Nhật, 福袋 đặt trước thường nhận tại tiệm vào những ngày đầu tháng 1, khách mở ứng dụng cho nhân viên xem số đặt trước (予約番号) hoặc mã vạch rồi nhận túi, ngày mùng 1 và mùng 2 quầy nhận hàng rất đông nên chọn ngày nhận muộn hơn một chút, như 3/1 hay 4/1, sẽ đỡ phải xếp hàng, nhớ kiểm tra hạn nhận hàng vì quá hạn tiệm có thể hủy đơn; 受け取りカウンター、あっちかな là quầy nhận hàng ở đằng kia nhỉ, すみません、福袋の受け取りなんですけど là xin lỗi, tôi đến nhận túi may mắn đã đặt trước ạ.",
-      "example_ja": "うわ、2{日|か}でもけっこう{並|なら}んでるじゃん。{受|う}け{取|けと}りカウンター、あっちかな。{予約|よやく}{番号|ばんごう}、アプリに{出|で}てるよ。",
+      "example_ja": "うわ、2{日|か}でもけっこう{並|なら}んでるじゃん。{受|う}け{取|と}りカウンター、あっちかな。{予約|よやく}{番号|ばんごう}、アプリに{出|で}てるよ。",
       "example_vi": "Ôi, ngày 2 mà cũng xếp hàng khá đông nhỉ. Quầy nhận hàng ở đằng kia nhỉ. Số đặt trước hiện trên ứng dụng rồi đấy."
     },
     {
@@ -282,7 +282,7 @@
     },
     {
       "speaker": "莉子",
-      "ja": "じゃあ{急|いそ}がなきゃ。{受|う}け{取|けと}りはいつ？{元日|がんじつ}は{混|こ}みそうだし、2{日|か}とか{選|えら}べる？",
+      "ja": "じゃあ{急|いそ}がなきゃ。{受|う}け{取|と}りはいつ？{元日|がんじつ}は{混|こ}みそうだし、2{日|か}とか{選|えら}べる？",
       "vi": "Vậy phải nhanh lên. Nhận hàng khi nào thế? Mùng 1 chắc đông lắm, chọn ngày 2 được không?"
     },
     {
@@ -302,12 +302,12 @@
     },
     {
       "speaker": "莉子",
-      "ja": "よし、{予約|よやく}しちゃおう。でもさ、{人気|にんき}のやつはすぐ{売|う}り{切|りき}れちゃうかも。{早|はや}く{押|お}して。",
+      "ja": "よし、{予約|よやく}しちゃおう。でもさ、{人気|にんき}のやつはすぐ{売|う}り{切|き}れちゃうかも。{早|はや}く{押|お}して。",
       "vi": "Rồi, đặt luôn đi. Nhưng mà ấy, loại được ưa chuộng thì hết hàng ngay đấy. Bấm nhanh lên."
     },
     {
       "speaker": "拓海",
-      "ja": "うわ、2{日|か}でもけっこう{並|なら}んでるじゃん。{受|う}け{取|けと}りカウンター、あっちかな。",
+      "ja": "うわ、2{日|か}でもけっこう{並|なら}んでるじゃん。{受|う}け{取|と}りカウンター、あっちかな。",
       "vi": "Ôi, ngày 2 mà cũng xếp hàng khá đông nhỉ. Quầy nhận hàng ở đằng kia nhỉ."
     },
     {
@@ -317,7 +317,7 @@
     },
     {
       "speaker": "拓海",
-      "ja": "うん。あ、{順番|じゅんばん}{来|き}た。すみません、{福袋|ふくぶくろ}の{受|う}け{取|けと}りなんですけど。",
+      "ja": "うん。あ、{順番|じゅんばん}{来|き}た。すみません、{福袋|ふくぶくろ}の{受|う}け{取|と}りなんですけど。",
       "vi": "Ừ. À, đến lượt rồi. Xin lỗi, tôi đến nhận túi may mắn đã đặt trước ạ."
     },
     {

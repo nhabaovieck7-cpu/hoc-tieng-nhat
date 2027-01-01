@@ -90,13 +90,13 @@
       {
         "para": 1,
         "no": 2,
-        "ja": "{新|あたら}しい{情報|じょうほう}が{次々|つぎつぎ}に{流|なが}れ{込|れこ}んでくる{一方|いっぽう}で、{何|なん}もしないでぼんやりと{過|す}ごす「{暇|ひま}」は、{無駄|むだ}な{時間|じかん}として{扱|あつか}われがちである。",
+        "ja": "{新|あたら}しい{情報|じょうほう}が{次々|つぎつぎ}に{流|なが}れ{込|こ}んでくる{一方|いっぽう}で、{何|なん}もしないでぼんやりと{過|す}ごす「{暇|ひま}」は、{無駄|むだ}な{時間|じかん}として{扱|あつか}われがちである。",
         "vi": "Trong khi thông tin mới cứ liên tục đổ vào, 「暇」 — khoảng thời gian trôi qua thẫn thờ không làm gì — thường bị đối xử như thời gian lãng phí."
       },
       {
         "para": 1,
         "no": 3,
-        "ja": "しかし、{暇|ひま}とは{本当|ほんと}に、できるだけ{早|はや}く{消|け}し{去|しさ}るべきものなのだろうか。",
+        "ja": "しかし、{暇|ひま}とは{本当|ほんと}に、できるだけ{早|はや}く{消|け}し{去|さ}るべきものなのだろうか。",
         "vi": "Thế nhưng, 暇 có thật sự là thứ phải xóa bỏ càng nhanh càng tốt hay không?"
       },
       {
@@ -108,7 +108,7 @@
       {
         "para": 2,
         "no": 2,
-        "ja": "むしろ、{情報|じょうほう}を{受|う}け{取|けと}り{続|つづ}けている{間|あいだ}、{自分|じぶん}の{考|かんが}えは{後回|あとまわ}しにされ、{感情|かんじょう}も{整理|せいり}されないまま{積|つ}み{重|みかさ}なっていく。",
+        "ja": "むしろ、{情報|じょうほう}を{受|う}け{取|と}り{続|つづ}けている{間|あいだ}、{自分|じぶん}の{考|かんが}えは{後回|あとまわ}しにされ、{感情|かんじょう}も{整理|せいり}されないまま{積|つ}み{重|かさ}なっていく。",
         "vi": "Trái lại, trong lúc cứ tiếp tục tiếp nhận thông tin, suy nghĩ của bản thân bị đẩy xuống phía sau, và cảm xúc cũng cứ chất đống mà không được sắp xếp."
       },
       {
@@ -126,13 +126,13 @@
       {
         "para": 3,
         "no": 2,
-        "ja": "{前者|ぜんしゃ}は{空白|くうはく}を{自分|じぶん}のものとして{受|う}け{入|けい}れる{態度|たいど}であるのに{対|たい}して、{後者|こうしゃ}は{空白|くうはく}に{直面|ちょくめん}すること{自体|じたい}を{避|さ}けようとする{気持|きも}ちにほかならない。",
+        "ja": "{前者|ぜんしゃ}は{空白|くうはく}を{自分|じぶん}のものとして{受|う}け{入|い}れる{態度|たいど}であるのに{対|たい}して、{後者|こうしゃ}は{空白|くうはく}に{直面|ちょくめん}すること{自体|じたい}を{避|さ}けようとする{気持|きも}ちにほかならない。",
         "vi": "Cái trước là thái độ chấp nhận khoảng trống như thứ của mình, trong khi cái sau chẳng qua là cảm giác muốn tránh chính việc đối diện với khoảng trống."
       },
       {
         "para": 3,
         "no": 3,
-        "ja": "{暇|ひま}が{落|お}ち{着|ちつ}かないのは、{時間|じかん}そのものが{空|から}っぽだからというより、{自分|じぶん}の{内側|うちがわ}と{向|む}き{合|きあ}うことへの{恐|おそ}れがあるからではないだろうか。",
+        "ja": "{暇|ひま}が{落|お}ち{着|つ}かないのは、{時間|じかん}そのものが{空|から}っぽだからというより、{自分|じぶん}の{内側|うちがわ}と{向|む}き{合|あ}うことへの{恐|おそ}れがあるからではないだろうか。",
         "vi": "Việc khoảng rảnh khiến ta không yên lòng, chẳng phải không phải vì bản thân thời gian trống rỗng, mà vì có nỗi sợ phải đối mặt với nội tâm của chính mình hay sao."
       },
       {
@@ -291,7 +291,7 @@
         "vi": "lãng phí, vô ích (暇 bị coi là 無駄な時間)"
       },
       {
-        "word": "{消|け}し{去|しさ}る",
+        "word": "{消|け}し{去|さ}る",
         "reading": "けしさる",
         "hanviet": "Tiêu Khứ",
         "vi": "xóa bỏ hoàn toàn, xóa sạch (暇 có phải thứ phải 消し去るべき không)"
@@ -303,7 +303,7 @@
         "vi": "đẩy xuống sau, để sau (suy nghĩ của mình bị 後回しにされ)"
       },
       {
-        "word": "{積|つ}み{重|みかさ}なる",
+        "word": "{積|つ}み{重|かさ}なる",
         "reading": "つみかさなる",
         "hanviet": "Tích Trọng",
         "vi": "chất đống, chồng chất lên (cảm xúc chưa sắp xếp cứ 積み重なっていく)"
@@ -387,7 +387,7 @@
             "join": "V普通形 / Aい / Naな・である + 一方で",
             "vi": "trong khi… / mặt khác…",
             "diff": "Đặt hai mặt ĐỐI LẬP hoặc hai xu hướng cùng tồn tại song song để đối chiếu, trung tính, hay dùng trong văn viết và tin tức: thông tin cứ đổ vào, trong khi khoảng rảnh bị coi là lãng phí. Khác với 〜反面 (hai mặt của CÙNG một đối tượng, một tốt một xấu) và 〜かわりに (đánh đổi: được cái này thì mất cái kia, hoặc thay thế), 〜一方で không đòi hỏi cùng chủ thể cũng không hàm ý đánh đổi, chỉ là đối chiếu hai tình hình.",
-            "example_ja": "{新|あたら}しい{情報|じょうほう}が{次々|つぎつぎ}に{流|なが}れ{込|れこ}んでくる{一方|いっぽう}で、{暇|ひま}は{無駄|むだ}な{時間|じかん}として{扱|あつか}われがちである。",
+            "example_ja": "{新|あたら}しい{情報|じょうほう}が{次々|つぎつぎ}に{流|なが}れ{込|こ}んでくる{一方|いっぽう}で、{暇|ひま}は{無駄|むだ}な{時間|じかん}として{扱|あつか}われがちである。",
             "example_vi": "Trong khi thông tin mới cứ liên tục đổ vào, khoảng rảnh thường bị đối xử như thời gian lãng phí."
           },
           {
@@ -403,7 +403,7 @@
             "join": "V普通形 / Aい / Naな + かわりに",
             "vi": "thay vào đó… / đổi lại…",
             "diff": "Diễn tả sự ĐÁNH ĐỔI hoặc THAY THẾ: được điều này thì phải chịu điều kia, hoặc làm việc này thay cho việc khác — đổi lại sự tiện lợi, ta mất đi khoảng lặng. Khác với 〜一方で (đối chiếu trung tính) và 〜反面 (hai mặt của cùng một thứ), 〜かわりに hàm ý một bên được bù/trả bằng bên kia, có quan hệ trao đổi rõ ràng.",
-            "example_ja": "{空白|くうはく}を{埋|う}めるかわりに、{自分|じぶん}の{考|かんが}えと{向|む}き{合|きあ}う{時間|じかん}を{失|うしな}っている。",
+            "example_ja": "{空白|くうはく}を{埋|う}めるかわりに、{自分|じぶん}の{考|かんが}えと{向|む}き{合|あ}う{時間|じかん}を{失|うしな}っている。",
             "example_vi": "Thay vì để khoảng trống yên, ta đang đánh mất thời gian đối diện với suy nghĩ của chính mình."
           }
         ]

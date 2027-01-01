@@ -92,19 +92,19 @@
       {
         "para": 1,
         "no": 1,
-        "ja": "{言|い}い{訳|いわけ}は、{失敗|しっぱい}したとき、{自分|じぶん}を{守|まも}るための{言葉|ことば}である。",
+        "ja": "{言|い}い{訳|わけ}は、{失敗|しっぱい}したとき、{自分|じぶん}を{守|まも}るための{言葉|ことば}である。",
         "vi": "Lời bào chữa là những lời nói để bảo vệ bản thân khi thất bại."
       },
       {
         "para": 1,
         "no": 2,
-        "ja": "けれども、その{言葉|ことば}を{繰|く}り{返|りかえ}すうちに、{人|ひと}は{失敗|しっぱい}の{原因|げんいん}を{自分|じぶん}の{外|そと}に{探|さが}すようになる。",
+        "ja": "けれども、その{言葉|ことば}を{繰|く}り{返|かえ}すうちに、{人|ひと}は{失敗|しっぱい}の{原因|げんいん}を{自分|じぶん}の{外|そと}に{探|さが}すようになる。",
         "vi": "Thế nhưng, khi cứ lặp lại những lời ấy, con người dần dần đi tìm nguyên nhân của thất bại ở bên ngoài bản thân mình."
       },
       {
         "para": 2,
         "no": 1,
-        "ja": "たとえば、{時間|じかん}がなかったからできなかった、と{言|い}う{人|ひと}は、{時間|じかん}の{使|つか}い{方|かた}を{振|ふ}り{返|りかえ}らない。",
+        "ja": "たとえば、{時間|じかん}がなかったからできなかった、と{言|い}う{人|ひと}は、{時間|じかん}の{使|つか}い{方|かた}を{振|ふ}り{返|かえ}らない。",
         "vi": "Chẳng hạn, người nói 'vì không có thời gian nên tôi đã không làm được' thì sẽ không nhìn lại cách mình sử dụng thời gian."
       },
       {
@@ -116,13 +116,13 @@
       {
         "para": 2,
         "no": 3,
-        "ja": "こうして、{言|い}い{訳|いわけ}は{問題|もんだい}を{先送|さきおく}りにする{道具|どうぐ}になってしまう。",
+        "ja": "こうして、{言|い}い{訳|わけ}は{問題|もんだい}を{先送|さきおく}りにする{道具|どうぐ}になってしまう。",
         "vi": "Cứ như vậy, lời bào chữa trở thành công cụ để trì hoãn vấn đề."
       },
       {
         "para": 3,
         "no": 1,
-        "ja": "しかし、{言|い}い{訳|いわけ}をやめた{人|ひと}は、{失敗|しっぱい}を{自分|じぶん}の{課題|かだい}として{受|う}け{止|けと}める。",
+        "ja": "しかし、{言|い}い{訳|わけ}をやめた{人|ひと}は、{失敗|しっぱい}を{自分|じぶん}の{課題|かだい}として{受|う}け{止|と}める。",
         "vi": "Tuy nhiên, người đã thôi bào chữa thì đón nhận thất bại như là vấn đề của chính mình."
       },
       {
@@ -134,7 +134,7 @@
       {
         "para": 4,
         "no": 1,
-        "ja": "{大切|たいせつ}なのは、{失敗|しっぱい}を{責|せ}めることではなく、{言|い}い{訳|いわけ}の{代|か}わりに{行動|こうどう}を{選|えら}ぶことである。",
+        "ja": "{大切|たいせつ}なのは、{失敗|しっぱい}を{責|せ}めることではなく、{言|い}い{訳|わけ}の{代|か}わりに{行動|こうどう}を{選|えら}ぶことである。",
         "vi": "Điều quan trọng không phải là trách móc thất bại, mà là chọn hành động thay cho lời bào chữa."
       },
       {
@@ -257,7 +257,7 @@
     ],
     "vocab": [
       {
-        "word": "{言|い}い{訳|いわけ}",
+        "word": "{言|い}い{訳|わけ}",
         "reading": "いいわけ",
         "hanviet": "Ngôn Dịch",
         "vi": "lời bào chữa, lý do biện hộ"
@@ -269,13 +269,13 @@
         "vi": "sự trì hoãn, đẩy lùi (vấn đề) sang sau"
       },
       {
-        "word": "{受|う}け{止|けと}める",
+        "word": "{受|う}け{止|と}める",
         "reading": "うけとめる",
         "hanviet": "Thụ Chỉ",
         "vi": "đón nhận, chấp nhận (một sự việc, sự thật)"
       },
       {
-        "word": "{振|ふ}り{返|りかえ}る",
+        "word": "{振|ふ}り{返|かえ}る",
         "reading": "ふりかえる",
         "hanviet": "Chấn Phản",
         "vi": "nhìn lại, suy ngẫm lại (quá khứ, cách làm của mình)"
@@ -293,7 +293,7 @@
         "vi": "nguyên nhân, căn nguyên"
       },
       {
-        "word": "{繰|く}り{返|りかえ}す",
+        "word": "{繰|く}り{返|かえ}す",
         "reading": "くりかえす",
         "hanviet": "Phản Phục",
         "vi": "lặp lại, lặp đi lặp lại"
@@ -358,7 +358,7 @@
             "join": "Vる / Vない + ようになる",
             "vi": "trở nên… / bắt đầu có thể…",
             "diff": "Chỉ sự thay đổi TRẠNG THÁI hoặc khả năng: trước đây không thế, giờ đã thế. Nhấn mạnh kết quả của quá trình, không nhấn mạnh hướng thời gian.",
-            "example_ja": "{言|い}い{訳|いわけ}をやめると、{失敗|しっぱい}の{原因|げんいん}が{見|み}えるようになる。",
+            "example_ja": "{言|い}い{訳|わけ}をやめると、{失敗|しっぱい}の{原因|げんいん}が{見|み}えるようになる。",
             "example_vi": "Khi thôi bào chữa, người ta trở nên thấy được nguyên nhân của thất bại."
           },
           {
@@ -395,7 +395,7 @@
             "join": "Vない + なければならない",
             "vi": "phải… (bắt buộc)",
             "diff": "Nghĩa vụ BẮT BUỘC: không làm thì không được, thường do quy định, hoàn cảnh hoặc trách nhiệm ép buộc. Mạnh nhất trong 3 mẫu.",
-            "example_ja": "{失敗|しっぱい}の{原因|げんいん}と{向|む}き{合|きあ}わなければならない。",
+            "example_ja": "{失敗|しっぱい}の{原因|げんいん}と{向|む}き{合|あ}わなければならない。",
             "example_vi": "Phải đối mặt với nguyên nhân của thất bại."
           },
           {
@@ -403,7 +403,7 @@
             "join": "Vた + ほうがいい",
             "vi": "nên… thì tốt hơn",
             "diff": "Lời khuyên NHẸ NHÀNG, mang tính gợi ý: làm như vậy thì tốt hơn, nhưng không làm cũng không sai. Dùng nhiều trong văn nói khi khuyên người khác.",
-            "example_ja": "{言|い}い{訳|いわけ}をするより、{行動|こうどう}したほうがいい。",
+            "example_ja": "{言|い}い{訳|わけ}をするより、{行動|こうどう}したほうがいい。",
             "example_vi": "Thay vì bào chữa, hành động thì tốt hơn."
           }
         ]

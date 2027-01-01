@@ -9,7 +9,7 @@
       "lines": [
         {
           "speaker": "拓海",
-          "ja": "ねえ、{今年|ことし}さ、{大晦日|おおみそか}、{年越|と}しそば、{自分|じぶん}で{作|つく}ってみない？いつもコンビニのやつじゃん。",
+          "ja": "ねえ、{今年|ことし}さ、{大晦日|おおみそか}、{年越|としこ}しそば、{自分|じぶん}で{作|つく}ってみない？いつもコンビニのやつじゃん。",
           "vi": "Này, năm nay ấy, đêm giao thừa, thử tự nấu mì soba giao thừa không? Năm nào cũng ăn loại ở cửa hàng tiện lợi mà."
         },
         {
@@ -49,7 +49,7 @@
         },
         {
           "speaker": "拓海",
-          "ja": "じゃあ{海老天|えびてん}、{奮発|ふんぱつ}しちゃおっか。{売|う}り{場|りば}、もう{品薄|しなうす}かも。{急|いそ}がなきゃ。",
+          "ja": "じゃあ{海老天|えびてん}、{奮発|ふんぱつ}しちゃおっか。{売|う}り{場|ば}、もう{品薄|しなうす}かも。{急|いそ}がなきゃ。",
           "vi": "Vậy tôm chiên giòn ấy, mua loại ngon một chút nhé. Quầy hàng chắc sắp hết rồi. Phải nhanh lên."
         },
         {
@@ -65,7 +65,7 @@
       "lines": [
         {
           "speaker": "拓海",
-          "ja": "もう10{時|じ}{過|す}ぎてるよ。そば、そろそろ{茹|ゆ}でちゃおっか。{年|ねん}{明|あ}ける{前|まえ}に{食|た}べなきゃ。",
+          "ja": "もう10{時|じ}{過|す}ぎてるよ。そば、そろそろ{茹|ゆ}でちゃおっか。{年|とし}{明|あ}ける{前|まえ}に{食|た}べなきゃ。",
           "vi": "Đã hơn 10 giờ rồi đấy. Mì soba ấy, sắp luộc luôn nhé. Phải ăn trước khi sang năm mới."
         },
         {
@@ -90,7 +90,7 @@
         },
         {
           "speaker": "莉子",
-          "ja": "はい、できたよ。なんか{見|み}た{目|め}、{店|みせ}のみたいじゃん。{紅白|こうはく}、ちょうど{盛|も}り{上|りあ}がってるとこだね。",
+          "ja": "はい、できたよ。なんか{見|み}た{目|め}、{店|みせ}のみたいじゃん。{紅白|こうはく}、ちょうど{盛|も}り{上|あ}がってるとこだね。",
           "vi": "Đây, xong rồi đấy. Trông ấy, giống mì ở quán ghê. Chương trình Kohaku đang đến đoạn sôi nổi nhỉ."
         },
         {
@@ -195,10 +195,10 @@
   ],
   "common_phrases": [
     {
-      "expr": "{年越|と}しそば",
+      "expr": "{年越|としこ}しそば",
       "reading": "としこしそば",
       "vi": "Mì soba đêm giao thừa — tô mì soba ăn vào đêm 31/12 (大晦日) để tiễn năm cũ, đón năm mới; 年越しそばを作る là tự nấu mì soba giao thừa, 年越しそばを食べる là ăn mì soba giao thừa, 年越しそばを買う là mua mì soba giao thừa; ở Nhật, 年越しそば thường ăn vào buổi tối hoặc đêm 31/12, trước khi sang năm mới, với nước dùng nóng, thêm 海老天, ねぎ, かまぼこ, có nhà ăn mì lạnh ざるそば, siêu thị và cửa hàng tiện lợi bán sẵn cả loại đóng hộp lẫn nguyên liệu tươi, cuối tháng 12 quầy mì soba luôn đông người; 年越しそば、自分で作ってみない？ là thử tự nấu mì soba giao thừa không.",
-      "example_ja": "ねえ、{今年|ことし}さ、{大晦日|おおみそか}、{年越|と}しそば、{自分|じぶん}で{作|つく}ってみない？いつもコンビニのやつじゃん。え、{作|つく}るの？なんか{難|むずか}しそうだけど…まあ、やってみっか。",
+      "example_ja": "ねえ、{今年|ことし}さ、{大晦日|おおみそか}、{年越|としこ}しそば、{自分|じぶん}で{作|つく}ってみない？いつもコンビニのやつじゃん。え、{作|つく}るの？なんか{難|むずか}しそうだけど…まあ、やってみっか。",
       "example_vi": "Này, năm nay ấy, đêm giao thừa, thử tự nấu mì soba giao thừa không? Năm nào cũng ăn loại ở cửa hàng tiện lợi mà. Hả, tự nấu á? Nghe có vẻ khó đấy nhưng… thôi, thử làm xem sao."
     },
     {
@@ -219,7 +219,7 @@
       "expr": "{海老天|えびてん}",
       "reading": "えびてん",
       "vi": "Tôm tẩm bột chiên giòn (tempura tôm) — món ăn kèm quen thuộc trên tô 年越しそば, con tôm cong lưng tượng trưng cho trường thọ, sống đến khi lưng còng; 海老天を乗せる là xếp tôm chiên giòn lên trên mì, 海老天を別添えにする là để tôm riêng một đĩa; ở Nhật, 海老天 bán sẵn ở siêu thị dịp cuối năm rất đắt hàng, thường phải mua sớm kẻo hết, khi ăn có người cho thẳng vào nước dùng cho ngấm, có người để riêng (別添え) để giữ độ giòn サクサク rồi chấm ăn dần, cả hai cách đều được, tùy sở thích; 海老天、奮発しちゃおっか là tôm chiên giòn, mua loại ngon một chút nhé.",
-      "example_ja": "そうそう。{海老天|えびてん}もさ、{腰|こし}が{曲|ま}がるまで{長生|ながい}き、みたいな{意味|いみ}があるんだって。じゃあ{海老天|えびてん}、{奮発|ふんぱつ}しちゃおっか。{売|う}り{場|りば}、もう{品薄|しなうす}かも。",
+      "example_ja": "そうそう。{海老天|えびてん}もさ、{腰|こし}が{曲|ま}がるまで{長生|ながい}き、みたいな{意味|いみ}があるんだって。じゃあ{海老天|えびてん}、{奮発|ふんぱつ}しちゃおっか。{売|う}り{場|ば}、もう{品薄|しなうす}かも。",
       "example_vi": "Đúng đúng. Tôm chiên giòn cũng ấy, nghe nói có ý nghĩa sống lâu đến khi lưng còng đấy. Vậy tôm chiên giòn ấy, mua loại ngon một chút nhé. Quầy hàng chắc sắp hết rồi."
     },
     {
@@ -257,7 +257,7 @@
   "lines": [
     {
       "speaker": "拓海",
-      "ja": "ねえ、{今年|ことし}さ、{大晦日|おおみそか}、{年越|と}しそば、{自分|じぶん}で{作|つく}ってみない？いつもコンビニのやつじゃん。",
+      "ja": "ねえ、{今年|ことし}さ、{大晦日|おおみそか}、{年越|としこ}しそば、{自分|じぶん}で{作|つく}ってみない？いつもコンビニのやつじゃん。",
       "vi": "Này, năm nay ấy, đêm giao thừa, thử tự nấu mì soba giao thừa không? Năm nào cũng ăn loại ở cửa hàng tiện lợi mà."
     },
     {
@@ -297,7 +297,7 @@
     },
     {
       "speaker": "拓海",
-      "ja": "じゃあ{海老天|えびてん}、{奮発|ふんぱつ}しちゃおっか。{売|う}り{場|りば}、もう{品薄|しなうす}かも。{急|いそ}がなきゃ。",
+      "ja": "じゃあ{海老天|えびてん}、{奮発|ふんぱつ}しちゃおっか。{売|う}り{場|ば}、もう{品薄|しなうす}かも。{急|いそ}がなきゃ。",
       "vi": "Vậy tôm chiên giòn ấy, mua loại ngon một chút nhé. Quầy hàng chắc sắp hết rồi. Phải nhanh lên."
     },
     {
@@ -307,7 +307,7 @@
     },
     {
       "speaker": "拓海",
-      "ja": "もう10{時|じ}{過|す}ぎてるよ。そば、そろそろ{茹|ゆ}でちゃおっか。{年|ねん}{明|あ}ける{前|まえ}に{食|た}べなきゃ。",
+      "ja": "もう10{時|じ}{過|す}ぎてるよ。そば、そろそろ{茹|ゆ}でちゃおっか。{年|とし}{明|あ}ける{前|まえ}に{食|た}べなきゃ。",
       "vi": "Đã hơn 10 giờ rồi đấy. Mì soba ấy, sắp luộc luôn nhé. Phải ăn trước khi sang năm mới."
     },
     {
@@ -332,7 +332,7 @@
     },
     {
       "speaker": "莉子",
-      "ja": "はい、できたよ。なんか{見|み}た{目|め}、{店|みせ}のみたいじゃん。{紅白|こうはく}、ちょうど{盛|も}り{上|りあ}がってるとこだね。",
+      "ja": "はい、できたよ。なんか{見|み}た{目|め}、{店|みせ}のみたいじゃん。{紅白|こうはく}、ちょうど{盛|も}り{上|あ}がってるとこだね。",
       "vi": "Đây, xong rồi đấy. Trông ấy, giống mì ở quán ghê. Chương trình Kohaku đang đến đoạn sôi nổi nhỉ."
     },
     {

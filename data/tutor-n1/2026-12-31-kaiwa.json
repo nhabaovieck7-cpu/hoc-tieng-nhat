@@ -9,7 +9,7 @@
       "lines": [
         {
           "speaker": "拓海",
-          "ja": "ねえ、{年末|ねんまつ}の{買|か}い{出|いだ}しさ、{今年|ことし}{初|はじ}めて{商店|しょうてん}{街|がい}{行|い}くじゃん。リスト{作|つく}っとこうよ。{忘|わす}れたら{大変|たいへん}だし。",
+          "ja": "ねえ、{年末|ねんまつ}の{買|か}い{出|だ}しさ、{今年|ことし}{初|はじ}めて{商店|しょうてん}{街|がい}{行|い}くじゃん。リスト{作|つく}っとこうよ。{忘|わす}れたら{大変|たいへん}だし。",
           "vi": "Này, mua sắm cuối năm ấy, năm nay lần đầu đi khu phố mua sắm mà. Lập danh sách sẵn đi. Quên thì mệt lắm đấy."
         },
         {
@@ -19,7 +19,7 @@
         },
         {
           "speaker": "拓海",
-          "ja": "{年越|と}しそば{用|よう}のそばと、みかんもね。あ、{数|かず}の{子|のこ}、{高|たか}いけど{少|すこ}しだけ{買|か}おっか。",
+          "ja": "{年越|としこ}しそば{用|よう}のそばと、みかんもね。あ、{数|かず}の{子|こ}、{高|たか}いけど{少|すこ}しだけ{買|か}おっか。",
           "vi": "Mì soba cho món mì giao thừa và quýt nữa nhé. À, trứng cá trích kazunoko đắt nhưng mua một ít nhé."
         },
         {
@@ -34,7 +34,7 @@
         },
         {
           "speaker": "莉子",
-          "ja": "ほんとだ。{伊達|だて}{巻|ま}きも{一緒|いっしょ}に{買|か}っちゃおう。{栗|りつ}きんとんは、あっちの{和|わ}{菓子|かし}{屋|や}さんが{有名|ゆうめい}なんだって。",
+          "ja": "ほんとだ。{伊達|だて}{巻|ま}きも{一緒|いっしょ}に{買|か}っちゃおう。{栗|りつ}きんとんは、あっちの{和菓子|わがし}{屋|や}さんが{有名|ゆうめい}なんだって。",
           "vi": "Đúng thật. Mua luôn trứng cuộn datemaki nữa nhé. Khoai hạt dẻ kurikinton ấy, nghe nói tiệm bánh kẹo Nhật đằng kia nổi tiếng đấy."
         },
         {
@@ -44,7 +44,7 @@
         },
         {
           "speaker": "莉子",
-          "ja": "わかった。あ、{数|かず}の{子|のこ}、{最後|さいご}の1パックだった。{買|か}っちゃったよ。ラッキーじゃん。",
+          "ja": "わかった。あ、{数|かず}の{子|こ}、{最後|さいご}の1パックだった。{買|か}っちゃったよ。ラッキーじゃん。",
           "vi": "Hiểu rồi. À, trứng cá trích kazunoko là gói cuối cùng đấy. Mua luôn rồi đấy. May mắn nhỉ."
         },
         {
@@ -80,7 +80,7 @@
         },
         {
           "speaker": "莉子",
-          "ja": "そうそう。あ、おうちの{人|ひと}に{写真|しゃしん}{送|おく}っとこ。{買|か}い{出|いだ}し{終|お}わったよって。",
+          "ja": "そうそう。あ、おうちの{人|ひと}に{写真|しゃしん}{送|おく}っとこ。{買|か}い{出|だ}し{終|お}わったよって。",
           "vi": "Đúng đúng. À, gửi sẵn ảnh cho người nhà vậy. Rằng mua sắm cuối năm xong rồi đấy."
         },
         {
@@ -90,7 +90,7 @@
         },
         {
           "speaker": "莉子",
-          "ja": "{夜|よる}は{紅白|こうはく}{歌|か}{合戦|がっせん}{見|み}ながら、{年越|と}しそば{食|た}べよっか。23{時|じ}ごろ{作|つく}る{感|かん}じで。",
+          "ja": "{夜|よる}は{紅白|こうはく}{歌|か}{合戦|がっせん}{見|み}ながら、{年越|としこ}しそば{食|た}べよっか。23{時|じ}ごろ{作|つく}る{感|かん}じで。",
           "vi": "Buổi tối vừa xem chương trình ca nhạc Kouhaku vừa ăn mì giao thừa nhé. Kiểu khoảng 23 giờ nấu ấy."
         },
         {
@@ -110,7 +110,7 @@
         },
         {
           "speaker": "莉子",
-          "ja": "いいね。{良|よ}いお{年|とし}を。{来年|らいねん}も{一緒|いっしょ}に{買|か}い{出|いだ}し{行|い}こうね。",
+          "ja": "いいね。{良|よ}いお{年|とし}を。{来年|らいねん}も{一緒|いっしょ}に{買|か}い{出|だ}し{行|い}こうね。",
           "vi": "Hay đấy. Chúc năm mới tốt lành. Năm sau cũng cùng đi mua sắm cuối năm nhé."
         }
       ]
@@ -195,10 +195,10 @@
   ],
   "common_phrases": [
     {
-      "expr": "{買|か}い{出|いだ}し",
+      "expr": "{買|か}い{出|だ}し",
       "reading": "かいだし",
       "vi": "Mua sắm (đồ ăn, đồ dùng) với số lượng lớn — đi chợ, siêu thị mua nhiều thứ một lúc cho một dịp đặc biệt; 年末の買い出し là mua sắm cuối năm, 買い出しに行く là đi mua sắm, リストを作る là lập danh sách; ở Nhật, ngày 30–31/12 các khu phố mua sắm 商店街 và siêu thị đông nghẹt người đi 買い出し mua đồ Tết おせち, かまぼこ, 伊達巻き, 栗きんとん, 数の子, mì 年越しそば và みかん, vì mùng 1–3 nhiều cửa hàng nghỉ, người ta lập danh sách từ nhà, đi buổi sáng cho đỡ đông, chia nhau xếp hàng ở các quầy nổi tiếng, mua xong về cất ngay vào tủ lạnh; 年末の買い出しさ、今年初めて商店街行くじゃん là mua sắm cuối năm ấy, năm nay lần đầu đi khu phố mua sắm mà, 買い出し終わったよって là rằng mua sắm cuối năm xong rồi đấy.",
-      "example_ja": "ねえ、{年末|ねんまつ}の{買|か}い{出|いだ}しさ、{今年|ことし}{初|はじ}めて{商店|しょうてん}{街|がい}{行|い}くじゃん。リスト{作|つく}っとこうよ。{忘|わす}れたら{大変|たいへん}だし。",
+      "example_ja": "ねえ、{年末|ねんまつ}の{買|か}い{出|だ}しさ、{今年|ことし}{初|はじ}めて{商店|しょうてん}{街|がい}{行|い}くじゃん。リスト{作|つく}っとこうよ。{忘|わす}れたら{大変|たいへん}だし。",
       "example_vi": "Này, mua sắm cuối năm ấy, năm nay lần đầu đi khu phố mua sắm mà. Lập danh sách sẵn đi. Quên thì mệt lắm đấy."
     },
     {
@@ -219,7 +219,7 @@
       "expr": "{伊達|だて}{巻|ま}き",
       "reading": "だてまき",
       "vi": "Trứng cuộn ngọt kiểu Nhật — trứng đánh với cá xay và đường, nướng rồi cuộn thành cuộn tròn có vân xoắn, cắt khoanh dày ăn; 伊達巻きを買う là mua trứng cuộn datemaki, 伊達巻きは外せない là trứng cuộn datemaki không thể thiếu; ở Nhật, 伊達巻き là món ngọt trong おせち ngày Tết, hình cuộn tròn giống cuộn giấy, tượng trưng cho học hành giỏi giang và văn hóa, vị ngọt đậm, trẻ con rất thích, ngày 31/12 伊達巻き bán khắp các quầy trong 商店街 và siêu thị, thường mua cùng かまぼこ thành một cặp đỏ trắng vàng cho hộp 重箱 thêm đẹp, mua về cất tủ lạnh, sáng mùng 1 cắt khoanh xếp vào hộp; かまぼこと伊達巻きは外せないよね là chả cá kamaboko và trứng cuộn datemaki thì không thể thiếu đúng không, 伊達巻きも一緒に買っちゃおう là mua luôn trứng cuộn datemaki nữa nhé.",
-      "example_ja": "ほんとだ。{伊達|だて}{巻|ま}きも{一緒|いっしょ}に{買|か}っちゃおう。{栗|りつ}きんとんは、あっちの{和|わ}{菓子|かし}{屋|や}さんが{有名|ゆうめい}なんだって。",
+      "example_ja": "ほんとだ。{伊達|だて}{巻|ま}きも{一緒|いっしょ}に{買|か}っちゃおう。{栗|りつ}きんとんは、あっちの{和菓子|わがし}{屋|や}さんが{有名|ゆうめい}なんだって。",
       "example_vi": "Đúng thật. Mua luôn trứng cuộn datemaki nữa nhé. Khoai hạt dẻ kurikinton ấy, nghe nói tiệm bánh kẹo Nhật đằng kia nổi tiếng đấy."
     },
     {
@@ -233,7 +233,7 @@
       "expr": "{良|よ}いお{年|とし}を",
       "reading": "よいおとしを",
       "vi": "Chúc năm mới tốt lành — lời chào cuối năm nói trước giao thừa, chúc người nghe đón năm mới tốt đẹp; 良いお年をと添える là kèm lời chúc năm mới tốt lành, 良いお年をお迎えください là kính chúc đón năm mới tốt lành (trang trọng); ở Nhật, từ khoảng cuối tháng 12 đến hết ngày 31/12, gặp ai người ta cũng chào 良いお年を thay cho lời tạm biệt thông thường, nhắn tin cuối năm cho người nhà và bạn bè cũng kèm câu này, nhưng từ mùng 1 trở đi thì đổi sang あけましておめでとうございます (chúc mừng năm mới), nói 良いお年を vào mùng 1 là sai thời điểm, cuối năm còn có câu 来年もよろしくお願いします (năm sau cũng mong được giúp đỡ) nói kèm khi chia tay đồng nghiệp và bạn bè; 良いお年をって添えとくね là mình kèm sẵn lời chúc năm mới tốt lành nhé, 良いお年を。来年も一緒に買い出し行こうね là chúc năm mới tốt lành. Năm sau cũng cùng đi mua sắm cuối năm nhé.",
-      "example_ja": "いいね。{良|よ}いお{年|とし}をって{添|そ}えとくね。{返事|へんじ}、すぐ{来|く}るかも。{良|よ}いお{年|とし}を。{来年|らいねん}も{一緒|いっしょ}に{買|か}い{出|いだ}し{行|い}こうね。",
+      "example_ja": "いいね。{良|よ}いお{年|とし}をって{添|そ}えとくね。{返事|へんじ}、すぐ{来|く}るかも。{良|よ}いお{年|とし}を。{来年|らいねん}も{一緒|いっしょ}に{買|か}い{出|だ}し{行|い}こうね。",
       "example_vi": "Hay đấy. Mình kèm sẵn lời chúc năm mới tốt lành nhé. Hồi âm có thể đến ngay đấy. Chúc năm mới tốt lành. Năm sau cũng cùng đi mua sắm cuối năm nhé."
     }
   ],
@@ -257,7 +257,7 @@
   "lines": [
     {
       "speaker": "拓海",
-      "ja": "ねえ、{年末|ねんまつ}の{買|か}い{出|いだ}しさ、{今年|ことし}{初|はじ}めて{商店|しょうてん}{街|がい}{行|い}くじゃん。リスト{作|つく}っとこうよ。{忘|わす}れたら{大変|たいへん}だし。",
+      "ja": "ねえ、{年末|ねんまつ}の{買|か}い{出|だ}しさ、{今年|ことし}{初|はじ}めて{商店|しょうてん}{街|がい}{行|い}くじゃん。リスト{作|つく}っとこうよ。{忘|わす}れたら{大変|たいへん}だし。",
       "vi": "Này, mua sắm cuối năm ấy, năm nay lần đầu đi khu phố mua sắm mà. Lập danh sách sẵn đi. Quên thì mệt lắm đấy."
     },
     {
@@ -267,7 +267,7 @@
     },
     {
       "speaker": "拓海",
-      "ja": "{年越|と}しそば{用|よう}のそばと、みかんもね。あ、{数|かず}の{子|のこ}、{高|たか}いけど{少|すこ}しだけ{買|か}おっか。",
+      "ja": "{年越|としこ}しそば{用|よう}のそばと、みかんもね。あ、{数|かず}の{子|こ}、{高|たか}いけど{少|すこ}しだけ{買|か}おっか。",
       "vi": "Mì soba cho món mì giao thừa và quýt nữa nhé. À, trứng cá trích kazunoko đắt nhưng mua một ít nhé."
     },
     {
@@ -282,7 +282,7 @@
     },
     {
       "speaker": "莉子",
-      "ja": "ほんとだ。{伊達|だて}{巻|ま}きも{一緒|いっしょ}に{買|か}っちゃおう。{栗|りつ}きんとんは、あっちの{和|わ}{菓子|かし}{屋|や}さんが{有名|ゆうめい}なんだって。",
+      "ja": "ほんとだ。{伊達|だて}{巻|ま}きも{一緒|いっしょ}に{買|か}っちゃおう。{栗|りつ}きんとんは、あっちの{和菓子|わがし}{屋|や}さんが{有名|ゆうめい}なんだって。",
       "vi": "Đúng thật. Mua luôn trứng cuộn datemaki nữa nhé. Khoai hạt dẻ kurikinton ấy, nghe nói tiệm bánh kẹo Nhật đằng kia nổi tiếng đấy."
     },
     {
@@ -292,7 +292,7 @@
     },
     {
       "speaker": "莉子",
-      "ja": "わかった。あ、{数|かず}の{子|のこ}、{最後|さいご}の1パックだった。{買|か}っちゃったよ。ラッキーじゃん。",
+      "ja": "わかった。あ、{数|かず}の{子|こ}、{最後|さいご}の1パックだった。{買|か}っちゃったよ。ラッキーじゃん。",
       "vi": "Hiểu rồi. À, trứng cá trích kazunoko là gói cuối cùng đấy. Mua luôn rồi đấy. May mắn nhỉ."
     },
     {
@@ -322,7 +322,7 @@
     },
     {
       "speaker": "莉子",
-      "ja": "そうそう。あ、おうちの{人|ひと}に{写真|しゃしん}{送|おく}っとこ。{買|か}い{出|いだ}し{終|お}わったよって。",
+      "ja": "そうそう。あ、おうちの{人|ひと}に{写真|しゃしん}{送|おく}っとこ。{買|か}い{出|だ}し{終|お}わったよって。",
       "vi": "Đúng đúng. À, gửi sẵn ảnh cho người nhà vậy. Rằng mua sắm cuối năm xong rồi đấy."
     },
     {
@@ -332,7 +332,7 @@
     },
     {
       "speaker": "莉子",
-      "ja": "{夜|よる}は{紅白|こうはく}{歌|か}{合戦|がっせん}{見|み}ながら、{年越|と}しそば{食|た}べよっか。23{時|じ}ごろ{作|つく}る{感|かん}じで。",
+      "ja": "{夜|よる}は{紅白|こうはく}{歌|か}{合戦|がっせん}{見|み}ながら、{年越|としこ}しそば{食|た}べよっか。23{時|じ}ごろ{作|つく}る{感|かん}じで。",
       "vi": "Buổi tối vừa xem chương trình ca nhạc Kouhaku vừa ăn mì giao thừa nhé. Kiểu khoảng 23 giờ nấu ấy."
     },
     {
@@ -352,7 +352,7 @@
     },
     {
       "speaker": "莉子",
-      "ja": "いいね。{良|よ}いお{年|とし}を。{来年|らいねん}も{一緒|いっしょ}に{買|か}い{出|いだ}し{行|い}こうね。",
+      "ja": "いいね。{良|よ}いお{年|とし}を。{来年|らいねん}も{一緒|いっしょ}に{買|か}い{出|だ}し{行|い}こうね。",
       "vi": "Hay đấy. Chúc năm mới tốt lành. Năm sau cũng cùng đi mua sắm cuối năm nhé."
     }
   ],

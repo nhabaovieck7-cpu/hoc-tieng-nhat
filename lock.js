@@ -78,11 +78,23 @@ function prefetch(m,files){for(const f of files){if(pre[f]||liteOk(m,f))continue
 // nạp song song (window.__kwviReady — vd kaiwa-vi.js chỉ nạp cho bài kaiwa
 // trên lesson.html) thì chờ nạp xong để #main không chạy thiếu dữ liệu.
 async function runMain(){if(window.__kwviReady){try{await window.__kwviReady}catch(e){}}const m=document.getElementById('main');if(m){const s2=document.createElement('script');s2.textContent=m.textContent;document.body.appendChild(s2)}}
+// Sửa cách đọc (02/01/2027): bài trong enc/ giữ nguyên; furigana sai được thay lúc hiển thị theo sua-doc.json
+// {id bài:[[chữ đứng trước, furigana sai, chữ đứng sau, furigana đúng],…]}. Bài sửa lại từ gốc thì mục cũ tự không khớp nữa.
+const SUA='sua-doc.json?v=d4ee8d9f';let suaP=null;const suaXong=new WeakSet();
+const suaTai=()=>suaP||(suaP=Promise.race([fetch(SUA).then(r=>r.ok?r.json():{}),new Promise(ok=>setTimeout(()=>ok({}),6000))]).catch(()=>({})));
+function suaChu(s,xs){if(s.indexOf('{')<0)return s;const E=[];
+ for(const [b,o,a,n] of xs){const k=b+o+a;for(let p=s.indexOf(k);p>=0;p=s.indexOf(k,p+1)){const e=p+k.length;
+  if((b.length>9||!p||'>\n。→\u3000'.includes(s[p-1]))&&(a.length>7||e==s.length||'<\n。→\u3000'.includes(s[e])))E.push([p+b.length,o.length,n])}}
+ if(!E.length)return s;E.sort((x,y)=>x[0]-y[0]);let r='',q=0;for(const [p,l,n] of E){if(p<q)continue;r+=s.slice(q,p)+n;q=p+l}return r+s.slice(q)}
+function suaBai(v,xs){if(typeof v=='string')return suaChu(v,xs);if(v&&typeof v=='object')for(const k of Object.keys(v)){const n=suaBai(v[k],xs);if(n!==v[k])v[k]=n}return v}
+async function suaDoc(list){try{const M=await suaTai();for(const l of list){if(!l||typeof l!='object'||suaXong.has(l))continue;suaXong.add(l);if(M[l.id])suaBai(l,M[l.id])}}catch(e){}}
 async function load(name){const m=await getMeta();
  if(liteOk(m,name)){window.LESSONS=window.LESSONS_META.list;return}
  let ab;if(pre[name]){ab=await pre[name];delete pre[name]}else{const r=await fetch(binUrl(m,name));if(!r.ok)throw new Error('HTTP '+r.status+' khi tải gói '+name);ab=await r.arrayBuffer()}
+ const coBai=/^(lessons|course_)/.test(name);if(coBai)suaTai();
  const z=await dec(key,new Uint8Array(ab));const t=await new Response(new Blob([z]).stream().pipeThrough(new DecompressionStream('gzip'))).text();
- const s=document.createElement('script');s.textContent=t;document.head.appendChild(s)}
+ const s=document.createElement('script');s.textContent=t;document.head.appendChild(s);
+ if(coBai&&typeof LESSONS!='undefined')await suaDoc(LESSONS)}
 function lockAgain(){clearStoredKey();location.reload()}
 function screen(){
   return new Promise(()=>{ // không resolve — chờ người dùng thử lại/đăng nhập
@@ -173,7 +185,7 @@ async function free(path){
     let r;try{r=await fetch(ep+path)}catch(x){throw new Error('Mất kết nối mạng — không tải được bài học thử. Bấm Thử lại.')}
     if(r.status===429&&i<2){const w=Math.min(30,+(r.headers.get('Retry-After')||5));await new Promise(ok=>setTimeout(ok,w*1000));continue}
     const j=await r.json().catch(()=>({}));
-    if(r.ok&&j.ok)return j;
+    if(r.ok&&j.ok){if(j.lesson)await suaDoc([j.lesson]);return j}
     if(r.status===403)throw Object.assign(new Error('locked'),{locked:true,id:j.id});
     if(r.status===404)throw new Error('Không có bài học này. <a href="hoc-thu.html">Xem danh sách bài học thử</a>.');
     if(r.status===429)throw new Error('Đang có quá nhiều lượt mở bài. Chờ một chút rồi bấm Thử lại.');
