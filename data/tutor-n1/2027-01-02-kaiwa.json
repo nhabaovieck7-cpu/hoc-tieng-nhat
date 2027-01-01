@@ -1,0 +1,543 @@
+{
+  "lesson": 73,
+  "topic": "Ngày đầu năm mới ở day service — chào năm mới, hỏi thăm年末年始, 書き初め, お雑煮風おやつ an toàn nuốt, gọi video chúc Tết người nhà, ghi chép và bàn giao",
+  "summary": "Bối cảnh: ngày 2 tháng 1, buổi sinh hoạt đầu tiên của năm mới ở day service. Sau mấy ngày nghỉ年末年始, các cụ đến nơi trong không khí còn hơi uể oải vì lịch sinh hoạt ngày Tết khác ngày thường. 森さん vừa bước vào, 拓海 chào năm mới trang trọng nhưng ấm áp, hỏi cụ mấy ngày nghỉ ăn ngủ ra sao, có mệt không, rồi mới mời cụ vào chương trình新年会: 書き初め và お雑煮風おやつ. Khi書き初め, nhân viên không ép cụ viết chữ đẹp như thi thư pháp, mà để cụ tự chọn chữ mình muốn viết — 森さん chọn chữ「笑」— kê giấy, hỗ trợ cách cầm bút khi tay cụ hơi run, chỉnh tư thế ngồi và để cụ viết theo nhịp của mình. Đến giờおやつ, điểm an toàn quan trọng nhất của bài xuất hiện: bánh mochi thường là nguy cơ sặc, nghẹn rất cao với người cao tuổi, nên cơ sở dùng loạiもち風ゼリー mềm, cắt nhỏ theo đúng食事形態 của từng cụ, kiểm tra dị ứng và bệnh tiểu đường, cho cụ ngồi thẳng lưng, ăn từng miếng nhỏ, nhai chậm và theo dõi ho, sặc, giọng ướt. Sau đó, theo mong muốn của 森さん, 拓海 gọi video cho người nhà để cụ chúc Tết và khoe作品書き初め; trước khi gọi, nhân viên xin phép cụ, chọn góc máy không lọt hình các cụ khác và nói rõ đây là cuộc gọi chúc Tết ngắn. Cuối buổi, 拓海 hỏi cụ có đồng ý trưng bày作品 ở phòng sinh hoạt không, ghi chép khách quan diễn biến — cụ viết chữ gì, ănおやつ thế nào, có ho sặc không, gọi video lúc mấy giờ — rồi báo cáo 山田主任 và申し送り cho ca sau. Thanh điệu chuyển rõ theo đối tượng: kính ngữ mềm, câu ngắn với 森さん; suồng sã, rút gọn với đồng nghiệp 莉子 khi chuẩn bị筆・半紙 và kiểm traおやつ; lịch sự, đầy đủ với 山田主任; cẩn trọng, khiêm nhường với ご家族 trong cuộc gọi video. Điểm khó của bài: giữ không khí lễ hội đầu năm vui vẻ mà không quên an toàn nuốt, không biến書き初め thành bài kiểm tra chữ đẹp làm cụ mất tự tin, và tôn trọng quyền riêng tư khi gọi video, chụp hình, trưng bày作品 của cụ.",
+  "scenes": [
+    {
+      "title": "Hội thoại 1（sáng đầu năm: chào năm mới, hỏi thăm年末年始, mời cụ書き初め）",
+      "stage": "（Sáng ngày 2 tháng 1 ở day service, buổi sinh hoạt đầu tiên của năm mới. 森さん vừa đến nơi sau mấy ngày nghỉ Tết. 拓海 chào năm mới, hỏi cụ ăn ngủ mấy ngày nghỉ thế nào, rồi giới thiệu chương trình新年会 gồm書き初め vàお雑煮風おやつ. 莉子 chuẩn bị bút lông và giấy bán chỉ.）",
+      "lines": [
+        {
+          "speaker": "拓海",
+          "ja": "{森|もり}さん、あけましておめでとうございます。{今年|ことし}も、よろしくお{願|ねが}いいたします。",
+          "vi": "Bác Mori, cháu chúc bác năm mới ạ. Năm nay cũng mong bác giúp đỡ cháu ạ."
+        },
+        {
+          "speaker": "森さん",
+          "ja": "あけまして、おめでとう。……{今年|ことし}も、{元気|げんき}に{通|かよ}うよ。",
+          "vi": "Chúc mừng năm mới cháu. ……Năm nay bác cũng sẽ đến đây khỏe mạnh."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "ありがとうございます。{年末|ねんまつ}{年始|ねんし}は、ゆっくりできましたか。お{食事|しょくじ}や{睡眠|すいみん}は、いつもどおりでしたか。",
+          "vi": "Cháu cảm ơn bác ạ. Mấy ngày cuối năm đầu năm bác nghỉ ngơi thong thả được không ạ? Ăn uống và giấc ngủ có như mọi khi không ạ?"
+        },
+        {
+          "speaker": "森さん",
+          "ja": "うん。おせちを{少|すこ}し{食|た}べて、テレビばっかり{見|み}てたよ。ちょっと、{体|からだ}がなまっちゃったかな。",
+          "vi": "Ừ. Bác ăn một ít osechi rồi toàn xem tivi thôi. Người hơi ì ra một chút thì phải."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "{拓海|たくみ}くん、{筆|ふで}と{半紙|ばんし}、{準備|じゅんび}できたよ。{墨|すみ}は、こぼれないように{少|すく}なめにしといた。",
+          "vi": "Takumi này, bút lông và giấy bán chỉ tớ chuẩn bị xong rồi. Mực tớ để ít thôi cho khỏi đổ."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "ありがとう。{森|もり}さん、{今日|きょう}は{新年|しんねん}{会|かい}で、{書|か}き{初|きぞ}めをします。{今年|ことし}、{書|か}きたい{字|じ}はありますか。",
+          "vi": "Cảm ơn cậu. Bác Mori, hôm nay trong buổi họp mặt đầu năm mình sẽ viết thư pháp đầu năm ạ. Năm nay bác có chữ nào muốn viết không ạ?"
+        },
+        {
+          "speaker": "森さん",
+          "ja": "{書|か}き{初|きぞ}めかあ。{何十|なんじゅう}{年|ねん}ぶりかなあ。{字|じ}、{下手|へた}だよ。",
+          "vi": "Thư pháp đầu năm à. Mấy chục năm rồi nhỉ. Chữ bác xấu lắm đấy."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "{上手|うわて}{下手|へた}は、{関係|かんけい}ありませんよ。{好|す}きな{字|じ}を、ゆっくり{書|か}いてくださいね。",
+          "vi": "Đẹp hay xấu không quan trọng đâu bác ạ. Bác cứ viết chữ mình thích, thong thả thôi ạ."
+        },
+        {
+          "speaker": "森さん",
+          "ja": "じゃあ……「{笑|わら}」にしようかな。{今年|ことし}も、{笑|わら}って{過|す}ごしたいからね。",
+          "vi": "Vậy thì…… bác chọn chữ “Tiếu” (cười) nhé. Vì năm nay bác cũng muốn sống vui cười mà."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "いい{字|じ}ですね。{椅子|いす}の{高|たか}さは、{大丈夫|だいじょうぶ}ですか。{足|あし}が{床|ゆか}につくように、{座|すわ}り{直|りなお}しましょうか。",
+          "vi": "Chữ hay quá bác ạ. Chiều cao ghế có ổn không ạ? Mình ngồi lại cho chân chạm sàn nhé bác?"
+        },
+        {
+          "speaker": "莉子",
+          "ja": "{森|もり}さん、{筆|ふで}、{太|ふと}いのと{細|ほそ}いのがあるけど、どっちが{持|も}ちやすい？",
+          "vi": "Bác Mori, bút có loại to và loại nhỏ, loại nào bác cầm dễ hơn ạ?"
+        },
+        {
+          "speaker": "森さん",
+          "ja": "{太|ふと}いほうが、いいかな。{手|て}が、{少|すこ}し{震|ふる}えるからね。",
+          "vi": "Loại to thì tốt hơn thì phải. Vì tay bác hơi run mà."
+        }
+      ]
+    },
+    {
+      "title": "Hội thoại 2（書き初め và お雑煮風おやつ: an toàn nuốt, không dùng mochi thường）",
+      "stage": "（森さん viết chữ「笑」bằng bút lông to, 拓海 kê giấy và động viên. Sau đó đến giờおやつ: cơ sở không dùng bánh mochi thường vì nguy cơ sặc, nghẹn, mà dùngもち風ゼリー mềm cắt nhỏ theo食事形態 của từng cụ. 拓海 kiểm tra lại với 莉子, cho cụ ngồi thẳng lưng, ăn chậm và theo dõi ho, sặc.）",
+      "lines": [
+        {
+          "speaker": "拓海",
+          "ja": "{森|もり}さん、{紙|かみ}、{押|お}さえますね。ゆっくりで、{大丈夫|だいじょうぶ}ですよ。",
+          "vi": "Bác Mori, cháu giữ giấy nhé. Bác cứ thong thả, không sao đâu ạ."
+        },
+        {
+          "speaker": "森さん",
+          "ja": "……できた。ああ、{曲|ま}がっちゃった。でも、まあ、いいか。",
+          "vi": "……Xong rồi. Ôi, bị cong mất rồi. Nhưng mà thôi, cũng được nhỉ."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "{力強|ちからづよ}い{字|じ}ですね。{森|もり}さんらしい「{笑|わら}」ですよ。",
+          "vi": "Chữ mạnh mẽ quá bác ạ. Đúng là chữ “Tiếu” rất giống bác đấy ạ."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "おやつの{準備|じゅんび}、できたよ。{森|もり}さんのは、もち{風|ふう}ゼリーを{小|ちい}さく{切|き}ったやつね。{食事|しょくじ}{形態|けいたい}、{確認|かくにん}{済|ず}み。",
+          "vi": "Bữa phụ tớ chuẩn bị xong rồi. Của bác Mori là thạch kiểu mochi cắt nhỏ nhé. Dạng thức ăn tớ xác nhận xong rồi."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "ありがとう。アレルギーと、{糖分|とうぶん}{制限|せいげん}の{確認|かくにん}も、{終|お}わってる？",
+          "vi": "Cảm ơn cậu. Xác nhận dị ứng và hạn chế đường cũng xong rồi chứ?"
+        },
+        {
+          "speaker": "莉子",
+          "ja": "うん、{終|お}わってるよ。{普通|ふつう}のお{餅|もち}は、{使|つか}ってないから{安心|あんしん}して。",
+          "vi": "Ừ, xong rồi. Bánh mochi thường mình không dùng đâu, yên tâm đi."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "{森|もり}さん、お{雑煮|ぞうに}{風|ふう}のおやつです。お{餅|もち}ではなく、やわらかいゼリーですよ。{背中|せなか}をまっすぐにして、{少|すこ}しずつ{食|た}べてくださいね。",
+          "vi": "Bác Mori, đây là bữa phụ kiểu ozoni ạ. Không phải bánh mochi mà là thạch mềm ạ. Bác ngồi thẳng lưng và ăn từng chút một nhé ạ."
+        },
+        {
+          "speaker": "森さん",
+          "ja": "へえ、お{餅|もち}じゃないんだ。……うん、やわらかくて、{食|た}べやすいね。",
+          "vi": "Ồ, không phải bánh mochi à. ……Ừ, mềm và dễ ăn nhỉ."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "よかったです。{慌|あわ}てずに、よく{噛|か}んでくださいね。お{茶|ちゃ}も、{間|あいだ}に{飲|の}んでくださいね。",
+          "vi": "Tốt quá ạ. Bác đừng vội, nhai kỹ nhé ạ. Trà bác cũng uống xen vào nhé ạ."
+        },
+        {
+          "speaker": "森さん",
+          "ja": "うん。……{昔|むかし}は、お{餅|もち}、よく{食|た}べてたんだけどね。{今|いま}は、こっちのほうが{安心|あんしん}だね。",
+          "vi": "Ừ. ……Ngày xưa bác hay ăn bánh mochi lắm đấy. Bây giờ loại này yên tâm hơn nhỉ."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "{森|もり}さん、{咳|せき}とか、むせたりしてない？{声|こえ}も、いつもどおりだね。",
+          "vi": "Bác Mori, bác có ho hay sặc gì không ạ? Giọng bác cũng như mọi khi nhỉ."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "{大丈夫|だいじょうぶ}そうですね。{食|た}べ{終|お}わったら、{少|すこ}し{座|すわ}ったまま{休|やす}みましょうね。",
+          "vi": "Có vẻ ổn rồi bác ạ. Ăn xong mình ngồi nghỉ một chút nhé bác."
+        }
+      ]
+    },
+    {
+      "title": "Hội thoại 3（gọi video chúc Tết người nhà, trưng bày作品, ghi chép và bàn giao）",
+      "stage": "（森さん muốn chúc Tết người nhà và khoe作品書き初め. 拓海 xin phép cụ, chọn góc máy không lọt hình các cụ khác, gọi video ngắn gọn. Sau cuộc gọi, nhân viên hỏi cụ có đồng ý trưng bày作品 không, ghi chép khách quan và báo cáo 山田主任.）",
+      "lines": [
+        {
+          "speaker": "森さん",
+          "ja": "{拓海|たくみ}さん、{家族|かぞく}にも、この{字|じ}、{見|み}せたいなあ。",
+          "vi": "Takumi này, bác muốn cho người nhà xem chữ này nữa."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "では、ビデオ{通話|つうわ}で、{新年|しんねん}のご{挨拶|あいさつ}をしましょうか。ほかの{方|ほう}が{映|うつ}らない{場所|ばしょ}で、かけますね。",
+          "vi": "Vậy mình gọi video để chúc năm mới nhé bác? Cháu sẽ gọi ở chỗ không lọt hình các bác khác ạ."
+        },
+        {
+          "speaker": "ご家族",
+          "ja": "はい、{森|もり}です。あけましておめでとうございます。いつもお{世話|せわ}になっております。",
+          "vi": "Vâng, tôi là Mori đây ạ. Chúc mừng năm mới ạ. Cảm ơn anh luôn chăm sóc bác ạ."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "こちらこそ、お{世話|せわ}になっております。デイサービスの{拓海|たくみ}です。{森|もり}さんが、{新年|しんねん}のご{挨拶|あいさつ}と、{書|か}き{初|きぞ}めをお{見|み}せしたいとのことです。",
+          "vi": "Cháu mới là người được anh/chị giúp đỡ ạ. Cháu là Takumi ở day service ạ. Bác Mori muốn chúc năm mới và cho anh/chị xem thư pháp đầu năm của bác ạ."
+        },
+        {
+          "speaker": "森さん",
+          "ja": "あけまして、おめでとう。{今年|ことし}も、{元気|げんき}だよ。ほら、「{笑|わら}」って{書|か}いたんだよ。",
+          "vi": "Chúc mừng năm mới. Năm nay bác vẫn khỏe. Này, bác viết chữ “Tiếu” đấy."
+        },
+        {
+          "speaker": "ご家族",
+          "ja": "わあ、{力強|ちからづよ}い{字|じ}ですね。{今年|ことし}も、{笑顔|えがお}で{過|す}ごしてくださいね。おやつは、{食|た}べられましたか。",
+          "vi": "Ôi, chữ mạnh mẽ quá. Năm nay bác cũng sống với nụ cười nhé. Bữa phụ bác ăn được không ạ?"
+        },
+        {
+          "speaker": "拓海",
+          "ja": "お{雑煮|ぞうに}{風|ふう}のおやつは、やわらかいゼリーで、むせることなく{召|め}し{上|しあ}がれました。ご{安心|あんしん}ください。",
+          "vi": "Bữa phụ kiểu ozoni là thạch mềm, bác ăn được mà không sặc ạ. Anh/chị yên tâm ạ."
+        },
+        {
+          "speaker": "ご家族",
+          "ja": "ありがとうございます。お{餅|もち}は{心配|しんぱい}だったので、{助|たす}かります。{今年|ことし}も、よろしくお{願|ねが}いいたします。",
+          "vi": "Cảm ơn anh ạ. Bánh mochi tôi lo lắm nên thế này thì tốt quá ạ. Năm nay cũng mong anh giúp đỡ ạ."
+        },
+        {
+          "speaker": "拓海",
+          "ja": "こちらこそ、よろしくお{願|ねが}いいたします。{森|もり}さん、{作品|さくひん}、{皆|みな}さんのお{部屋|へや}に{飾|かざ}ってもいいですか。",
+          "vi": "Cháu cũng mong anh/chị giúp đỡ ạ. Bác Mori,作品 của bác, cháu trưng bày ở phòng sinh hoạt chung được không ạ?"
+        },
+        {
+          "speaker": "森さん",
+          "ja": "うん、{飾|かざ}って。みんなにも、{笑|わら}ってもらいたいからね。",
+          "vi": "Ừ, trưng bày đi. Vì bác muốn mọi người cũng cười mà."
+        },
+        {
+          "speaker": "莉子",
+          "ja": "{記録|きろく}、{書|か}いとくね。{書|か}き{初|きぞ}めは「{笑|わら}」、おやつは{完食|かんしょく}、むせなし、ビデオ{通話|つうわ}は{二|に}{時|じ}{十|じゅう}{分|ぷん}、でいい？",
+          "vi": "Hồ sơ tớ ghi luôn nhé. Thư pháp đầu năm chữ “Tiếu”, bữa phụ ăn hết, không sặc, gọi video hai giờ mười phút, vậy được không?"
+        },
+        {
+          "speaker": "山田主任",
+          "ja": "{拓海|たくみ}くん、ありがとうございます。{作品|さくひん}の{展示|てんじ}は、ご{本人|ほんにん}の{許可|きょか}があるものだけにしてくださいね。{記録|きろく}も、{確認|かくにん}しておきます。",
+          "vi": "Takumi này, cảm ơn cậu. Trưng bày作品 chỉ những cái có sự cho phép của chính cụ thôi nhé. Hồ sơ sếp cũng sẽ kiểm tra lại."
+        }
+      ]
+    }
+  ],
+  "textbook_vs_real": [
+    {
+      "textbook": "お餅を食べてください。",
+      "real": "お雑煮風のおやつです。お餅ではなく、やわらかいゼリーですよ。背中をまっすぐにして、少しずつ食べてくださいね。",
+      "why": "Sách giáo khoa mời cụ ăn bánh mochi như món Tết bình thường. Nhưng mochi dính, dai là nguyên nhân sặc, nghẹn, tắc đường thở hàng đầu ở người cao tuổi, nhất là cụ có rối loạn nuốt. Nói thật trong kaigo thì dùngもち風ゼリー mềm, cắt nhỏ theo食事形態, nói rõ với cụ đây không phải mochi thường, cho cụ ngồi thẳng lưng, ăn từng miếng nhỏ, uống trà xen kẽ và theo dõi ho, sặc, giọng ướt. Giữ được không khí Tết mà không đánh đổi an toàn nuốt."
+    },
+    {
+      "textbook": "字を書いてください。きれいに書いてください。",
+      "real": "好きな字を、ゆっくり書いてくださいね。上手下手は、関係ありませんよ。",
+      "why": "Sách giáo khoa ra lệnh viết và viết đẹp — cụ tay run, mấy chục năm không cầm bút lông sẽ thấy書き初め như bài kiểm tra, dễ từ chối hoặc mất tự tin. Nói thật thì để cụ tự chọn chữ có ý nghĩa với mình, hỗ trợ kê giấy, chọn bút to dễ cầm, chỉnh ghế cho chân chạm sàn, và khen điểm cụ thể của作品. Mục tiêu là cụ tham gia vui vẻ và tự hào, không phải chữ đẹp như triển lãm."
+    },
+    {
+      "textbook": "家族に電話します。",
+      "real": "ビデオ通話で、新年のご挨拶をしましょうか。ほかの方が映らない場所で、かけますね。",
+      "why": "Sách giáo khoa nói chung chung là gọi điện cho gia đình. Gọi video thật trong cơ sở phải xin phép cụ trước, chọn góc máy không lọt hình, không lọt tiếng riêng tư của các cụ khác, giới thiệu mình là ai, nói rõ mục đích chúc Tết và để cụ là nhân vật chính của cuộc gọi. Quyền riêng tư của cụ khác trong phòng chung cũng phải được bảo vệ như của cụ mình đang hỗ trợ."
+    },
+    {
+      "textbook": "作品を飾ります。",
+      "real": "森さん、作品、皆さんのお部屋に飾ってもいいですか。",
+      "why": "Sách giáo khoa tự ý trưng bày作品 của cụ. Nói thật thì hỏi ý cụ trước khi trưng bày, chụp hình hay gửi hình作品 cho người nhà, vì作品 mang tên và nét chữ của cụ là thông tin cá nhân. Cụ đồng ý thì mới treo; cụ không muốn thì cất vào hồ sơ hoặc gửi về nhà theo ý cụ. 主任 cũng nhắc chỉ trưng bày những作品 có sự cho phép của chính cụ."
+    },
+    {
+      "textbook": "今日は楽しかったです。",
+      "real": "書き初めは「笑」、おやつは完食、むせなし。ビデオ通話は二時十分、作品の展示はご本人の許可あり。",
+      "why": "Sách giáo khoa ghi chép cảm tưởng chung chung “hôm nay vui”. Ghi chép thật trong kaigo cần khách quan: cụ viết chữ gì, có cần hỗ trợ cầm bút không, ănおやつ dạng gì, ăn hết bao nhiêu, có ho sặc không, gọi video lúc mấy giờ với ai, có đồng ý trưng bày作品 không. Những dữ kiện ấy giúp người nhà yên tâm, ca sau theo dõi được khả năng nuốt và mức tham gia sinh hoạt của cụ qua từng buổi."
+    }
+  ],
+  "spoken_dict": [
+    {
+      "form": "〜ちゃった / 〜ちゃう",
+      "in_lesson": "体がなまっちゃったかな / 曲がっちゃった",
+      "original": "〜てしまった",
+      "vi": "Lỡ… mất rồi / …mất rồi — rút gọn của てしまった, thể hiện sự tiếc nhẹ, ngại ngùng hoặc tự trào.",
+      "use": "Cụ nói mấy ngày Tết toàn xem tivi nên người ì ra, chữ viết bị cong — đều là tự trào nhẹ nhàng. Nhân viên đáp lại bằng động viên cụ thể, không chê và không sửa作品 của cụ.",
+      "avoid": "Tránh dùng trong hồ sơ và báo cáo — khi đó ghi khách quan cụ tham gia書き初め, cần hỗ trợ kê giấy, ănおやつ không sặc."
+    },
+    {
+      "form": "〜とく / 〜ておく",
+      "in_lesson": "少なめにしといた / 書いとくね",
+      "original": "〜ておく",
+      "vi": "Làm sẵn, làm trước — rút gọn của ておく thành とく trong văn nói thân mật.",
+      "use": "Dùng giữa đồng nghiệp khi chuẩn bị mực ít để khỏi đổ, ghi hồ sơ trước khi quên (少なめにしといた、書いとくね) — nhanh, gọn và không bỏ sót bước chuẩn bị an toàn.",
+      "avoid": "Tránh dùng với 森さん, 主任 và người nhà — với họ phải dùng dạng đầy đủ 〜ておきます."
+    },
+    {
+      "form": "〜かな / 〜かなあ",
+      "in_lesson": "「笑」にしようかな / 何十年ぶりかなあ",
+      "original": "〜だろうか",
+      "vi": "…nhỉ / không biết… — tự hỏi, cân nhắc nhẹ nhàng, chưa quyết hẳn.",
+      "use": "Cụ cân nhắc chọn chữ để viết, nhớ lại mấy chục năm không書き初め. Nhân viên kiên nhẫn chờ cụ tự quyết, gợi ý nhẹ nếu cụ bí, không chọn thay cụ.",
+      "avoid": "Tránh thúc giục “早く決めてください” — chọn chữ là phần vui và quyền tự quyết của cụ trong書き初め."
+    },
+    {
+      "form": "〜んだけど / 〜んですけど",
+      "in_lesson": "昔は、お餅、よく食べてたんだけどね",
+      "original": "〜のですが / 〜のだけれど",
+      "vi": "…mà / ngày xưa thì… — nêu chuyện trái với hiện tại, kèm chút hoài niệm.",
+      "use": "Cụ nhớ ngày xưa hay ăn mochi, nay ăn thạch kiểu mochi cho an toàn. Nhân viên lắng nghe, ghi nhận kỷ niệm của cụ và giải thích ngắn gọn vì sao cơ sở dùng loại mềm, không làm cụ thấy mình bị cấm đoán vô lý.",
+      "avoid": "Tránh đáp lại cộc lốc “今はだめです” — giải thích lý do an toàn nuốt bằng câu ngắn, mềm, và nhấn mạnh cụ vẫn được thưởng thức hương vị Tết."
+    },
+    {
+      "form": "〜てくださいね / 〜てもいいですか",
+      "in_lesson": "ゆっくり書いてくださいね / 飾ってもいいですか",
+      "original": "〜てください / 〜てもよろしいですか",
+      "vi": "Bác… nhé / cháu… được không ạ — nhờ vả và xin phép bằng kính ngữ mềm, câu ngắn.",
+      "use": "Dùng khi mời cụ viết thư pháp, ănおやつ chậm rãi, xin phép trưng bày作品 và gọi video — những việc thuộc quyền tự quyết của cụ. Kính ngữ mềm kèm ね giúp cụ thấy mình được tôn trọng, không bị điều khiển trong ngày lễ.",
+      "avoid": "Tránh ra lệnh cộc lốc “書いて”, “飾ります” với cụ — nhân viên giữ kính ngữ lịch sự với cụ trong mọi tình huống, kể cả lúc lễ hội đông vui."
+    },
+    {
+      "form": "〜ばっかり",
+      "in_lesson": "テレビばっかり見てたよ",
+      "original": "〜ばかり",
+      "vi": "Toàn… thôi — rút gọn thân mật của ばかり, nhấn mạnh việc lặp đi lặp lại.",
+      "use": "Cụ kể mấy ngày Tết toàn xem tivi, người ì ra. Đây là dấu hiệu nhân viên hỏi tiếp ăn ngủ, vận động, thuốc men mấy ngày nghỉ và để ý cụ có uể oải, chán ăn sau Tết không.",
+      "avoid": "Tránh trêu chọc cụ lười vận động — hỏi thăm sức khỏe sau年末年始 bằng câu ngắn, quan tâm, rồi mời cụ tham gia sinh hoạt nhẹ nhàng theo sức."
+    },
+    {
+      "form": "〜らしい",
+      "in_lesson": "森さんらしい「笑」ですよ",
+      "original": "〜らしい (đúng chất, đúng phong cách của ai đó)",
+      "vi": "Đúng là… / rất giống phong cách của… — khen cụ thể, gắn作品 với con người của cụ.",
+      "use": "Dùng khi khen作品書き初め: không khen chung chung “上手ですね” mà nói chữ mạnh mẽ, đúng chất của cụ. Lời khen cụ thể giúp cụ tự hào và muốn khoe với người nhà, trưng bày cho mọi người xem.",
+      "avoid": "Tránh khen quá đà, không thật lòng — cụ nhận ra ngay lời khen xã giao; hãy khen đúng điều mình thấy trong作品 và thái độ của cụ."
+    }
+  ],
+  "common_phrases": [
+    {
+      "expr": "あけましておめでとうございます",
+      "reading": "あけましておめでとうございます",
+      "vi": "Cháu chúc bác năm mới ạ — lời chào năm mới trang trọng, dùng trong những ngày đầu năm.",
+      "example_ja": "{森|もり}さん、あけましておめでとうございます。{今年|ことし}も、よろしくお{願|ねが}いいたします。",
+      "example_vi": "Bác Mori, cháu chúc bác năm mới ạ. Năm nay cũng mong bác giúp đỡ cháu ạ."
+    },
+    {
+      "expr": "{好|す}きな{字|じ}をゆっくり{書|か}いてください",
+      "reading": "すきなじをゆっくりかいてください",
+      "vi": "Bác cứ viết chữ mình thích, thong thả thôi ạ — mời cụ書き初め mà không ép chữ đẹp.",
+      "example_ja": "{上手|うわて}{下手|へた}は、{関係|かんけい}ありませんよ。{好|す}きな{字|じ}を、ゆっくり{書|か}いてくださいね。",
+      "example_vi": "Đẹp hay xấu không quan trọng đâu bác ạ. Bác cứ viết chữ mình thích, thong thả thôi ạ."
+    },
+    {
+      "expr": "お{餅|もち}ではなく、やわらかいゼリーです",
+      "reading": "おもちではなく、やわらかいゼリーです",
+      "vi": "Không phải bánh mochi mà là thạch mềm ạ — giải thíchお雑煮風おやつ an toàn nuốt cho cụ và người nhà.",
+      "example_ja": "お{雑煮|ぞうに}{風|ふう}のおやつです。お{餅|もち}ではなく、やわらかいゼリーですよ。",
+      "example_vi": "Đây là bữa phụ kiểu ozoni ạ. Không phải bánh mochi mà là thạch mềm ạ."
+    },
+    {
+      "expr": "{背中|せなか}をまっすぐにして、{少|すこ}しずつ{食|た}べてください",
+      "reading": "せなかをまっすぐにして、すこしずつたべてください",
+      "vi": "Bác ngồi thẳng lưng và ăn từng chút một nhé ạ — tư thế và nhịp ăn an toàn khi ănおやつ.",
+      "example_ja": "{背中|せなか}をまっすぐにして、{少|すこ}しずつ{食|た}べてくださいね。お{茶|ちゃ}も、{間|あいだ}に{飲|の}んでくださいね。",
+      "example_vi": "Bác ngồi thẳng lưng và ăn từng chút một nhé ạ. Trà bác cũng uống xen vào nhé ạ."
+    },
+    {
+      "expr": "ほかの{方|ほう}が{映|うつ}らない{場所|ばしょ}でかけます",
+      "reading": "ほかのほうがうつらないばしょでかけます",
+      "vi": "Cháu sẽ gọi ở chỗ không lọt hình các bác khác ạ — bảo vệ quyền riêng tư khi gọi video trong cơ sở.",
+      "example_ja": "ビデオ{通話|つうわ}で、{新年|しんねん}のご{挨拶|あいさつ}をしましょうか。ほかの{方|ほう}が{映|うつ}らない{場所|ばしょ}で、かけますね。",
+      "example_vi": "Mình gọi video để chúc năm mới nhé bác? Cháu sẽ gọi ở chỗ không lọt hình các bác khác ạ."
+    },
+    {
+      "expr": "{作品|さくひん}を{飾|かざ}ってもいいですか",
+      "reading": "さくひんをかざってもいいですか",
+      "vi": "Cháu trưng bày作品 của bác được không ạ — xin phép cụ trước khi trưng bày, chụp hình作品.",
+      "example_ja": "{森|もり}さん、{作品|さくひん}、{皆|みな}さんのお{部屋|へや}に{飾|かざ}ってもいいですか。",
+      "example_vi": "Bác Mori,作品 của bác, cháu trưng bày ở phòng sinh hoạt chung được không ạ?"
+    }
+  ],
+  "mindset": [
+    "Người Nhật coi buổi sinh hoạt đầu tiên của năm mới là dịp nối lại nhịp sống thường ngày sau年末年始: chào năm mới trang trọng, hỏi thăm cụ mấy ngày nghỉ ăn ngủ, vận động, uống thuốc ra sao, rồi mới vào chương trình lễ hội. Sau Tết, cụ dễ uể oải, chán ăn, ngủ lệch giờ hoặc quên thuốc vì lịch sinh hoạt thay đổi; nhân viên quan sát những dấu hiệu ấy ngay từ lời chào đầu năm, thay vì chỉ tổ chức vui chơi mà bỏ qua sức khỏe của cụ.",
+    "書き初め trong day service không phải cuộc thi thư pháp: giá trị nằm ở việc cụ tự chọn chữ gửi gắm mong muốn của năm mới, cầm bút vận động tay, ngồi thẳng lưng và hoàn thành một作品 của riêng mình. Nhân viên hỗ trợ kê giấy, chọn bút dễ cầm, chỉnh ghế, khen cụ thể và xin phép trước khi trưng bày. Ép chữ đẹp, viết thay cụ hay tự ý treo作品 đều lấy mất niềm tự hào và quyền tự quyết mà buổi lễ muốn mang lại cho cụ.",
+    "An toàn nuốt không nghỉ Tết: bánh mochi là món truyền thống đầu năm nhưng cũng là nguy cơ sặc, nghẹn, tắc đường thở rất cao với người cao tuổi, đặc biệt cụ có rối loạn nuốt, răng yếu hoặc phản xạ ho kém. Cơ sở giữ hương vị Tết bằngもち風ゼリー mềm cắt nhỏ theo食事形態, kiểm tra dị ứng và hạn chế đường, cho cụ ngồi thẳng lưng, ăn chậm, uống trà xen kẽ và theo dõi ho, sặc, giọng ướt sau khi ăn. Giải thích rõ với cụ và người nhà vì sao không dùng mochi thường là cách tôn trọng cả truyền thống lẫn an toàn.",
+    "Quyền riêng tư đi cùng công nghệ: gọi video chúc Tết, chụp hình作品, trưng bày thư pháp đều cần sự đồng ý của cụ, và góc máy, khung hình không được lọt các cụ khác trong phòng chung. Ghi chép khách quan — chữ cụ viết, mức hỗ trợ, lượngおやつ ăn được, có sặc không, giờ gọi video, ý cụ về trưng bày — giúp người nhà yên tâm, ca sau theo dõi được khả năng nuốt và mức tham gia sinh hoạt, và cơ sở chứng minh được mình đã tôn trọng ý nguyện của cụ trong ngày lễ."
+  ],
+  "mistakes": [
+    "Đừng cho cụ ăn bánh mochi thường chỉ vì là món Tết: mochi dính và dai dễ gây sặc, nghẹn, tắc đường thở, nhất là với cụ có rối loạn nuốt, răng giả lỏng hoặc phản xạ ho yếu. Dùngもち風ゼリー mềm cắt nhỏ đúng食事形態, kiểm tra dị ứng và hạn chế đường trước khi phục vụ, và giải thích rõ với cụ, người nhà.",
+    "Đừng để cụ ănおやつ khi đang nằm ngửa, cúi đầu xem tivi hoặc nói chuyện cười đùa: tư thế xấu và mất tập trung làm tăng nguy cơ sặc. Cho cụ ngồi thẳng lưng, chân chạm sàn, ăn từng miếng nhỏ, nhai kỹ, uống trà xen kẽ, và ngồi nghỉ một lúc sau khi ăn; nếu cụ ho, sặc, giọng ướt hoặc khó thở, dừng ăn và báo ngay 主任, nhân viên y tế.",
+    "Đừng biến書き初め thành bài kiểm tra chữ đẹp: chê chữ cong, sửa nét cho cụ, viết thay cụ hay ép cụ viết chữ mình chọn đều làm cụ mất tự tin và từ chối tham gia lần sau. Để cụ tự chọn chữ, hỗ trợ cầm bút và kê giấy theo nhu cầu, khen cụ thể điểm mạnh của作品.",
+    "Đừng gọi video, chụp hình hay trưng bày作品 mà không xin phép cụ, và đừng để lọt hình, lọt tiếng riêng tư của các cụ khác trong phòng chung. Xin phép cụ trước, chọn góc máy riêng, giới thiệu rõ mục đích cuộc gọi, và chỉ trưng bày, gửi hình những作品 cụ đã đồng ý.",
+    "Đừng ghi chép chung chung “今日は楽しかったです”: hồ sơ cần khách quan — cụ viết chữ gì, cần hỗ trợ gì, ănおやつ dạng nào, ăn hết bao nhiêu, có ho sặc không, gọi video lúc mấy giờ, có đồng ý trưng bày作品 không. Ghi thiếu dữ kiện thì người nhà không yên tâm, ca sau không theo dõi được khả năng nuốt và mức tham gia sinh hoạt của cụ."
+  ],
+  "speaking_practice": [
+    "Tình huống 1: Sáng đầu năm đón cụ sau mấy ngày nghỉ Tết. Hãy chào năm mới trang trọng, hỏi thăm cụ ăn ngủ, vận động mấy ngày年末年始 thế nào, và giới thiệu chương trình新年会 gồm書き初め, お雑煮風おやつ.",
+    "Tình huống 2: Cụ ngại書き初め vì chữ xấu, tay run. Hãy động viên cụ tự chọn chữ mình thích, đề nghị bút lông to dễ cầm, chỉnh ghế cho chân chạm sàn và hỗ trợ kê giấy mà không viết thay cụ.",
+    "Tình huống 3: Đến giờおやつ, cụ hỏi sao không phải bánh mochi thật. Hãy giải thích ngắn gọn, mềm mại về an toàn nuốt, mời cụ ngồi thẳng lưng, ăn thạch kiểu mochi từng miếng nhỏ, uống trà xen kẽ và theo dõi ho, sặc.",
+    "Tình huống 4: Cụ muốn khoe作品書き初め với người nhà. Hãy xin phép cụ, chọn góc máy không lọt hình cụ khác, gọi video giới thiệu mình, để cụ chúc Tết và khoe chữ, đồng thời báo người nhà cụ ănおやつ không sặc.",
+    "Tình huống 5: Cuối buổi, hãy hỏi cụ có đồng ý trưng bày作品 không, ghi chép khách quan cùng đồng nghiệp — chữ cụ viết, lượngおやつ, có sặc không, giờ gọi video — rồi báo cáo ngắn gọn cho 主任 và bàn giao ca sau."
+  ],
+  "lines": [
+    {
+      "speaker": "拓海",
+      "ja": "{森|もり}さん、あけましておめでとうございます。{今年|ことし}も、よろしくお{願|ねが}いいたします。",
+      "vi": "Bác Mori, cháu chúc bác năm mới ạ. Năm nay cũng mong bác giúp đỡ cháu ạ."
+    },
+    {
+      "speaker": "森さん",
+      "ja": "あけまして、おめでとう。……{今年|ことし}も、{元気|げんき}に{通|かよ}うよ。",
+      "vi": "Chúc mừng năm mới cháu. ……Năm nay bác cũng sẽ đến đây khỏe mạnh."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "ありがとうございます。{年末|ねんまつ}{年始|ねんし}は、ゆっくりできましたか。お{食事|しょくじ}や{睡眠|すいみん}は、いつもどおりでしたか。",
+      "vi": "Cháu cảm ơn bác ạ. Mấy ngày cuối năm đầu năm bác nghỉ ngơi thong thả được không ạ? Ăn uống và giấc ngủ có như mọi khi không ạ?"
+    },
+    {
+      "speaker": "森さん",
+      "ja": "うん。おせちを{少|すこ}し{食|た}べて、テレビばっかり{見|み}てたよ。ちょっと、{体|からだ}がなまっちゃったかな。",
+      "vi": "Ừ. Bác ăn một ít osechi rồi toàn xem tivi thôi. Người hơi ì ra một chút thì phải."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "{拓海|たくみ}くん、{筆|ふで}と{半紙|ばんし}、{準備|じゅんび}できたよ。{墨|すみ}は、こぼれないように{少|すく}なめにしといた。",
+      "vi": "Takumi này, bút lông và giấy bán chỉ tớ chuẩn bị xong rồi. Mực tớ để ít thôi cho khỏi đổ."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "ありがとう。{森|もり}さん、{今日|きょう}は{新年|しんねん}{会|かい}で、{書|か}き{初|きぞ}めをします。{今年|ことし}、{書|か}きたい{字|じ}はありますか。",
+      "vi": "Cảm ơn cậu. Bác Mori, hôm nay trong buổi họp mặt đầu năm mình sẽ viết thư pháp đầu năm ạ. Năm nay bác có chữ nào muốn viết không ạ?"
+    },
+    {
+      "speaker": "森さん",
+      "ja": "{書|か}き{初|きぞ}めかあ。{何十|なんじゅう}{年|ねん}ぶりかなあ。{字|じ}、{下手|へた}だよ。",
+      "vi": "Thư pháp đầu năm à. Mấy chục năm rồi nhỉ. Chữ bác xấu lắm đấy."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "{上手|うわて}{下手|へた}は、{関係|かんけい}ありませんよ。{好|す}きな{字|じ}を、ゆっくり{書|か}いてくださいね。",
+      "vi": "Đẹp hay xấu không quan trọng đâu bác ạ. Bác cứ viết chữ mình thích, thong thả thôi ạ."
+    },
+    {
+      "speaker": "森さん",
+      "ja": "じゃあ……「{笑|わら}」にしようかな。{今年|ことし}も、{笑|わら}って{過|す}ごしたいからね。",
+      "vi": "Vậy thì…… bác chọn chữ “Tiếu” (cười) nhé. Vì năm nay bác cũng muốn sống vui cười mà."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "いい{字|じ}ですね。{椅子|いす}の{高|たか}さは、{大丈夫|だいじょうぶ}ですか。{足|あし}が{床|ゆか}につくように、{座|すわ}り{直|りなお}しましょうか。",
+      "vi": "Chữ hay quá bác ạ. Chiều cao ghế có ổn không ạ? Mình ngồi lại cho chân chạm sàn nhé bác?"
+    },
+    {
+      "speaker": "莉子",
+      "ja": "{森|もり}さん、{筆|ふで}、{太|ふと}いのと{細|ほそ}いのがあるけど、どっちが{持|も}ちやすい？",
+      "vi": "Bác Mori, bút có loại to và loại nhỏ, loại nào bác cầm dễ hơn ạ?"
+    },
+    {
+      "speaker": "森さん",
+      "ja": "{太|ふと}いほうが、いいかな。{手|て}が、{少|すこ}し{震|ふる}えるからね。",
+      "vi": "Loại to thì tốt hơn thì phải. Vì tay bác hơi run mà."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "{森|もり}さん、{紙|かみ}、{押|お}さえますね。ゆっくりで、{大丈夫|だいじょうぶ}ですよ。",
+      "vi": "Bác Mori, cháu giữ giấy nhé. Bác cứ thong thả, không sao đâu ạ."
+    },
+    {
+      "speaker": "森さん",
+      "ja": "……できた。ああ、{曲|ま}がっちゃった。でも、まあ、いいか。",
+      "vi": "……Xong rồi. Ôi, bị cong mất rồi. Nhưng mà thôi, cũng được nhỉ."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "{力強|ちからづよ}い{字|じ}ですね。{森|もり}さんらしい「{笑|わら}」ですよ。",
+      "vi": "Chữ mạnh mẽ quá bác ạ. Đúng là chữ “Tiếu” rất giống bác đấy ạ."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "おやつの{準備|じゅんび}、できたよ。{森|もり}さんのは、もち{風|ふう}ゼリーを{小|ちい}さく{切|き}ったやつね。{食事|しょくじ}{形態|けいたい}、{確認|かくにん}{済|ず}み。",
+      "vi": "Bữa phụ tớ chuẩn bị xong rồi. Của bác Mori là thạch kiểu mochi cắt nhỏ nhé. Dạng thức ăn tớ xác nhận xong rồi."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "ありがとう。アレルギーと、{糖分|とうぶん}{制限|せいげん}の{確認|かくにん}も、{終|お}わってる？",
+      "vi": "Cảm ơn cậu. Xác nhận dị ứng và hạn chế đường cũng xong rồi chứ?"
+    },
+    {
+      "speaker": "莉子",
+      "ja": "うん、{終|お}わってるよ。{普通|ふつう}のお{餅|もち}は、{使|つか}ってないから{安心|あんしん}して。",
+      "vi": "Ừ, xong rồi. Bánh mochi thường mình không dùng đâu, yên tâm đi."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "{森|もり}さん、お{雑煮|ぞうに}{風|ふう}のおやつです。お{餅|もち}ではなく、やわらかいゼリーですよ。{背中|せなか}をまっすぐにして、{少|すこ}しずつ{食|た}べてくださいね。",
+      "vi": "Bác Mori, đây là bữa phụ kiểu ozoni ạ. Không phải bánh mochi mà là thạch mềm ạ. Bác ngồi thẳng lưng và ăn từng chút một nhé ạ."
+    },
+    {
+      "speaker": "森さん",
+      "ja": "へえ、お{餅|もち}じゃないんだ。……うん、やわらかくて、{食|た}べやすいね。",
+      "vi": "Ồ, không phải bánh mochi à. ……Ừ, mềm và dễ ăn nhỉ."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "よかったです。{慌|あわ}てずに、よく{噛|か}んでくださいね。お{茶|ちゃ}も、{間|あいだ}に{飲|の}んでくださいね。",
+      "vi": "Tốt quá ạ. Bác đừng vội, nhai kỹ nhé ạ. Trà bác cũng uống xen vào nhé ạ."
+    },
+    {
+      "speaker": "森さん",
+      "ja": "うん。……{昔|むかし}は、お{餅|もち}、よく{食|た}べてたんだけどね。{今|いま}は、こっちのほうが{安心|あんしん}だね。",
+      "vi": "Ừ. ……Ngày xưa bác hay ăn bánh mochi lắm đấy. Bây giờ loại này yên tâm hơn nhỉ."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "{森|もり}さん、{咳|せき}とか、むせたりしてない？{声|こえ}も、いつもどおりだね。",
+      "vi": "Bác Mori, bác có ho hay sặc gì không ạ? Giọng bác cũng như mọi khi nhỉ."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "{大丈夫|だいじょうぶ}そうですね。{食|た}べ{終|お}わったら、{少|すこ}し{座|すわ}ったまま{休|やす}みましょうね。",
+      "vi": "Có vẻ ổn rồi bác ạ. Ăn xong mình ngồi nghỉ một chút nhé bác."
+    },
+    {
+      "speaker": "森さん",
+      "ja": "{拓海|たくみ}さん、{家族|かぞく}にも、この{字|じ}、{見|み}せたいなあ。",
+      "vi": "Takumi này, bác muốn cho người nhà xem chữ này nữa."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "では、ビデオ{通話|つうわ}で、{新年|しんねん}のご{挨拶|あいさつ}をしましょうか。ほかの{方|ほう}が{映|うつ}らない{場所|ばしょ}で、かけますね。",
+      "vi": "Vậy mình gọi video để chúc năm mới nhé bác? Cháu sẽ gọi ở chỗ không lọt hình các bác khác ạ."
+    },
+    {
+      "speaker": "ご家族",
+      "ja": "はい、{森|もり}です。あけましておめでとうございます。いつもお{世話|せわ}になっております。",
+      "vi": "Vâng, tôi là Mori đây ạ. Chúc mừng năm mới ạ. Cảm ơn anh luôn chăm sóc bác ạ."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "こちらこそ、お{世話|せわ}になっております。デイサービスの{拓海|たくみ}です。{森|もり}さんが、{新年|しんねん}のご{挨拶|あいさつ}と、{書|か}き{初|きぞ}めをお{見|み}せしたいとのことです。",
+      "vi": "Cháu mới là người được anh/chị giúp đỡ ạ. Cháu là Takumi ở day service ạ. Bác Mori muốn chúc năm mới và cho anh/chị xem thư pháp đầu năm của bác ạ."
+    },
+    {
+      "speaker": "森さん",
+      "ja": "あけまして、おめでとう。{今年|ことし}も、{元気|げんき}だよ。ほら、「{笑|わら}」って{書|か}いたんだよ。",
+      "vi": "Chúc mừng năm mới. Năm nay bác vẫn khỏe. Này, bác viết chữ “Tiếu” đấy."
+    },
+    {
+      "speaker": "ご家族",
+      "ja": "わあ、{力強|ちからづよ}い{字|じ}ですね。{今年|ことし}も、{笑顔|えがお}で{過|す}ごしてくださいね。おやつは、{食|た}べられましたか。",
+      "vi": "Ôi, chữ mạnh mẽ quá. Năm nay bác cũng sống với nụ cười nhé. Bữa phụ bác ăn được không ạ?"
+    },
+    {
+      "speaker": "拓海",
+      "ja": "お{雑煮|ぞうに}{風|ふう}のおやつは、やわらかいゼリーで、むせることなく{召|め}し{上|しあ}がれました。ご{安心|あんしん}ください。",
+      "vi": "Bữa phụ kiểu ozoni là thạch mềm, bác ăn được mà không sặc ạ. Anh/chị yên tâm ạ."
+    },
+    {
+      "speaker": "ご家族",
+      "ja": "ありがとうございます。お{餅|もち}は{心配|しんぱい}だったので、{助|たす}かります。{今年|ことし}も、よろしくお{願|ねが}いいたします。",
+      "vi": "Cảm ơn anh ạ. Bánh mochi tôi lo lắm nên thế này thì tốt quá ạ. Năm nay cũng mong anh giúp đỡ ạ."
+    },
+    {
+      "speaker": "拓海",
+      "ja": "こちらこそ、よろしくお{願|ねが}いいたします。{森|もり}さん、{作品|さくひん}、{皆|みな}さんのお{部屋|へや}に{飾|かざ}ってもいいですか。",
+      "vi": "Cháu cũng mong anh/chị giúp đỡ ạ. Bác Mori,作品 của bác, cháu trưng bày ở phòng sinh hoạt chung được không ạ?"
+    },
+    {
+      "speaker": "森さん",
+      "ja": "うん、{飾|かざ}って。みんなにも、{笑|わら}ってもらいたいからね。",
+      "vi": "Ừ, trưng bày đi. Vì bác muốn mọi người cũng cười mà."
+    },
+    {
+      "speaker": "莉子",
+      "ja": "{記録|きろく}、{書|か}いとくね。{書|か}き{初|きぞ}めは「{笑|わら}」、おやつは{完食|かんしょく}、むせなし、ビデオ{通話|つうわ}は{二|に}{時|じ}{十|じゅう}{分|ぷん}、でいい？",
+      "vi": "Hồ sơ tớ ghi luôn nhé. Thư pháp đầu năm chữ “Tiếu”, bữa phụ ăn hết, không sặc, gọi video hai giờ mười phút, vậy được không?"
+    },
+    {
+      "speaker": "山田主任",
+      "ja": "{拓海|たくみ}くん、ありがとうございます。{作品|さくひん}の{展示|てんじ}は、ご{本人|ほんにん}の{許可|きょか}があるものだけにしてくださいね。{記録|きろく}も、{確認|かくにん}しておきます。",
+      "vi": "Takumi này, cảm ơn cậu. Trưng bày作品 chỉ những cái có sự cho phép của chính cụ thôi nhé. Hồ sơ sếp cũng sẽ kiểm tra lại."
+    }
+  ],
+  "notes": [
+    "書き初め (かきぞめ): viết thư pháp đầu năm — truyền thống viết chữ đầu tiên của năm mới, thường vào ngày 2 tháng 1, gửi gắm mong muốn cho năm mới. Trong day service, để cụ tự chọn chữ và hỗ trợ cầm bút, kê giấy theo sức của cụ.",
+    "お雑煮 (おぞうに): món canh bánh mochi đầu năm — bánh mochi thường có nguy cơ sặc, nghẹn cao với người cao tuổi, nên cơ sở dùngもち風ゼリー mềm cắt nhỏ theo食事形態 và gọi làお雑煮風おやつ.",
+    "食事形態 (しょくじけいたい): dạng thức ăn phù hợp với khả năng nhai, nuốt của từng cụ — trước khi phục vụおやつ phải kiểm tra食事形態, dị ứng và hạn chế đường, không phục vụ theo cảm tính ngày lễ.",
+    "むせる: sặc, ho sặc khi ăn uống — dấu hiệu cần dừng ăn, cho cụ ngồi thẳng, theo dõi hô hấp và báo 主任, nhân viên y tế nếu ho kéo dài, giọng ướt hoặc khó thở. Ghi lại cóむせ hay không vào hồ sơ sau mỗi bữa ăn, bữa phụ.",
+    "申し送り (もうしおくり): bàn giao giữa các ca — ghi khách quan chữ cụ viết, mức hỗ trợ, lượngおやつ ăn được, có sặc không, giờ gọi video và ý cụ về trưng bày作品, không ghi cảm tưởng chung chung."
+  ]
+}
