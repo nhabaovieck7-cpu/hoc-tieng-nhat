@@ -97,3 +97,6 @@ html[data-skin="pho"] body .soon.soon{color:#000}
 html[data-skin="pho"][data-theme="dark"] body .mk-mini.done.done{color:var(--ok)}
 html[data-skin="pho"][data-theme="dark"] body :is(.fc-start.fc-start,.upd-new.upd-new){color:#000}
 html[data-skin="pho"][data-theme="dark"] body .hn-lv .nm{color:inherit}
+/* bản tối: câu dịch trong bài */
+html[data-skin="pho"][data-theme="dark"] body .sec .ex.ex{background:var(--soft)}
+html[data-skin="pho"][data-theme="dark"] body .sec .ex .vi.vi{color:#b6c0c6}
