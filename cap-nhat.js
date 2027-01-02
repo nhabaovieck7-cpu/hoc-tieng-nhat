@@ -11,6 +11,7 @@ var TYPES={
  'de-thi':{t:'Đề thi'},
  'tin-tuc':{t:'Tin tức'},
  'game':{t:'Trò chơi'},
+ 'fix':{t:'Sửa lỗi'},'thay-doi':{t:'Thay đổi'},
  'tinh-nang':{t:'Tính năng'},
  'he-thong':{t:'Hệ thống'}
 };

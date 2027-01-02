@@ -80,13 +80,15 @@ function prefetch(m,files){for(const f of files){if(pre[f]||liteOk(m,f))continue
 async function runMain(){if(window.__kwviReady){try{await window.__kwviReady}catch(e){}}const m=document.getElementById('main');if(m){const s2=document.createElement('script');s2.textContent=m.textContent;document.body.appendChild(s2)}}
 // Sửa cách đọc (02/01/2027): bài trong enc/ giữ nguyên; furigana sai được thay lúc hiển thị theo sua-doc.json
 // {id bài:[[chữ đứng trước, furigana sai, chữ đứng sau, furigana đúng],…]}. Bài sửa lại từ gốc thì mục cũ tự không khớp nữa.
-const SUA='sua-doc.json?v=d4ee8d9f';let suaP=null;const suaXong=new WeakSet();
+const SUA='sua-doc.json?v=405dbd2b';let suaP=null;const suaXong=new WeakSet();
 const suaTai=()=>suaP||(suaP=Promise.race([fetch(SUA).then(r=>r.ok?r.json():{}),new Promise(ok=>setTimeout(()=>ok({}),6000))]).catch(()=>({})));
 function suaChu(s,xs){if(s.indexOf('{')<0)return s;const E=[];
  for(const [b,o,a,n] of xs){const k=b+o+a;for(let p=s.indexOf(k);p>=0;p=s.indexOf(k,p+1)){const e=p+k.length;
   if((b.length>9||!p||'>\n。→\u3000'.includes(s[p-1]))&&(a.length>7||e==s.length||'<\n。→\u3000'.includes(s[e])))E.push([p+b.length,o.length,n])}}
  if(!E.length)return s;E.sort((x,y)=>x[0]-y[0]);let r='',q=0;for(const [p,l,n] of E){if(p<q)continue;r+=s.slice(q,p)+n;q=p+l}return r+s.slice(q)}
-function suaBai(v,xs){if(typeof v=='string')return suaChu(v,xs);if(v&&typeof v=='object')for(const k of Object.keys(v)){const n=suaBai(v[k],xs);if(n!==v[k])v[k]=n}return v}
+// mục 2 phần tử [chữ cũ, chữ mới]: sửa nghĩa; mục 3 phần tử [cũ, mới, 1]: sửa âm Hán Việt (chỉ trong ô Hán Việt và phần "(Hán Việt: …)")
+function suaNghia(s,ys){for(const [a,b,h] of ys){if(s.indexOf(a)<0)continue;s=h?s.split('hv">'+a+'<').join('hv">'+b+'<').split('(Hán Việt: '+a+')').join('(Hán Việt: '+b+')'):s.split(a).join(b)}return s}
+function suaBai(v,xs){if(!xs.d)xs={d:xs.filter(x=>x.length>3),n:xs.filter(x=>x.length<4)};if(typeof v=='string')return suaNghia(suaChu(v,xs.d),xs.n);if(v&&typeof v=='object')for(const k of Object.keys(v)){const n=suaBai(v[k],xs);if(n!==v[k])v[k]=n}return v}
 async function suaDoc(list){try{const M=await suaTai();for(const l of list){if(!l||typeof l!='object'||suaXong.has(l))continue;suaXong.add(l);if(M[l.id])suaBai(l,M[l.id])}}catch(e){}}
 async function load(name){const m=await getMeta();
  if(liteOk(m,name)){window.LESSONS=window.LESSONS_META.list;return}
@@ -275,4 +277,7 @@ async function run(files,opt){
   await runMain()
   dispatchEvent(new Event('unlocked'));
 }
-return {run,free,guestLock,load,lockAgain,importContentKey,verifySession,clearStoredKey,netFailed:()=>netFail,isGuestOpen:()=>guestOpen}})();
+/* Trang "Con phố" (pho/app.js): mở khoá lặng, không che trang. Trả true khi đọc được bài, 'khoa' khi trang đang bật chế độ khoá, false khi mất mạng. */
+let moP=null;
+function mo(){if(key)return Promise.resolve(true);return moP||(moP=(async()=>{try{await getMeta();key=await verifySession();if(!key&&!netFail)key=await fetchGuestKey()}catch(e){}return key?true:siteLocked?'khoa':false})().then(r=>{if(r!==true)moP=null;return r}))}
+return {run,mo,free,guestLock,load,lockAgain,importContentKey,verifySession,clearStoredKey,netFailed:()=>netFail,isGuestOpen:()=>guestOpen}})();

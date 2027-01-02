@@ -327,6 +327,12 @@ function hnMkSync(CFG){
     }
     // GAME-PLUS u/t/c và mọi mục lạ khác: nếu là đối tượng có _t thì lấy
     // bản mới hơn nguyên khối; chỉ một phía có thì giữ phía đó (không xoá)
+    // p: bài ngắn đã xong ở giao diện "Con phố": {_t, done:{id:[lúc xong, đúng, tổng]}} — gộp theo từng bài, lần xong sau thắng
+    if(a.p&&b.p&&a.p.done&&b.p.done){
+      const dn=Object.assign({},a.p.done);
+      Object.keys(b.p.done).forEach(k=>{const x=dn[k],y=b.p.done[k];if(!x||(+((y||[])[0])||0)>(+(x[0])||0))dn[k]=y});
+      out.p={done:dn,_t:Math.max(num(a.p,'_t'),num(b.p,'_t'))};
+    }
     const doneSecs={w:1,d:1,x:1,v:1};
     Object.keys(a).concat(Object.keys(b)).forEach(k=>{
       if(doneSecs[k]||(k in out))return;

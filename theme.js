@@ -1,6 +1,6 @@
 /* =====================================================================
    HNSKIN — Đổi giao diện
-   - Mặc định: 'phong' (Căn phòng 6 chiếu, phong.css + phong.js). Bốn mẫu cũ
+   - Mặc định: 'pho' (Con phố, thư mục pho/). Căn phòng 6 chiếu và bốn mẫu cũ
      manga / bento / fuji / neon vẫn chọn được.
    - Người dùng chọn tay: "Đổi giao diện" trong menu tài khoản, hoặc mục
      "Giao diện" trong Hồ sơ cá nhân (panel HOSO của common.js).
@@ -11,20 +11,21 @@
    ===================================================================== */
 (function () {
   'use strict';
-  var SKINS = ['phong', 'manga', 'bento', 'fuji', 'neon'];
+  var SKINS = ['pho', 'phong', 'manga', 'bento', 'fuji', 'neon'];
   var NEWSKIN_AT = 1798297200000; /* lựa chọn lưu trước mốc này là của bộ giao diện cũ: coi như chưa chọn */
-  var NAMES = { phong: 'Căn phòng 6 chiếu', manga: 'Manga', bento: 'Hộp cơm', fuji: 'Fuji', neon: 'Neon' };
-  var ICONS = { phong: '🏠', manga: '🥷', bento: '🍱', fuji: '🗻', neon: '🌃' };
+  var NAMES = { pho: 'Con phố', phong: 'Căn phòng 6 chiếu', manga: 'Manga', bento: 'Hộp cơm', fuji: 'Fuji', neon: 'Neon' };
+  var ICONS = { pho: '🏮', phong: '🏠', manga: '🥷', bento: '🍱', fuji: '🗻', neon: '🌃' };
   var KEY = 'hn_skin_v1';
 
   function readChoice() {
     try {
       var o = JSON.parse(localStorage.getItem(KEY) || 'null');
-      if (o && typeof o.c === 'string' && (o.c === 'auto' || SKINS.indexOf(o.c) >= 0) && (+o.t || 0) > NEWSKIN_AT) return o.c === 'auto' ? 'phong' : o.c;
+      if (o && typeof o.c === 'string' && (o.c === 'auto' || SKINS.indexOf(o.c) >= 0) && (+o.t || 0) > (o.c === 'phong' ? 1798864200000 : NEWSKIN_AT)) return o.c === 'auto' ? 'pho' : o.c;
     } catch (e) {}
-    return 'phong';
+    return 'pho';
   }
-  function eff() { var c = readChoice(); return c; }
+  /* trang-cu.html chỉ có giao diện cũ */
+  function eff() { var c = readChoice(); return c === 'pho' && document.documentElement.dataset.pg === 'index' ? 'phong' : c; }
   function apply() {
     var e = eff();
     document.documentElement.dataset.skin = e;
@@ -32,8 +33,9 @@
     return e;
   }
   function set(c) {
-    if (SKINS.indexOf(c) < 0) c = 'phong';
+    if (SKINS.indexOf(c) < 0) c = 'pho';
     try { localStorage.setItem(KEY, JSON.stringify({ c: c, t: Date.now() })); } catch (e) {}
+    if (c === 'pho' && document.documentElement.dataset.pg === 'index') { location.href = 'index.html'; return; }
     apply(); paint();
     try { document.dispatchEvent(new CustomEvent('hn-skin', { detail: { choice: c, skin: eff() } })); } catch (e) {}
   }
@@ -65,7 +67,7 @@
     d.className = 'hn-skin-menu'; d.id = 'hnSkinMenu'; d.setAttribute('role', 'menu');
     var h = '<h3>🎨 Đổi giao diện</h3>';
     SKINS.forEach(function (s) {
-      h += '<button type="button" class="hn-skin-it" data-skin-set="' + s + '"><span class="ic">' + ICONS[s] + '</span><span class="tx"><b>' + NAMES[s] + '</b><small>' + ({ phong: 'Giao diện chính của trang', manga: 'Truyện tranh đen–trắng–hồng, viền đậm', bento: 'Hộp cơm pastel dễ thương', fuji: 'Áp-phích Fuji retro kem–đỏ–vàng', neon: 'Phố đêm Tokyo phát sáng' })[s] + '</small></span><span class="ck">✓</span></button>';
+      h += '<button type="button" class="hn-skin-it" data-skin-set="' + s + '"><span class="ic">' + ICONS[s] + '</span><span class="tx"><b>' + NAMES[s] + '</b><small>' + ({ pho: 'Giao diện chính: học tới đâu, phố sáng tới đó', phong: 'Mỗi mục là một món đồ trong phòng', manga: 'Truyện tranh đen–trắng–hồng, viền đậm', bento: 'Hộp cơm pastel dễ thương', fuji: 'Áp-phích Fuji retro kem–đỏ–vàng', neon: 'Phố đêm Tokyo phát sáng' })[s] + '</small></span><span class="ck">✓</span></button>';
     });
     h += '<p class="hn-skin-note">Lựa chọn lưu trên máy này và đồng bộ theo tài khoản.</p>';
     d.innerHTML = h;
@@ -112,7 +114,7 @@
       return '<label class="hs-rad"><input type="radio" name="hsSkin" value="' + v + '"> <span>' + t + '</span></label>';
     }
     fs.innerHTML = '<legend class="hs-lab">Giao diện trang chủ</legend><div class="hs-rads">'
-      + rad('phong', '🏠 Căn phòng 6 chiếu') + rad('manga', '🥷 Manga') + rad('bento', '🍱 Hộp cơm') + rad('fuji', '🗻 Fuji') + rad('neon', '🌃 Neon')
+      + rad('pho', '🏮 Con phố') + rad('phong', '🏠 Căn phòng 6 chiếu') + rad('manga', '🥷 Manga') + rad('bento', '🍱 Hộp cơm') + rad('fuji', '🗻 Fuji') + rad('neon', '🌃 Neon')
       + '</div><p class="hs-hint hs-skin-hint">' + 'Chọn cố định một mẫu thì web luôn dùng mẫu đó trên mọi máy của bạn.</p>';
     fs.addEventListener('change', function (ev) {
       var r = ev.target.closest && ev.target.closest('input[name="hsSkin"]');
